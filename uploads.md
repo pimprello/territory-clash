@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-11-29 17:22 | The Lead Keeps Changing And I Can't Cope 😭 | Bramblemoor | https://youtube.com/shorts/4R7J2QqXsrY |
 | 2026-11-29 13:26 | A GHOST Kingdom Joined The War 👻 | Rosegarde | https://youtube.com/shorts/99X720POApM |
 | 2026-11-28 21:33 | 13 Lead Changes In 60 Seconds 🤯 | Sunspire | https://youtube.com/shorts/lhWF5oNEjO8 |
 | 2026-11-28 19:09 | Down To Their LAST Castle 😰 | Frostmere | https://youtube.com/shorts/88FKEthG3wk |
