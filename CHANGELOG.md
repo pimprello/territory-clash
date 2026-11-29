@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-29: WHO RULES? centred
+
+Rellz: "who rules comment doesnt look centred fix that". The WHO RULES? COMMENT! card sat left of centre (x 105-845) to stay out of the like/comment column. It is now centred on the frame and 640 wide (x 220-860), so it is centred and still clear of the column, with two to four kingdoms (`tc-draw.js` `drawGuess`).
+
 ## 2026-11-29: a true ghost title
 
 The ghost in a war is a knight who leads a kingdom's first head-on clash for 2 s, but its titles said "A GHOST Kingdom Joined The War 👻" and "The Map Is HAUNTED 👻" (today's 13:00 test render had that title with only two kingdoms on the map). They now say "A GHOST KNIGHT Joined The War 👻" and "A Ghost Knight Led The Charge 👻", and because the ghost knight turns up in most wars, its title moved down the list of hooks (after the lead changes), so the rarer, bigger moments get the headline first (`pick.js`).

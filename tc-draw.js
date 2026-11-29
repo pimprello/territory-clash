@@ -473,8 +473,9 @@ function drawGuess(g, s, t, at = 10) {
   if (k < 0 || k > dur || s.done) return;
   const K = s.K, n = K.length, a0 = Math.max(0, Math.min(1, k / 0.3, (dur - k) / 0.4)), a = a0 * a0 * (3 - 2 * a0);
   const c1 = 1.70158, c3 = c1 + 1, q = Math.min(1, k / 0.35), pop = 1 + c3 * Math.pow(q - 1, 3) + c1 * Math.pow(q - 1, 2);
-  // clear of the like/comment column (x > 860 below y 900) and 90 px in from the left edge, so it sits a little left of centre
-  const w = 740, h = 140, cy = 1395, cx = 475;
+  // centred (Rellz, 2026-11-29: "who rules comment doesnt look centred"), and narrow enough to stay clear of the like/comment
+  // column (x > 860 below y 900): 640 wide spans x 220-860
+  const w = 640, h = 140, cy = 1395, cx = 540;
   g.save(); g.globalAlpha = a; g.translate(cx, cy); g.scale(pop, pop); g.textAlign = 'center'; g.textBaseline = 'middle';
   rr(g, -w / 2, -h / 2, w, h, 22); g.fillStyle = 'rgba(8,11,20,0.92)'; g.fill(); g.lineWidth = 4; g.strokeStyle = GOLD; g.stroke();
   g.font = font(34); g.lineJoin = 'round'; g.lineWidth = 6; g.strokeStyle = INK; g.strokeText('WHO RULES? COMMENT!', 0, -36); g.fillStyle = WHITE; g.fillText('WHO RULES? COMMENT!', 0, -36);
