@@ -27,3 +27,7 @@ New looks dice: Army and Tower weather `seed ^ 0x5EA7E2` (dusk with it), particl
 
 ## `fun` (2026-11-28): the fun layer
 `fun.js`, the same in all three games, looks and sound only: comic captions with cartoon stings (`sfx/fun/`, made by `sfx/make_fun.py`) on big moments, reaction faces up the left edge, a hidden golden duck (one in ten a rainbow duck) with a soft quack, and context prompts (find the duck, like if you're stressed, still sure about your pick, last chance to lock in your pick). `on` (false = none of it), `maxCaps` (captions a video, 4), `capGap` (seconds between captions, 7).
+
+## cineCam (2026-11-29)
+
+The camera holds the whole island still and zooms in only on the big moments, chosen in advance from the headless run (render.js `SHOTS`): `max` (4) shots a video, at least `gap` (8) s apart, `zoom` (1.6) for a capital falling, a kingdom wiped out or a betrayal, `zoomSmall` (1.45) for the rest. `on: false` = no zooms at all (the island stays still the whole war). `actionCam` (the old always-moving camera) is off.
