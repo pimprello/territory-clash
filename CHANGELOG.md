@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-29: each channel's own look, title cards and effects (all three channels)
+
+Rellz: "fix all ui and bugs, also give some personality to each channel especially for longs they all have that black theme, make their themes resemble their pfp/banner ... add effects like booms shakes pops sfx like risers but not too much ... visually easy to understand yet complex and beautiful".
+
+1. **The channel's own colours in the long-form videos** (`long.js` `THEME`, `burst`, `glass`, `tab`): everything sits on the ray burst from the channel's profile picture and banner (`brand.js`): sky blue for Army Clash, violet for Tower Clash, emerald for Territory Clash, with white rays and twinkling sparkles. It replaces the dark blurred backdrop behind the battle in both layouts, the outro card and the long-form thumbnail (Army's red/blue split, Tower's dark red and Territory's parchment are gone).
+2. **Cards in the game's own style**: dark glass with a white rim, a soft shadow and a tab in the channel's colour (ARMY CLASH / TOWER CLASH / TERRITORY CLASH, RESULTS SO FAR). Every cut-out piece of the battle (score cards, clock, strength bar, tribes, towers) sits on a matching glass plate with a white rim, and the battlefield has a white rim with a glow in the channel's colour.
+3. **A title card before every battle** (`titleCard`, `drawTitle`, 3 s): the rays turn; BATTLE 3 / 7 (FINAL BATTLE! in gold for the last one) slams in with a cinematic hit, a white flash, a shockwave ring and a camera shake that settles; a dot per battle shows how far through the video is (done, now, to come) under a line that counts ("7 BATTLES · CAN YOU GUESS EVERY WINNER?", "2 DOWN · 5 TO GO", "THE LAST ONE... MAKE IT COUNT"); the sides slide in from the edges with a whoosh each (three or four rise up in a row), VS pops with a ring; PAUSE & PICK A WINNER! pops, a 3-2-1 ticks down while a riser swells, and it fades through black into the battle. Chapters start at each battle's title card.
+4. **New sounds** (`sfx/make_fun.py long`, the same in all three games): `impact` (a deep hit with a slam and a metal ring), `riser`, `whoosh`, `tick`; synthesised from sine waves and noise, so original. The title card mixes them with the crowd bed, about 2 dB under the battle's own sound. The outro card lands with the impact and a short fanfare.
+5. **Results so far shows the whole video**: every battle has a row: the ones shown with their result, this one highlighted NOW PLAYING..., the rest ???. The info card has the same dots under BATTLE n / N.
+
 ## 2026-11-29: long-form videos laid out for landscape (all three channels)
 
 Rellz: "the long versions shouldn't be exactly the same ui/layout as shorts, these are landscape so make the game visuals applied for landscape for longs for all 3 games. do a final update on all 3 games to make everything smooth and look nice for shorts and longs".

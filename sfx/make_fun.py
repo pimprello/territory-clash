@@ -103,6 +103,32 @@ def crickets():
         out += tone(f0, s) * lp(gate * pulses, 400) * 0.5
     return out * env(len(tt), 0.05, 0.3)
 
+# (2026-11-29, Rellz: "add effects like booms shakes pops sfx like risers but not too much") for the long-form videos' title cards
+def riser():
+    # a 1.6 s swell into the battle: filtered noise opening up, two detuned saws gliding up an octave, cut off clean at the top
+    s = 1.6; tt = t_(s); k = tt / s; f = 110 * 2 ** (k * 1.0)
+    saw = sum(tone(f * (1 + d), s, 'saw') for d in (-0.006, 0.0, 0.007)) / 3
+    nz = rng.standard_normal(len(tt)); out = np.zeros(len(tt)); seg = int(0.02 * SR)
+    for i in range(0, len(tt), seg):   # the noise's band rises with the swell (in short blocks)
+        c = 300 + 5200 * k[i] ** 1.6; out[i:i + seg] = bp(nz[max(0, i - 2048):i + seg], max(60, c * 0.5), min(SR / 2 - 100, c * 1.6))[-len(out[i:i + seg]):]
+    x = (lp(saw, 2400) * 0.45 + out * 0.6) * k ** 2.2
+    x[-int(0.01 * SR):] *= np.linspace(1, 0, int(0.01 * SR)); return x
+def whoosh():
+    # air rushing past: band-passed noise sweeping down, quick in, soft out
+    s = 0.55; tt = t_(s); nz = rng.standard_normal(len(tt)); out = np.zeros(len(tt)); seg = int(0.01 * SR)
+    for i in range(0, len(tt), seg):
+        c = 2600 * np.exp(-tt[i] * 3.2) + 400; out[i:i + seg] = bp(nz[max(0, i - 2048):i + seg], c * 0.6, c * 1.5)[-len(out[i:i + seg]):]
+    return out * np.sin(np.pi * np.clip(tt / s, 0, 1)) ** 1.5
+def tick():
+    # a wooden clock tick for the 3-2-1
+    s = 0.12; tt = t_(s); return (tone(1800, s) * 0.6 + tone(2700, s) * 0.3) * np.exp(-tt * 60) + bp(rng.standard_normal(len(tt)), 1500, 5000) * np.exp(-tt * 120) * 0.4
+def impact():
+    # a big cinematic hit: the boom, a noise slam and a metal ring that fades
+    s = 1.6; tt = t_(s); f = 62 * np.exp(-tt * 2.2) + 30
+    sub = tone(f, s) * np.exp(-tt * 2.4); slam = lp(rng.standard_normal(len(tt)), 2400) * np.exp(-tt * 14)
+    ring = sum(tone(fr, s) * a for fr, a in [(523, 0.18), (784, 0.12), (1176, 0.07)]) * np.exp(-tt * 3.5)
+    return np.tanh((sub * 1.3 + slam * 0.7 + ring) * 1.4)
+
 def write(name, x):
     x = np.asarray(x, np.float32); x = x / (np.abs(x).max() + 1e-9) * 0.85
     f = int(0.004 * SR); x[-f:] *= np.linspace(1, 0, f)
@@ -110,5 +136,11 @@ def write(name, x):
     wf.write(os.path.join(OUT, name + '.wav'), SR, (np.stack([x, x], 1) * 32767).astype(np.int16))
 
 if __name__ == '__main__':
-    for fn in [boing, bonk, slide, tada, dundun, scratch, knock, sparkle, pop, quack, airhorn, boom, crickets]: write(fn.__name__, fn())
+    import sys
+    # (python3 sfx/make_fun.py long: only the long-form title-card sounds; the stings before them keep their bytes)
+    fns = [boing, bonk, slide, tada, dundun, scratch, knock, sparkle, pop, quack, airhorn, boom, crickets]
+    if sys.argv[1:] == ['long']:
+        for fn in fns: fn()   # (the same draws from the dice first, so the new sounds come out the same either way)
+        fns = []
+    for fn in fns + [riser, whoosh, tick, impact]: write(fn.__name__, fn())
     print('ok', len(os.listdir(OUT)), 'stings')
