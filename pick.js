@@ -189,7 +189,8 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   const pkw = w => s.log.some(e => e.kind === 'pk' && e.what === w);
   if (pkw('mimic')) one('mimic', ['The Treasure Chest Was A MIMIC 😂', 'Never Trust A Treasure Chest 😂📦']);
   if (pkw('rats')) one('rats', ['RATS Invaded The Map?! 🐀', 'Nobody Invited The Rats 🐀😂']);
-  if (pkw('ghost')) one('ghost', ['A GHOST Kingdom Joined The War 👻', 'The Map Is HAUNTED 👻']);
+  // (2026-11-29: the ghost is a knight who leads a kingdom's first clash, not a kingdom: the titles say so)
+  if (pkw('ghost')) one('ghost', ['A GHOST KNIGHT Joined The War 👻', 'A Ghost Knight Led The Charge 👻']);
   if (capFell >= 1) one('landlord', ['Someone Just Got EVICTED From Their Castle 😂', 'New Landlord Just Dropped 🏰😂']);
   if (leads >= 6 && leads < 10) one('chaos', ['Nobody Can Keep The Lead 😂', 'The Lead Keeps Changing And I Can\'t Cope 😭']);
   one('duck', ['There\'s A Golden Duck Hiding On This Map 🦆', 'Find The Golden Duck Before The War Ends 🦆']);
@@ -198,7 +199,7 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   const pool = fresh.length ? fresh : cands;
   // the strongest true hook first: a betrayal or fallen capitals beat the generic question
   // (2026-11-29: every war has a mimic chest and bomb rats, so their titles are fillers near the end, not headlines)
-  const prio = ['betrayal', 'elements', 'ghost', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'crown', 'leads', 'chaos', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
+  const prio = ['betrayal', 'elements', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'crown', 'leads', 'chaos', 'ghost', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
   pool.sort((a, b) => prio.indexOf(a[0]) - prio.indexOf(b[0]));
   const [titleKind, title] = pool[0];
   const altTitles = cands.filter(c => c[1] !== title).map(c => c[1]);
