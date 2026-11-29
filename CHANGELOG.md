@@ -8,6 +8,15 @@ Rellz: "who rules comment doesnt look centred fix that". The WHO RULES? COMMENT!
 
 The ghost in a war is a knight who leads a kingdom's first head-on clash for 2 s, but its titles said "A GHOST Kingdom Joined The War 👻" and "The Map Is HAUNTED 👻" (today's 13:00 test render had that title with only two kingdoms on the map). They now say "A GHOST KNIGHT Joined The War 👻" and "A Ghost Knight Led The Charge 👻", and because the ghost knight turns up in most wars, its title moved down the list of hooks (after the lead changes), so the rarer, bigger moments get the headline first (`pick.js`).
 
+## 2026-11-29: a still camera, cinematic zooms on the big moments
+
+Rellz: "for territory clash dont move the camera that much, cinematic zoom in on important events, update all 3 ... make it better for viewer retention".
+
+1. **The island holds still.** The action camera (1.2x on the hottest front, always drifting from front to front) is gone (`rules.actionCam.on: false`): between the big moments the whole island is on screen and nothing moves but the war, so every kingdom and the whole map changing colour can be read at a glance.
+2. **Cinematic zooms on the big moments only** (`rules.cineCam`: on, max 4, gap 8 s, zoom 1.6 for the biggest moments, 1.45 for the rest). The headless copy already knows the whole war, so the moments are chosen in advance from its log, by importance: a capital falling (10); a kingdom wiped out or a betrayal (9); a traitor or a new heir on the throne (8); a last stand (7); walls falling, a golem splitting, the hill's match point (6); a gate duel, a bridge collapsing, a hostage (5); a big ambush (4). At most four, at least 8 s apart, never in the first 5 s or the last 6 s before the end or the cliffhanger.
+3. **Each shot has a shape:** the camera starts gliding in 1.35 s before the moment (eased with a smootherstep curve, so it starts and stops gently and arrives just before it happens), holds on it for about 1.3 s, then glides back out to the whole island over 1.2 s. It is a function of the war's clock, so it never jitters. A whoosh marks the move in (a capital also gets the drum roll), a capital keeps its golden light and slow motion, a kingdom wiped out or a betrayal also slows for a moment, and the others get a soft vignette.
+4. The log prints the shots (`Camera: traitor@30.27 ambush@42.16 bridge@51.29`). The WAIT FOR IT... prompt still comes before a capital shot.
+
 ## 2026-11-29: the battlefield's rim closes at the bottom (long-form)
 
 Rellz, on the first Territory Clash long: "fix longs border should be here". The battlefield in the landscape layout ran to the bottom edge of the picture, so its white rim had no bottom. It now ends 22 px above the bottom (a little smaller: Army/Tower 940x934, Territory 860x932) and the rim goes all the way round (`long.js` `landPlan`, `landFrames`).

@@ -464,13 +464,9 @@ async function main() {
   // moments a capital falls; one or two of them (at least 12 s apart, never in the first 6 s or the last 4) get the cinema: the
   // camera glides in on the capital, the light goes warm and golden with dust in it, the blow lands in slow motion, then the war
   // runs a little fast while the camera pulls back, so the video's length and the battle itself never change.
-  const CINE = [];
-  if ((rules.cinema || {}).on !== false) {
-    const hc = newSim(); hc.run();
-    for (const e of hc.log) if (e.kind === 'capital' && e.t > 6 && e.t < FIGHT - 4 && (!CINE.length || e.t - CINE[CINE.length - 1].t >= 12)) CINE.push({ t: e.t, cell: e.cell });
-    const keep = ((plan.seed >>> 3) % 4) === 0 ? 0 : ((plan.seed >>> 5) % 2) + 1;   // sometimes none, usually one, sometimes two
-    CINE.splice(keep);
-  }
+  // (2026-11-29: the capital cinemas are now chosen with the other big moments below, SHOTS; CINE keeps the capital ones for the
+  // golden light and WAIT FOR IT...)
+  const CINE = [], HC_LOG = ((rules.cinema || {}).on !== false || (rules.cineCam || {}).on !== false) ? (() => { const hc = newSim(); hc.run(); return hc.log; })() : [];
   let isMid = null; const islandMid = () => { if (isMid == null) { let a = 1e9, b = -1e9; for (const p of s.outline) { const q = DR.mapPt(p); a = Math.min(a, q.y); b = Math.max(b, q.y); } isMid = (a + b) / 2; } return isMid; };
   let actX = W / 2, actY = H / 2, camZ = 1, camX = W / 2, camY = H / 2, debt = 0, cineA = 0, cineFocus = null, cineIn = false;
   // ----- the cliffhanger ending (rules.cliffhanger, cliffhanger.js, the same in all three games; Rellz 2026-11-21: "instead of
@@ -481,6 +477,37 @@ async function main() {
   let cliffAt = Infinity, cliffed = false;
   // (LONG=1: a battle for a long-form video, which plays to its real ending: no cliffhanger)
   if (process.env.LONG !== '1' && (CLR.on !== false && !stills || (CLR.on !== false && process.env.CLIFF === '1'))) { const pre = newSim().run(); cliffAt = pre.t - (pre.how === 'conquest' ? (CLR.lead ?? 1.0) : (CLR.leadTime ?? 2.0)); }
+  // ----- the camera (2026-11-29, Rellz: "for territory clash dont move the camera that much, cinematic zoom in on important
+  // events ... make it better for viewer retention") -----
+  // The camera holds the whole island, still: the viewer always sees every kingdom and the whole map changing colour. It moves
+  // only for the war's big moments, which the headless copy (HC_LOG) already knows: a capital falling, a kingdom wiped out, a
+  // betrayal, a traitor, a new heir taking the throne, a last stand, walls falling, a golem splitting, the hill's match point, a
+  // gate duel, a bridge collapsing, a hostage taken, a big ambush. The best few (rules.cineCam.max, 4) by importance, at least
+  // rules.cineCam.gap (8) s apart, never in the first 5 s or the last 6 s before the end or the cliffhanger, become shots: the
+  // camera starts gliding in 1.35 s before the moment (eased, so it arrives just before it happens), holds on it, then glides
+  // back out to the whole island. A capital falling keeps its golden light and slow motion; a kingdom wiped out or a betrayal
+  // also slows; the others are a clean push-in with a soft vignette. Looks only: the war plays out the same.
+  const CC = rules.cineCam || {}, SHOTS = [];
+  { const PRI = { capital: 10, out: 9, betrayal: 9, dynasty: 8, traitor: 8, laststand: 7, walls: 6, split: 6, matchpoint: 6, duel: 5, bridge: 5, hostage: 5, ambush: 4 };
+    const endT = Math.min(FIGHT, cliffAt), cand = [];
+    HC_LOG.forEach((e, j) => {
+      const kind = e.kind === 'pk' ? e.what : e.kind, pr = PRI[kind];
+      if (!pr || e.t < 5 || e.t > endT - 6 || (kind === 'ambush' && (e.n || 0) < 4)) return;
+      let cell = e.cell, xy = e.x != null && e.y != null && cell == null ? { x: e.x, y: e.y } : null;
+      if (kind === 'out') for (let q = j - 1; q >= 0; q--) { const f = HC_LOG[q]; if ((f.kind === 'capture' || f.kind === 'capital') && f.k2 === e.k) { cell = f.cell; break; } }
+      if (cell == null && !xy) return;
+      cand.push({ t: e.t, kind, pr, cell, xy });
+    });
+    cand.sort((a, b) => b.pr - a.pr || a.t - b.t);
+    for (const c of cand) if (SHOTS.length < (CC.max ?? 4) && SHOTS.every(o => Math.abs(o.t - c.t) >= (CC.gap ?? 8))) SHOTS.push(c);
+    SHOTS.sort((a, b) => a.t - b.t);
+    if (CC.on === false) SHOTS.length = 0;
+    for (const c of SHOTS) if (c.kind === 'capital' && (rules.cinema || {}).on !== false) CINE.push(c);
+    if (SHOTS.length) console.log(`Camera: ${SHOTS.map(c => `${c.kind}@${c.t}`).join(' ')}`);
+  }
+  const smoother = x => { x = Math.max(0, Math.min(1, x)); return x * x * x * (x * (x * 6 - 15) + 10); };
+  // how far into its shot the camera is (0 = the whole island, 1 = in close), and which shot
+  const shotAt = t => { for (const c of SHOTS) { const a = t < c.t - 1.35 ? 0 : t < c.t - 0.15 ? smoother((t - (c.t - 1.35)) / 1.2) : t < c.t + 1.2 ? 1 : t < c.t + 2.4 ? 1 - smoother((t - (c.t + 1.2)) / 1.2) : 0; if (a > 0) return { c, a }; } return null; };
   // (2026-11-28, Rellz: "make the videos funnier ... prompts with context ... viewer retention") the fun layer (fun.js, the same in
   // all three games): comic captions with cartoon stings on big moments, reaction faces, a hidden golden duck to spot, and two
   // context prompts (find the duck; still sure about your pick?). Looks and sound only.
@@ -495,9 +522,11 @@ async function main() {
     words: { titan: ['CAPITAL DOWN', 'EVICTED', 'NEW LANDLORD', 'HOUSE: STOLEN', 'PACK YOUR BAGS'], streak: ['NEW LEADER', 'TAKEOVER', 'PLOT TWIST', 'COMEBACK?!', 'MAIN CHARACTER'] } });
   let lastCall = false, waitSaid = false;   // (the fun layer's last-chance prompt; one WAIT FOR IT... a video)
   while (!s.done && frameNo / FPS < SECS) {
-    const cn = CINE.find(c => s.t > c.t - 1.6 && s.t < c.t + 0.9), slow = CINE.some(c => s.t > c.t - 0.5 && s.t < c.t + 0.35);
-    if (cn && !cineIn) { synth.play({ type: 'whoosh', gain: 0.8 }, frameNo / FPS); SX.roll(frameNo / FPS + 0.2); }
-    cineIn = !!cn;
+    const sa = shotAt(s.t), cn = sa && sa.c.kind === 'capital' && CINE.includes(sa.c) ? sa.c : null;
+    const slow = SHOTS.some(c => (c.kind === 'capital' && s.t > c.t - 0.5 && s.t < c.t + 0.35) || ((c.kind === 'out' || c.kind === 'betrayal') && s.t > c.t - 0.35 && s.t < c.t + 0.25));
+    // the glide in starts with a whoosh (a capital's also with the drum roll)
+    if (sa && !cineIn) { synth.play({ type: 'whoosh', gain: 0.7 }, frameNo / FPS); if (cn) SX.roll(frameNo / FPS + 0.2); }
+    cineIn = !!sa;
     let nt = ticksPerFrame; if (slow) nt = 1;   // the slow motion adds under a second to the video; no fast-forward after it (Rellz, 2026-11-22: "they go too fast")
     for (let q = 0; q < nt && !s.done; q++) s.tick();
     const tv = frameNo / FPS;
@@ -516,25 +545,15 @@ async function main() {
     if (!firstKo && ev.some(e => e.type === 'ko')) firstKo = true;
     s.K.forEach((_, i) => { shares[i] += (s.cellsOf(i).length - shares[i]) * 0.12; });
     let notice = null; for (const n of plan.notices) if (n.t <= s.t && s.t < n.t + ((rules.ui || {}).noticeSeconds || 2.2)) notice = { at: n.t, text: n.text, kind: n.kind };
-    // the camera: eases towards the capital (1.6x) during a cinema, back to the whole island after, kept on the picture
-    if (cn) cineFocus = DR.mapPt(s.cells[cn.cell]);
-    // (Rellz, 2026-11-23: "Tower Clash is getting more views ... make it polished and satisfying to watch like Tower Clash") the
-    // action camera, like Tower Clash's: after the opening it sits in close (1.3x) on the hottest front, the hold with the most
-    // troops about to arrive or just taken, and only drifts slowly when the fight moves; it opens wide for the last seconds so
-    // the whole island is in the picture for the cliffhanger. Looks only.
-    if (!cn && frameNo % 12 === 0) {
-      const heat = new Map();
-      for (const st of s.streams) { const near = st.packets.filter(d => st.len - d < 260).length; if (near) heat.set(st.to, (heat.get(st.to) || 0) + near); }
-      for (const c of s.cells) if (s.t - (c.flipT ?? -9) < 1.2) heat.set(c.id, (heat.get(c.id) || 0) + 25);
-      let best = null, bh = 0; for (const [id, h] of heat) if (h > bh) { bh = h; best = id; }
-      if (best != null && bh >= 6) { const q = DR.mapPt(s.cells[best]); actX = q.x; actY = q.y; }
-    }
-    const wide = s.t < 3 || s.t > Math.min(FIGHT, cliffAt) - 6 || (rules.actionCam || {}).on === false;
-    const zT = cn ? 1.6 : wide ? 1 : ((rules.actionCam || {}).zoom || 1.2), fx = cn ? cineFocus.x : wide ? W / 2 : W / 2 + (actX - W / 2) * 0.35, fy = cn ? cineFocus.y : wide ? H / 2 : actY;
-    camZ += (zT - camZ) * (cn ? 0.06 : 0.025); camX += (fx - camX) * (cn ? 0.08 : 0.02); camY += (fy - camY) * (cn ? 0.08 : 0.02); cineA += ((cn ? 1 : 0) - cineA) * 0.07;
+    // the camera: the whole island, still, except in a shot (above), where it glides in on the moment and back out again
+    const fp = sa ? (sa.c.cell != null ? DR.mapPt(s.cells[sa.c.cell]) : DR.mapPt(sa.c.xy)) : null;
+    if (fp) cineFocus = fp;
+    const za = sa ? sa.a : 0, zc = sa ? (sa.c.pr >= 9 ? (CC.zoom ?? 1.6) : (CC.zoomSmall ?? 1.45)) : 1;
+    camZ = Math.exp(Math.log(zc) * za); camX = W / 2 + ((fp ? fp.x : W / 2) - W / 2) * za; camY = H / 2 + ((fp ? fp.y : H / 2) - H / 2) * za;
+    cineA = cn ? za : 0; const vigA = sa && !cn ? za * 0.55 : 0;
     // the island is shorter than the picture, so a close camera only pans sideways; up and down it keeps the island's middle a
     // little below the screen's middle, clear of the scoreboard at the top
-    const isY = islandMid(), AY = 1075, lockY = isY - (AY - H / 2) / camZ, mixY = cn ? 0.35 : 0;
+    const isY = islandMid(), AY = 1075, lockY = isY - (AY - H / 2) / camZ, mixY = sa ? 0.35 : 0;
     const vx = Math.max(W / (2 * camZ), Math.min(W - W / (2 * camZ), camX)), vy0 = camZ > 1.01 ? lockY * (1 - mixY) + camY * mixY : camY, vy = Math.max(H / (2 * camZ), Math.min(H - H / (2 * camZ), vy0));
     ctx.setTransform(RS * camZ, 0, 0, RS * camZ, RS * (W / 2 - vx * camZ), RS * (H / 2 - vy * camZ));
     DR.drawWorld(ctx, s, plan.theme, s.t);
@@ -542,6 +561,7 @@ async function main() {
     // defensive reset: clear any leaked canvas state from drawWorld() so overlays are never invisible
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     if (cineA > 0.01) drawCinema(ctx, cineA, frameNo / FPS, cineFocus ? { x: W / 2 + (cineFocus.x - vx) * camZ, y: H / 2 + (cineFocus.y - vy) * camZ } : null);
+    else if (vigA > 0.01) drawVignette(ctx, vigA, frameNo / FPS);
     DR.drawSky(ctx, s, plan.theme, s.t, HOL && HOL.key); DR.drawHUD(ctx, s, s.t, notice, shares);
     if ((rules.ui || {}).guess !== false) DR.drawGuess(ctx, s, s.t, (rules.ui || {}).guessAt ?? 10);
     if (FUN) {

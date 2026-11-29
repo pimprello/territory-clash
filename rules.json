@@ -152,10 +152,8 @@
     "on": true
   },
   "marchSpeed": 0.8,
-  "actionCam": {
-    "on": true,
-    "zoom": 1.2
-  },
+  "actionCam": {"on": false, "zoom": 1.2, "note": "replaced 2026-11-29 by cineCam: the island held still, zooms only for big moments"},
+  "cineCam": {"on": true, "max": 4, "gap": 8, "zoom": 1.6, "zoomSmall": 1.45},
   "long": {
     "on": true,
     "from": "2026-11-29",
