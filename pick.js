@@ -193,7 +193,7 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   if (capFell >= 1) one('landlord', ['Someone Just Got EVICTED From Their Castle 😂', 'New Landlord Just Dropped 🏰😂']);
   if (leads >= 6 && leads < 10) one('chaos', ['Nobody Can Keep The Lead 😂', 'The Lead Keeps Changing And I Can\'t Cope 😭']);
   one('duck', ['There\'s A Golden Duck Hiding On This Map 🦆', 'Find The Golden Duck Before The War Ends 🦆']);
-  one('watch', ['Watch The Whole Map Change Colour 🗺️', 'Pick A Colour Before It Starts 🎨', 'Only 1% Can Predict This Map 🤔', 'The Last 10 Seconds Are INSANE 🤯']);
+  one('watch', ['Watch The Whole Map Change Colour 🗺️', 'Pick A Colour Before It Starts 🎨', 'Can YOU Predict This Map? 🤔', 'The Last 10 Seconds Are INSANE 🤯']);
   const fresh = cands.filter(c => !recent.has(c[0]));
   const pool = fresh.length ? fresh : cands;
   // the strongest true hook first: a betrayal or fallen capitals beat the generic question

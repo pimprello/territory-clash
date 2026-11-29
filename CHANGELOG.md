@@ -12,6 +12,7 @@ Rellz: "make an update for all three shorts and longs make them all to the highe
 7. Notices keep a clear 18 px gap (`noteFit` in the engine copy).
 8. The hidden duck always shows: it was held back while captions were quiet (e.g. during the roster strips), and then the description would have promised a duck that never appeared.
 9. A guest star only when the line fits before the video freezes: otherwise there's no voice, and now no title or description line claiming one either (`dropGuest`).
+10. Title: "Only 1% Can Predict This Map" was a made-up number; it's now "Can YOU Predict This Map? 🤔".
 
 ## 2026-11-28: ENTERTAINMENT MODE (updates 66-76, all three channels)
 
