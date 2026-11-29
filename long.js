@@ -421,6 +421,14 @@ function drawTitle(g, t, metas, i) {
     g.beginPath(); g.arc(dx, dy, r, 0, Math.PI * 2);
     if (k < i) { g.fillStyle = WHITE; g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); } else if (k === i) { g.fillStyle = GOLD; g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); } else { g.lineWidth = 5; g.strokeStyle = 'rgba(255,255,255,0.85)'; g.stroke(); }
   }
+  // what happened last time (the battle before this one): a closing line for anyone keeping score
+  if (i > 0 && metas[i - 1].result) {
+    const pa = ease((t - 0.7) / 0.25); if (pa > 0) {
+      const tx = `LAST BATTLE: ${String(metas[i - 1].result).toUpperCase()}`; fit(g, tx, 1000, 34); const tw = g.measureText(tx).width + 70;
+      g.save(); g.globalAlpha = pa; rr(g, W / 2 - tw / 2, 474 - 28 + 12 * (1 - pa), tw, 56, 28); g.fillStyle = 'rgba(9,12,26,0.85)'; g.fill(); g.lineWidth = 3; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.stroke();
+      out(g, tx, W / 2, 476 + 12 * (1 - pa), '#E2E8F0', 6); g.restore();
+    }
+  }
   // the sides slide in, then VS pops
   const parts = (m.matchup || '').toUpperCase().split(' VS ').filter(Boolean), np = parts.length, cols = m.colors || [];
   const pal = k => cols[k] || ['#FCA5A5', '#93C5FD', '#86EFAC', '#FDE68A'][k % 4];
