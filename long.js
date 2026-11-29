@@ -153,6 +153,148 @@ function panel(metas, i) {
   fit(g, 'SUBSCRIBE FOR DAILY BATTLES', PW - 110, 34); out(g, 'SUBSCRIBE FOR DAILY BATTLES', RC, 959, WHITE, 7);
   return c.toBuffer('image/png');
 }
+// ----- 2b) the landscape layout (2026-11-29, Rellz: "the long versions shouldn't be exactly the same ui/layout as shorts, these
+// are landscape so make the game visuals applied for landscape for longs") -----
+// Once each battle's face-off is over (meta.land.intro) the vertical frame is taken apart and laid out for 16:9: the battlefield
+// big in the middle (about 1.3x the size it had in the vertical window), the scoreboard split into a card per side in the side
+// columns, the clock and the strength bar above the field, and each side's own panel (Army Clash: its tribes, Tower Clash: the
+// gold and towers / the next wave) at the foot of its column, with the battle's info card and the results in between. The
+// face-off before it and the result (winner, replay) after it (meta.land.outro) keep the vertical window, faded in and out
+// over half a second. All in vertical-frame units (1080x1920) on the source side. A battle without meta.land keeps the window.
+// (2026-11-29) each battle dips in from black and out to black (0.3 s), sound too, so one battle flows into the next
+const dip = dur => (dur > 2 ? `,fade=t=in:st=0:d=0.3,fade=t=out:st=${(dur - 0.35).toFixed(3)}:d=0.35[v];[0:a]afade=t=in:st=0:d=0.2,afade=t=out:st=${(dur - 0.4).toFixed(3)}:d=0.4[a]` : '[v];[0:a]anull[a]');
+function landPlan(m) {
+  if (!m || !m.land || !(m.land.intro >= 0)) return null;
+  const pieces = [], P = (src, dst, kind) => pieces.push({ src: src.map(Math.round), dst: dst.map(Math.round), kind });
+  let arena, L0, R0, L1, R1;
+  if (GAME === 'territory-clash') {
+    // the island in the middle; the clock and the land bar above it; each kingdom's crest, name and count from the scoreboard,
+    // the first half of them down the left, the rest down the right
+    const n = Math.max(2, Math.min(6, (m.land && m.land.n) || (m.kingdoms || []).length || 4)), colW = 940 / n, sc = Math.min(1.6, 470 / colW);
+    arena = { src: [40, 445, 1000, 1085], dst: [520, 126, 880, 954] };
+    P([450, 196, 180, 72], [870, 4, 180, 72], 'clock');
+    P([62, 386, 956, 52], [540, 76, 840, 46], 'bar');
+    const h = Math.ceil(n / 2), sw = Math.round(colW * sc), shh = Math.round(112 * sc);
+    let yl = 18, yr = 18;
+    for (let i = 0; i < n; i++) {
+      const left = i < h, x = left ? (520 - sw) / 2 : 1400 + (520 - sw) / 2;
+      P([70 + colW * i, 272, colW, 112], [x, left ? yl : yr, sw, shh], 'team');
+      if (left) yl += shh + 14; else yr += shh + 14;
+    }
+    L0 = yl + 6; R0 = yr + 6; L1 = R1 = 1062;
+  } else {
+    // Army Clash and Tower Clash share the engine's frame: scoreboard y 190-390 (side A left, B right, the clock between), the
+    // strength bar at 372-392, the battlefield 402-1376 (an economy line under it), the side panels 1388-1565
+    arena = { src: [48, 398, 984, 978], dst: [479, 124, 962, 956] };   // (to y 1376: the economy line under the field stays out)
+    P([88, 368, 904, 28], [518, 95, 884, 27], 'bar');
+    if (m.land.three) {
+      // three armies: two cards on the left, one on the right (no clock in a three-way battle)
+      P([60, 190, 300, 178], [72, 18, 336, 199], 'team'); P([400, 190, 280, 178], [83, 237, 314, 199], 'team'); P([720, 190, 300, 178], [1513, 18, 336, 199], 'team');
+      L0 = 454; R0 = 235; L1 = R1 = 1062;
+    } else {
+      P([70, 190, 340, 178], [36, 18, 408, 214], 'team'); P([670, 190, 340, 178], [1477, 18, 408, 214], 'team');
+      P([430, 196, 220, 142], [895, 2, 130, 84], 'clock');
+      if (GAME === 'army-clash') { P([134, 1400, 406, 164], [37, 898, 406, 164], 'low'); P([540, 1400, 406, 164], [1478, 898, 406, 164], 'low'); L0 = R0 = 250; L1 = R1 = 880; }
+      // (Tower: the treasury and towers in two rows, which render.js draws below the frame's usual area for a long: td-draw.js
+      // landHud; an older battle without it shows the first towers of the usual row)
+      else { P(m.land.hud ? [58, 1612, 434, 236] : [62, 1405, 340, 165], m.land.hud ? [34, 838, 412, 224] : [36, 862, 408, 198], 'low'); P([545, 1398, 380, 54], [1491, 868, 380, 54], 'low'); L0 = R0 = 250; L1 = m.land.hud ? 820 : 844; R1 = 852; }
+    }
+  }
+  const cx = arena.dst[0], cw = arena.dst[2];
+  return { arena, pieces, left: [22, L0, cx - 44, L1 - L0], right: [cx + cw + 22, R0, LW - cx - cw - 44, R1 - R0] };
+}
+const LW = 1920, LH = 1080;
+// the cards and words in the side columns (under the cut-out pieces)
+function landPanel(metas, i, plan) {
+  const c = createCanvas(LW, LH), g = c.getContext('2d'), n = metas.length, m = metas[i];
+  const card = (x, y, w, h, a = 0.82) => { rr(g, x, y, w, h, 22); g.fillStyle = `rgba(6,8,14,${a})`; g.fill(); g.lineWidth = 3; g.strokeStyle = 'rgba(255,255,255,0.12)'; g.stroke(); };
+  // a soft dark wash down each column so the words read over the blurred battle
+  for (const [x, w] of [[0, plan.arena.dst[0]], [plan.arena.dst[0] + plan.arena.dst[2], LW - plan.arena.dst[0] - plan.arena.dst[2]]]) {
+    const lg = g.createLinearGradient(x, 0, x + w, 0), inL = x === 0;
+    lg.addColorStop(0, `rgba(4,6,12,${inL ? 0.55 : 0.25})`); lg.addColorStop(1, `rgba(4,6,12,${inL ? 0.25 : 0.55})`); g.fillStyle = lg; g.fillRect(x, 0, w, LH);
+  }
+  // a card under every cut-out piece in the columns
+  for (const p of plan.pieces) if (p.kind === 'team' || p.kind === 'low') card(p.dst[0] - 8, p.dst[1] - 8, p.dst[2] + 16, p.dst[3] + 16, 0.9);
+  g.textBaseline = 'middle';
+  // left: which battle, who fights, the call to pick, the duck
+  {
+    const [x, y, w, h] = plan.left, cx = x + w / 2; card(x, y, w, h);
+    const parts = (m.matchup || '').toUpperCase().split(' VS ').filter(Boolean), np = Math.max(1, parts.length);
+    const nameZ = np <= 2 ? 44 : np === 3 ? 38 : 34, vsZ = np <= 2 ? 34 : 28, lineH = nameZ + 6;
+    // measure first, then spread the blocks over the card's height
+    g.font = font(nameZ); const lines = parts.map(p => wrap(g, p, w - 50).slice(0, 2));
+    const blocks = [44, 92, lines.reduce((a, l) => a + l.length * lineH, 0) + (np - 1) * (vsZ + 10), 92, 36, 44];
+    // (a short card drops the "keep your score" line rather than run over its edge)
+    const tight = h - 30 - blocks.reduce((a, b) => a + b, 0) < 9 * 7; if (tight) blocks[4] = 0;
+    const gap = Math.max(8, (h - 30 - blocks.reduce((a, b) => a + b, 0)) / (blocks.length + (tight ? 0 : 1)));
+    let yy = y + 15 + gap;
+    fit(g, G.name, w - 100, 40); spacedText(g, G.name, cx, yy + 22, G.accent); yy += blocks[0] + gap;
+    fit(g, `BATTLE ${i + 1} / ${n}`, w - 50, 88); out(g, `BATTLE ${i + 1} / ${n}`, cx, yy + 46, WHITE, 12); yy += blocks[1] + gap;
+    lines.forEach((ls, k) => {
+      for (const ln of ls) { fit(g, ln, w - 40, nameZ); out(g, ln, cx, yy + lineH / 2, (m.colors || [])[k] || ['#FCA5A5', '#93C5FD', '#86EFAC', '#FDE68A'][k % 4], 8); yy += lineH; }
+      if (k < lines.length - 1) { g.font = font(vsZ); out(g, 'VS', cx, yy + (vsZ + 10) / 2, G.accent, 7); yy += vsZ + 10; }
+    });
+    yy += gap;
+    rr(g, x + 24, yy, w - 48, 86, 18); g.fillStyle = G.a; g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
+    fit(g, 'PAUSE & PICK A WINNER!', w - 90, 44); out(g, 'PAUSE & PICK A WINNER!', cx, yy + 44, WHITE, 8); yy += blocks[3] + gap;
+    if (blocks[4]) { fit(g, 'Keep your score in the comments', w - 50, 28, 700, false); g.fillStyle = 'rgba(244,246,251,0.85)'; g.textAlign = 'center'; g.fillText('Keep your score in the comments', cx, yy + 18); yy += blocks[4] + gap; }
+    const rb = !!(m.fun && m.fun.rainbow), dl = rb ? '1 RAINBOW DUCK IS HIDDEN HERE' : '1 GOLDEN DUCK IS HIDDEN HERE';
+    const dz = fit(g, dl, w - 120, 28), dw = g.measureText(dl).width, dx = cx - (dw + 60) / 2;
+    try { require('./fun.js').drawDuck(g, dx + 22, yy + 22, 0.9, i * 0.7, rb); } catch (e) { /* no duck */ }
+    g.font = font(dz); g.textAlign = 'left'; g.fillStyle = '#FFC93C'; g.fillText(dl, dx + 60, yy + 22);
+  }
+  // right: the results of the battles already shown (never this one's), then subscribe
+  {
+    const [x, y, w, h] = plan.right, cx = x + w / 2; card(x, y, w, h);
+    fit(g, 'RESULTS SO FAR', w - 60, 46); out(g, 'RESULTS SO FAR', cx, y + 48, WHITE, 9);
+    const shown = metas.slice(0, i), top = y + 96, room = h - 96 - 104, rowH = Math.min(84, room / Math.max(1, n - 1));
+    if (!shown.length) {
+      fit(g, 'The first one starts now...', w - 50, 34, 700, false); g.fillStyle = 'rgba(244,246,251,0.6)'; g.textAlign = 'center'; g.fillText('The first one starts now...', cx, top + 30);
+      // (an empty card the first time: what's coming, so the column isn't a blank box)
+      const ahead = `${n} BATTLES · ${n} REAL ENDINGS`; fit(g, ahead, w - 60, 34); out(g, ahead, cx, top + 100, G.accent, 6);
+      fit(g, 'Write down your picks!', w - 60, 30, 700, false); g.fillStyle = 'rgba(244,246,251,0.75)'; g.fillText('Write down your picks!', cx, top + 150);
+    }
+    shown.forEach((p, k) => {
+      const ry = top + k * rowH, rh = rowH - 10;
+      rr(g, x + 16, ry, w - 32, rh, 12); g.fillStyle = 'rgba(255,255,255,0.07)'; g.fill();
+      g.font = font(Math.min(30, rh * 0.5)); g.fillStyle = G.accent; g.textAlign = 'left'; g.fillText(`${k + 1}`, x + 32, ry + rh / 2);
+      const tx = (p.result || '').toUpperCase(); fit(g, tx, w - 100, Math.min(30, rh * 0.48)); g.fillStyle = WHITE; g.fillText(tx, x + 64, ry + rh / 2);
+    });
+    const sy = y + h - 88;
+    rr(g, x + 24, sy, w - 48, 64, 32); g.fillStyle = '#E0262B'; g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
+    fit(g, 'SUBSCRIBE FOR DAILY BATTLES', w - 100, 32); out(g, 'SUBSCRIBE FOR DAILY BATTLES', cx, sy + 33, WHITE, 6);
+  }
+  return c.toBuffer('image/png');
+}
+// the frames drawn over the cut-out pieces: a glowing rim round the battlefield, thin rims round the cards
+function landFrames(plan) {
+  const c = createCanvas(LW, LH), g = c.getContext('2d'), [ax, ay, aw, ah] = plan.arena.dst;
+  g.save(); g.shadowColor = G.a; g.shadowBlur = 28; g.lineWidth = 5; g.strokeStyle = G.accent; rr(g, ax - 3, ay - 3, aw + 6, ah + 40, 16); g.stroke(); g.restore();
+  for (const p of plan.pieces) if (p.kind === 'team' || p.kind === 'low') { g.lineWidth = 3; g.strokeStyle = 'rgba(255,255,255,0.22)'; rr(g, p.dst[0] - 8, p.dst[1] - 8, p.dst[2] + 16, p.dst[3] + 16, 22); g.stroke(); }
+  return c.toBuffer('image/png');
+}
+// the ffmpeg graph: [0] the vertical battle, [1] the vertical-window panel, [2] the landscape cards, [3] the landscape frames
+function landGraph(m, plan, dur) {
+  const ps = plan.pieces, k = ps.length, [sx, sy, sw, shh] = plan.arena.src, [dx, dy, dw, dh] = plan.arena.dst;
+  const lbs = Array.from({ length: k }, (_, j) => `[c${j}]`).join('');
+  const bgH = Math.round(480 * shh / sw / 2) * 2;   // (the blur is done at a quarter size: the same look, far less work)
+  let fc = `[0:v]split=${k + 3}[f][lb][la]${lbs};`
+    + `[f]split=2[fa][fb];[fa]scale=480:854,crop=480:270,boxblur=8:2,eq=brightness=-0.1:saturation=1.4,scale=1920:1080[fbg];[fb]crop=1080:${CROP_H}:0:${CROP_Y},scale=${WIN_W}:1080[ffg];[fbg][ffg]overlay=${WIN_X}:0[f1];[f1][1:v]overlay=0:0[F];`
+    + `[lb]crop=${sw}:${shh}:${sx}:${sy},scale=480:${bgH},crop=480:270,boxblur=7:2,eq=brightness=-0.24:saturation=1.25,scale=1920:1080[lbg];[lbg][2:v]overlay=0:0[l0];`
+    + `[la]crop=${sw}:${shh}:${sx}:${sy},scale=${dw}:${dh}:flags=lanczos[ar];[l0][ar]overlay=${dx}:${dy}[l1];`;
+  ps.forEach((p, j) => { fc += `[c${j}]crop=${p.src[2]}:${p.src[3]}:${p.src[0]}:${p.src[1]},scale=${p.dst[2]}:${p.dst[3]}:flags=lanczos[p${j}];[l${j + 1}][p${j}]overlay=${p.dst[0]}:${p.dst[1]}[l${j + 2}];`; });
+  // the switch between the layouts: a quick dip through black (out 0.2 s, in 0.25 s), like a cut to another camera, rather than
+  // a cross-fade (two layouts on top of each other for half a second looked like a double exposure)
+  const I = Math.max(0, m.land.intro), O = m.land.outro != null && m.land.outro > I + 2 && m.land.outro < dur - 0.3 ? m.land.outro : null;
+  const f3 = x => x.toFixed(3), segs = [];
+  fc += `[l${k + 1}][3:v]overlay=0:0,format=yuv420p[L];[F]split=2[Fa][Fb];`;
+  if (I >= 0.3) { fc += `[Fa]trim=end=${f3(I)},setpts=PTS-STARTPTS,fade=t=out:st=${f3(I - 0.2)}:d=0.2[S1];`; segs.push('[S1]'); } else fc += '[Fa]nullsink;';
+  const lEnd = O != null ? O : dur, i0 = I >= 0.3 ? I : 0;
+  fc += `[L]trim=start=${f3(i0)}${O != null ? `:end=${f3(O)}` : ''},setpts=PTS-STARTPTS${i0 > 0 ? ',fade=t=in:st=0:d=0.25' : ''}${O != null ? `,fade=t=out:st=${f3(lEnd - i0 - 0.2)}:d=0.2` : ''}[S2];`; segs.push('[S2]');
+  if (O != null) { fc += `[Fb]trim=start=${f3(O)},setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.25[S3];`; segs.push('[S3]'); } else fc += '[Fb]nullsink;';
+  fc += `${segs.join('')}concat=n=${segs.length}:v=1:a=0,format=yuv420p${dip(dur)}`;
+  return fc;
+}
 function spacedText(g, text, x, y, fill) { g.textAlign = 'center'; if ('letterSpacing' in g) g.letterSpacing = '8px'; out(g, text, x, y, fill, 8); if ('letterSpacing' in g) g.letterSpacing = '0px'; }
 
 function outroCard(metas) {
@@ -222,9 +364,21 @@ async function main() {
   const segs = [];
   for (let i = 0; i < metas.length; i++) {
     fs.writeFileSync(path.join(WORK, `p${i}.png`), panel(metas, i));
-    const seg = path.join(WORK, `s${i}.mp4`);
-    const fc = `[0:v]split=2[a][b];[a]scale=1920:3414,crop=1920:1080,boxblur=30:2,eq=brightness=-0.1:saturation=1.4[bg];[b]crop=1080:${CROP_H}:0:${CROP_Y},scale=${WIN_W}:1080[fg];[bg][fg]overlay=${WIN_X}:0[v1];[v1][1:v]overlay=0:0,format=yuv420p[v]`;
-    if (!sh('ffmpeg', ['-v', 'error', '-y', '-i', path.join(WORK, `b${i}.mp4`), '-i', path.join(WORK, `p${i}.png`), '-filter_complex', fc, '-map', '[v]', '-map', '0:a', ...ENC, seg])) throw new Error('compose failed');
+    const seg = path.join(WORK, `s${i}.mp4`), bIn = path.join(WORK, `b${i}.mp4`), pIn = path.join(WORK, `p${i}.png`), dur = probe(bIn);
+    // (2026-11-29) the landscape layout for the battle itself; if anything about it fails, the vertical window as before
+    const plan = process.env.LONG_LAND === '0' ? null : landPlan(metas[i]);
+    let ok = false;
+    if (plan) {
+      try {
+        fs.writeFileSync(path.join(WORK, `q${i}.png`), landPanel(metas, i, plan)); fs.writeFileSync(path.join(WORK, `r${i}.png`), landFrames(plan));
+        ok = sh('ffmpeg', ['-v', 'error', '-y', '-i', bIn, '-i', pIn, '-i', path.join(WORK, `q${i}.png`), '-i', path.join(WORK, `r${i}.png`), '-filter_complex', landGraph(metas[i], plan, dur), '-map', '[v]', '-map', '[a]', ...ENC, seg]);
+      } catch (e) { console.log(`::warning title=Long-form::landscape layout failed for battle ${i + 1} (${e.message}), using the vertical window`); }
+      if (!ok) console.log(`::warning title=Long-form::landscape layout failed for battle ${i + 1}, using the vertical window`);
+    }
+    if (!ok) {
+      const fc = `[0:v]split=2[a0][b0];[a0]scale=480:854,crop=480:270,boxblur=8:2,eq=brightness=-0.1:saturation=1.4,scale=1920:1080[bg];[b0]crop=1080:${CROP_H}:0:${CROP_Y},scale=${WIN_W}:1080[fg];[bg][fg]overlay=${WIN_X}:0[v1];[v1][1:v]overlay=0:0,format=yuv420p${dip(dur)}`;
+      if (!sh('ffmpeg', ['-v', 'error', '-y', '-i', bIn, '-i', pIn, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', ...ENC, seg])) throw new Error('compose failed');
+    }
     segs.push(seg);
   }
   // the outro card (end-screen room), 12 s, with the crowd bed softly under it
@@ -263,4 +417,4 @@ async function main() {
 }
 // (2026-11-29) run as a script; required, it hands out its card makers so they can be checked as stills
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
-else module.exports = { outroCard, thumbnail, panel, GAMES };
+else module.exports = { outroCard, thumbnail, panel, landPlan, landPanel, landFrames, landGraph, GAMES };

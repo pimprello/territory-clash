@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-29: long-form videos laid out for landscape (all three channels)
+
+Rellz: "the long versions shouldn't be exactly the same ui/layout as shorts, these are landscape so make the game visuals applied for landscape for longs for all 3 games. do a final update on all 3 games to make everything smooth and look nice for shorts and longs".
+
+1. **Landscape layout** (`long.js` `landPlan`/`landPanel`/`landFrames`/`landGraph`, the same file in all three games): once a battle's face-off is over, the vertical frame is taken apart and laid out for 16:9. The battlefield fills the middle at full height (about 1.3x the size it had in the old vertical window; Territory: the island), the clock and the strength bar (Territory: the land bar) sit above it, and the scoreboard is cut into a card per side down the side columns (Army: each army's colour, count and name, three-way battles two cards left and one right; Tower: DEFENDERS left, ATTACKERS right; Territory: a card per kingdom, the first half left, the rest right). Each side's own panel sits at the foot of its column (Army: its tribes; Tower: the gold and towers left, the next wave right). The battle's info card (battle n/N, who fights, PAUSE & PICK A WINNER, the duck) and the results so far fill the space between, re-laid for the new columns.
+2. The face-off before the battle and the result after it (winner card, replay) keep the vertical window, because they are drawn for the full frame; each switch is a quick dip through black (0.2 s out, 0.25 s in), like a cut to another camera. `render.js` writes the times into `meta.land` (`intro`, `outro`).
+3. Each battle now dips in from black and out to black (sound too), so one battle flows into the next instead of cutting.
+4. A long-form battle no longer fades back into its own first frame at the end (the Shorts' seamless loop): it read as a flash of the face-off between battles.
+5. The blurred backgrounds are made at a quarter size and scaled up: the same look, about half the work, so the extra layout costs no time on the run.
+6. If the landscape layout ever fails for a battle, that battle falls back to the vertical window (logged as a warning); `LONG_LAND=0` forces the old layout.
+7. The first battle's results card says what's coming ("7 BATTLES · 7 REAL ENDINGS", "Write down your picks!") instead of standing empty.
+
 ## 2026-11-29: the bug sweep (all three channels)
 
 Rellz: "make an update for all three shorts and longs make them all to the highest standard ... fix every bug major or minor". Fresh test renders of every game, stills every 1.5 s, read frame by frame.

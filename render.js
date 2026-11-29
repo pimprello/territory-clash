@@ -295,7 +295,8 @@ async function main() {
   const s = newSim();
   const canvas = createCanvas(W * RS, H * RS), ctx = canvas.getContext('2d');
   const synth = new RVB.Synth(SR, INTRO_S + WAKE_S + FIGHT + OUTRO_S + 12), SX = TSFX.make(synth);
-  const MU = rules.music || {}, muOn = MU.on !== false;
+  // (2026-11-29) a long-form battle never fades back into its first frame at the end: that's the Shorts' seamless loop
+  const MU = Object.assign({}, rules.music || {}, process.env.LONG === '1' ? { loop: false } : {}), muOn = MU.on !== false;
   const styles = MU.styles || ['epic', 'ancient'];
   // the style turns with the slot and the day, so every slot hears each medieval style in turn; the island's look adds its
   // own instruments (rules.picks.mapMusic, festive at Christmas)
@@ -634,7 +635,9 @@ async function main() {
     fs.rmSync(silent); fs.rmSync(wav);
   }
   // ----- title, description and tags (from the plan: true, never the result) -----
-  const meta = { title: Holiday.title(HOL, plan.title), description: HOL ? `${HOL.emoji} ${HOL.line}\n\n${plan.description}`.slice(0, 4900) : plan.description, tags: HOL ? [...new Set(plan.tags.concat(HOL.tags))] : plan.tags, holiday: HOL ? HOL.key : undefined, planDate: plan.date, hour: plan.hour, slot: plan.slot, mode: plan.mode, kingdoms: ks,
+  // (2026-11-29) for the long-form video's landscape layout (long.js): when the war itself starts (after the face-off and READY...
+  // MARCH!, whose zoom moves the scoreboard) and when the bell and result card begin
+  const meta = { land: { intro: +fv0.toFixed(3), outro: +out0.toFixed(3), n: s.K.length }, title: Holiday.title(HOL, plan.title), description: HOL ? `${HOL.emoji} ${HOL.line}\n\n${plan.description}`.slice(0, 4900) : plan.description, tags: HOL ? [...new Set(plan.tags.concat(HOL.tags))] : plan.tags, holiday: HOL ? HOL.key : undefined, planDate: plan.date, hour: plan.hour, slot: plan.slot, mode: plan.mode, kingdoms: ks,
     seed: plan.seed, tempo: plan.tempo, underdogPower: plan.underdogPower, theme: plan.theme, titleKind: plan.titleKind, winner: s.K[s.winner].name, winnerKey: s.K[s.winner].key,
     how: s.how, margin: s.margin, drama: plan.drama, seconds: +DUR.toFixed(1), music: mp ? mp.style : null,
     // (long-form videos, long.js) who fought and who won, in a few words
