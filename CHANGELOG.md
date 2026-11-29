@@ -8,6 +8,10 @@ Rellz: "who rules comment doesnt look centred fix that". The WHO RULES? COMMENT!
 
 The ghost in a war is a knight who leads a kingdom's first head-on clash for 2 s, but its titles said "A GHOST Kingdom Joined The War 👻" and "The Map Is HAUNTED 👻" (today's 13:00 test render had that title with only two kingdoms on the map). They now say "A GHOST KNIGHT Joined The War 👻" and "A Ghost Knight Led The Charge 👻", and because the ghost knight turns up in most wars, its title moved down the list of hooks (after the lead changes), so the rarer, bigger moments get the headline first (`pick.js`).
 
+## 2026-11-29: the battlefield's rim closes at the bottom (long-form)
+
+Rellz, on the first Territory Clash long: "fix longs border should be here". The battlefield in the landscape layout ran to the bottom edge of the picture, so its white rim had no bottom. It now ends 22 px above the bottom (a little smaller: Army/Tower 940x934, Territory 860x932) and the rim goes all the way round (`long.js` `landPlan`, `landFrames`).
+
 ## 2026-11-29: each channel's own look, title cards and effects (all three channels)
 
 Rellz: "fix all ui and bugs, also give some personality to each channel especially for longs they all have that black theme, make their themes resemble their pfp/banner ... add effects like booms shakes pops sfx like risers but not too much ... visually easy to understand yet complex and beautiful".

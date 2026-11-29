@@ -233,7 +233,7 @@ function landPlan(m) {
     // the island in the middle; the clock and the land bar above it; each kingdom's crest, name and count from the scoreboard,
     // the first half of them down the left, the rest down the right
     const n = Math.max(2, Math.min(6, (m.land && m.land.n) || (m.kingdoms || []).length || 4)), colW = 940 / n, sc = Math.min(1.6, 470 / colW);
-    arena = { src: [40, 445, 1000, 1085], dst: [520, 126, 880, 954] };
+    arena = { src: [40, 445, 1000, 1085], dst: [530, 126, 860, 932] };   // (2026-11-29: ends 22 px above the bottom, so its rim closes all round)
     P([450, 196, 180, 72], [870, 4, 180, 72], 'clock');
     P([62, 386, 956, 52], [540, 76, 840, 46], 'bar');
     const h = Math.ceil(n / 2), sw = Math.round(colW * sc), shh = Math.round(112 * sc);
@@ -247,8 +247,10 @@ function landPlan(m) {
   } else {
     // Army Clash and Tower Clash share the engine's frame: scoreboard y 190-390 (side A left, B right, the clock between), the
     // strength bar at 372-392, the battlefield 402-1376 (an economy line under it), the side panels 1388-1565
-    arena = { src: [48, 398, 984, 978], dst: [479, 124, 962, 956] };   // (to y 1376: the economy line under the field stays out)
-    P([88, 368, 904, 28], [518, 95, 884, 27], 'bar');
+    // (to y 1376: the economy line under the field stays out; 2026-11-29, Rellz "border should be here": it ends 22 px above the
+    // bottom of the picture, so the white rim goes all the way round)
+    arena = { src: [48, 398, 984, 978], dst: [490, 124, 940, 934] };
+    P([88, 368, 904, 28], [528, 95, 864, 27], 'bar');
     if (m.land.three) {
       // three armies: two cards on the left, one on the right (no clock in a three-way battle)
       P([60, 190, 300, 178], [72, 18, 336, 199], 'team'); P([400, 190, 280, 178], [83, 237, 314, 199], 'team'); P([720, 190, 300, 178], [1513, 18, 336, 199], 'team');
@@ -280,7 +282,7 @@ const pieceRim = p => (p.kind === 'bar' ? { pad: 5, r: 12 } : p.kind === 'clock'
 // the rims drawn over the cut-out pieces: white, the battlefield's with a glow in the channel's colour
 function landFrames(plan) {
   const c = createCanvas(LW, LH), g = c.getContext('2d'), [ax, ay, aw, ah] = plan.arena.dst;
-  g.save(); g.shadowColor = THEME.mid; g.shadowBlur = 30; g.lineWidth = 7; g.strokeStyle = '#FFFFFF'; rr(g, ax - 4, ay - 4, aw + 8, ah + 60, 18); g.stroke(); g.restore();
+  g.save(); g.shadowColor = THEME.mid; g.shadowBlur = 30; g.lineWidth = 7; g.strokeStyle = '#FFFFFF'; rr(g, ax - 4, ay - 4, aw + 8, ah + 8, 18); g.stroke(); g.restore();
   for (const p of plan.pieces) { const pd = pieceRim(p); g.lineWidth = 4; g.strokeStyle = 'rgba(255,255,255,0.95)'; rr(g, p.dst[0] - pd.pad, p.dst[1] - pd.pad, p.dst[2] + pd.pad * 2, p.dst[3] + pd.pad * 2, pd.r); g.stroke(); }
   return c.toBuffer('image/png');
 }
