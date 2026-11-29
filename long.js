@@ -260,4 +260,6 @@ async function main() {
   fs.writeFileSync(path.join(OUT, 'long.json'), JSON.stringify({ n: NLONG + 1, title, battles: metas.length, seconds: +probe(final).toFixed(1) }));
   console.log(`Long-form video done in ${((Date.now() - t0) / 60000).toFixed(1)} min: ${final} (${fmt(probe(final))}), "${title}"`);
 }
-main().catch(e => { console.error(e); process.exit(1); });
+// (2026-11-29) run as a script; required, it hands out its card makers so they can be checked as stills
+if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
+else module.exports = { outroCard, thumbnail, panel, GAMES };

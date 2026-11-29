@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-29: the bug sweep (all three channels)
+
+Rellz: "make an update for all three shorts and longs make them all to the highest standard ... fix every bug major or minor". Fresh test renders of every game, stills every 1.5 s, read frame by frame.
+1. Checked frame by frame: the kingdom faces, the RIP gravestone, the poll, captions, prompts and the cliffhanger storm all sit where they should.
+2. Shared: the titan caption "GG BIG GUY" is now "BYE BIG GUY" ("GG" reads like the end of the battle).
+3. Shared: `long.js` can be required to check its outro card and thumbnail as stills (it still runs as a script as before).
+
 ## 2026-11-28: ENTERTAINMENT MODE (updates 66-76, all three channels)
 
 Rellz: "add a variety of crazy ideas turn this to a crazy sophisticated long prompt then execute make everything much more entertaining ... ENTERTAINMENT!!!". The brief (sent in chat): a cast not a narrator, foresight hooks, sound comedy, big readable reactions, running jokes, truthful clickbait, rhythm, never cluttered, prove it.
