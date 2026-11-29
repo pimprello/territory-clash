@@ -197,7 +197,7 @@ function create(o = {}) {
       g.save();
       // the duck (under everything else of this layer)
       const dk = tv - duck.t;
-      if (dk >= 0 && dk <= duck.dur && !(quiet && dk < 0.05)) {
+      if (dk >= 0 && dk <= duck.dur) {   // (never held back by `quiet`: the description promises a duck, so it always shows; its window ends well before the end)
         const a = clamp(Math.min(dk / 0.25, (duck.dur - dk) / 0.3), 0, 1);
         g.globalAlpha = a; g.save(); g.translate(duck.x, duck.y); if (duck.flip) g.scale(-1, 1); drawDuck(g, 0, 0, 0.8, tv, duck.rainbow); g.restore(); g.globalAlpha = 1;
       }
@@ -217,7 +217,9 @@ function create(o = {}) {
     stings() { return on ? caps.filter(c => c.sting).map(c => ({ t: c.t, file: `fun/${c.sting}.wav` })).concat([{ t: duck.t + 0.15, file: 'fun/quack.wav', gain: 0.6 }], extra) : []; },
     // a sting the game asks for at a moment of its own (e.g. crickets while Tower Clash skips a quiet stretch)
     sting(t, name, gain = 1) { if (on) extra.push({ t, file: `fun/${name}.wav`, gain }); },
-    guest,
+    get guest() { return guest; },
+    // (when the mix couldn't fit the guest's line before the end, nothing may claim a guest dropped in)
+    dropGuest() { guest = null; },
     // a prompt raised by the game when its moment comes (e.g. "LAST CHANCE TO LOCK IN YOUR PICK" a few seconds before the end);
     // it waits for the lane if another prompt is still up
     // (`maxWait`: give up if the lane isn't free in time, e.g. a WAIT FOR IT... that would come after the moment itself)

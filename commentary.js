@@ -93,7 +93,7 @@ function plan(cues, { max = 8, gap = 6, startAt = 0, endAt = Infinity, seed = 1,
   // (2026-11-28) the seed is stirred first, so seeds next to each other (one slot after another) still pick different lines
   let h = (seed ^ 0xC0AA7E) >>> 0; h = Math.imul(h ^ (h >>> 16), 0x85EBCA6B) >>> 0; h = Math.imul(h ^ (h >>> 13), 0xC2B2AE35) >>> 0; h = (h ^ (h >>> 16)) >>> 0;
   // the guest is always heard (the screen says so): lines too close to it make way
-  if (guest && guest.t != null) {
+  if (guest && guest.t != null && guest.t <= endAt - 2.5) {   // (not if the video has already frozen by then)
     for (let i = out.length - 1; i >= 0; i--) if (out[i].kind !== 'hook' && Math.abs(out[i].t - guest.t) < gap) out.splice(i, 1);
     out.push({ t: guest.t, kind: 'guest' }); out.sort((a, b) => a.t - b.t);
     while (out.length > Math.max(max, 2)) { let k = -1; out.forEach((l, i) => { if (l.kind !== 'hook' && l.kind !== 'guest' && l.kind !== 'end' && (k < 0 || (PRIO[l.kind] || 1) < (PRIO[out[k].kind] || 1))) k = i; }); if (k < 0) break; out.splice(k, 1); }
