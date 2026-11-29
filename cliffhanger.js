@@ -112,10 +112,21 @@ class Cliff {
     ctx.restore();
   }
   // the freeze lands with a boom and a whoosh, the words with a thud, the tap with a pop and a ding
+  // (2026-11-29, Rellz: "add effects like booms shakes pops sfx like risers but not too much") and a riser swells into it: the
+  // one riser in a Short (sfx/fun/riser.wav, made by sfx/make_fun.py), ending as the boom lands
   sounds(synth, at) {
+    this.rise(synth, at, 0.32);
     synth.play({ type: 'whoosh' }, at); synth.play({ type: 'boom' }, at + 0.02);
     synth.play({ type: 'thud' }, at + 0.2);
     synth.play({ type: 'pop' }, at + this.tapAt); synth.play({ type: 'coin' }, at + this.tapAt + 0.05); synth.play({ type: 'bell' }, at + this.tapAt + 0.1);
+  }
+  rise(synth, at, gain) {
+    try {
+      const b = require('fs').readFileSync(require('path').join(__dirname, 'sfx', 'fun', 'riser.wav')), sr = synth.sr || 48000;
+      let o = 12; while (o < b.length - 8 && b.toString('ascii', o, o + 4) !== 'data') o += 8 + b.readUInt32LE(o + 4) + (b.readUInt32LE(o + 4) % 2);
+      const ch = b.readUInt16LE(22), n = Math.floor(b.readUInt32LE(o + 4) / 2 / ch), s0 = Math.round(at * sr) - n;
+      for (let i = 0; i < n; i++) { const k = s0 + i; if (k < 0 || k >= synth.L.length) continue; synth.L[k] += b.readInt16LE(o + 8 + i * 2 * ch) / 32768 * gain; synth.R[k] += b.readInt16LE(o + 8 + (i * ch + ch - 1) * 2) / 32768 * gain; }
+    } catch (e) { /* no riser: the boom still lands */ }
   }
 }
 module.exports = { Cliff };
