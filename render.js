@@ -484,7 +484,8 @@ async function main() {
   // all three games): comic captions with cartoon stings on big moments, reaction faces, a hidden golden duck to spot, and two
   // context prompts (find the duck; still sure about your pick?). Looks and sound only.
   const FU = rules.fun || {}, fv0 = frameNo / FPS, fEnd = Math.min(FIGHT, cliffAt);
-  const FUN = FU.on === false ? null : Fun.create({ seed: plan.seed, cues: pkCalls, font, maxCaps: FU.maxCaps ?? 4, capGap: FU.capGap ?? 7,
+  // (maxPerKind: the mimic chest and the bomb rats turn up in every war, so their 'big hit' captions get one turn a video)
+  const FUN = FU.on === false ? null : Fun.create({ seed: plan.seed, cues: pkCalls, font, maxCaps: FU.maxCaps ?? 4, capGap: FU.capGap ?? 7, maxPerKind: { bighit: 1 },
     box: { x0: 130, y0: 440, x1: 950, y1: 1360 }, duck: { from: fv0 + 6, to: fv0 + Math.max(8, fEnd - 7) }, laneY: 1225,
     guest: { self: 'territory', from: fv0 + 12, to: fv0 + fEnd * 0.75, chance: process.env.FUN_GUEST === '1' ? 1 : undefined },   // (FUN_GUEST=1: always, for testing)
     prompts: [{ at: fv0 + 1.2, dur: 3.2, text: 'FIND THE HIDDEN GOLDEN DUCK', icon: 'duck' },
@@ -636,7 +637,7 @@ async function main() {
     seed: plan.seed, tempo: plan.tempo, underdogPower: plan.underdogPower, theme: plan.theme, titleKind: plan.titleKind, winner: s.K[s.winner].name, winnerKey: s.K[s.winner].key,
     how: s.how, margin: s.margin, drama: plan.drama, seconds: +DUR.toFixed(1), music: mp ? mp.style : null,
     // (long-form videos, long.js) who fought and who won, in a few words
-    matchup: s.K.map(k => k.name).join(' vs '), result: `${s.K[s.winner].name} rules the island` };
+    matchup: s.K.map(k => k.name).join(' vs '), colors: s.K.map(k => { const P = E.PALETTES[D.KINGDOMS[k.key].colour] || {}; return P.l || P.c; }), result: `${s.K[s.winner].name} rules the island` };
   // (2026-11-28) the hidden duck: the description asks viewers to comment the time they spotted it (rewatch bait)
   if (FUN) { meta.description = `${meta.description}\n\n${FUN.duckLine()}${FUN.guest ? `\n${FUN.guestLine()}` : ''}`.slice(0, 4900); meta.fun = FUN.meta(); }
   fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));

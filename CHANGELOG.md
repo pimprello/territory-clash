@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-11-29: the bug sweep (all three channels)
+4. Long-form: each kingdom's name on the battle panel is written in its own colour (they used a fixed palette, so Stormhowl could be written in red).
+5. Titles: every war has a mimic chest and bomb rats, so those titles are now fillers near the end of the list instead of headlines (four test wars in a row were all called "The Treasure Chest Was A MIMIC").
+6. Captions: the mimic's and the rats' "big hit" captions get one turn a video (`maxPerKind`), so they don't turn up in every war twice.
+7. Notices keep a clear 18 px gap (`noteFit` in the engine copy).
 
 Rellz: "make an update for all three shorts and longs make them all to the highest standard ... fix every bug major or minor". Fresh test renders of every game, stills every 1.5 s, read frame by frame.
 1. Checked frame by frame: the kingdom faces, the RIP gravestone, the poll, captions, prompts and the cliffhanger storm all sit where they should.

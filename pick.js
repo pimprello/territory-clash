@@ -197,7 +197,8 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   const fresh = cands.filter(c => !recent.has(c[0]));
   const pool = fresh.length ? fresh : cands;
   // the strongest true hook first: a betrayal or fallen capitals beat the generic question
-  const prio = ['betrayal', 'mimic', 'elements', 'rats', 'ghost', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'crown', 'leads', 'chaos', 'war', 'three', 'duck', 'bell', 'hollow', 'watch'];
+  // (2026-11-29: every war has a mimic chest and bomb rats, so their titles are fillers near the end, not headlines)
+  const prio = ['betrayal', 'elements', 'ghost', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'crown', 'leads', 'chaos', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
   pool.sort((a, b) => prio.indexOf(a[0]) - prio.indexOf(b[0]));
   const [titleKind, title] = pool[0];
   const altTitles = cands.filter(c => c[1] !== title).map(c => c[1]);

@@ -125,7 +125,8 @@ function panel(metas, i) {
   let y = 350;
   parts.forEach((p, k) => {
     g.font = font(50); const lines = wrap(g, p, PW - 70);
-    for (const ln of lines.slice(0, 2)) { fit(g, ln, PW - 60, 50); out(g, ln, LC, y, ['#FCA5A5', '#93C5FD', '#86EFAC', '#FDE68A'][k % 4], 9); y += 54; }
+    // (2026-11-29) each side in its own colour (the render's meta.colors), so the names match the battle beside them
+    for (const ln of lines.slice(0, 2)) { fit(g, ln, PW - 60, 50); out(g, ln, LC, y, (m.colors || [])[k] || ['#FCA5A5', '#93C5FD', '#86EFAC', '#FDE68A'][k % 4], 9); y += 54; }
     if (k < parts.length - 1) { g.font = font(42); out(g, 'VS', LC, y, G.accent, 9); y += 54; }
   });
   y = Math.max(y + 30, 720);
