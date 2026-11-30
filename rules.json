@@ -87,7 +87,8 @@
     "on": true,
     "seconds": 3.4,
     "sharp": 1.5,
-    "rewind": true
+    "rewind": true,
+    "hook": true
   },
   "intro": {
     "on": true,

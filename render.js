@@ -375,7 +375,7 @@ async function main() {
       // the place the peak happens (a fourth copy run up to it), so the camera is already heading there
       const pk = hot(newSim().runTo(peakT));
       const KS = CO_R.sharp || 1.5, big = createCanvas(Math.round(W * RS * KS), Math.round(H * RS * KS)), bx = big.getContext('2d');
-      const cold = new CO.ColdOpen(ctx, { fps: FPS, seconds: CT.seconds, rewind: CT.rewind, seed: plan.seed });
+      const cold = new CO.ColdOpen(ctx, { fps: FPS, seconds: CT.seconds, rewind: CT.rewind, seed: plan.seed, hook: CO_R.hook });
       // (Rellz, 2026-11-21: "remove black bars ... it doesn't look good for the cinematic effect, add your own") Territory Clash's
       // cold open keeps the shared camera work but drops the film bars, the colour split and the inverted frame for its own
       // castle-window light: the warm grade, shafts of light and dust (drawCinema), stronger in the slow motion

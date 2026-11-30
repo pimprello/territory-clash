@@ -31,3 +31,7 @@ New looks dice: Army and Tower weather `seed ^ 0x5EA7E2` (dusk with it), particl
 ## cineCam (2026-11-29)
 
 The camera holds the whole island still and zooms in only on the big moments, chosen in advance from the headless run (render.js `SHOTS`): `max` (4) shots a video, at least `gap` (8) s apart, `zoom` (1.6) for a capital falling, a kingdom wiped out or a betrayal, `zoomSmall` (1.45) for the rest. `on: false` = no zooms at all (the island stays still the whole war). `actionCam` (the old always-moving camera) is off.
+
+## coldOpen.hook (2026-11-30)
+
+Words on the cold open, so a viewer swiping past knows at once that something is coming: WAIT FOR IT... (or DON'T BLINK..., WATCH THIS..., KEEP WATCHING..., picked by the seed) pops in as the moment builds (the impact knocks it away), then HOW DID IT COME TO THIS? (or HOW DID WE GET HERE?, RUN IT BACK..., LET'S REWIND...) sits over the rewind. All are true of every cold open and none tells the result. `false` turns them off; a list of two lines (`["...", "..."]`) uses other words (keep them true, short and free of the result). The same `coldopen.js` code in all three games.

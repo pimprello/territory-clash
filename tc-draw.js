@@ -278,10 +278,28 @@ function drawWorld(g, s, theme, t, o = {}) {
     crowd.sort((a, b) => (a.z > 1.5) - (b.z > 1.5) || a.y - b.y || a.z - b.z).forEach(m => m.draw());
     for (const st of s.streams) drawStream(g, s, st, t, 'head');
   }
-  // holds and their troop counts
+  // holds and their troop counts (2026-11-30, Rellz: "fix all layering issues based on visual logic"): first every hold's castle,
+  // town or chest, then the capture bursts and the capitals' crests over all of them (so a neighbour's castle never covers a crest),
+  // and the troop counts last of all, over the champions, the moments (a duel's crossed swords hid a count in a test), the shields
+  // and the rain: the numbers are what the viewer reads
   for (const c of C) {
     const k = owner(c), P = k >= 0 ? pal(s.K[k].key) : null;
     if (c.mimic > 0 && k < 0 && !o.counts) chestIcon(g, c, t); else holdIcon(g, c, P, t);
+  }
+  for (const c of C) {
+    const k = owner(c);
+    // a burst of the new colour and gold from the hold the moment it's taken
+    const dS2 = o.owners ? null : shown.get(c), fl = dS2 && dS2.prev !== undefined ? t - dS2.at : 9;
+    if (fl >= 0 && fl < 0.6 && k >= 0) { const Pk = pal(s.K[k].key); for (let q = 0; q < 12; q++) { const a = q / 12 * TAU + h01(c.id, q), r = 18 + 90 * (1 - Math.pow(1 - fl / 0.6, 2)), z = 7 * (1 - fl / 0.6);
+      g.fillStyle = q % 3 ? Pk.l : GOLD; g.beginPath(); g.arc(c.x + Math.cos(a) * r, c.y - 10 + Math.sin(a) * r * 0.8, z, 0, TAU); g.fill(); } }
+    if (c.type === 'capital' && k >= 0) crest(g, s.K[k].key, c.x + 40, c.y - 46, 34);
+  }
+  if (s.pkS && !o.noStreams) drawPicksTop(g, s, t);
+  // (rules.warfare) champions, spies, rebels, the moments, the rain
+  WD.top(g, s, t, WX);
+  g.textBaseline = 'alphabetic';
+  for (const c of C) {
+    const k = owner(c), P = k >= 0 ? pal(s.K[k].key) : null;
     const n = Math.max(0, Math.floor(o.counts ? o.counts[c.id] : c.n)), str = String(n);
     // the count pops when it changes: a little bounce as it grows, a bigger red-hot jolt when an attack knocks it down
     let cs = counts.get(c); if (!cs || t < cs.t0) { cs = { n, t: -9, hit: false, t0: t }; counts.set(c, cs); }
@@ -292,15 +310,7 @@ function drawWorld(g, s, theme, t, o = {}) {
     rr(g, c.x - w / 2, y0, w, hh, hh / 2); g.fillStyle = hot ? `rgb(${Math.round(4 + 200 * hot)},${Math.round(6 + 20 * hot)},${Math.round(11 + 30 * hot)})` : 'rgba(4,6,11,0.88)'; g.fill(); g.lineWidth = 4; g.strokeStyle = P ? P.l : '#C9CED8'; g.stroke();
     g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = WHITE; g.fillText(str, c.x, y0 + hh / 2 + 1);
     g.restore();
-    // a burst of the new colour and gold from the hold the moment it's taken
-    const dS2 = o.owners ? null : shown.get(c), fl = dS2 && dS2.prev !== undefined ? t - dS2.at : 9;
-    if (fl >= 0 && fl < 0.6 && k >= 0) { const Pk = pal(s.K[k].key); for (let q = 0; q < 12; q++) { const a = q / 12 * TAU + h01(c.id, q), r = 18 + 90 * (1 - Math.pow(1 - fl / 0.6, 2)), z = 7 * (1 - fl / 0.6);
-      g.fillStyle = q % 3 ? Pk.l : GOLD; g.beginPath(); g.arc(c.x + Math.cos(a) * r, c.y - 10 + Math.sin(a) * r * 0.8, z, 0, TAU); g.fill(); } }
-    if (c.type === 'capital' && k >= 0) crest(g, s.K[k].key, c.x + 40, c.y - 46, 34);
   }
-  if (s.pkS && !o.noStreams) drawPicksTop(g, s, t);
-  // (rules.warfare) champions, spies, rebels, the moments, the rain
-  WD.top(g, s, t, WX);
   g.textBaseline = 'alphabetic';
   g.restore();
 }

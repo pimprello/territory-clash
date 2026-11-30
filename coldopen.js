@@ -124,7 +124,37 @@ class ColdOpen {
       if (!T.rewind && f > AFTER) this.exit(f, j);
     } else this.rewindFrame(j, f);
     this.film(j, f);
+    this.hook(j, f);
     ctx.restore();
+  }
+  // (2026-11-30, Rellz: "update all 3 games to increase viewer retention") words on the cold open, so a viewer swiping by knows at
+  // once that something is coming: WAIT FOR IT... while it builds (knocked away by the impact), then HOW DID IT COME TO THIS? over
+  // the rewind (both true of every cold open, and neither tells the result). Each pops in, holds still and fades; drawn over the
+  // finished frame (never into the rewind's copies). o.hook: false for none, or [before, rewind] for other words
+  hook(j, f) {
+    const H0 = this.o.hook; if (H0 === false) return;
+    // (by default a pair picked by the video's seed, so the channel doesn't open every Short with the same words)
+    const P0 = ['WAIT FOR IT...', "DON'T BLINK...", 'WATCH THIS...', 'KEEP WATCHING...'], P1 = ['HOW DID IT COME TO THIS?', 'HOW DID WE GET HERE?', 'RUN IT BACK...', "LET'S REWIND..."];
+    const L = Array.isArray(H0) ? H0 : [P0[Math.floor(hash(this.seed, 71) * P0.length)], P1[Math.floor(hash(this.seed, 73) * P1.length)]];
+    const { ctx, W, H, T } = this, S = W / 1080, sec = T.n / T.fps;
+    const show = (text, f0, f1, col, out) => {
+      if (!text || f < f0 || f > f1) return;
+      const a0 = (f - f0) * sec, a1 = (f1 - f) * sec;
+      const pop = a0 < 0.22 ? 0.72 + 0.28 * (1 + 2.6 * Math.pow(a0 / 0.22 - 1, 3) + 1.6 * Math.pow(a0 / 0.22 - 1, 2)) : 1;
+      let al = clamp01(Math.min(a0 / 0.08, a1 / 0.12)), z = pop;
+      if (out === 'knock') { const k = clamp01(1 - a1 / 0.14); z *= 1 + 0.3 * k; al *= 1 - k; }
+      if (al <= 0.01) return;
+      let size = 128; ctx.font = `italic 800 ${size}px "Barlow Condensed", "Arial Narrow", sans-serif`;
+      while (size > 64 && ctx.measureText(text).width > 820) { size -= 4; ctx.font = `italic 800 ${size}px "Barlow Condensed", "Arial Narrow", sans-serif`; }
+      ctx.save(); ctx.translate(W / 2, H * 0.205); ctx.scale(S * z, S * z); ctx.rotate(-0.035);
+      ctx.globalAlpha = al; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+      ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.fillText(text, 6, 9);
+      ctx.lineWidth = 16; ctx.strokeStyle = '#0A0C14'; ctx.strokeText(text, 0, 0);
+      ctx.fillStyle = col; ctx.fillText(text, 0, 0);
+      ctx.restore();
+    };
+    show(L[0], 0.02, T.rewind ? PEAK + 0.005 : PEAK + 0.005, '#FFFFFF', 'knock');
+    if (T.rewind) show(L[1], AFTER + 0.03, EXIT - 0.015, '#FFD23F');
   }
   grade(f) {
     const { ctx, W, H } = this;

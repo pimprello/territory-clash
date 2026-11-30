@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30: layering by visual logic, a hook on the cold open
+
+Rellz: "fix all layering issues based on visual logic for all 3 games, for example, the speech bubble should be layered on top of the totem because that visually makes sense. fix all layering and minor ui across all 3 games for the last time. update all 3 games to increase viewer retention, impression". The order everything is drawn in now follows what sits on what: the ground and what lies on it, then whatever stands (troops, towers, totems), then what flies or explodes, then the world's own words (health bars, names, speech bubbles, damage numbers, troop counts), then the screen's UI.
+
+- **The troop counts are always on top** (`tc-draw.js`): every hold's castle, town or chest goes down first, then the capture bursts and the capitals' crests over all of them (a neighbour's castle no longer covers a crest), and the counts last of all, after the champions, the moments, the shields and the rain: a duel's crossed swords hid a count in a test, and the rain dimmed them.
+- **Words on the cold open** (`coldopen.js`, `rules.coldOpen.hook`, all three games): so a viewer swiping past knows at once that something is coming, WAIT FOR IT... (or DON'T BLINK..., WATCH THIS..., KEEP WATCHING...) pops in as the moment builds (the impact knocks it away), then HOW DID IT COME TO THIS? (or HOW DID WE GET HERE?, RUN IT BACK..., LET'S REWIND...) sits over the rewind, big, bold and tilted, in the family style (white, then gold), drawn over the finished frame and never into the rewind's copies. The pair is picked by the video's seed, so the channel doesn't open every Short with the same words. All are true of every cold open and none tells the result. `hook: false` turns them off; a list of two lines uses other words.
+- **The cliffhanger's frozen frame is softer** (`cliffhanger.js`, all three games): the blur behind WHO WINS?! is stronger, so words that were on screen at the freeze (a boss's speech bubble, a card) can no longer be read through it.
+- **The face-off question fits every phone** (`faceoff.js`, all three games): at most 600 px wide and a hair left of the middle, so even its pop overshoot stays left of x 860, clear of the like/comment column (WILL THE BASE SURVIVE? reached x 952).
+
 ## 2026-11-30: polish pass (true notices, the clock, the cliffhanger, the long outro)
 
 Rellz: "improve logic, overlays, ui and everything make everything visually pleasing and fix all visual bugs". Full test renders of all three games were checked second by second at full size, and every bug found was fixed:

@@ -37,16 +37,16 @@ class Cliff {
     if (still) ctx.drawImage(still, (P - P * z) / 2 + jolt, (Q - Q * z) / 2, P * z, Q * z);
     // (2026-11-29) and it goes soft (a blur that comes in over half a second), so WHO WINS?! stands out from whatever cards and
     // bubbles were on screen at the freeze (in a test a boss's taunt peeked out from behind the question); made once from the still
-    // by shrinking it to an eighth and drawing it back up
+    // by shrinking it to an eleventh and drawing it back up (2026-11-30: softer than the first try, where words behind it could still be read)
     if (still) {
       if (this._softOf !== still) {
         try {
-          const { createCanvas } = require('canvas'), sw = Math.max(8, Math.round(P / 8)), sh = Math.max(8, Math.round(Q / 8)), sm = createCanvas(sw, sh), sg = sm.getContext('2d');
+          const { createCanvas } = require('canvas'), sw = Math.max(8, Math.round(P / 11)), sh = Math.max(8, Math.round(Q / 11)), sm = createCanvas(sw, sh), sg = sm.getContext('2d');
           sg.imageSmoothingEnabled = true; sg.imageSmoothingQuality = 'high'; sg.drawImage(still, 0, 0, sw, sh); this._soft = sm; this._softOf = still;
         } catch (e) { this._soft = null; this._softOf = still; }
       }
       const bk = clamp((t - 0.08) / 0.5, 0, 1);
-      if (this._soft && bk > 0) { ctx.save(); ctx.globalAlpha = 0.85 * bk * bk * (3 - 2 * bk); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high'; ctx.drawImage(this._soft, (P - P * z) / 2 + jolt, (Q - Q * z) / 2, P * z, Q * z); ctx.restore(); }
+      if (this._soft && bk > 0) { ctx.save(); ctx.globalAlpha = 0.93 * bk * bk * (3 - 2 * bk); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high'; ctx.drawImage(this._soft, (P - P * z) / 2 + jolt, (Q - Q * z) / 2, P * z, Q * z); ctx.restore(); }
     }
     const drain = clamp(t / 0.5, 0, 1);
     ctx.globalCompositeOperation = 'saturation'; ctx.fillStyle = `rgba(128,128,128,${0.85 * drain})`; ctx.fillRect(0, 0, P, Q);
