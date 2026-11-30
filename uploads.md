@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-11-30 17:18 | Bitter Rivals. One Island. No Mercy 😤 | The hollow crown | https://youtube.com/shorts/CLde8NIxK90 |
 | 2026-11-30 13:25 | Can 3 Kingdoms Stop The Titan? 👹 | Rosegarde | https://youtube.com/shorts/STXJMeAsGjA |
 | 2026-11-29 21:18 | New Landlord Just Dropped 🏰😂 | The hollow crown | https://youtube.com/shorts/437dWuoK--4 |
 | 2026-11-29 17:22 | The Lead Keeps Changing And I Can't Cope 😭 | Bramblemoor | https://youtube.com/shorts/4R7J2QqXsrY |
