@@ -35,6 +35,19 @@ class Cliff {
     const jolt = Math.exp(-t * 14) * Math.sin(t * 70) * 10 * RS, z = 1 + 0.07 * easeOutCubic(clamp(t / this.seconds, 0, 1)) + 0.03 * Math.exp(-t * 10);
     ctx.fillStyle = '#05070D'; ctx.fillRect(0, 0, P, Q);
     if (still) ctx.drawImage(still, (P - P * z) / 2 + jolt, (Q - Q * z) / 2, P * z, Q * z);
+    // (2026-11-29) and it goes soft (a blur that comes in over half a second), so WHO WINS?! stands out from whatever cards and
+    // bubbles were on screen at the freeze (in a test a boss's taunt peeked out from behind the question); made once from the still
+    // by shrinking it to an eighth and drawing it back up
+    if (still) {
+      if (this._softOf !== still) {
+        try {
+          const { createCanvas } = require('canvas'), sw = Math.max(8, Math.round(P / 8)), sh = Math.max(8, Math.round(Q / 8)), sm = createCanvas(sw, sh), sg = sm.getContext('2d');
+          sg.imageSmoothingEnabled = true; sg.imageSmoothingQuality = 'high'; sg.drawImage(still, 0, 0, sw, sh); this._soft = sm; this._softOf = still;
+        } catch (e) { this._soft = null; this._softOf = still; }
+      }
+      const bk = clamp((t - 0.08) / 0.5, 0, 1);
+      if (this._soft && bk > 0) { ctx.save(); ctx.globalAlpha = 0.85 * bk * bk * (3 - 2 * bk); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high'; ctx.drawImage(this._soft, (P - P * z) / 2 + jolt, (Q - Q * z) / 2, P * z, Q * z); ctx.restore(); }
+    }
     const drain = clamp(t / 0.5, 0, 1);
     ctx.globalCompositeOperation = 'saturation'; ctx.fillStyle = `rgba(128,128,128,${0.85 * drain})`; ctx.fillRect(0, 0, P, Q);
     ctx.globalCompositeOperation = 'source-over';
@@ -56,8 +69,10 @@ class Cliff {
       for (const f of this._faces) {
         const k = (t - f.at) / 1.7;
         if (k < 0 || k > 1) continue;
-        ctx.save(); ctx.globalAlpha = Math.min(1, k * 6, (1 - k) * 3) * 0.9;
-        F.drawFace(ctx, f.k, f.x + Math.sin(f.sw + k * 6) * 16, 1540 - 1150 * (1 - Math.pow(1 - k, 2)), f.r);
+        ctx.save(); ctx.globalAlpha = Math.min(1, k * 6, (1 - k) * 2.5) * 0.9;
+        // (2026-11-29) they rise from the bottom and fade out below the words (y 1560 -> 1030), so they never sit on WHO WINS?! or
+        // the line under it
+        F.drawFace(ctx, f.k, f.x + Math.sin(f.sw + k * 6) * 16, 1560 - 530 * (1 - Math.pow(1 - k, 2)), f.r);
         ctx.restore();
       }
     } catch (e) { /* no faces */ }

@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-11-30: polish pass (true notices, the clock, the cliffhanger, the long outro)
+
+Rellz: "improve logic, overlays, ui and everything make everything visually pleasing and fix all visual bugs". Full test renders of all three games were checked second by second at full size, and every bug found was fixed:
+
+- **TAKES THE LEAD is always true** (`pick.js`): the notice is shown only if that kingdom stays alone at the top for the whole time it is on screen (checked against the war's half-second snapshots). A test showed STORMHOWL TAKES THE LEAD while the scoreboard read 6 to 9: the lead had flipped back while the notice waited its turn. On 24 headless wars: 16 lead notices, all true.
+- **Retaking a capital** (`pick.js`): a kingdom winning back its own capital now reads "STORMHOWL RETAKES HOWLMARCH!" instead of "CAPITAL FALLS! STORMHOWL TAKES HOWLMARCH".
+- **The clock** (`tc-draw.js`): it starts at 1:00, not 0:60.
+
+Shared with the other two games:
+
+- **The cliffhanger** (`cliffhanger.js`): the storm of reaction faces now rises only in the lower part of the frame (y 1560 to 1030) and fades out below the words, so no face sits on WHO WINS?! or SUBSCRIBE TO SEE THE ENDING; and the frozen picture goes soft over half a second (a blur made once from the frozen frame), so the question stands out from whatever cards and bubbles were up at the freeze (a test had a boss's speech bubble peeking out from behind WHO WINS?!).
+- **The fun layer** (`fun.js`): a `hold` option lets a game keep the prompt lane clear while a card of its own sits next to it (a prompt due then waits, one already up bows out early with its usual fade). Only Army Clash uses it, for its WHO WINS? poll; without it nothing changes.
+- **Long-form videos** (`long.js`): the info card's lines are centred in the card with even gaps, the results rows are never taller than 92 px, and when the results card has room left a dashed YOUR SCORE box asks viewers to keep count. The outro now moves: it is drawn frame by frame (the rays turn slowly and the sparkles twinkle, HOW MANY DID YOU GET RIGHT? pops in, the score line fades up, the two video tiles slide in from the sides, SUBSCRIBE pops and then breathes with a ring, with a whoosh and a pop), everything is settled by 1.4 s and stays put so YouTube's end-screen elements sit on still placeholders, and the last half second fades to black. The old outro's push-in had zoomed to 1.43x by the end, cutting off the edges of the tiles and the headline. If drawing it fails, the still with a gentle push-in is used as before.
+
+Already-posted videos don't change; the next scheduled posts show it.
+
 ## 2026-11-29: WHO RULES? centred
 
 Rellz: "who rules comment doesnt look centred fix that". The WHO RULES? COMMENT! card sat left of centre (x 105-845) to stay out of the like/comment column. It is now centred on the frame and 640 wide (x 220-860), so it is centred and still clear of the column, with two to four kingdoms (`tc-draw.js` `drawGuess`).

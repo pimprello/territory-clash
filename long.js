@@ -120,8 +120,11 @@ function infoCard(g, x, y, w, h, metas, i) {
   g.font = font(nameZ); const lines = parts.map(p => wrap(g, p, w - 50).slice(0, 2));
   const blocks = [92, 30, lines.reduce((a, l) => a + l.length * lineH, 0) + (np - 1) * (vsZ + 10), 92, 36, 44];
   const tight = h - 40 - blocks.reduce((a, b) => a + b, 0) < 9 * 7; if (tight) blocks[4] = 0;
-  const gap = Math.max(8, (h - 40 - blocks.reduce((a, b) => a + b, 0)) / (blocks.length + (tight ? 0 : 1)));
-  let yy = y + 30 + gap;
+  // (2026-11-29) the gaps between the blocks are capped and the whole block is centred in the card, so a tall card doesn't
+  // spread its words thin
+  const nb = blocks.filter(Boolean).length, sum = blocks.reduce((a, b) => a + b, 0);
+  const gap = Math.max(8, Math.min(40, (h - 40 - sum) / (nb + 1))), total = sum + gap * (nb - 1);
+  let yy = y + 30 + Math.max(gap, (h - 30 - total) / 2);
   const big = last ? 'FINAL BATTLE!' : `BATTLE ${i + 1} / ${n}`;
   fit(g, big, w - 50, 88); out(g, big, cx, yy + 46, last ? GOLD : WHITE, 12); yy += blocks[0] + gap;
   // how far through: a dot per battle (done: white, now: gold, to come: an empty ring)
@@ -150,7 +153,7 @@ function resultsCard(g, x, y, w, h, metas, i) {
   const n = metas.length, cx = x + w / 2;
   glass(g, x, y, w, h); tab(g, x, y, w, 'RESULTS SO FAR');
   g.textBaseline = 'middle';
-  const top = y + 46, room = h - 46 - 110, rowH = Math.min(78, room / Math.max(1, n)), rh = rowH - 10;
+  const top = y + 46, room = h - 46 - 110, rowH = Math.min(92, room / Math.max(1, n)), rh = rowH - 10;
   for (let k = 0; k < n; k++) {
     const ry = top + k * rowH;
     rr(g, x + 16, ry, w - 32, rh, 14); g.fillStyle = k === i ? rgbaHex(THEME.mid, 0.55) : k < i ? 'rgba(255,255,255,0.09)' : 'rgba(255,255,255,0.04)'; g.fill();
@@ -162,6 +165,14 @@ function resultsCard(g, x, y, w, h, metas, i) {
     fit(g, tx, w - 32 - rh - 30, Math.min(30, rh * 0.46)); g.textAlign = 'left'; g.fillStyle = k < i ? WHITE : k === i ? GOLD : 'rgba(255,255,255,0.4)'; g.fillText(tx, bx + rh * 0.36 + 14, by + 1);
   }
   const sy = y + h - 92;
+  // (2026-11-29) a tall card keeps score too: the room under the rows asks how many the viewer got
+  const free = sy - (top + n * rowH);
+  if (free > 150) {
+    const by = top + n * rowH + (free - 120) / 2;
+    rr(g, x + 24, by, w - 48, 110, 20); g.fillStyle = 'rgba(255,255,255,0.06)'; g.fill(); g.setLineDash([10, 8]); g.lineWidth = 3; g.strokeStyle = 'rgba(255,255,255,0.5)'; g.stroke(); g.setLineDash([]);
+    g.textAlign = 'center'; fit(g, 'YOUR SCORE', w - 100, 30); out(g, 'YOUR SCORE', cx, by + 32, '#E2E8F0', 6);
+    const sc = `${i} DONE · ? / ${n}`; fit(g, sc, w - 100, 46); out(g, sc, cx, by + 76, GOLD, 8);
+  }
   rr(g, x + 24, sy, w - 48, 66, 33); g.fillStyle = '#E0262B'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#FFFFFF'; g.stroke();
   fit(g, 'SUBSCRIBE FOR DAILY BATTLES', w - 100, 32); out(g, 'SUBSCRIBE FOR DAILY BATTLES', cx, sy + 34, WHITE, 6);
 }
@@ -311,26 +322,62 @@ function landGraph(m, plan, dur) {
 }
 function spacedText(g, text, x, y, fill) { g.textAlign = 'center'; if ('letterSpacing' in g) g.letterSpacing = '8px'; out(g, text, x, y, fill, 8); if ('letterSpacing' in g) g.letterSpacing = '0px'; }
 
-function outroCard(metas) {
-  const W = 1920, H = 1080, c = createCanvas(W, H), g = c.getContext('2d');
-  burst(g, W, H, W / 2, H / 2, 0, 1);
-  g.textBaseline = 'middle';
-  const head = 'HOW MANY DID YOU GET RIGHT?'; fit(g, head, 1500, 104);
-  g.save(); g.textAlign = 'center'; g.fillStyle = THEME.deep; g.fillText(head, W / 2 + 7, 148); g.restore(); out(g, head, W / 2, 140, WHITE, 18);
-  const sub = `Comment your score out of ${metas.length} ⬇`; fit(g, sub, 1000, 46, 700, false); const sw = g.measureText(sub).width + 80;
-  rr(g, W / 2 - sw / 2, 205, sw, 70, 35); g.fillStyle = 'rgba(9,12,26,0.85)'; g.fill(); g.lineWidth = 4; g.strokeStyle = '#FFFFFF'; g.stroke();
-  g.fillStyle = GOLD; g.textAlign = 'center'; g.fillText(sub, W / 2, 241);
+// the outro (end-screen room), drawn at time t: (2026-11-29) it moves now: the rays turn slowly and the sparkles twinkle, the
+// headline pops in, the score line fades up, the two video tiles slide in from the sides and the subscribe button pops and then
+// breathes; everything is settled by 1.4 s and stays put, so YouTube's end-screen elements (set in Studio) sit on still
+// placeholders; the last half second fades to black
+function drawOutro(g, t, metas, T = 12) {
+  const W = 1920, H = 1080, cl = x => Math.max(0, Math.min(1, x));
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.textBaseline = 'middle';
+  burst(g, W, H, W / 2, H / 2, t * 0.04, t * 2.2);
+  const head = 'HOW MANY DID YOU GET RIGHT?', hp = back((t - 0.05) / 0.35);
+  if (hp > 0.01) {
+    g.save(); g.globalAlpha = cl(t / 0.2); g.translate(W / 2, 140); g.scale(hp, hp); fit(g, head, 1500, 104); g.textAlign = 'center';
+    g.fillStyle = THEME.deep; g.fillText(head, 7, 8); out(g, head, 0, 0, WHITE, 18); g.restore();
+  }
+  const sa = ease((t - 0.35) / 0.3);
+  if (sa > 0) {
+    const sub = `Comment your score out of ${metas.length} ⬇`; fit(g, sub, 1000, 46, 700, false); const sw = g.measureText(sub).width + 80;
+    g.save(); g.globalAlpha = sa; g.translate(0, 14 * (1 - sa));
+    rr(g, W / 2 - sw / 2, 205, sw, 70, 35); g.fillStyle = 'rgba(9,12,26,0.85)'; g.fill(); g.lineWidth = 4; g.strokeStyle = '#FFFFFF'; g.stroke();
+    g.fillStyle = GOLD; g.textAlign = 'center'; g.fillText(sub, W / 2, 241); g.restore();
+  }
   // room for YouTube's end screen: two video tiles (left, right) and the subscribe button (middle)
-  for (const x of [120, 1180]) { rr(g, x, 380, 620, 349, 18); g.fillStyle = 'rgba(9,12,26,0.5)'; g.fill(); g.lineWidth = 5; g.setLineDash([18, 12]); g.strokeStyle = 'rgba(255,255,255,0.9)'; g.stroke(); g.setLineDash([]); }
-  g.font = font(40, 700, false); g.fillStyle = 'rgba(255,255,255,0.92)'; g.fillText('WATCH NEXT', 430, 555); g.fillText('BEST BATTLE', 1490, 555);
-  g.save(); g.shadowColor = THEME.deep; g.shadowBlur = 30; g.beginPath(); g.arc(W / 2, 555, 120, 0, Math.PI * 2); g.fillStyle = '#E0262B'; g.fill(); g.restore();
-  g.beginPath(); g.arc(W / 2, 555, 120, 0, Math.PI * 2); g.lineWidth = 8; g.strokeStyle = '#FFFFFF'; g.stroke();
-  g.beginPath(); g.arc(W / 2, 555, 146, 0, Math.PI * 2); g.lineWidth = 4; g.strokeStyle = 'rgba(255,255,255,0.6)'; g.stroke();
-  fit(g, 'SUBSCRIBE', 200, 50); out(g, 'SUBSCRIBE', W / 2, 555, WHITE, 8);
-  const tag = 'New battles every day on Army Clash · Tower Clash · Territory Clash'; fit(g, tag, 1600, 40, 700, false); out(g, tag, W / 2, 860, WHITE, 6);
-  fit(g, G.name, 600, 76); g.save(); g.textAlign = 'center'; if ('letterSpacing' in g) g.letterSpacing = '8px'; g.fillStyle = THEME.deep; g.fillText(G.name, W / 2 + 6, 966); if ('letterSpacing' in g) g.letterSpacing = '0px'; g.restore();
-  spacedText(g, G.name, W / 2, 960, WHITE);
-  return c.toBuffer('image/png');
+  [[120, 'WATCH NEXT', -1], [1180, 'BEST BATTLE', 1]].forEach(([x, label, sd], k) => {
+    const p = ease((t - 0.55 - k * 0.1) / 0.4); if (p <= 0) return;
+    g.save(); g.globalAlpha = p; g.translate(sd * 260 * (1 - p), 0);
+    rr(g, x, 380, 620, 349, 18); g.fillStyle = 'rgba(9,12,26,0.5)'; g.fill(); g.lineWidth = 5; g.setLineDash([18, 12]); g.lineDashOffset = -t * 30; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.stroke(); g.setLineDash([]);
+    g.font = font(40, 700, false); g.fillStyle = 'rgba(255,255,255,0.92)'; g.textAlign = 'center'; g.fillText(label, x + 310, 555); g.restore();
+  });
+  const bp = back((t - 0.8) / 0.35);
+  if (bp > 0.01) {
+    const br = 1 + 0.025 * Math.sin(Math.max(0, t - 1.2) * 3.2), ring = (t * 0.55) % 1;
+    g.save(); g.translate(W / 2, 555); g.scale(bp * br, bp * br);
+    g.beginPath(); g.arc(0, 0, 146 + 40 * ring, 0, Math.PI * 2); g.lineWidth = 6 * (1 - ring); g.strokeStyle = `rgba(255,255,255,${0.6 * (1 - ring)})`; g.stroke();
+    g.save(); g.shadowColor = THEME.deep; g.shadowBlur = 30; g.beginPath(); g.arc(0, 0, 120, 0, Math.PI * 2); g.fillStyle = '#E0262B'; g.fill(); g.restore();
+    g.beginPath(); g.arc(0, 0, 120, 0, Math.PI * 2); g.lineWidth = 8; g.strokeStyle = '#FFFFFF'; g.stroke();
+    g.beginPath(); g.arc(0, 0, 146, 0, Math.PI * 2); g.lineWidth = 4; g.strokeStyle = 'rgba(255,255,255,0.6)'; g.stroke();
+    fit(g, 'SUBSCRIBE', 200, 50); g.textAlign = 'center'; out(g, 'SUBSCRIBE', 0, 0, WHITE, 8); g.restore();
+  }
+  const ta = ease((t - 1.0) / 0.35);
+  if (ta > 0) {
+    g.save(); g.globalAlpha = ta; g.textAlign = 'center';
+    const tag = 'New battles every day on Army Clash · Tower Clash · Territory Clash'; fit(g, tag, 1600, 40, 700, false); out(g, tag, W / 2, 860, WHITE, 6);
+    fit(g, G.name, 600, 76); g.fillStyle = THEME.deep; g.fillText(G.name, W / 2 + 6, 966);
+    spacedText(g, G.name, W / 2, 960, WHITE); g.restore();
+  }
+  if (t > T - 0.5) { g.fillStyle = `rgba(0,0,0,${cl((t - (T - 0.5)) / 0.5)})`; g.fillRect(0, 0, W, H); }
+}
+// a still of the settled outro (tests, previews)
+function outroCard(metas) { const c = createCanvas(1920, 1080), g = c.getContext('2d'); drawOutro(g, 2, metas); return c.toBuffer('image/png'); }
+async function outroVideo(metas, wav, file, T = 12) {
+  const FPS = 60, W = 1920, H = 1080, c = createCanvas(W, H), g = c.getContext('2d');
+  const { spawn } = require('child_process'), { once } = require('events');
+  const p = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-i', wav, ...ENC, '-shortest', file], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const done = new Promise(res => p.on('close', code => res(code === 0)));
+  for (let f = 0; f < Math.round(T * FPS); f++) { drawOutro(g, f / FPS, metas, T); if (!p.stdin.write(c.toBuffer('raw'))) await once(p.stdin, 'drain'); }
+  p.stdin.end();
+  return done;
 }
 
 // ----- 3) the thumbnail (1280x720), in the channel's own look -----
@@ -519,8 +566,10 @@ async function main() {
   // the outro card (end-screen room), 12 s: a hit and a fanfare as it lands, the crowd bed softly under it
   fs.writeFileSync(path.join(WORK, 'outro.png'), outroCard(metas));
   const outro = path.join(WORK, 'outro.mp4'), oWav = path.join(WORK, 'outro.wav');
-  writeMix(oWav, 12, [['impact', 0.05, 0.5], ['tada', 0.3, 0.32], ['sparkle', 0.7, 0.2]], 0.3, 1.5);
-  sh('ffmpeg', ['-v', 'error', '-y', '-loop', '1', '-framerate', '60', '-i', path.join(WORK, 'outro.png'), '-i', oWav, '-t', '12', '-filter_complex', '[0:v]zoompan=z=\'1+0.0006*on\':d=1:s=1920x1080:fps=60,format=yuv420p,fade=t=in:st=0:d=0.3[v]', '-map', '[v]', '-map', '1:a', ...ENC, outro]);
+  writeMix(oWav, 12, [['impact', 0.05, 0.5], ['whoosh', 0.5, 0.3], ['pop', 0.82, 0.36], ['tada', 0.3, 0.32], ['sparkle', 0.7, 0.2]], 0.3, 1.5);
+  // (2026-11-29) drawn frame by frame (it moves); if that fails, the still with a slow push-in as before
+  let oOk = false; try { oOk = await outroVideo(metas, oWav, outro); } catch (e) { oOk = false; }
+  if (!oOk) sh('ffmpeg', ['-v', 'error', '-y', '-loop', '1', '-framerate', '60', '-i', path.join(WORK, 'outro.png'), '-i', oWav, '-t', '12', '-filter_complex', '[0:v]zoompan=z=\'1+0.0006*on\':d=1:s=1920x1080:fps=60,format=yuv420p,fade=t=in:st=0:d=0.3[v]', '-map', '[v]', '-map', '1:a', ...ENC, outro]);
   if (fs.existsSync(outro)) segs.push(outro);
   const list = path.join(WORK, 'list.txt'); fs.writeFileSync(list, segs.map(s => `file '${s}'`).join('\n'));
   const final = path.join(OUT, G.file);
@@ -552,4 +601,4 @@ async function main() {
 }
 // (2026-11-29) run as a script; required, it hands out its card makers so they can be checked as stills
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
-else module.exports = { outroCard, thumbnail, panel, landPlan, landPanel, landFrames, landGraph, titleCard, drawTitle, burst, GAMES };
+else module.exports = { outroCard, drawOutro, thumbnail, panel, landPlan, landPanel, landFrames, landGraph, titleCard, drawTitle, burst, GAMES };

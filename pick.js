@@ -91,7 +91,9 @@ function beats(s) {
     const A = a ? (a.short || a.name) : '', B = b ? (b.short || b.name) : '';
     switch (e.kind) {
       case 'capture': if (firstCap && e.k2 != null) { firstCap = false; add(e.t, 5, `FIRST BLOOD: ${A} TAKES ${C[e.cell].name}`, 'first'); } else if (e.type === 'crown') add(e.t, 9, `${A} SEIZES THE GREAT CROWN!`, 'crown'); else if (e.k2 >= 0 && e.type === 'fort') add(e.t, 4, `${A} STORMS ${C[e.cell].name}`, 'fort'); break;
-      case 'capital': add(e.t, 10, `CAPITAL FALLS! ${A} TAKES ${C[e.cell].name}`, 'capital', { k: e.k, k2: e.k2 }); break;
+      // (2026-11-29) a kingdom taking its own capital back says so (a test read CAPITAL FALLS! STORMHOWL TAKES HOWLMARCH when
+      // Stormhowl won back its own seat)
+      case 'capital': add(e.t, 10, s.caps && s.caps[e.k] === e.cell ? `${A} RETAKES ${C[e.cell].name}!` : `CAPITAL FALLS! ${A} TAKES ${C[e.cell].name}`, 'capital', { k: e.k, k2: e.k2 }); break;
       case 'out': break;
       case 'landless': add(e.t, 9, `${A} HAS NO LAND LEFT`, 'out', { k: e.k }); break;
       case 'betrayal': add(e.t, 10, `BETRAYAL! ${A} TURNS ON ${B}`, 'betrayal'); break;
@@ -140,8 +142,12 @@ function beats(s) {
   // keep the best notice in every 2.4 s window, never two at once
   // most important first; one that would overlap waits its turn (up to 2 s later) instead of being dropped
   N.sort((x, y) => y.w - x.w || x.t - y.t);
+  // (2026-11-29) a notice about who leads must still be true the whole time it is on screen: a test showed STORMHOWL TAKES THE
+  // LEAD while the scoreboard read 6 to 9 (the lead had flipped back while the notice waited its turn). The snapshots (every
+  // 0.5 s) must show that kingdom alone at the top from when it appears until it goes.
+  const holds = (n, t) => n.kind !== 'lead' || (s.snaps || []).filter(p => p.t >= t - 0.25 && p.t <= t + 2.5).every(p => p.sc[n.k] > Math.max(...p.sc.filter((_, j) => j !== n.k)));
   const kept = [];
-  for (const n of N) for (let d = 0; d <= 2.0; d += 0.2) { const t = n.t + d; if (t < FIGHT - 0.3 && kept.every(k => Math.abs(k.t - t) >= 2.4)) { kept.push(Object.assign(n, { t: +t.toFixed(2), late: d > 0 ? +d.toFixed(1) : 0 })); break; } }
+  for (const n of N) for (let d = 0; d <= 2.0; d += 0.2) { const t = n.t + d; if (t < FIGHT - 0.3 && kept.every(k => Math.abs(k.t - t) >= 2.4) && holds(n, t)) { kept.push(Object.assign(n, { t: +t.toFixed(2), late: d > 0 ? +d.toFixed(1) : 0 })); break; } }
   kept.sort((x, y) => x.t - y.t);
   return kept.filter((n, i) => !i || n.text !== kept[i - 1].text);
 }

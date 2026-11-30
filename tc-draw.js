@@ -509,7 +509,7 @@ function drawHUD(g, s, t, notice, smooth) {
   g.save(); g.translate(0, HUD_DY);
   const K = s.K, n = K.length, total = s.cells.length;
   // clock
-  const left = Math.max(0, FIGHT - s.t), clock = `0:${String(Math.ceil(left)).padStart(2, '0')}`;
+  const left = Math.max(0, FIGHT - s.t), cs = Math.ceil(left), clock = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;   // (2026-11-29: 1:00, not 0:60)
   g.textAlign = 'center'; g.textBaseline = 'middle';
   // the last five seconds: the clock beats once a second (a smooth swell and settle, never a jump)
   const beat = left > 0 && left <= 5 ? Math.max(0, 1 - (Math.ceil(left) - left) / 0.35) : 0, cz = 1 + 0.16 * Math.sin(Math.PI * Math.min(1, (Math.ceil(left) - left) / 0.35)) * (left > 0 && left <= 5 ? 1 : 0);

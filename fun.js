@@ -201,6 +201,28 @@ function create(o = {}) {
         const a = clamp(Math.min(dk / 0.25, (duck.dur - dk) / 0.3), 0, 1);
         g.globalAlpha = a; g.save(); g.translate(duck.x, duck.y); if (duck.flip) g.scale(-1, 1); drawDuck(g, 0, 0, 0.8, tv, duck.rainbow); g.restore(); g.globalAlpha = 1;
       }
+      // `hold` (2026-11-29): the game has a card of its own up next to the prompt lane (Army Clash's WHO WINS? poll), so the
+      // lane waits: a prompt due now waits until it is free (the ones after it move up behind it), and one already up bows out
+      // early with its usual fade. Nothing jumps.
+      if (opt.hold) {
+        for (const p of prompts) {
+          if (p.icon === 'star') continue;   // (the guest star's prompt stays with the guest's voice)
+          const end = p.at + (p.dur || 3);
+          if (p.at > tv && p.at < tv + 0.5) p.at = tv + 0.5;
+          else if (p.at <= tv && tv < end - 0.35) p.dur = Math.max(0.36, tv - p.at + 0.35);
+        }
+        // then every prompt that hasn't started yet moves clear of the ones before it, and of the guest star's (which never moves)
+        prompts.sort((a, b) => a.at - b.at);
+        const clear = q => q.at + (q.dur || 3) + 0.6;
+        prompts.forEach((p, i) => {
+          if (p.icon === 'star' || p.at <= tv) return;
+          for (let pass = 0; pass < 4; pass++) {
+            const o = prompts.find((q, j) => q !== p && (j < i || q.icon === 'star') && p.at < clear(q) && q.at < clear(p));
+            if (!o) break; p.at = clear(o);
+          }
+        });
+        prompts.sort((a, b) => a.at - b.at);
+      }
       for (const p of prompts) drawPrompt(g, p, tv);
       for (const b of bubbles) {
         const k = (tv - b.t) / 1.8;
