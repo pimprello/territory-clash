@@ -90,6 +90,9 @@ const MODES = {
     line: 'One kingdom starts with nothing but its capital; the other three start with three territories each.' },
   crown: { name: 'Crown Rush', k: 3, cells: [20, 24], hook: 'WHO TAKES THE GREAT CROWN?', start: 2, crown: true,
     line: 'The Great Crown sits in the middle of the island. Whoever holds it at the bell counts it as five territories.' },
+  // (2026-12-01) the long-form video's one long war (never in the Shorts' rotation: rules.modes doesn't list it)
+  long: { name: 'The Long War', k: 4, cells: [32, 36], hook: 'WHO RULES THE ISLAND?', start: 2, long: true,
+    line: 'Four kingdoms, one bigger island, one long war: the last kingdom standing wins, or the one with the most land when the war ends.' },
 };
 
 // ----- world events (their own dice; always hit every kingdom alike) -----

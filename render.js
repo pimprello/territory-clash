@@ -10,12 +10,13 @@ const GRADE_VF = (() => { try { const g = (require('./rules.json').video || {}).
   return sat === 1 && con === 1 && gam === 1 ? '' : `,eq=saturation=${sat}:contrast=${con}:gamma=${gam}`; } catch (e) { return ''; } })();
 const path = require('path');
 const { spawn } = require('child_process');
+const POST = require('./post.js');
 const { once } = require('events');
 
 const D = require('./tc-data.js');
 const P = require('./pick.js');
 const DR = require('./tc-draw.js');
-const { TCSim, FIGHT, DT } = require('./tc-sim.js');
+const { TCSim, FIGHT: FIGHT0, DT } = require('./tc-sim.js');
 const Fun = require('./fun.js');   // (2026-11-28) the fun layer: captions, reaction faces, the hidden duck, prompts (looks and sound only)
 const { daySlots, readJsonl } = require('./plan-day.js');
 const Music = require('./music.js');
@@ -37,7 +38,12 @@ const FPS = 60, W = 1080, H = 1920, SR = 48000, RS = Math.max(1, Math.min(2, Num
 RVB.RS = RS; DR.setScale(RS);
 const INTRO_S = (rules.intro || {}).on !== false ? ((rules.intro || {}).seconds || 2.6) : 0;
 const WAKE_S = (rules.wake || {}).on !== false ? ((rules.wake || {}).seconds || 2.0) : 0;
-const OUTRO_S = VID.outroSeconds || 3;
+// (2026-12-01, the long-form video, LONG=1 LONG_ONE=1, Rellz: "dont make it 7 battles 1 vid long make it 1 long battle with visible
+// and understandable progression it should be a different style video to shorts"): ONE long war (mode 'long': five kingdoms on a
+// bigger island, about six minutes), drawn as a 1920x1080 broadcast (broadcast.js): the island in the middle, the kingdoms ranked
+// down the left, the land-share graph and the war's news on the right, a phase each time a kingdom falls, and the result
+const LONG1 = process.env.LONG === '1' && process.env.LONG_ONE === '1', LG1 = (rules.long || {}).one || {};
+const OUTRO_S = LONG1 ? (LG1.outroSeconds || 9) : VID.outroSeconds || 3;
 const OUT = path.join(__dirname, 'out');
 const { createCanvas } = require('canvas');
 const TAU = Math.PI * 2;
@@ -277,9 +283,12 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const plan = choosePlan();
   const ks = plan.kingdoms, M = D.MODES[plan.mode];
+  const FIGHT = plan.fight || FIGHT0;   // (the long war's own length; the Shorts' wars are 60 s)
+  // (rules.atmos, 2026-12-01) the light over the island: clouds' shadows, the sun, dust (atmos.js, the same in all three games)
+  DR.ATMOS = rules.atmos && rules.atmos.on !== false && process.env.ATMOS !== '0' ? require('./atmos.js').create(plan.seed, rules.atmos) : null;
   if (HOL && HOL_THEME[HOL.key] && D.THEMES[HOL_THEME[HOL.key]]) plan.theme = HOL_THEME[HOL.key];
   console.log(`${plan.date} ${plan.hour}:00 · ${M.name} · ${ks.join(', ')} · seed ${plan.seed} · tempo x${plan.tempo} · "${plan.title}"`);
-  const newSim = () => new TCSim(plan.seed, { kingdoms: ks, mode: plan.mode, tempo: plan.tempo, underdogPower: plan.underdogPower });
+  const newSim = () => new TCSim(plan.seed, { kingdoms: ks, mode: plan.mode, tempo: plan.tempo, underdogPower: plan.underdogPower, fight: plan.fight });
   const stills = process.env.STILLS === '1', stillAt = (process.env.STILL_AT || '1,4,8,20,40,62,66.5').split(',').map(Number);
   const SECS = process.env.SECS ? Number(process.env.SECS) : Infinity;
 
@@ -289,6 +298,7 @@ async function main() {
     const st = newSim().runTo(plan.thumbT), cv = createCanvas(W, H);
     DR.setScale(1); DR.drawThumb(cv.getContext('2d'), st, plan.theme, { thumbQ: M.hook, tag: (D.MODES[plan.mode] || {}).name ? D.MODES[plan.mode].name.toUpperCase() : '' }); DR.setScale(RS);
     fs.writeFileSync(path.join(OUT, 'thumb.jpg'), cv.toBuffer('image/jpeg', { quality: 0.92 }));
+    POST.still(rules, path.join(OUT, 'thumb.jpg'));   // (2026-12-01) the same finishing look as the video (post.js)
     thumbCv = cv;
   }
 
@@ -308,20 +318,70 @@ async function main() {
   const mp = muOn ? Music.plan(plan.seed, style, Object.assign({ human: MU.human !== false }, PK && PK.mapMusic !== false ? { map: plan.theme, festive: !!(HOL && HOL.key === 'christmas') } : {})) : null, mtr = muOn ? Music.tracker() : null;
   const silent = path.join(OUT, 'video-only.mp4');
   const enc = stills ? null : ffmpeg([
-    '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W * RS}x${H * RS}`, '-r', String(FPS), '-i', '-',
+    '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', LONG1 ? '1920x1080' : `${W * RS}x${H * RS}`, '-r', String(FPS), '-i', '-',
     // (2026-11-28, Rellz: "make it more saturated") a colour grade on the way out, the same in all three games: richer colour and
     // a touch more contrast (rules.video.grade; saturation 1 and contrast 1 = the old look). Looks only.
-    '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p' + GRADE_VF,
+    // (2026-12-01, Rellz: "add post processing to make it look better") then the finishing pass (post.js, the same in all three
+    // games): bloom, a filmic curve, the channel's grade, a vignette and a fine grain. rules.post.on false = the old chain exactly
+    '-vf', LONG1 ? POST.vf(rules, 1920, 1080, GRADE_VF) : POST.vf(rules, W * RS, H * RS, GRADE_VF),
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', RS > 1 ? '19' : '18', '-maxrate', RS > 1 ? '34M' : '12M', '-bufsize', RS > 1 ? '68M' : '24M',
     '-profile:v', 'high', '-level', RS > 1 ? '5.2' : '4.2', '-g', String(FPS * 2), '-fps_mode', 'cfr',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
     '-r', String(FPS), silent,
   ]);
   let frameNo = 0, firstCv = null;
+  // ----- (long-form, LONG_ONE=1) the broadcast (broadcast.js): a headless copy of the war gives its length and the moments each
+  // kingdom falls (each starts a phase); every frame the live state is read from the war (looks only: nothing here changes it) -----
+  let BC = null, bcState = null, bcMode = 'window', bcHold = false, BC_T = FIGHT, bcResultAt = null, bcPeakVt = null, bcNote = 0;
+  const bcPhases = [], bcChapters = [], bcStings = [];
+  if (LONG1) {
+    const hc = newSim().run(), nk = s.K.length, outs = hc.log.filter(e => e.kind === 'out').sort((a, b) => a.t - b.t);
+    BC_T = Math.max(10, hc.endT);
+    const NUM = ['NO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT'];
+    bcPhases.push({ name: `${NUM[nk] || nk} KINGDOMS`, sub: `ONE ISLAND · ${s.cells.length} HOLDS · THE LAST ONE STANDING RULES IT`, t0: 0 });
+    outs.forEach((e, j) => { const left = nk - j - 1; if (left < 2 || e.t >= BC_T - 4 || e.t - bcPhases[bcPhases.length - 1].t0 < 10) return;
+      bcPhases.push({ name: left === 2 ? 'THE FINAL TWO' : `${NUM[left] || left} KINGDOMS LEFT`, sub: `${hc.K[e.k].name.toUpperCase()} HAS FALLEN`, t0: e.t }); });
+    bcPhases.forEach((ph, i) => { ph.t1 = i < bcPhases.length - 1 ? bcPhases[i + 1].t0 : BC_T; });
+    const pal = i => E.PALETTES[s.K[i].colour] || {};
+    BC = require('./broadcast.js').create({ game: 'territory-clash', src: { W, H, RS }, arena: [60, 452, 960, 1048], phases: bcPhases, T: BC_T,
+      sides: s.K.map((k, i) => ({ name: (k.short || k.name).toUpperCase(), col: pal(i).c })), listTitle: 'THE KINGDOMS', graphTitle: 'WHO HOLDS THE LAND' });
+    const mm = require('./broadcast.js').mmss, GOLDC = '#FFD23F';
+    bcState = (mode, vt, hold) => {
+      const t = mode === 'window' ? 0 : Math.min(s.t, BC_T), st = { mode, vt, t, hold };
+      if (mode === 'window') {
+        st.windowLeft = [{ text: 'ONE WAR · NO CUTS', small: true }, { text: `${s.K.length} KINGDOMS`, big: true }, { text: 'ONE ISLAND' }, { text: `${s.cells.length} HOLDS TO TAKE`, small: true, col: GOLDC }];
+        st.windowRight = [{ text: 'PICK A KINGDOM NOW', small: true }, { text: 'WHO RULES' }, { text: 'THE ISLAND?', big: true, col: GOLDC }, { text: 'COMMENT YOUR PICK', small: true }];
+        return st;
+      }
+      const tot = s.cells.length, live = s.K.map((_, i) => s.out[i] == null);
+      st.sides = s.K.map((k, i) => {
+        const own = s.cellsOf(i), capOk = own.some(c => c.type === 'capital' && s.caps && s.caps[i] === c.id), tr = Math.round(s.troops(i));
+        return { num: own.length, sub: live[i] ? `${tr} TROOPS · ${capOk ? 'CAPITAL HELD' : own.length ? 'CAPITAL LOST' : 'NO LAND LEFT'}` : `FELL AT ${mm(s.out[i])}`, bar: own.length / Math.max(1, tot), down: !live[i], tag: live[i] ? `${Math.round(100 * own.length / Math.max(1, tot))}% OF THE ISLAND` : '' };
+      });
+      st.share = s.K.map((_, i) => s.cellsOf(i).length / Math.max(1, tot));
+      st.events = [];
+      for (; bcNote < plan.notices.length && plan.notices[bcNote].t <= s.t; bcNote++) { const n = plan.notices[bcNote], k = n.k != null ? n.k : null; st.events.push({ t: n.t, text: String(n.text).toUpperCase().slice(0, 48), col: k != null && s.K[k] ? pal(k).c : GOLDC }); }
+      st.callouts = [];
+      const alive = live.filter(Boolean).length, lead = s.leader >= 0 ? s.K[s.leader] : null;
+      if (t > 6) st.callouts.push({ id: 'stakes', title: `${s.K.length} KINGDOMS · ${tot} HOLDS`, lines: ['THE LAST KINGDOM STANDING RULES THE ISLAND', `OR THE MOST LAND WHEN THE WAR ENDS AT ${mm(FIGHT)}`], col: GOLDC, dur: 6 });
+      if (t > BC_T * 0.5) st.callouts.push({ id: 'half', title: 'HALFWAY REPORT', lines: [`${alive} KINGDOM${alive === 1 ? '' : 'S'} STILL STANDING`, lead ? `${(lead.short || lead.name).toUpperCase()} HOLDS THE MOST LAND RIGHT NOW` : 'NOBODY LEADS YET'], col: '#7DD3FC', dur: 6 });
+      if (t > BC_T * 0.8) st.callouts.push({ id: 'pick', title: 'LOCK IN YOUR PREDICTION', lines: ['THE WAR IS NEARLY DECIDED', 'WHO RULES THE ISLAND? COMMENT NOW'], col: '#FDA4AF', dur: 5 });
+      st.onPhase = (pi, at) => { bcChapters.push({ name: bcPhases[pi].name, at }); bcStings.push([at, 'whoosh', 0.45], [at + 0.38, 'impact', 0.42]); };
+      if (s.done && bcOut) {
+        if (bcResultAt == null) { bcResultAt = vt + (bcRpS || 0) + 0.2; bcChapters.push({ name: 'The result', at: vt }); bcStings.push([bcResultAt, 'tada', 0.4]); }
+        const w = s.K[s.winner], left = s.cellsOf(s.winner).length;
+        st.result = { at: bcResultAt, kicker: `AFTER ${mm(BC_T)} OF WAR`, text: `${(w.short || w.name).toUpperCase()} RULES!`, sub: s.how === 'conquest' ? 'THE LAST KINGDOM STANDING' : `THE MOST LAND WHEN THE WAR ENDED`, col: pal(s.winner).c,
+          lines: [`${left} OF ${tot} HOLDS · ${s.stat.captures} HOLDS TAKEN IN THE WAR`, `${s.K.length - alive} KINGDOM${s.K.length - alive === 1 ? '' : 'S'} FELL ON THE WAY`] };
+      }
+      return st;
+    };
+  }
+  let bcRpS = 0, bcOut = false, bcThumbSc = -1, bcThumbVt = null;
   const emit = async () => {
     const tv = frameNo / FPS;
-    if (stills) { if (stillAt.some(x => Math.abs(tv - x) < 0.5 / FPS)) fs.writeFileSync(path.join(OUT, `still-${tv.toFixed(1).padStart(5, '0')}.png`), canvas.toBuffer('image/png')); }
-    else { const fr = canvas.toBuffer('raw'); if (!enc.p.stdin.write(fr)) await once(enc.p.stdin, 'drain'); }
+    const out = LONG1 && BC ? BC.frame(canvas, bcState(bcMode, tv, bcHold)) : canvas;
+    if (stills) { if (stillAt.some(x => Math.abs(tv - x) < 0.5 / FPS)) fs.writeFileSync(path.join(OUT, `still-${tv.toFixed(1).padStart(5, '0')}.png`), out.toBuffer('image/png')); }
+    else { const fr = out.toBuffer('raw'); if (!enc.p.stdin.write(fr)) await once(enc.p.stdin, 'drain'); }
     if (frameNo === 0) { firstCv = createCanvas(W * RS, H * RS); firstCv.getContext('2d').drawImage(canvas, 0, 0); }
     frameNo++;
   };
@@ -334,7 +394,7 @@ async function main() {
   // yet) it uses a frame of the video, and since the cold open the first frame was a dark moment of the battle. So the video now
   // opens on the thumbnail itself for a blink (rules.thumbnail.leadSeconds, 0.25 s), then flashes white into the cold open. -----
   const LEAD = (rules.thumbnail || {}).leadSeconds ?? 0.25;
-  if (thumbCv && LEAD > 0) {
+  if (thumbCv && LEAD > 0 && !LONG1) {
     const nL = Math.round(LEAD * FPS), nF = Math.round(0.08 * FPS);
     for (let j = 0; j < nL + nF; j++) {
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(thumbCv, 0, 0, W * RS, H * RS);
@@ -349,7 +409,7 @@ async function main() {
   // changes, armies on the roads); the busiest stretch that doesn't give the winner away is played on a third copy, the camera
   // close on the action, then slowed, frozen on the hit, rewound to the start and flashed into the face-off. -----
   const CO_R = rules.coldOpen || {};
-  if (CO_R.on !== false && SECS === Infinity) {
+  if (CO_R.on !== false && SECS === Infinity && !LONG1) {
     const ct0 = Date.now(), h = newSim(), heat = [];
     let at = 0, lead = h.leader;
     while (!h.done) {
@@ -427,6 +487,7 @@ async function main() {
   }
   // ----- 2. the map wakes: READY..., then MARCH! with the war cry -----
   const nWake = Math.round(WAKE_S * FPS), wake0 = frameNo / FPS;
+  bcMode = 'live'; bcHold = true;
   if (nWake) {
     for (const [f, t, d] of [[98, 0.05, 0.75], [147, 0.4, 0.5]]) synth.voice(wake0 + t, { dur: d + 0.5, gain: 0.11, attack: 0.09, partials: [1, 2, 3, 4, 5, 6].map(h => ({ f: f * h, f2: f * h * 1.012, a: 1 / h, decay: d * 0.9 })) });
     const at = wake0 + WAKE_S * 0.55;
@@ -454,6 +515,7 @@ async function main() {
   }
   // ----- 3. the war: two fixed ticks a frame -----
   const fight0 = frameNo / FPS, ticksPerFrame = Math.round(1 / FPS / DT);
+  bcHold = false;
   let logAt = 0, firstKo = false, lastTick = 99;
   // (rules.picks) the commentator's cues and the crowd's swells, from the battle's log; the frames kept for the replay
   const pkCalls = [], pkCrowd = [], PKC = { split: 'split', traitor: 'traitor', ghost: 'spell', spell: 'spell', plague: 'spell', mimic: 'bighit', walls: 'gate', laststand: 'last', matchpoint: 'last', rats: 'bighit' };
@@ -499,13 +561,18 @@ async function main() {
       cand.push({ t: e.t, kind, pr, cell, xy });
     });
     cand.sort((a, b) => b.pr - a.pr || a.t - b.t);
-    for (const c of cand) if (SHOTS.length < (CC.max ?? 4) && SHOTS.every(o => Math.abs(o.t - c.t) >= (CC.gap ?? 8))) SHOTS.push(c);
+    const shMax = LONG1 ? (LG1.shots ?? 10) : (CC.max ?? 4), shGap = LONG1 ? 20 : (CC.gap ?? 8);
+    for (const c of cand) if (SHOTS.length < shMax && SHOTS.every(o => Math.abs(o.t - c.t) >= shGap)) SHOTS.push(c);
     SHOTS.sort((a, b) => a.t - b.t);
     if (CC.on === false) SHOTS.length = 0;
     for (const c of SHOTS) if (c.kind === 'capital' && (rules.cinema || {}).on !== false) CINE.push(c);
     if (SHOTS.length) console.log(`Camera: ${SHOTS.map(c => `${c.kind}@${c.t}`).join(' ')}`);
   }
   const smoother = x => { x = Math.max(0, Math.min(1, x)); return x * x * x * (x * (x * 6 - 15) + 10); };
+  // (the long war's teaser: the biggest close-up in the middle of the war that isn't a kingdom falling, and never across a chapter
+  // band or a callout card: it shows 2.2 s before to 3 s after the moment)
+  const bcClash = (t, a, b) => t + 3.2 > a && t - 2.4 < b;
+  const bcPeakT = LONG1 ? ((SHOTS.filter(c => c.kind !== 'out' && c.t > BC_T * 0.25 && c.t < BC_T * 0.75 && !bcPhases.some(ph => bcClash(c.t, ph.t0 - 0.2, ph.t0 + 3.4)) && !bcClash(c.t, BC_T * 0.5, BC_T * 0.5 + 6.5) && !bcClash(c.t, BC_T * 0.8, BC_T * 0.8 + 5.5)).sort((a, b) => b.pr - a.pr)[0] || {}).t ?? null) : null;
   // how far into its shot the camera is (0 = the whole island, 1 = in close), and which shot
   const shotAt = t => { for (const c of SHOTS) { const a = t < c.t - 1.35 ? 0 : t < c.t - 0.15 ? smoother((t - (c.t - 1.35)) / 1.2) : t < c.t + 1.2 ? 1 : t < c.t + 2.4 ? 1 - smoother((t - (c.t + 1.2)) / 1.2) : 0; if (a > 0) return { c, a }; } return null; };
   // (2026-11-28, Rellz: "make the videos funnier ... prompts with context ... viewer retention") the fun layer (fun.js, the same in
@@ -530,6 +597,11 @@ async function main() {
     let nt = ticksPerFrame; if (slow) nt = 1;   // the slow motion adds under a second to the video; no fast-forward after it (Rellz, 2026-11-22: "they go too fast")
     for (let q = 0; q < nt && !s.done; q++) s.tick();
     const tv = frameNo / FPS;
+    if (LONG1 && bcPeakVt == null && bcPeakT != null && s.t >= bcPeakT) bcPeakVt = tv;
+    // (the long's thumbnail: an even, busy moment early on, so the picture never hints at who rules at the end)
+    if (LONG1 && s.t > Math.max(14, BC_T * 0.12) && s.t < BC_T * 0.45 && frameNo % 15 === 0 && !sa && !bcPhases.some(ph => s.t > ph.t0 - 0.5 && s.t < ph.t0 + 3.6)) {
+      const live = s.K.map((_, i) => i).filter(i => s.out[i] == null), n = live.map(i => s.cellsOf(i).length), sc = (live.length >= 3 ? 1 : 0.5) * (Math.min(...n) / Math.max(1, ...n)) * (s.streams.length + 2);
+      if (sc > bcThumbSc) { bcThumbSc = sc; bcThumbVt = tv; } }
     if (PK) for (let i = logAt; i < s.log.length; i++) {
       const e = s.log[i];
       if (e.kind === 'capture' || e.kind === 'capital') { pkCrowd.push({ t: tv, k: e.kind === 'capital' ? 2 : 1 }); if (!pkFirst && e.k2 != null) { pkFirst = true; pkCalls.push({ t: tv, kind: 'first' }); } }
@@ -598,12 +670,13 @@ async function main() {
   if (PK && !cliffed) pkCalls.push({ t: out0, kind: 'end' });
   // the replay (rules.picks.replay): the last moments at half speed over the start of the outro (1.2 s at most), then the result
   const RPN = RP && RP.ring.length >= 4 ? Math.min(RP.ring.length * 2, Math.round(1.2 * FPS)) : 0, RPF = 8;
+  bcRpS = RPN / FPS; bcOut = true;
   if (RPN) synth.play({ type: 'whoosh' }, out0);
   for (let j = 0; j < nOut && frameNo / FPS < SECS + OUTRO_S; j++) {
     const f = j / FPS;
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(last, 0, 0); ctx.setTransform(RS, 0, 0, RS, 0, 0);
     const fr = RPN ? Math.max(0, f - (RPN - RPF / 2) / FPS) : f;
-    if (!RPN || j >= RPN - RPF) drawResult(ctx, s, fr, plan);
+    if ((!RPN || j >= RPN - RPF) && !LONG1) drawResult(ctx, s, fr, plan);
     if (RPN && j < RPN + RPF) {
       // half speed (each kept frame twice) with a slow push in, film bars and a REPLAY tag, fading back into the result
       const st = RP.ring.length - RPN / 2, fi = RP.ring[Math.max(0, Math.min(RP.ring.length - 1, Math.floor(st + j / 2)))], a = j < RPN - RPF ? 1 : Math.max(0, 1 - (j - (RPN - RPF)) / (RPF * 2)), z = 1 + 0.06 * Math.min(1, j / RPN);
@@ -631,9 +704,10 @@ async function main() {
     // off, sent into a hall, landed on the beat, with the music dipping a little under it and the bus set from the music's level
     // (music.js levels.voice). Off: the voice goes into the effects as before.
     const BL = PK && PK.blend && PK.blend.on !== false ? PK.blend : null, vBus = BL ? { L: new Float32Array(synth.L.length), R: new Float32Array(synth.R.length) } : null, vDips = BL ? [] : null;
+    if (FUN) for (const [st0, nm, gn] of bcStings) FUN.sting(st0, nm, gn);   // (the long war's chapter and result stings)
     if (PK && (PK.commentator !== false || PK.crowd !== false)) {
       const said = Commentary.mix(synth.L, synth.R, { sr: SR, cues: PK.commentator !== false ? pkCalls : [], crowd: pkCrowd, seed: plan.seed, startAt: fight0 + 1, endAt: Math.min(DUR, out0 + 2.5),
-        bed: PK.crowd !== false ? (PK.crowdBed ?? 0.075) / gain : 0, voice: (PK.voice ?? 0.62) / gain, max: PK.maxCalls ?? 8, min: PK.minPrio ?? 0, hook: PK.hookAt ?? null, stings: FUN ? FUN.stings() : [], avoid: FUN && FUN.duck.rainbow ? ['hook-duck'] : [], guest: FUN ? FUN.guest : null, gap: PK.callGap ?? 6 ,
+        bed: PK.crowd !== false ? (PK.crowdBed ?? 0.075) / gain : 0, voice: (PK.voice ?? 0.62) / gain, max: LONG1 ? (LG1.calls ?? 7) : PK.maxCalls ?? 8, min: PK.minPrio ?? 0, hook: PK.hookAt ?? null, stings: FUN ? FUN.stings() : [], avoid: FUN && FUN.duck.rainbow ? ['hook-duck'] : [], guest: FUN ? FUN.guest : null, gap: PK.callGap ?? 6 ,
         ...(BL ? { bus: vBus, fade: BL.fade || [0.06, 0.35], wet: BL.wet ?? 0.4, soft: BL.soft !== false, beat: mp && BL.onBeat !== false ? mp.beat : 0, dips: vDips } : {}) });
       if (FUN && FUN.guest && !said.some(x => / guest$/.test(x))) FUN.dropGuest();   // (2026-11-29: no line, no claim of a guest)
       console.log(`Commentator: ${said.length ? said.join(', ') : 'quiet'}; crowd ${PK.crowd !== false ? `on, ${pkCrowd.length} swells` : 'off'}`);
@@ -661,7 +735,10 @@ async function main() {
     seed: plan.seed, tempo: plan.tempo, underdogPower: plan.underdogPower, theme: plan.theme, titleKind: plan.titleKind, winner: s.K[s.winner].name, winnerKey: s.K[s.winner].key,
     how: s.how, margin: s.margin, drama: plan.drama, seconds: +DUR.toFixed(1), music: mp ? mp.style : null,
     // (long-form videos, long.js) who fought and who won, in a few words
-    matchup: s.K.map(k => k.name).join(' vs '), colors: s.K.map(k => { const P = E.PALETTES[D.KINGDOMS[k.key].colour] || {}; return P.l || P.c; }), result: `${s.K[s.winner].name} rules the island` };
+    matchup: s.K.map(k => k.name).join(' vs '), colors: s.K.map(k => { const P = E.PALETTES[D.KINGDOMS[k.key].colour] || {}; return P.l || P.c; }), result: `${s.K[s.winner].name} rules the island`,
+    // (long-form, LONG_ONE=1) what long.js needs: the chapters (video seconds), the phases, the war's length, the teaser's moment
+    long1: LONG1 ? { T: +BC_T.toFixed(1), phases: bcPhases.map(ph => ({ name: ph.name, t0: +ph.t0.toFixed(1) })), chapters: bcChapters.map(c => ({ name: c.name, at: +c.at.toFixed(2) })), peak: bcPeakVt != null ? +bcPeakVt.toFixed(2) : null, thumbAt: bcThumbVt != null ? +bcThumbVt.toFixed(2) : null,
+      sides: s.K.map(k => k.short || k.name), cols: s.K.map(k => (E.PALETTES[k.colour] || {}).c), arn: BC ? BC.ARN : null, cells: s.cells.length, how: s.how, winner: s.K[s.winner].name } : undefined };
   // (2026-11-28) the hidden duck: the description asks viewers to comment the time they spotted it (rewatch bait)
   if (FUN) { meta.description = `${meta.description}\n\n${FUN.duckLine()}${FUN.guest ? `\n${FUN.guestLine()}` : ''}`.slice(0, 4900); meta.fun = FUN.meta(); }
   fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));

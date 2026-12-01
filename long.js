@@ -326,18 +326,18 @@ function spacedText(g, text, x, y, fill) { g.textAlign = 'center'; if ('letterSp
 // headline pops in, the score line fades up, the two video tiles slide in from the sides and the subscribe button pops and then
 // breathes; everything is settled by 1.4 s and stays put, so YouTube's end-screen elements (set in Studio) sit on still
 // placeholders; the last half second fades to black
-function drawOutro(g, t, metas, T = 12) {
+function drawOutro(g, t, metas, T = 12, o = {}) {
   const W = 1920, H = 1080, cl = x => Math.max(0, Math.min(1, x));
   g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.textBaseline = 'middle';
   burst(g, W, H, W / 2, H / 2, t * 0.04, t * 2.2);
-  const head = 'HOW MANY DID YOU GET RIGHT?', hp = back((t - 0.05) / 0.35);
+  const head = o.head || 'HOW MANY DID YOU GET RIGHT?', hp = back((t - 0.05) / 0.35);
   if (hp > 0.01) {
     g.save(); g.globalAlpha = cl(t / 0.2); g.translate(W / 2, 140); g.scale(hp, hp); fit(g, head, 1500, 104); g.textAlign = 'center';
     g.fillStyle = THEME.deep; g.fillText(head, 7, 8); out(g, head, 0, 0, WHITE, 18); g.restore();
   }
   const sa = ease((t - 0.35) / 0.3);
   if (sa > 0) {
-    const sub = `Comment your score out of ${metas.length} ⬇`; fit(g, sub, 1000, 46, 700, false); const sw = g.measureText(sub).width + 80;
+    const sub = o.sub || `Comment your score out of ${metas.length} ⬇`; fit(g, sub, 1000, 46, 700, false); const sw = g.measureText(sub).width + 80;
     g.save(); g.globalAlpha = sa; g.translate(0, 14 * (1 - sa));
     rr(g, W / 2 - sw / 2, 205, sw, 70, 35); g.fillStyle = 'rgba(9,12,26,0.85)'; g.fill(); g.lineWidth = 4; g.strokeStyle = '#FFFFFF'; g.stroke();
     g.fillStyle = GOLD; g.textAlign = 'center'; g.fillText(sub, W / 2, 241); g.restore();
@@ -369,13 +369,13 @@ function drawOutro(g, t, metas, T = 12) {
   if (t > T - 0.5) { g.fillStyle = `rgba(0,0,0,${cl((t - (T - 0.5)) / 0.5)})`; g.fillRect(0, 0, W, H); }
 }
 // a still of the settled outro (tests, previews)
-function outroCard(metas) { const c = createCanvas(1920, 1080), g = c.getContext('2d'); drawOutro(g, 2, metas); return c.toBuffer('image/png'); }
-async function outroVideo(metas, wav, file, T = 12) {
+function outroCard(metas, o = {}) { const c = createCanvas(1920, 1080), g = c.getContext('2d'); drawOutro(g, 2, metas, 12, o); return c.toBuffer('image/png'); }
+async function outroVideo(metas, wav, file, T = 12, o = {}) {
   const FPS = 60, W = 1920, H = 1080, c = createCanvas(W, H), g = c.getContext('2d');
   const { spawn } = require('child_process'), { once } = require('events');
-  const p = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-i', wav, ...ENC, '-shortest', file], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const p = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-i', wav, '-vf', POSTVF, ...ENC, '-shortest', file], { stdio: ['pipe', 'inherit', 'inherit'] });
   const done = new Promise(res => p.on('close', code => res(code === 0)));
-  for (let f = 0; f < Math.round(T * FPS); f++) { drawOutro(g, f / FPS, metas, T); if (!p.stdin.write(c.toBuffer('raw'))) await once(p.stdin, 'drain'); }
+  for (let f = 0; f < Math.round(T * FPS); f++) { drawOutro(g, f / FPS, metas, T, o); if (!p.stdin.write(c.toBuffer('raw'))) await once(p.stdin, 'drain'); }
   p.stdin.end();
   return done;
 }
@@ -523,16 +523,228 @@ async function titleCard(metas, i, file) {
   writeMix(wav, TITLE_S, [['impact', SLAM - 0.03, 0.62], ['sparkle', 0.6, 0.18], ['whoosh', 0.7, 0.38], ['whoosh', 0.86, 0.34], ['pop', 1.16, 0.4],
     ...(np > 2 ? [['pop', 1.22, 0.3]] : []), ['pop', 1.5, 0.32], ['tick', 1.85, 0.36], ['tick', 2.2, 0.38], ['tick', 2.55, 0.42], ['riser', TITLE_S - 1.6, 0.42]], 0.16, 0.08);
   const { spawn } = require('child_process'), { once } = require('events');
-  const p = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-i', wav, ...ENC, '-shortest', file], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const p = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-i', wav, '-vf', POSTVF, ...ENC, '-shortest', file], { stdio: ['pipe', 'inherit', 'inherit'] });
   const done = new Promise(res => p.on('close', code => res(code === 0)));
   for (let f = 0; f < NF; f++) { drawTitle(g, f / FPS, metas, i); if (!p.stdin.write(c.toBuffer('raw'))) await once(p.stdin, 'drain'); }
   p.stdin.end();
   return done;
 }
 
+// ----- ONE LONG BATTLE (2026-12-01, Rellz: "dont make it 7 battles 1 vid long make it 1 long battle with visible and understandable
+// progression it should be a different style video to shorts") -----
+// rules.long.format "one" (the default; "many" = the old 7-battle video): render.js plays one long battle (LONG_ONE=1) and draws
+// it as a 1920x1080 broadcast (broadcast.js); this puts a teaser of its best moment and a title card before it and the end-screen
+// outro after it, and writes the chapters (one per phase), the title, the description and a landscape thumbnail.
+const ONE = {
+  'army-clash': {
+    env: () => { const SP = (() => { try { return require('./specials.js'); } catch (e) { return []; } })(); return Object.assign({ MODE: 'none' }, SP.length ? { SPECIAL: SP[(NLONG * 5 + 3) % SP.length].id } : { WILD: '1' }); },
+    titles: m => { const l = m.long1 || {}, [a, b] = (l.sides || ['RED', 'BLUE']).map(tcase), mins = Math.max(1, Math.round((m.seconds || 300) / 60));
+      return [`${a} vs ${b}: The Longest Battle Yet ⚔️`, `${mins} Minute${mins === 1 ? '' : 's'} Of Non-Stop War: ${a} vs ${b} 😱`, `${l.waves || 10} Waves Each... Who Wins This War? ⚔️`, `The Full War: ${a} vs ${b} (No Cuts) 🏆`, `${a} vs ${b}... Who's Still Standing At The End? 💀`]; },
+    hook: m => `One battle, start to finish, with no cuts: two armies throw wave after wave of reinforcements at each other until one of them has nothing left. Watch the strength graph and the phase timeline to see the war swing. Comment who you think wins BEFORE the end!`,
+    thumb: m => ({ big: 'THE FULL WAR', mid: `${(m.long1 || {}).waves || 10} WAVES EACH`, q: 'WHO WINS?' }),
+    tags: ['army battle', 'battle simulation', 'army simulation', 'who wins', 'army clash', 'epic battle', 'full battle', 'long battle', 'war simulation', 'strategy game', 'clash game', 'clash universe'],
+    hashtags: '#armyclash #battlesimulation #whowins #epicbattle #clashuniverse',
+  },
+  'tower-clash': {
+    env: () => ({ SLOT: String(POSTED + 17 + NLONG * 11) }),
+    titles: m => { const l = m.long1 || {}, w = l.waves || 28, boss = tcase(l.boss || 'The Boss');
+      return [`${w} Waves. One Base. Can It Survive The Whole Siege? 🏰`, `Can This Base Survive ${w} Waves? (Full Siege, No Cuts) 😱`, `The Longest Siege Yet: ${w} Waves vs ${boss} 🔥`, `${w} Waves And ${boss}... Will The Base Hold? 🏰`, `Survive Or Fall? The ${w}-Wave Siege ⚔️`]; },
+    hook: m => { const l = m.long1 || {}; return `One siege, start to finish, with no cuts: ${l.waves || 28} waves in ${(l.phases || []).length || 4} acts, a boss at the end of every act and the biggest one last. The defenders build, upgrade and rebuild between waves; the attackers keep coming. Watch the strength graph and the timeline to see it swing. Will the base survive? Comment BEFORE the end!`; },
+    thumb: m => ({ big: `${(m.long1 || {}).waves || 28} WAVES`, mid: 'ONE BASE', q: 'WILL IT SURVIVE?' }),
+    tags: ['tower defense', 'tower defence', 'will the base survive', 'tower clash', 'battle simulation', 'strategy game', 'long siege', 'boss battle', 'full battle', 'tower defense full game', 'clash game', 'clash universe'],
+    hashtags: '#towerdefense #towerclash #willthebasesurvive #strategygame #clashuniverse',
+  },
+  'territory-clash': {
+    env: () => ({ MODE: 'long', SLOT: String(POSTED + 13 + NLONG * 7) }),
+    titles: m => { const l = m.long1 || {}, k = (l.sides || []).length || 4, mins = Math.max(1, Math.round((l.T || 300) / 60));
+      return [`${k} Kingdoms. 1 Island. Only 1 Can Rule 👑`, `${k} Kingdoms Fight For ONE Island... Who's Left? 🗺️`, `The Full ${mins}-Minute War For The Island (No Cuts) ⚔️`, `${k} Crowns, 1 Island, Only 1 Ruler 👑`, `The Longest War Yet: Who Rules The Island? ⚔️`]; },
+    hook: m => { const l = m.long1 || {}; return `One war, start to finish, with no cuts: ${(l.sides || []).length || 5} kingdoms fight over one island of ${l.cells || 36} holds until only one is left standing, or the war ends. Every time a kingdom falls, a new chapter starts. Watch the land graph and the rankings to see the borders swing. Who rules the island at the end? Comment BEFORE it's over!`; },
+    thumb: m => ({ big: `${((m.long1 || {}).sides || []).length || 5} KINGDOMS`, mid: 'ONE ISLAND', q: 'WHO RULES?' }),
+    tags: ['territory war', 'territory clash', 'map game', 'kingdom war', 'conquest', 'who wins', 'strategy game', 'map conquest', 'full war', 'long battle', 'clash game', 'clash universe'],
+    hashtags: '#territoryclash #mapgame #kingdoms #whowins #clashuniverse',
+  },
+};
+const tcase = s => String(s || '').toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(Of|The|And)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
+
+function renderOne() {
+  fs.mkdirSync(WORK, { recursive: true });
+  const O = ONE[GAME];
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const seed = hash(NLONG * 1000 + 4242 + attempt * 7919) % 2147483647;
+    const env = { ...process.env, ...O.env(), SEED: String(seed), LONG: '1', LONG_ONE: '1', SCALE: '1' };
+    console.log(`\n=== the long battle: seed ${seed}${attempt ? ' (retry)' : ''} ===`);
+    for (const f of [G.file, 'meta.json', 'thumb.jpg']) fs.rmSync(path.join(OUT, f), { force: true });
+    if (sh('node', ['render.js'], { cwd: ROOT, env }) && fs.existsSync(path.join(OUT, G.file)) && fs.existsSync(path.join(OUT, 'meta.json'))) {
+      fs.renameSync(path.join(OUT, G.file), path.join(WORK, 'battle.mp4'));
+      fs.renameSync(path.join(OUT, 'meta.json'), path.join(WORK, 'battle.json'));
+      const m = JSON.parse(fs.readFileSync(path.join(WORK, 'battle.json'), 'utf8'));
+      if (m.long1) return m;
+      console.log('::warning title=Long-form::the battle came back without its long-form details');
+    }
+    console.log(`::warning title=Long-form::the long battle failed${attempt ? '' : ', trying another seed'}`);
+  }
+  throw new Error('the long battle could not be rendered');
+}
+// the title card (4.5 s): the stakes slam in, the sides slide in with VS, the numbers pop, a riser into the battle
+const ONE_T = 4.5;
+function drawOneTitle(g, t, info) {
+  const W = 1920, H = 1080, sk = t > SLAM ? 16 * Math.exp(-(t - SLAM) * 7) : 0, sx = Math.sin(t * 61) * sk, sy = Math.cos(t * 53) * sk * 0.7, z = 1.08 - 0.08 * ease(t / 0.6);
+  g.setTransform(1, 0, 0, 1, 0, 0); g.textBaseline = 'middle'; g.globalAlpha = 1;
+  g.save(); g.translate(W / 2 + sx, H / 2 + sy); g.scale(z, z); g.translate(-W / 2, -H / 2);
+  burst(g, W, H, W / 2, H * 0.42, t * 0.1, t * 3);
+  const ta = ease((t - 0.05) / 0.3); g.globalAlpha = ta; fit(g, info.kicker, 1500, 50); out(g, info.kicker, W / 2, 120 - 30 * (1 - ta), WHITE, 10); g.globalAlpha = 1;
+  if (t > SLAM - 0.12) {
+    const k = Math.min(1, (t - (SLAM - 0.12)) / 0.12), sc = k < 1 ? 2.6 - 1.6 * k * k : 1 + 0.04 * Math.sin(Math.min(1, (t - SLAM) / 0.3) * Math.PI);
+    if (t > SLAM) { const w = (t - SLAM) / 0.45; if (w < 1) { g.beginPath(); g.arc(W / 2, 280, 120 + 820 * ease(w), 0, Math.PI * 2); g.lineWidth = 14 * (1 - w); g.strokeStyle = `rgba(255,255,255,${0.7 * (1 - w)})`; g.stroke(); } }
+    g.save(); g.globalAlpha = Math.min(1, k * 1.5); g.translate(W / 2, 280); g.scale(sc, sc); g.rotate(-0.03);
+    fit(g, info.big, 1500, 176); g.textAlign = 'center'; g.lineJoin = 'round';
+    g.fillStyle = THEME.deep; g.fillText(info.big, 10, 12); g.lineWidth = 22; g.strokeStyle = INK; g.strokeText(info.big, 0, 0); g.fillStyle = GOLD; g.fillText(info.big, 0, 0);
+    g.restore();
+  }
+  // the numbers, as chips
+  (info.chips || []).forEach((c, k) => {
+    const p = back((t - 0.7 - k * 0.1) / 0.25); if (p <= 0.01) return;
+    const n = info.chips.length, cx = W / 2 + (k - (n - 1) / 2) * 330, cy = 440;
+    g.save(); g.translate(cx, cy); g.scale(p, p); glass(g, -150, -40, 300, 80, 40, 0.92); fit(g, c, 260, 40); out(g, c, 0, 2, WHITE, 6); g.restore();
+  });
+  // the sides
+  const parts = info.sides || [], np = parts.length, cols = info.cols || [];
+  const plate = (cx, cy, w, h, text, col, a) => {
+    g.save(); g.globalAlpha = a; glass(g, cx - w / 2, cy - h / 2, w, h, 26, 0.92);
+    rr(g, cx - w / 2 + 10, cy - h / 2 + 10, 14, h - 20, 7); g.fillStyle = col; g.fill();
+    g.font = font(np <= 2 ? 60 : 40); const ls = wrap(g, text, w - 70).slice(0, 2), lh = np <= 2 ? 62 : 44;
+    ls.forEach((ln, q) => { fit(g, ln, w - 70, np <= 2 ? 60 : 40); out(g, ln, cx + 8, cy + (q - (ls.length - 1) / 2) * lh, col, 9); });
+    g.restore();
+  };
+  if (np === 2) {
+    const a0 = ease((t - 1.0) / 0.3), a1 = ease((t - 1.15) / 0.3);
+    if (a0 > 0) plate(520 - 700 * (1 - back((t - 1.0) / 0.3)), 660, 700, 180, parts[0], cols[0] || '#FCA5A5', a0);
+    if (a1 > 0) plate(1400 + 700 * (1 - back((t - 1.15) / 0.3)), 660, 700, 180, parts[1], cols[1] || '#93C5FD', a1);
+    const p = back((t - 1.45) / 0.22); if (p > 0.01) { g.save(); g.translate(W / 2, 660); g.scale(p, p); g.beginPath(); g.arc(0, 0, 80, 0, Math.PI * 2); g.fillStyle = GOLD; g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); g.font = font(76); out(g, 'VS', 0, 2, WHITE, 9); g.restore(); }
+  } else if (np > 2) {
+    const gapX = 40, pw = Math.min(420, (1760 - (np - 1) * gapX) / np), x0 = W / 2 - ((np - 1) * (pw + gapX)) / 2;
+    parts.forEach((p, k) => { const at = 1.0 + k * 0.1, a = ease((t - at) / 0.3); if (a > 0) plate(x0 + k * (pw + gapX), 660 + 260 * (1 - back((t - at) / 0.3)), pw, 150, p, cols[k] || '#FDE68A', a); });
+  }
+  { const p = back((t - 2.0) / 0.25); if (p > 0.01) { g.save(); g.translate(W / 2, 880); g.scale(p, p); rr(g, -460, -52, 920, 104, 30); g.fillStyle = G.a; g.fill(); g.lineWidth = 6; g.strokeStyle = '#FFFFFF'; g.stroke(); fit(g, info.q, 860, 66); out(g, info.q, 0, 4, WHITE, 9); g.restore(); } }
+  { const p = ease((t - 2.5) / 0.3); if (p > 0) { g.globalAlpha = p; fit(g, 'COMMENT YOUR PREDICTION BEFORE THE END', 1300, 40, 700, false); out(g, 'COMMENT YOUR PREDICTION BEFORE THE END', W / 2, 985, GOLD, 6); g.globalAlpha = 1; } }
+  if (t > SLAM && t < SLAM + 0.2) { g.fillStyle = `rgba(255,255,255,${0.55 * (1 - (t - SLAM) / 0.2)})`; g.fillRect(0, 0, W, H); }
+  g.restore();
+  if (t > ONE_T - 0.3) { g.fillStyle = `rgba(0,0,0,${Math.min(1, (t - (ONE_T - 0.3)) / 0.3)})`; g.fillRect(0, 0, W, H); }
+}
+async function oneTitleCard(info, file) {
+  const FPS = 60, NF = Math.round(ONE_T * FPS), W = 1920, H = 1080, c = createCanvas(W, H), g = c.getContext('2d');
+  const wav = path.join(WORK, 'title.wav');
+  writeMix(wav, ONE_T, [['impact', SLAM - 0.03, 0.62], ['sparkle', 0.65, 0.2], ['pop', 0.72, 0.3], ['pop', 0.82, 0.3], ['pop', 0.92, 0.3], ['whoosh', 1.0, 0.38], ['whoosh', 1.15, 0.34], ['pop', 1.45, 0.42], ['pop', 2.0, 0.36], ['riser', ONE_T - 1.9, 0.42]], 0.16, 0.1);
+  const { spawn } = require('child_process'), { once } = require('events');
+  const p = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-i', wav, '-vf', POSTVF, ...ENC, '-shortest', file], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const done = new Promise(res => p.on('close', code => res(code === 0)));
+  for (let f = 0; f < NF; f++) { drawOneTitle(g, f / FPS, info); if (!p.stdin.write(c.toBuffer('raw'))) await once(p.stdin, 'drain'); }
+  p.stdin.end();
+  return done;
+}
+// the teaser: a few seconds of the battle's best moment, the battlefield alone (no panels, no clock, so nothing gives the
+// result away) over a blurred copy of itself, with LATER IN THIS BATTLE... on it
+function teaser(m, file) {
+  const L1 = m.long1 || {}, pk = L1.peak, A = L1.arn;
+  if (pk == null || !A) return false;
+  const T = 5.2, t0 = Math.max(0, pk - 2.2);
+  const c = createCanvas(1920, 1080), g = c.getContext('2d');
+  { const tx = 'LATER IN THIS BATTLE...'; fit(g, tx, 700, 46); const w = g.measureText(tx).width + 70; g.save(); glass(g, 60, 52, w, 76, 38, 0.88); g.textBaseline = 'middle'; out(g, tx, 60 + w / 2, 92, GOLD, 7); g.restore(); }
+  const ov = path.join(WORK, 'teaser.png'); fs.writeFileSync(ov, c.toBuffer('image/png'));
+  const side = 1080, fc = `[0:v]crop=${A.w}:${A.h}:${A.x}:${A.y},split=2[a][b];[b]scale=1920:-2,boxblur=24:2,eq=brightness=-0.18:saturation=1.1,crop=1920:1080[bg];[a]scale=-2:${side}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[c];[c][1:v]overlay=0:0,fade=t=in:st=0:d=0.25,fade=t=out:st=${(T - 0.35).toFixed(2)}:d=0.35,format=yuv420p[v];[0:a]afade=t=in:st=0:d=0.2,afade=t=out:st=${(T - 0.5).toFixed(2)}:d=0.5[a2]`;
+  return sh('ffmpeg', ['-v', 'error', '-y', '-ss', t0.toFixed(3), '-t', T.toFixed(3), '-i', path.join(WORK, 'battle.mp4'), '-loop', '1', '-t', T.toFixed(3), '-i', ov, '-filter_complex', fc, '-map', '[v]', '-map', '[a2]', ...ENC, file]);
+}
+// the landscape thumbnail: the battlefield at its best moment, big, with few words
+async function thumbOne(m, info) {
+  const W = 1280, H = 720, c = createCanvas(W, H), g = c.getContext('2d'), L1 = m.long1 || {}, A = L1.arn;
+  burst(g, W, H, W * 0.62, H * 0.55, 0, 1);
+  let img = null;
+  try {
+    // (an even, busy moment from early in the battle, so the picture never hints at who wins; else the teaser's moment)
+    const at = L1.thumbAt != null ? L1.thumbAt : L1.peak != null ? L1.peak : (m.seconds || 60) * 0.3, f = path.join(WORK, 'peak.png');
+    if (sh('ffmpeg', ['-v', 'error', '-y', '-ss', at.toFixed(2), '-i', path.join(WORK, 'battle.mp4'), '-frames:v', '1', ...(A ? ['-vf', `crop=${A.w}:${A.h}:${A.x}:${A.y}`] : []), f])) img = await loadImage(f);
+  } catch (e) { img = null; }
+  if (img) {
+    const s = 600, cx = 930, cy = 372, r = 0.05, iw = s, ih = Math.round(s * img.height / img.width);
+    g.save(); g.translate(cx, cy); g.rotate(r);
+    g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 30; g.shadowOffsetY = 12; rr(g, -iw / 2 - 10, -ih / 2 - 10, iw + 20, ih + 20, 22); g.fillStyle = WHITE; g.fill(); g.shadowColor = 'transparent';
+    g.save(); rr(g, -iw / 2, -ih / 2, iw, ih, 14); g.clip(); g.drawImage(img, -iw / 2, -ih / 2, iw, ih); g.restore();
+    g.lineWidth = 6; rr(g, -iw / 2 - 10, -ih / 2 - 10, iw + 20, ih + 20, 22); g.strokeStyle = INK; g.stroke();
+    g.restore();
+  }
+  g.textBaseline = 'middle';
+  g.save(); g.translate(330, 190); g.rotate(-0.04); fit(g, info.big, 560, 150); out(g, info.big, 0, 0, GOLD, 18); g.restore();
+  g.save(); g.translate(330, 330); g.rotate(-0.04); fit(g, info.mid, 540, 96); out(g, info.mid, 0, 0, WHITE, 14); g.restore();
+  g.save(); g.translate(330, 500); g.rotate(-0.04); rr(g, -280, -58, 560, 116, 22); g.fillStyle = INK; g.fill(); g.lineWidth = 7; g.strokeStyle = G.accent; g.stroke(); fit(g, info.q, 500, 84); out(g, info.q, 0, 4, WHITE, 2); g.restore();
+  g.save(); g.translate(330, 640); g.rotate(-0.04); rr(g, -170, -36, 340, 72, 14); g.fillStyle = '#E0262B'; g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); fit(g, 'FULL BATTLE · NO CUTS', 310, 38); out(g, 'FULL BATTLE · NO CUTS', 0, 2, WHITE, 6); g.restore();
+  const file = path.join(OUT, 'thumb.jpg'); fs.writeFileSync(file, c.toBuffer('image/jpeg', { quality: 0.92 }));
+  POST.still(rules, file, { game: GAME });
+}
+async function mainOne() {
+  const t0 = Date.now(), O = ONE[GAME];
+  const m = process.env.LONG_REUSE && fs.existsSync(path.join(WORK, 'battle.json')) ? JSON.parse(fs.readFileSync(path.join(WORK, 'battle.json'), 'utf8')) : renderOne();
+  const L1 = m.long1 || {}, segs = [];
+  // 1. the teaser
+  const tz = path.join(WORK, 'teaser.mp4'); let tzOk = false;
+  try { tzOk = teaser(m, tz); } catch (e) { tzOk = false; }
+  if (tzOk) segs.push(tz); else console.log('::warning title=Long-form::no teaser');
+  // 2. the title card
+  const big = (O.thumb(m) || {}).big || 'ONE BATTLE';
+  const info = { kicker: 'ONE BATTLE · NO CUTS · THE FULL ENDING', big: GAME === 'tower-clash' ? `THE ${L1.waves || ''}-WAVE SIEGE`.replace('THE -WAVE', 'THE') : GAME === 'territory-clash' ? 'THE WAR FOR THE ISLAND' : 'THE FULL WAR',
+    sides: (L1.sides || []).map(x => String(x).toUpperCase()), cols: L1.cols || m.colors || [], q: (O.thumb(m) || {}).q || 'WHO WINS?',
+    chips: [GAME === 'tower-clash' ? `${L1.waves || 0} WAVES` : GAME === 'territory-clash' ? `${(L1.sides || []).length} KINGDOMS` : `${L1.waves || 0} WAVES EACH`, `${(L1.phases || []).length || 1} PHASES`, (mn => `${mn} MINUTE${mn === 1 ? '' : 'S'}`)(Math.max(1, Math.round((L1.T || 60) / 60)))] };
+  const tt = path.join(WORK, 'title.mp4'); let ttOk = false;
+  try { ttOk = await oneTitleCard(info, tt); } catch (e) { console.log(`::warning title=Long-form::title card failed (${e.message})`); }
+  if (ttOk) segs.push(tt);
+  const off = segs.reduce((a, f) => a + probe(f), 0);
+  // 3. the battle
+  segs.push(path.join(WORK, 'battle.mp4'));
+  const bDur = probe(path.join(WORK, 'battle.mp4'));
+  // 4. the outro (end-screen room)
+  const outro = path.join(WORK, 'outro.mp4'), oWav = path.join(WORK, 'outro.wav'), oo = { head: 'DID YOU CALL IT?', sub: 'Comment who you picked ⬇' };
+  writeMix(oWav, 12, [['impact', 0.05, 0.5], ['whoosh', 0.5, 0.3], ['pop', 0.82, 0.36], ['tada', 0.3, 0.32], ['sparkle', 0.7, 0.2]], 0.3, 1.5);
+  let oOk = false; try { oOk = await outroVideo([m], oWav, outro, 12, oo); } catch (e) { oOk = false; }
+  if (oOk) segs.push(outro);
+  // 5. one file, encoded once (the parts are decoded and joined, so they never need to match)
+  const list = path.join(WORK, 'list.txt'); fs.writeFileSync(list, segs.map(f => `file '${f}'`).join('\n'));
+  const final = path.join(OUT, G.file);
+  if (!sh('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', final])) throw new Error('joining the long-form video failed');
+  // chapters: YouTube wants 0:00 first, three or more, each at least 10 s
+  const ch = [{ at: 0, name: 'Intro: the stakes' }];
+  const endAll = off + bDur + (oOk ? probe(outro) : 0);   // (the result's chapter runs on into the outro)
+  for (const c of L1.chapters || []) { const at = off + c.at; if (at - ch[ch.length - 1].at >= 10 && endAll - at >= 10) ch.push({ at, name: c.name === 'The result' ? 'The result' : `${tcase(c.name)}` }); }
+  if (ch.length < 3) ch.push({ at: Math.max(ch[ch.length - 1].at + 10, off + bDur * 0.5), name: 'The second half' });
+  const chapters = ch.map((c, i) => `${fmt(c.at)} ${i === 0 ? c.name : c.name}`);
+  const titles = O.titles(m), title = titles[NLONG % titles.length];
+  const description = [
+    `🏆 ${O.hook(m)}`,
+    '',
+    '⏱️ Chapters',
+    ...chapters,
+    '',
+    '💬 Who did you pick before the end? Tell us in the comments!',
+    '',
+    `🦆 A tiny golden duck hides somewhere in this battle. Comment the time you spotted it!`,
+    '',
+    `This battle is a simulation played out from the game's own rules and chance: no real footage.`,
+    '',
+    `🔔 New battle every day on Army Clash · Tower Clash · Territory Clash — subscribe and hit the bell!`,
+    '',
+    O.hashtags,
+  ].join('\n');
+  await thumbOne(m, O.thumb(m));
+  fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify({ title, description, tags: O.tags, long: true, battles: [{ seed: m.seed, matchup: m.matchup, result: m.result }] }, null, 1));
+  fs.writeFileSync(path.join(OUT, 'long.json'), JSON.stringify({ n: NLONG + 1, title, battles: 1, seconds: +probe(final).toFixed(1) }));
+  console.log(`Long-form video (one battle) done in ${((Date.now() - t0) / 60000).toFixed(1)} min: ${final} (${fmt(probe(final))}), "${title}"`);
+  console.log(chapters.join('\n'));
+}
+
 // ----- 4) put it together -----
+const POST = require('./post.js'), POSTVF = POST.vf(rules, 1920, 1080, '', { game: GAME });   // (2026-12-01: the cards get the same finishing look)
 const ENC = ['-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2'];
 async function main() {
+  // (2026-12-01) one long battle by default; rules.long.format "many" (or LONG_FORMAT=many) = the old video of several battles
+  if ((process.env.LONG_FORMAT || L.format || 'one') === 'one') return mainOne();
   const t0 = Date.now();
   const metas = process.env.LONG_REUSE ? fs.readdirSync(WORK).filter(f => /^m\d+\.json$/.test(f)).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1))).map(f => JSON.parse(fs.readFileSync(path.join(WORK, f), 'utf8'))) : renderBattles();
   const segs = [], spans = [];

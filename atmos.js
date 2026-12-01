@@ -1,0 +1,72 @@
+// atmos.js: the light over the battlefield (Rellz, 2026-12-01: "make everything more realistic in every aspect"). The same file in
+// all three games. Drawn in the world's weather pass (over the troops and buildings, under the names, bars and the UI), in the
+// world's own coordinates so it moves with the camera:
+//   - the shadows of a few high clouds drifting slowly across the ground with the wind
+//   - warm sunlight from one side of the field and a cool shade on the other
+//   - motes of dust drifting through the sunlit side
+// The seed picks the sun's side, the wind and the clouds. Looks only: no dice of the battle, nothing the battle reads.
+// Speed: the clouds and the light are soft, so they're painted at a quarter of the size into a layer of their own (again only
+// when they've moved, every few frames) and laid over the field in one go.
+'use strict';
+const { createCanvas } = require('canvas');
+
+function create(seed, o = {}) {
+  const hh = k => { let x = ((seed >>> 0) ^ Math.imul(k + 1, 0x9E3779B9)) >>> 0; x = Math.imul(x ^ (x >>> 16), 0x45D9F3B); x = Math.imul(x ^ (x >>> 16), 0x45D9F3B); return ((x ^ (x >>> 16)) >>> 0) / 4294967296; };
+  const sun = hh(1) < 0.5 ? -1 : 1;                                   // the sun's side: -1 left, 1 right
+  const wa = (hh(2) - 0.5) * 1.4 + (hh(3) < 0.5 ? 0 : Math.PI);       // the wind's direction (mostly across the field)
+  const wind = { x: Math.cos(wa), y: Math.sin(wa) * 0.6 }, speed = o.speed ?? 16;   // world units a second
+  const strength = o.strength ?? 1;
+  const clouds = Array.from({ length: o.clouds ?? 4 }, (_, i) => ({ u: hh(10 + i), v: hh(20 + i), r: 0.32 + 0.22 * hh(30 + i), sq: 0.5 + 0.3 * hh(40 + i), rot: (hh(50 + i) - 0.5) * 0.9, a: 0.1 + 0.05 * hh(60 + i) }));
+  const motes = Array.from({ length: o.motes ?? 28 }, (_, i) => ({ u: hh(100 + i), v: hh(200 + i), r: 0.8 + 1.6 * hh(300 + i), a: 0.14 + 0.22 * hh(400 + i), ph: hh(500 + i) * 6.283, sp: 0.4 + 0.8 * hh(600 + i) }));
+  let layer = null, lc = null, lastT = -1e9, lastKey = '';
+  // the clouds' shadows and the light, in world units (into the quarter-size layer)
+  function paint(g, R, t, K, span) {
+    for (const c of clouds) {
+      const rad = c.r * span, W2 = R.w + rad * 2, H2 = R.h + rad * 2;
+      let x = c.u * W2 + wind.x * speed * t, y = c.v * H2 + wind.y * speed * t;
+      x = ((x % W2) + W2) % W2 + R.x - rad; y = ((y % H2) + H2) % H2 + R.y - rad;
+      g.save(); g.translate(x, y); g.rotate(c.rot); g.scale(1, c.sq);
+      const gr = g.createRadialGradient(0, 0, rad * 0.1, 0, 0, rad);
+      gr.addColorStop(0, `rgba(8,14,32,${(c.a * K).toFixed(3)})`); gr.addColorStop(0.55, `rgba(8,14,32,${(c.a * 0.7 * K).toFixed(3)})`); gr.addColorStop(1, 'rgba(8,14,32,0)');
+      g.fillStyle = gr; g.fillRect(-rad, -rad, rad * 2, rad * 2);
+      g.restore();
+    }
+    const x0 = sun > 0 ? R.x + R.w : R.x, x1 = sun > 0 ? R.x : R.x + R.w;
+    const lg = g.createLinearGradient(x0, R.y, x1, R.y + R.h * 0.35);
+    lg.addColorStop(0, `rgba(255,196,120,${(0.11 * K).toFixed(3)})`); lg.addColorStop(0.45, 'rgba(255,196,120,0)');
+    lg.addColorStop(0.7, 'rgba(40,70,150,0)'); lg.addColorStop(1, `rgba(40,70,150,${(0.08 * K).toFixed(3)})`);
+    g.fillStyle = lg; g.fillRect(R.x, R.y, R.w, R.h);
+  }
+  // R: the field { x, y, w, h } in world units; t: the clock (s); k: 0..1 (less at night, in a blackout...); op.span: the clouds'
+  // scale (default the field's size); op.clip false: no edge (for a field that runs off the screen, so a cloud is never cut)
+  function draw(g, R, t, k = 1, op = {}) {
+    const K = Math.max(0, Math.min(1, k)) * strength; if (K <= 0.01) return;
+    const span = op.span || Math.max(R.w, R.h), lw = Math.max(8, Math.round(R.w / 4)), lh = Math.max(8, Math.round(R.h / 4));
+    if (!layer || layer.width !== lw || layer.height !== lh) { layer = createCanvas(lw, lh); lc = layer.getContext('2d'); lastT = -1e9; }
+    const key = `${R.x},${R.y},${R.w},${R.h},${span},${K.toFixed(2)}`;
+    if (Math.abs(t - lastT) >= 0.05 || key !== lastKey) {
+      lc.setTransform(1, 0, 0, 1, 0, 0); lc.clearRect(0, 0, lw, lh);
+      lc.setTransform(lw / R.w, 0, 0, lh / R.h, -R.x * lw / R.w, -R.y * lh / R.h);
+      paint(lc, R, t, K, span);
+      lastT = t; lastKey = key;
+    }
+    g.save();
+    if (op.clip !== false) { g.beginPath(); g.rect(R.x, R.y, R.w, R.h); g.clip(); }
+    g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'low';
+    g.drawImage(layer, R.x, R.y, R.w, R.h);
+    // dust in the sunlight
+    g.globalCompositeOperation = 'lighter';
+    for (const m of motes) {
+      const W2 = R.w * 0.6, H2 = R.h;
+      let x = m.u * W2 + wind.x * speed * 0.6 * t * m.sp + Math.sin(t * 0.7 * m.sp + m.ph) * 14, y = m.v * H2 + wind.y * speed * 0.6 * t * m.sp + Math.cos(t * 0.5 * m.sp + m.ph) * 10;
+      x = ((x % W2) + W2) % W2; y = ((y % H2) + H2) % H2;
+      const px = sun > 0 ? R.x + R.w - W2 + x : R.x + x, py = R.y + y;
+      const tw = 0.6 + 0.4 * Math.sin(t * 1.3 * m.sp + m.ph * 2);
+      g.fillStyle = `rgba(255,236,200,${(m.a * tw * K).toFixed(3)})`; g.beginPath(); g.arc(px, py, m.r, 0, 6.2832); g.fill();
+    }
+    g.restore();
+  }
+  return { draw, sun, wind };
+}
+
+module.exports = { create };

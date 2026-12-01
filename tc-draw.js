@@ -297,6 +297,10 @@ function drawWorld(g, s, theme, t, o = {}) {
   if (s.pkS && !o.noStreams) drawPicksTop(g, s, t);
   // (rules.warfare) champions, spies, rebels, the moments, the rain
   WD.top(g, s, t, WX);
+  // (rules.atmos, Rellz 2026-12-01: "make everything more realistic in every aspect") the light over the island: the shadows of
+  // drifting clouds, warm sun on one side and cool shade on the other, dust in the light (atmos.js; looks only), over the holds,
+  // the marchers and the moments, under the troop counts (the world's words); the whole screen in the map's units, never cut
+  if (module.exports.ATMOS && !o.noAtmos) module.exports.ATMOS.draw(g, { x: -60, y: -151, w: 1200, h: 2133 }, s.t || 0, 1, { span: 960, clip: false });
   g.textBaseline = 'alphabetic';
   for (const c of C) {
     const k = owner(c), P = k >= 0 ? pal(s.K[k].key) : null;
@@ -461,7 +465,7 @@ function drawSky(g, s, theme, t, holiday) {
   if (!s.pk) return;
   const sky = skyOf(s, theme, holiday), T = s.t;
   if (sky.dusk) {
-    const nk = Math.max(0, Math.min(1, (T - FIGHT * 0.35) / (FIGHT * 0.6))), k1 = Math.min(1, nk * 2), k2 = Math.max(0, Math.min(1, nk * 1.6 - 0.4));
+    const FT = s.FIGHT || FIGHT, nk = Math.max(0, Math.min(1, (T - FT * 0.35) / (FT * 0.6))), k1 = Math.min(1, nk * 2), k2 = Math.max(0, Math.min(1, nk * 1.6 - 0.4));
     const lg = g.createLinearGradient(0, 380, 0, 1520); lg.addColorStop(0, `rgba(255,120,60,${0.14 * k1 * (1 - k2 * 0.7)})`); lg.addColorStop(1, `rgba(120,40,90,${0.1 * k1 * (1 - k2 * 0.7)})`);
     g.fillStyle = lg; g.fillRect(0, 0, W, H); g.fillStyle = `rgba(8,14,44,${0.32 * k2})`; g.fillRect(0, 0, W, H);
     // the holds light their lamps as night comes

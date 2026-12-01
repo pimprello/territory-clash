@@ -45,6 +45,8 @@ function chooseKingdoms(mode, R, past, gap, force) {
   throw new Error('no line-up with clear colours for ' + mode);
 }
 
+// (2026-12-01) the long-form video's one long war (mode 'long'): how long it may last (LONG_SECS, or rules.long.one.territory.seconds)
+const longFight = mode => (D.MODES[mode] && D.MODES[mode].long ? Number(process.env.LONG_SECS || (((RU.long || {}).one || {}).territory || {}).seconds || 360) : undefined);
 // ----- audition: candidate seeds × tempos; keep the most dramatic -----
 function audition(seed0, mode, kingdoms, n = Math.max(1, (RU.quality || {}).candidates || 5)) {
   const R = rng((seed0 ^ 0xA0D1710) >>> 0);
@@ -57,7 +59,7 @@ function audition(seed0, mode, kingdoms, n = Math.max(1, (RU.quality || {}).cand
   for (let c = 0; c < n; c++) {
     const seed = (R() * 4294967296) >>> 0;
     for (const tempo of tempos) for (const up of under ? [0.8, 1, 1.2, 1.45] : [1]) {
-      let s; try { s = new TCSim(seed, { kingdoms, mode, tempo, underdogPower: under ? up : undefined }).run(); } catch (e) { continue; }
+      let s; try { s = new TCSim(seed, { kingdoms, mode, tempo, underdogPower: under ? up : undefined, fight: longFight(mode) }).run(); } catch (e) { continue; }
       let d = s.drama();
       if (under) d += s.underdogSurvived === wantSurvive ? 30 : -30;
       if (!best || d > best.d) best = { d, seed, tempo, up: under ? up : undefined, sim: s };
@@ -68,9 +70,9 @@ function audition(seed0, mode, kingdoms, n = Math.max(1, (RU.quality || {}).cand
 
 // ----- the moment for the thumbnail: the most even busy moment of the middle (never shows who wins) -----
 function thumbMoment(s) {
-  let best = null;
+  let best = null; const tk = (s.FIGHT || 60) / 60;
   for (const p of s.snaps) {
-    if (p.t < 16 || p.t > 44) continue;
+    if (p.t < 16 * tk || p.t > 44 * tk) continue;
     const live = p.sc.filter(x => x > 0), spread = (Math.max(...live) - Math.min(...live)) / Math.max(1, live.reduce((a, b) => a + b, 0));
     // (and never a moment where the eventual winner is clearly ahead: the thumbnail mustn't hint at the result)
     const winLeads = p.sc[s.winner] > Math.max(...p.sc.filter((_, k) => k !== s.winner));
@@ -155,7 +157,7 @@ function beats(s) {
 function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, palettes = {} }) {
   const R = rng((seed ^ 0x5107) >>> 0);
   const ks = chooseKingdoms(mode, R, past, gap, kingdoms);
-  const best = audition(seed, mode, ks);
+  const best = audition(seed, mode, ks, D.MODES[mode].long ? 14 : undefined);   // (the long war: more candidates, its sims are cheap)
   const s = best.sim; s.kingdoms = ks;
   const M = D.MODES[mode], K = s.K;
   const names = ks.map(kName), win = ks[s.winner];
@@ -258,7 +260,7 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   sheet.push([+(FIGHT + PRE + 0.8).toFixed(1), 'RESULT (review only)', `${kShort(win)} RULES THE ISLAND · ${K.map((_, k) => `${kShort(ks[k])} ${s.score(k)}`).join(' · ')}${s.how === 'bell' && s.margin === 0 ? ' (level on land, won on troops)' : ''}${mode === 'ember' ? (s.underdogSurvived ? ` · ${kShort(ks[0])} SURVIVED` : ` · ${kShort(ks[0])} FELL`) : ''}`]);
   sheet.push([+(FIGHT + PRE + OUTRO - 0.45).toFixed(1), 'LOOP', 'The borders ink-wash back to the opening map and the frame crossfades into the face-off\'s first frame, so the replay is seamless.']);
   const total = FIGHT + PRE + OUTRO;
-  return { seed: best.seed, tempo: best.tempo, underdogPower: best.up, drama: +best.d.toFixed(1), mode, kingdoms: ks, theme: s.themeKey, sim: s, notices, sheet, title, titleKind, altTitles, description, tags, thumbT: thumbMoment(s), seconds: total, winner: win, how: s.how, margin: s.margin, rival };
+  return { seed: best.seed, tempo: best.tempo, underdogPower: best.up, fight: longFight(mode), drama: +best.d.toFixed(1), mode, kingdoms: ks, theme: s.themeKey, sim: s, notices, sheet, title, titleKind, altTitles, description, tags, thumbT: thumbMoment(s), seconds: total, winner: win, how: s.how, margin: s.margin, rival };
 }
 
 module.exports = { makeShort, chooseKingdoms, audition, beats, PRE, OUTRO, tc, kName, kShort, vt, listOf };

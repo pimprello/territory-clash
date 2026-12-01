@@ -120,6 +120,8 @@ class TCSim {
   // opts: { kingdoms: [keys], mode, tempo, underdogPower, theme }
   constructor(seed, opts) {
     this.seed = seed >>> 0; this.opts = opts;
+    // (2026-12-01, the long-form video's one long war: opts.fight, in seconds; the Shorts' wars are FIGHT, 60 s)
+    this.FIGHT = opts.fight > 0 ? opts.fight : FIGHT;
     const S = s => rng(((seed >>> 0) ^ s) >>> 0);
     this.MR = S(0x3A9F11); this.AIR = S(0xA1D0E5); this.EVR = S(0x3E1D7A); this.NMR = S(0x4A3E5);
     this.mode = D.MODES[opts.mode] ? opts.mode : 'war'; const M = D.MODES[this.mode];
@@ -181,7 +183,11 @@ class TCSim {
   }
   planEvents() {
     const R = this.EVR, ev = [], kinds = this.opts.events || (this.W2 ? ['revolt', 'storm', 'harvest', 'fog', 'rain'] : ['revolt', 'storm', 'harvest', 'fog']);
-    if (R() < (this.opts.eventChance ?? 0.7)) { const k = kinds[Math.floor(R() * kinds.length)]; ev.push({ kind: k, t: 22 + R() * 16, len: k === 'harvest' ? 5 : 6, done: false }); }
+    if (this.FIGHT > 90) {
+      // (the long war) a world event every 40 to 60 seconds, never the same twice running
+      let last = null;
+      for (let t = 26 + R() * 14; t < this.FIGHT - 25; t += 40 + R() * 20) { let k = kinds[Math.floor(R() * kinds.length)]; if (k === last) k = kinds[(kinds.indexOf(k) + 1) % kinds.length]; last = k; ev.push({ kind: k, t, len: k === 'harvest' ? 5 : 6, done: false }); }
+    } else if (R() < (this.opts.eventChance ?? 0.7)) { const k = kinds[Math.floor(R() * kinds.length)]; ev.push({ kind: k, t: 22 + R() * 16, len: k === 'harvest' ? 5 : 6, done: false }); }
     if (this.mode === 'pact') { ev.push({ kind: 'pact', t: 7 + R() * 3, done: false }); }
     return ev;
   }
@@ -222,7 +228,7 @@ class TCSim {
     const K = this.K[k], C = this.cells, mine = this.cellsOf(k);
     if (!mine.length) return;
     const fog = this.events.some(e => e.kind === 'fog' && e.on);
-    const allIn = this.t >= FIGHT - 10;   // LAST ORDERS: in the final 10 seconds every kingdom throws everything in
+    const allIn = this.t >= this.FIGHT - 10;   // LAST ORDERS: in the final 10 seconds every kingdom throws everything in
     const incoming = new Map();   // troops of k already on their way to each cell
     for (const s of this.streams) if (s.k === k) incoming.set(s.to, (incoming.get(s.to) || 0) + s.packets.length + s.left);
     const threat = new Map();      // enemy troops on their way to each of k's cells
@@ -402,9 +408,9 @@ class TCSim {
       this.leader = top; this.leadT = this.t;
     }
     if (Math.round(this.t * 2) !== this.lastSnap) { this.lastSnap = Math.round(this.t * 2); this.snaps.push({ t: +this.t.toFixed(2), sc: K.map((_, k) => this.score(k)), tr: K.map((_, k) => Math.round(this.troops(k))), streams: this.streams.length, flying: this.streams.reduce((n, s) => n + s.packets.length, 0) }); }
-    if (!this.lastOrders && this.t >= FIGHT - 10) { this.lastOrders = true; this.note('lastOrders', {}); }
+    if (!this.lastOrders && this.t >= this.FIGHT - 10) { this.lastOrders = true; this.note('lastOrders', {}); }
     if (live.length <= 1) return this.finish('conquest');
-    if (this.t >= FIGHT) return this.finish('bell');
+    if (this.t >= this.FIGHT) return this.finish('bell');
   }
   finish(how) {
     if (this.done) return;
@@ -423,18 +429,25 @@ class TCSim {
   drama() {
     const s = this.stat, L = this.log;
     let d = 0;
-    if (this.how === 'conquest') d += 40 - Math.abs(57 - this.endT) * 3;
+    const tk = 60 / this.FIGHT;   // (a long war's times count the same, scaled to its length)
+    if (this.how === 'conquest') d += 40 - Math.abs(this.FIGHT * 0.95 - this.endT) * tk * 3;
     else d += this.margin === 0 ? 36 : 42 - (this.margin - 1) * 9;   // (a dead heat on land is settled by troops: close, but harder to read than a one-territory win)
     d += Math.min(30, s.leadChanges * 6);
     d += Math.min(15, s.capitals * 5);
     d += Math.min(10, s.bigClash * 2);
     const outs = this.out.filter(x => x != null);
-    for (const t of outs) d += t < 18 ? -12 : t > 30 ? 6 : 2;
-    const w = this.winner, seen = this.snaps.filter(p => p.t > 12);
+    for (const t of outs) d += t * tk < 18 ? -12 : t * tk > 30 ? 6 : 2;
+    const w = this.winner, seen = this.snaps.filter(p => p.t * tk > 12);
     if (seen.length && seen.some(p => p.sc[w] === Math.min(...p.sc.filter((_, k) => this.out[k] == null || this.out[k] > p.t)))) d += 16;   // the winner was last at some point: a comeback
-    if (!L.some(e => e.t > this.endT - 10 && ['capture', 'capital', 'lead', 'clash', 'out', 'betrayal'].includes(e.kind))) d -= 12;
+    if (!L.some(e => e.t > this.endT - 10 / tk && ['capture', 'capital', 'lead', 'clash', 'out', 'betrayal'].includes(e.kind))) d -= 12;
     if (L.some(e => e.kind === 'betrayal')) d += 8;
     if (this.mode === 'ember' && this.stat.minCells[0] <= 1 && this.underdogSurvived) d += 10;
+    // (the long war) a war won by conquest, with the kingdoms falling one by one through it, not all at once or all at the end
+    if (this.FIGHT > 90) {
+      const ts = [0].concat(outs.slice().sort((a, b) => a - b), [this.endT]); let gap = 0;
+      for (let i = 1; i < ts.length; i++) gap = Math.max(gap, ts[i] - ts[i - 1]);
+      d += (this.how === 'conquest' ? 20 : 0) + Math.min(4, outs.length) * 4 - Math.max(0, gap / this.FIGHT - 0.3) * 90;
+    }
     return d;
   }
 }

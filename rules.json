@@ -9,6 +9,17 @@
     ],
     "windowMinutes": 110
   },
+  "atmos": { "on": true, "strength": 1, "clouds": 4, "motes": 28, "speed": 16 },
+  "post": {
+    "on": true,
+    "bloom": 0.32,
+    "threshold": 0.6,
+    "glow": 1,
+    "curve": 1,
+    "tint": 1,
+    "vignette": 0.3,
+    "grain": 3
+  },
   "video": {
     "scale": 2,
     "fightSeconds": 60,
@@ -160,7 +171,9 @@
     "from": "2026-11-29",
     "everyDays": 3,
     "hour": 14,
-    "battles": 7
+    "battles": 7,
+    "format": "one",
+    "one": { "outroSeconds": 9, "calls": 7, "shots": 10, "territory": { "seconds": 360 } }
   },
   "fun": {"on": true, "maxCaps": 4, "capGap": 7}
 }

@@ -35,3 +35,15 @@ The camera holds the whole island still and zooms in only on the big moments, ch
 ## coldOpen.hook (2026-11-30)
 
 Words on the cold open, so a viewer swiping past knows at once that something is coming: WAIT FOR IT... (or DON'T BLINK..., WATCH THIS..., KEEP WATCHING..., picked by the seed) pops in as the moment builds (the impact knocks it away), then HOW DID IT COME TO THIS? (or HOW DID WE GET HERE?, RUN IT BACK..., LET'S REWIND...) sits over the rewind. All are true of every cold open and none tells the result. `false` turns them off; a list of two lines (`["...", "..."]`) uses other words (keep them true, short and free of the result). The same `coldopen.js` code in all three games.
+
+## post (2026-12-01)
+
+The finishing pass on every frame of the Shorts and the long-form videos, and on the thumbnails (`post.js`, the same file in all three games; Rellz: "add post processing to make it look better"). In order: `bloom` (how strongly the brightest light glows into its surroundings, 0 = none; `threshold`: how bright a pixel must be to glow, 0-1; `glow`: the glow's size), `curve` (a filmic contrast curve: deeper blacks, rolled-off highlights; 0 = none), `tint` (the channel's own grade in the shadows and highlights: Army Clash cool sky blue, Tower Clash violet, Territory Clash emerald with warm gold light; 0 = none), then the existing `video.grade`, then `vignette` (0-1, a gentle darkening towards the corners) and `grain` (a fine moving grain on the brightness, so gradients never band; 0 = none). `on: false` (or the environment variable `POST=0`) gives exactly the old look. Looks only.
+
+## long.format and long.one (2026-12-01)
+
+The long-form video (`long.js`, every `everyDays` days at `hour`). `format`: `"one"` (the default) = ONE long battle played to its real ending and drawn as a 1920x1080 broadcast (`broadcast.js`: the battlefield in the middle, the phase timeline, each side's card, the strength graph, the event log, chapter cards, the result), with a teaser, a title card and the end-screen outro; `"many"` = the old video of `battles` (7) battles one after another. `LONG_FORMAT=many` forces the old one for a test. In `one`: `outroSeconds` (9: the result card stays up), `calls` (7: the narrator's lines in the long battle), `one.territory.seconds` (360: the war's longest length; mode `long`, four kingdoms, 32 to 36 holds), `one.shots` (10: the camera's close-ups in the war).
+
+## atmos (2026-12-01)
+
+The light over the battlefield (`atmos.js`, the same file in all three games; Rellz: "make everything more realistic in every aspect"): `on`, `strength` (1: how strong the shadows and the light are), `clouds` (4: how many cloud shadows drift over the field), `motes` (28: the dust in the sunlight), `speed` (16: how fast the clouds drift, in world units a second). Looks only; `ATMOS=0` turns it off for a test.
