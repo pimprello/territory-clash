@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-01 13:32 | 7 Castles Fell... Who's Left Standing? 🏰 | Stormhowl | https://youtube.com/shorts/i0DzjCACXcM |
 | 2026-11-30 21:29 | Sea vs Fire: Who Rules The Island? 🌊🔥 | Duskveil | https://youtube.com/shorts/nl1KeLADYeo |
 | 2026-11-30 17:18 | Bitter Rivals. One Island. No Mercy 😤 | The hollow crown | https://youtube.com/shorts/CLde8NIxK90 |
 | 2026-11-30 13:25 | Can 3 Kingdoms Stop The Titan? 👹 | Rosegarde | https://youtube.com/shorts/STXJMeAsGjA |
