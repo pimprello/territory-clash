@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02: long.js update (shared file)
+
+- `long.js` is the same file in all three games: Army Clash's long battle now picks a fair match-up first (see Army Clash's changelog); nothing changes for this game.
+
 ## 2026-12-02: the rest of the realism and UI pass (Shorts and long-form)
 
 Rellz: "make everything more realistic in every aspect ... ui beautifier" (1 Dec), then "finish all tasks" (2 Dec).

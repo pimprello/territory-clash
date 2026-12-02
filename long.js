@@ -566,13 +566,36 @@ const ONE = {
 };
 const tcase = s => String(s || '').toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(Of|The|And)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
 
+// (2026-12-02, Army Clash) a dream match-up can be very lopsided (cowboys vs aliens: 26 aliens hold off 858 cowboys), and a
+// long battle needs two armies that can hold each other for minutes. So a few match-ups (from this video's place in the
+// rotation) are sized headless first (render.js LONG_SEARCH_ONLY=1: the bottom army's size, never past rules.long.one.army.maxSize
+// either way) and the first whose battle lasts (most of its length) is filmed at the size found; else the longest-lasting one.
+function pickArmyLineUp(env, attempt) {
+  let SP = []; try { SP = require('./specials.js'); } catch (e) { SP = []; }
+  if (!SP.length) return {};
+  const LA = ((L.one || {}).army) || {}, tries = LA.screen ?? 4, need = LA.lastsFor ?? 0.72, { spawnSync } = require('child_process');
+  let best = null;
+  for (let k = 0; k < Math.min(tries, SP.length); k++) {
+    const id = SP[(NLONG * 5 + 3 + attempt * 2 + k) % SP.length].id, t0 = Date.now();
+    const r = spawnSync('node', ['render.js'], { cwd: ROOT, env: { ...env, SPECIAL: id, LONG_SEARCH_ONLY: '1' }, encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'inherit'] });
+    const line = String(r.stdout || '').split('\n').find(l => l.startsWith('LONG_FIT ')); let fit = null;
+    try { fit = line ? JSON.parse(line.slice(9)) : null; } catch (e) { fit = null; }
+    console.log(`Long-form line-up ${id}: ${fit ? `lasts ${fit.t} s of ${fit.of} with the bottom army x${fit.m}` : 'no result'} (${((Date.now() - t0) / 1000).toFixed(0)} s)`);
+    if (!fit) continue;
+    if (!best || fit.t / fit.of > best.fit.t / best.fit.of) best = { id, fit };
+    if (fit.t >= fit.of * need) break;
+  }
+  return best ? { SPECIAL: best.id, LONG_MUL: String(best.fit.m) } : {};
+}
 function renderOne() {
   fs.mkdirSync(WORK, { recursive: true });
   const O = ONE[GAME];
   for (let attempt = 0; attempt < 2; attempt++) {
     const seed = hash(NLONG * 1000 + 4242 + attempt * 7919) % 2147483647;
     const env = { ...process.env, ...O.env(), SEED: String(seed), LONG: '1', LONG_ONE: '1', SCALE: '1' };
-    console.log(`\n=== the long battle: seed ${seed}${attempt ? ' (retry)' : ''} ===`);
+    if (GAME === 'army-clash' && !process.env.SPECIAL) Object.assign(env, pickArmyLineUp(env, attempt));
+    if (process.env.LONG_PICK_ONLY === '1') { console.log(`LONG_PICK ${env.SPECIAL || '-'} x${env.LONG_MUL || 1}`); process.exit(0); }
+    console.log(`\n=== the long battle: seed ${seed}${attempt ? ' (retry)' : ''}${env.SPECIAL ? `, ${env.SPECIAL}` : ''}${env.LONG_MUL ? ` (bottom army x${env.LONG_MUL})` : ''} ===`);
     for (const f of [G.file, 'meta.json', 'thumb.jpg']) fs.rmSync(path.join(OUT, f), { force: true });
     if (sh('node', ['render.js'], { cwd: ROOT, env }) && fs.existsSync(path.join(OUT, G.file)) && fs.existsSync(path.join(OUT, 'meta.json'))) {
       fs.renameSync(path.join(OUT, G.file), path.join(WORK, 'battle.mp4'));
