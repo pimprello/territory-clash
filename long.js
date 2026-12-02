@@ -533,8 +533,9 @@ async function titleCard(metas, i, file) {
 // ----- ONE LONG BATTLE (2026-12-01, Rellz: "dont make it 7 battles 1 vid long make it 1 long battle with visible and understandable
 // progression it should be a different style video to shorts") -----
 // rules.long.format "one" (the default; "many" = the old 7-battle video): render.js plays one long battle (LONG_ONE=1) and draws
-// it as a 1920x1080 broadcast (broadcast.js); this puts a teaser of its best moment and a title card before it and the end-screen
-// outro after it, and writes the chapters (one per phase), the title, the description and a landscape thumbnail.
+// it as a 1920x1080 broadcast (broadcast.js); this puts a title card before it and the end-screen outro after it, and writes the
+// chapters (one per phase), the title, the description and a landscape thumbnail. (2026-12-02, Rellz: "longs have nothing to do with
+// shorts": no teaser cut from the vertical battlefield over a blurred copy of itself, and no Shorts face-off; it opens on its title card)
 const ONE = {
   'army-clash': {
     env: () => { const SP = (() => { try { return require('./specials.js'); } catch (e) { return []; } })(); return Object.assign({ MODE: 'none' }, SP.length ? { SPECIAL: SP[(NLONG * 5 + 3) % SP.length].id } : { WILD: '1' }); },
@@ -665,25 +666,13 @@ async function oneTitleCard(info, file) {
   p.stdin.end();
   return done;
 }
-// the teaser: a few seconds of the battle's best moment, the battlefield alone (no panels, no clock, so nothing gives the
-// result away) over a blurred copy of itself, with LATER IN THIS BATTLE... on it
-function teaser(m, file) {
-  const L1 = m.long1 || {}, pk = L1.peak, A = L1.arn;
-  if (pk == null || !A) return false;
-  const T = 5.2, t0 = Math.max(0, pk - 2.2);
-  const c = createCanvas(1920, 1080), g = c.getContext('2d');
-  { const tx = 'LATER IN THIS BATTLE...'; fit(g, tx, 700, 46); const w = g.measureText(tx).width + 70; g.save(); glass(g, 60, 52, w, 76, 38, 0.88); g.textBaseline = 'middle'; out(g, tx, 60 + w / 2, 92, GOLD, 7); g.restore(); }
-  const ov = path.join(WORK, 'teaser.png'); fs.writeFileSync(ov, c.toBuffer('image/png'));
-  const side = 1080, fc = `[0:v]crop=${A.w}:${A.h}:${A.x}:${A.y},split=2[a][b];[b]scale=1920:-2,boxblur=24:2,eq=brightness=-0.18:saturation=1.1,crop=1920:1080[bg];[a]scale=-2:${side}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[c];[c][1:v]overlay=0:0,fade=t=in:st=0:d=0.25,fade=t=out:st=${(T - 0.35).toFixed(2)}:d=0.35,format=yuv420p[v];[0:a]afade=t=in:st=0:d=0.2,afade=t=out:st=${(T - 0.5).toFixed(2)}:d=0.5[a2]`;
-  return sh('ffmpeg', ['-v', 'error', '-y', '-ss', t0.toFixed(3), '-t', T.toFixed(3), '-i', path.join(WORK, 'battle.mp4'), '-loop', '1', '-t', T.toFixed(3), '-i', ov, '-filter_complex', fc, '-map', '[v]', '-map', '[a2]', ...ENC, file]);
-}
 // the landscape thumbnail: the battlefield at its best moment, big, with few words
 async function thumbOne(m, info) {
   const W = 1280, H = 720, c = createCanvas(W, H), g = c.getContext('2d'), L1 = m.long1 || {}, A = L1.arn;
   burst(g, W, H, W * 0.62, H * 0.55, 0, 1);
   let img = null;
   try {
-    // (an even, busy moment from early in the battle, so the picture never hints at who wins; else the teaser's moment)
+    // (an even, busy moment from early in the battle, so the picture never hints at who wins; else the busiest moment)
     const at = L1.thumbAt != null ? L1.thumbAt : L1.peak != null ? L1.peak : (m.seconds || 60) * 0.3, f = path.join(WORK, 'peak.png');
     if (sh('ffmpeg', ['-v', 'error', '-y', '-ss', at.toFixed(2), '-i', path.join(WORK, 'battle.mp4'), '-frames:v', '1', ...(A ? ['-vf', `crop=${A.w}:${A.h}:${A.x}:${A.y}`] : []), f])) img = await loadImage(f);
   } catch (e) { img = null; }
@@ -707,36 +696,42 @@ async function mainOne() {
   const t0 = Date.now(), O = ONE[GAME];
   const m = process.env.LONG_REUSE && fs.existsSync(path.join(WORK, 'battle.json')) ? JSON.parse(fs.readFileSync(path.join(WORK, 'battle.json'), 'utf8')) : renderOne();
   const L1 = m.long1 || {}, segs = [];
-  // 1. the teaser
-  const tz = path.join(WORK, 'teaser.mp4'); let tzOk = false;
-  try { tzOk = teaser(m, tz); } catch (e) { tzOk = false; }
-  if (tzOk) segs.push(tz); else console.log('::warning title=Long-form::no teaser');
-  // 2. the title card
+  // 1. the title card (the video opens on it: nothing cut from the vertical Shorts frame)
   const big = (O.thumb(m) || {}).big || 'ONE BATTLE';
   const info = { kicker: 'ONE BATTLE · NO CUTS · THE FULL ENDING', big: GAME === 'tower-clash' ? `THE ${L1.waves || ''}-WAVE SIEGE`.replace('THE -WAVE', 'THE') : GAME === 'territory-clash' ? 'THE WAR FOR THE ISLAND' : 'THE FULL WAR',
     sides: (L1.sides || []).map(x => String(x).toUpperCase()), cols: L1.cols || m.colors || [], q: (O.thumb(m) || {}).q || 'WHO WINS?',
-    chips: [GAME === 'tower-clash' ? `${L1.waves || 0} WAVES` : GAME === 'territory-clash' ? `${(L1.sides || []).length} KINGDOMS` : `${L1.waves || 0} WAVES EACH`, `${(L1.phases || []).length || 1} PHASES`, (mn => `${mn} MINUTE${mn === 1 ? '' : 'S'}`)(Math.max(1, Math.round((L1.T || 60) / 60)))] };
+    chips: [GAME === 'tower-clash' ? `${L1.waves || 0} WAVES` : GAME === 'territory-clash' ? `${(L1.sides || []).length} KINGDOMS` : `${L1.waves || 0} WAVES EACH`, (np => `${np} PHASE${np === 1 ? '' : 'S'}`)((L1.phases || []).length || 1), (mn => `${mn} MINUTE${mn === 1 ? '' : 'S'}`)(Math.max(1, Math.round((L1.T || 60) / 60)))] };
   const tt = path.join(WORK, 'title.mp4'); let ttOk = false;
   try { ttOk = await oneTitleCard(info, tt); } catch (e) { console.log(`::warning title=Long-form::title card failed (${e.message})`); }
   if (ttOk) segs.push(tt);
   const off = segs.reduce((a, f) => a + probe(f), 0);
-  // 3. the battle
+  // 2. the battle
   segs.push(path.join(WORK, 'battle.mp4'));
   const bDur = probe(path.join(WORK, 'battle.mp4'));
-  // 4. the outro (end-screen room)
+  // 3. the outro (end-screen room)
   const outro = path.join(WORK, 'outro.mp4'), oWav = path.join(WORK, 'outro.wav'), oo = { head: 'DID YOU CALL IT?', sub: 'Comment who you picked ⬇' };
   writeMix(oWav, 12, [['impact', 0.05, 0.5], ['whoosh', 0.5, 0.3], ['pop', 0.82, 0.36], ['tada', 0.3, 0.32], ['sparkle', 0.7, 0.2]], 0.3, 1.5);
   let oOk = false; try { oOk = await outroVideo([m], oWav, outro, 12, oo); } catch (e) { oOk = false; }
   if (oOk) segs.push(outro);
-  // 5. one file, encoded once (the parts are decoded and joined, so they never need to match)
+  // 4. one file, encoded once (the parts are decoded and joined, so they never need to match)
   const list = path.join(WORK, 'list.txt'); fs.writeFileSync(list, segs.map(f => `file '${f}'`).join('\n'));
   const final = path.join(OUT, G.file);
   if (!sh('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', final])) throw new Error('joining the long-form video failed');
   // chapters: YouTube wants 0:00 first, three or more, each at least 10 s
   const ch = [{ at: 0, name: 'Intro: the stakes' }];
   const endAll = off + bDur + (oOk ? probe(outro) : 0);   // (the result's chapter runs on into the outro)
-  for (const c of L1.chapters || []) { const at = off + c.at; if (at - ch[ch.length - 1].at >= 10 && endAll - at >= 10) ch.push({ at, name: c.name === 'The result' ? 'The result' : `${tcase(c.name)}` }); }
-  if (ch.length < 3) ch.push({ at: Math.max(ch[ch.length - 1].at + 10, off + bDur * 0.5), name: 'The second half' });
+  for (const c of L1.chapters || []) {
+    const at = off + c.at, name = c.name === 'The result' ? 'The result' : `${tcase(c.name)}`;
+    // (the title card is only a few seconds, so it opens the first phase's chapter: a chapter must run 10 s or more)
+    if (ch.length === 1 && at - ch[0].at < 10) { ch[0].name = name; continue; }
+    if (at - ch[ch.length - 1].at >= 10 && endAll - at >= 10) ch.push({ at, name });
+  }
+  // (too few phases for three chapters: one more halfway through the battle, in its place in the order and only where it fits; a test
+  // of a one-phase war had "The second half" listed after "The result")
+  if (ch.length < 3) {
+    const at = off + bDur * 0.5, k = ch.findIndex(c => c.at > at), j = k < 0 ? ch.length : k;
+    if (at - ch[j - 1].at >= 10 && (j < ch.length ? ch[j].at : endAll) - at >= 10) ch.splice(j, 0, { at, name: 'The second half' });
+  }
   const chapters = ch.map((c, i) => `${fmt(c.at)} ${i === 0 ? c.name : c.name}`);
   const titles = O.titles(m), title = titles[NLONG % titles.length];
   const description = [
@@ -746,8 +741,6 @@ async function mainOne() {
     ...chapters,
     '',
     '💬 Who did you pick before the end? Tell us in the comments!',
-    '',
-    `🦆 A tiny golden duck hides somewhere in this battle. Comment the time you spotted it!`,
     '',
     `This battle is a simulation played out from the game's own rules and chance: no real footage.`,
     '',

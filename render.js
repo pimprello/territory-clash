@@ -36,8 +36,11 @@ const RVB = require('./engine.js'), E = RVB._;
 const VID = rules.video || {};
 const FPS = 60, W = 1080, H = 1920, SR = 48000, RS = Math.max(1, Math.min(2, Number(process.env.SCALE || VID.scale || 1)));
 RVB.RS = RS; DR.setScale(RS);
-const INTRO_S = (rules.intro || {}).on !== false ? ((rules.intro || {}).seconds || 2.6) : 0;
-const WAKE_S = (rules.wake || {}).on !== false ? ((rules.wake || {}).seconds || 2.0) : 0;
+// (the long battle, LONG=1 LONG_ONE=1; Rellz 2026-12-02: "longs have nothing to do with shorts": no Shorts face-off and no READY...
+// TO ARMS! wake; long.js opens it with its own title card and the broadcast starts on the war itself)
+const LONG_ONE0 = process.env.LONG === '1' && process.env.LONG_ONE === '1';
+const INTRO_S = (rules.intro || {}).on !== false && !LONG_ONE0 ? ((rules.intro || {}).seconds || 2.6) : 0;
+const WAKE_S = (rules.wake || {}).on !== false && !LONG_ONE0 ? ((rules.wake || {}).seconds || 2.0) : 0;
 // (2026-12-01, the long-form video, LONG=1 LONG_ONE=1, Rellz: "dont make it 7 battles 1 vid long make it 1 long battle with visible
 // and understandable progression it should be a different style video to shorts"): ONE long war (mode 'long': five kingdoms on a
 // bigger island, about six minutes), drawn as a 1920x1080 broadcast (broadcast.js): the island in the middle, the kingdoms ranked
@@ -332,7 +335,7 @@ async function main() {
   let frameNo = 0, firstCv = null;
   // ----- (long-form, LONG_ONE=1) the broadcast (broadcast.js): a headless copy of the war gives its length and the moments each
   // kingdom falls (each starts a phase); every frame the live state is read from the war (looks only: nothing here changes it) -----
-  let BC = null, bcState = null, bcMode = 'window', bcHold = false, BC_T = FIGHT, bcResultAt = null, bcPeakVt = null, bcNote = 0;
+  let BC = null, bcState = null, bcMode = LONG1 ? 'live' : 'window', bcHold = false, BC_T = FIGHT, bcResultAt = null, bcPeakVt = null, bcNote = 0;
   const bcPhases = [], bcChapters = [], bcStings = [];
   if (LONG1) {
     const hc = newSim().run(), nk = s.K.length, outs = hc.log.filter(e => e.kind === 'out').sort((a, b) => a.t - b.t);
@@ -520,7 +523,7 @@ async function main() {
   // (rules.picks) the commentator's cues and the crowd's swells, from the battle's log; the frames kept for the replay
   const pkCalls = [], pkCrowd = [], PKC = { split: 'split', traitor: 'traitor', ghost: 'spell', spell: 'spell', plague: 'spell', mimic: 'bighit', walls: 'gate', laststand: 'last', matchpoint: 'last', rats: 'bighit' };
   let pkFirst = false;
-  const RP = PK && PK.replay !== false && !stills ? { n: Math.round((PK.replaySecs ?? 0.8) * FPS), ring: [] } : null;
+  const RP = PK && PK.replay !== false && !stills && !LONG1 ? { n: Math.round((PK.replaySecs ?? 0.8) * FPS), ring: [] } : null;
   const shares = s.K.map((_, i) => s.cellsOf(i).length);
   // (Rellz, 2026-11-21: "if the base is getting attacked sometimes make a cinematic zoom to the base") from a headless copy, the
   // moments a capital falls; one or two of them (at least 12 s apart, never in the first 6 s or the last 4) get the cinema: the
@@ -580,7 +583,7 @@ async function main() {
   // context prompts (find the duck; still sure about your pick?). Looks and sound only.
   const FU = rules.fun || {}, fv0 = frameNo / FPS, fEnd = Math.min(FIGHT, cliffAt);
   // (maxPerKind: the mimic chest and the bomb rats turn up in every war, so their 'big hit' captions get one turn a video)
-  const FUN = FU.on === false ? null : Fun.create({ seed: plan.seed, cues: pkCalls, font, maxCaps: FU.maxCaps ?? 4, capGap: FU.capGap ?? 7, maxPerKind: { bighit: 1 },
+  const FUN = FU.on === false ? null : Fun.create({ extrasOnly: LONG1, seed: plan.seed, cues: pkCalls, font, maxCaps: FU.maxCaps ?? 4, capGap: FU.capGap ?? 7, maxPerKind: { bighit: 1 },
     box: { x0: 130, y0: 440, x1: 950, y1: 1360 }, duck: { from: fv0 + 6, to: fv0 + Math.max(8, fEnd - 7) }, laneY: 1225,
     guest: { self: 'territory', from: fv0 + 12, to: fv0 + fEnd * 0.75, chance: process.env.FUN_GUEST === '1' ? 1 : undefined },   // (FUN_GUEST=1: always, for testing)
     prompts: [{ at: fv0 + 1.2, dur: 3.2, text: 'FIND THE HIDDEN GOLDEN DUCK', icon: 'duck' },
@@ -634,8 +637,10 @@ async function main() {
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     if (cineA > 0.01) drawCinema(ctx, cineA, frameNo / FPS, cineFocus ? { x: W / 2 + (cineFocus.x - vx) * camZ, y: H / 2 + (cineFocus.y - vy) * camZ } : null);
     else if (vigA > 0.01) drawVignette(ctx, vigA, frameNo / FPS);
-    DR.drawSky(ctx, s, plan.theme, s.t, HOL && HOL.key); DR.drawHUD(ctx, s, s.t, notice, shares);
-    if ((rules.ui || {}).guess !== false) DR.drawGuess(ctx, s, s.t, (rules.ui || {}).guessAt ?? 10);
+    // (the long battle: none of the Shorts' screen UI, no scoreboard, notices or poll, over the island; broadcast.js draws its own.
+    // The troop counts on the map are the world's own words and stay)
+    DR.drawSky(ctx, s, plan.theme, s.t, HOL && HOL.key); if (!LONG1) DR.drawHUD(ctx, s, s.t, notice, shares);
+    if ((rules.ui || {}).guess !== false && !LONG1) DR.drawGuess(ctx, s, s.t, (rules.ui || {}).guessAt ?? 10);
     if (FUN) {
       ctx.setTransform(RS, 0, 0, RS, 0, 0);
       // (2026-11-28, "ENTERTAINMENT!!!") foresight: the war was played out in advance, so the video knows when a capital is about
@@ -666,7 +671,7 @@ async function main() {
   // the end: a horn chord and falling stone for a conquest, the great church bell at the bell; then the victory sting
   if (!cliffed) { if (s.how === 'conquest') SX.conquest(out0); else { SX.bell(out0, 131, 0.14); SX.bell(out0 + 0.02, 196, 0.06); }
   synth.play({ type: 'win' }, out0 + 0.4); }
-  const last = createCanvas(W * RS, H * RS), lc = last.getContext('2d'); lc.setTransform(RS, 0, 0, RS, 0, 0); DR.drawWorld(lc, s, plan.theme, s.t); DR.drawSky(lc, s, plan.theme, s.t, HOL && HOL.key); DR.drawHUD(lc, s, s.t, null, s.K.map((_, i) => s.cellsOf(i).length));
+  const last = createCanvas(W * RS, H * RS), lc = last.getContext('2d'); lc.setTransform(RS, 0, 0, RS, 0, 0); DR.drawWorld(lc, s, plan.theme, s.t); DR.drawSky(lc, s, plan.theme, s.t, HOL && HOL.key); if (!LONG1) DR.drawHUD(lc, s, s.t, null, s.K.map((_, i) => s.cellsOf(i).length));
   if (PK && !cliffed) pkCalls.push({ t: out0, kind: 'end' });
   // the replay (rules.picks.replay): the last moments at half speed over the start of the outro (1.2 s at most), then the result
   const RPN = RP && RP.ring.length >= 4 ? Math.min(RP.ring.length * 2, Math.round(1.2 * FPS)) : 0, RPF = 8;
@@ -740,7 +745,7 @@ async function main() {
     long1: LONG1 ? { T: +BC_T.toFixed(1), phases: bcPhases.map(ph => ({ name: ph.name, t0: +ph.t0.toFixed(1) })), chapters: bcChapters.map(c => ({ name: c.name, at: +c.at.toFixed(2) })), peak: bcPeakVt != null ? +bcPeakVt.toFixed(2) : null, thumbAt: bcThumbVt != null ? +bcThumbVt.toFixed(2) : null,
       sides: s.K.map(k => k.short || k.name), cols: s.K.map(k => (E.PALETTES[k.colour] || {}).c), arn: BC ? BC.ARN : null, cells: s.cells.length, how: s.how, winner: s.K[s.winner].name } : undefined };
   // (2026-11-28) the hidden duck: the description asks viewers to comment the time they spotted it (rewatch bait)
-  if (FUN) { meta.description = `${meta.description}\n\n${FUN.duckLine()}${FUN.guest ? `\n${FUN.guestLine()}` : ''}`.slice(0, 4900); meta.fun = FUN.meta(); }
+  if (FUN && FUN.on) { meta.description = `${meta.description}\n\n${FUN.duckLine()}${FUN.guest ? `\n${FUN.guestLine()}` : ''}`.slice(0, 4900); meta.fun = FUN.meta(); }
   fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));
   console.log(`Done in ${((Date.now() - t0) / 1000).toFixed(0)} s: "${meta.title}"`);
 }

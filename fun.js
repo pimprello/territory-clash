@@ -95,7 +95,9 @@ function drawFace(g, kind, x, y, r) {
 }
 
 function create(o = {}) {
-  const on = o.on !== false, seed = o.seed >>> 0, R = rng(stir(seed ^ 0xF00D)), font = o.font || ((s, w = 800) => `${w} ${s}px sans-serif`);
+  // (o.extrasOnly, 2026-12-02: the long-form battle, which has nothing of the Shorts on it: no captions, faces, duck, prompts or
+  // guest star are drawn or heard; only the stings handed to sting() play)
+  const on = o.on !== false && !o.extrasOnly, seed = o.seed >>> 0, R = rng(stir(seed ^ 0xF00D)), font = o.font || ((s, w = 800) => `${w} ${s}px sans-serif`);
   const box = Object.assign({ x0: 120, y0: 520, x1: 960, y1: 1320 }, o.box || {});
   const words = Object.assign({}, WORDS, o.words || {}), maxCaps = o.maxCaps ?? 4, capGap = o.capGap ?? 7, minRank = o.minRank ?? 2;
   const cues = o.cues || [], caps = [], bubbles = [];
@@ -117,7 +119,7 @@ function create(o = {}) {
   // one line, announced by a GUEST STAR prompt in a free gap of the lane (commentary.js plays the line; sfx/guest/)
   const GUESTS = { army: 'ARMY CLASH\'S ANNOUNCER', tower: 'TOWER CLASH\'S WITCH', territory: 'TERRITORY CLASH\'S HERALD' };
   let guest = null;
-  if (o.guest && GUESTS[o.guest.self] && R() < (o.guest.chance ?? 0.34)) {
+  if (!o.extrasOnly && o.guest && GUESTS[o.guest.self] && R() < (o.guest.chance ?? 0.34)) {
     const others = Object.keys(GUESTS).filter(k => k !== o.guest.self), who = others[Math.floor(R() * others.length)], n = 1 + Math.floor(R() * 2);
     const from = o.guest.from ?? 14, to = o.guest.to ?? 40, need = 4.4;
     // the first free stretch of the lane (between prompts) that fits it
@@ -236,10 +238,11 @@ function create(o = {}) {
     },
     // the stings for commentary.js: [{ t, file }]
     // the stings for commentary.js: [{ t, file }], with a soft quack as the duck appears (a clue for anyone listening)
-    stings() { return on ? caps.filter(c => c.sting).map(c => ({ t: c.t, file: `fun/${c.sting}.wav` })).concat([{ t: duck.t + 0.15, file: 'fun/quack.wav', gain: 0.6 }], extra) : []; },
+    stings() { return on ? caps.filter(c => c.sting).map(c => ({ t: c.t, file: `fun/${c.sting}.wav` })).concat([{ t: duck.t + 0.15, file: 'fun/quack.wav', gain: 0.6 }], extra) : o.extrasOnly ? extra.slice() : []; },
     // a sting the game asks for at a moment of its own (e.g. crickets while Tower Clash skips a quiet stretch)
-    sting(t, name, gain = 1) { if (on) extra.push({ t, file: `fun/${name}.wav`, gain }); },
+    sting(t, name, gain = 1) { if (on || o.extrasOnly) extra.push({ t, file: `fun/${name}.wav`, gain }); },
     get guest() { return guest; },
+    get on() { return on; },   // (false for the long battle's extrasOnly: no duck, so no duck line)
     // (when the mix couldn't fit the guest's line before the end, nothing may claim a guest dropped in)
     dropGuest() { guest = null; },
     // a prompt raised by the game when its moment comes (e.g. "LAST CHANCE TO LOCK IN YOUR PICK" a few seconds before the end);

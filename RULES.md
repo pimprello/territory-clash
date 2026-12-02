@@ -42,7 +42,7 @@ The finishing pass on every frame of the Shorts and the long-form videos, and on
 
 ## long.format and long.one (2026-12-01)
 
-The long-form video (`long.js`, every `everyDays` days at `hour`). `format`: `"one"` (the default) = ONE long battle played to its real ending and drawn as a 1920x1080 broadcast (`broadcast.js`: the battlefield in the middle, the phase timeline, each side's card, the strength graph, the event log, chapter cards, the result), with a teaser, a title card and the end-screen outro; `"many"` = the old video of `battles` (7) battles one after another. `LONG_FORMAT=many` forces the old one for a test. In `one`: `outroSeconds` (9: the result card stays up), `calls` (7: the narrator's lines in the long battle), `one.territory.seconds` (360: the war's longest length; mode `long`, four kingdoms, 32 to 36 holds), `one.shots` (10: the camera's close-ups in the war).
+The long-form video (`long.js`, every `everyDays` days at `hour`). `format`: `"one"` (the default) = ONE long battle played to its real ending and drawn as a 1920x1080 broadcast (`broadcast.js`: the battlefield in the middle, the phase timeline, each side's card, the strength graph, the event log, chapter cards, the result), with a title card and the end-screen outro (no teaser and nothing of the Shorts: 2026-12-02); `"many"` = the old video of `battles` (7) battles one after another. `LONG_FORMAT=many` forces the old one for a test. In `one`: `outroSeconds` (9: the result card stays up), `calls` (7: the narrator's lines in the long battle), `one.territory.seconds` (360: the war's longest length; mode `long`, four kingdoms, 32 to 36 holds), `one.shots` (10: the camera's close-ups in the war).
 
 ## atmos (2026-12-01)
 

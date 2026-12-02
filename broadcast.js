@@ -243,12 +243,21 @@ function create(o) {
     const [x, y, w, h] = r, S = st.sides || [], n = S.length, rowH = Math.min(172, (h - 72) / Math.max(1, n));
     const order = S.map((q, i) => i).sort((p, q) => (S[p].down ? 1 : 0) - (S[q].down ? 1 : 0) || (S[q].num ?? 0) - (S[p].num ?? 0) || p - q);
     g.textBaseline = 'middle';
-    order.forEach((i, rk) => {
-      const s = sides[i] || {}, Q = S[i], key = 'ry' + i, want = y + 66 + rk * rowH;
+    const rows = order.map((i, rk) => {
+      const key = 'ry' + i, want = y + 66 + rk * rowH;
       const yy = disp[key] === undefined ? want : disp[key] + (want - disp[key]) * cl(1 - Math.exp(-(vt - (disp[key + '@'] ?? vt)) * 6));
       disp[key] = yy; disp[key + '@'] = vt;
-      const hh = rowH - 10;
+      return { i, rk, yy, mv: yy - want };   // (mv > 0: still on its way up)
+    });
+    // (2026-12-02) two kingdoms swapping places never print across each other: a row on its way down is drawn first, nudged a little
+    // left; one on its way up is drawn last, nudged right and lifted on a shadow; and every row has a solid card under its tint
+    rows.sort((a, b) => a.mv - b.mv);
+    rows.forEach(({ i, rk, yy, mv }) => {
+      const s = sides[i] || {}, Q = S[i], hh = rowH - 10, k = cl(Math.abs(mv) / Math.max(1, rowH)), xx = x + Math.sign(mv) * 12 * k;
       g.save(); if (Q.down) g.globalAlpha = 0.45;
+      g.translate(xx - x, 0);
+      if (mv > 1) { g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 22 * k; g.shadowOffsetY = 8 * k; }
+      rr(g, x + 14, yy, w - 28, hh, 16); g.fillStyle = 'rgba(8,12,22,0.94)'; g.fill(); g.shadowColor = 'transparent';
       rr(g, x + 14, yy, w - 28, hh, 16); g.fillStyle = rgba(s.col, rk === 0 && !Q.down ? 0.3 : 0.2); g.fill(); g.lineWidth = rk === 0 && !Q.down ? 3 : 2; g.strokeStyle = rgba(s.col, 0.9); g.stroke();
       rr(g, x + 14, yy, 12, hh, 6); g.fillStyle = s.col; g.fill();
       g.font = font(22, 800); g.fillStyle = rk === 0 && !Q.down ? GOLD : rgba(WHITE, 0.6); g.textAlign = 'left'; g.fillText(`#${rk + 1}`, x + 36, yy + 26);
