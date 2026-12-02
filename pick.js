@@ -149,7 +149,9 @@ function beats(s) {
   // 0.5 s) must show that kingdom alone at the top from when it appears until it goes.
   const holds = (n, t) => n.kind !== 'lead' || (s.snaps || []).filter(p => p.t >= t - 0.25 && p.t <= t + 2.5).every(p => p.sc[n.k] > Math.max(...p.sc.filter((_, j) => j !== n.k)));
   const kept = [];
-  for (const n of N) for (let d = 0; d <= 2.0; d += 0.2) { const t = n.t + d; if (t < FIGHT - 0.3 && kept.every(k => Math.abs(k.t - t) >= 2.4) && holds(n, t)) { kept.push(Object.assign(n, { t: +t.toFixed(2), late: d > 0 ? +d.toFixed(1) : 0 })); break; } }
+  // (2026-12-02) the war's own length: a long war's news runs to its end (the Shorts' wars are FIGHT, 60 s)
+  const FT = s.FIGHT || FIGHT;
+  for (const n of N) for (let d = 0; d <= 2.0; d += 0.2) { const t = n.t + d; if (t < FT - 0.3 && kept.every(k => Math.abs(k.t - t) >= 2.4) && holds(n, t)) { kept.push(Object.assign(n, { t: +t.toFixed(2), late: d > 0 ? +d.toFixed(1) : 0 })); break; } }
   kept.sort((x, y) => x.t - y.t);
   return kept.filter((n, i) => !i || n.text !== kept[i - 1].text);
 }

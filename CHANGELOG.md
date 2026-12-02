@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02: the long war's news runs to its end
+
+A full-length test of the long war (6:37, four kingdoms, won by conquest at 5:57, chapters Four Kingdoms / Three Kingdoms Left / The Final Two / The result) showed WHAT JUST HAPPENED stuck on the first minute's news for the rest of the war: `pick.js` `beats()` dropped every notice after 60 s, the Shorts' length. It now uses the war's own length (`s.FIGHT`; 60 for the Shorts, so they're unchanged): a test war has 88 notices, 70 of them after the first minute. The result card now reads THE LAND CHANGED HANDS n TIMES (the count of every hold taken, back and forth, in the war).
+
 ## 2026-12-02: long.js update (shared file)
 
 - `long.js` is the same file in all three games: Army Clash's long battle now picks a fair match-up first (see Army Clash's changelog); nothing changes for this game.

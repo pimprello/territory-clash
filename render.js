@@ -371,7 +371,7 @@ async function main() {
         if (bcResultAt == null) { bcResultAt = vt + (bcRpS || 0) + 0.2; bcChapters.push({ name: 'The result', at: vt }); bcStings.push([bcResultAt, 'tada', 0.4]); }
         const w = s.K[s.winner], left = s.cellsOf(s.winner).length;
         st.result = { at: bcResultAt, kicker: `AFTER ${mm(BC_T)} OF WAR`, text: `${(w.short || w.name).toUpperCase()} RULES!`, sub: s.how === 'conquest' ? 'THE LAST KINGDOM STANDING' : `THE MOST LAND WHEN THE WAR ENDED`, col: pal(s.winner).c,
-          lines: [`${left} OF ${tot} HOLDS · ${s.stat.captures} HOLDS TAKEN IN THE WAR`, `${s.K.length - alive} KINGDOM${s.K.length - alive === 1 ? '' : 'S'} FELL ON THE WAY`] };
+          lines: [`${left} OF ${tot} HOLDS · THE LAND CHANGED HANDS ${s.stat.captures} TIMES`, `${s.K.length - alive} KINGDOM${s.K.length - alive === 1 ? '' : 'S'} FELL ON THE WAY`] };
       }
       return st;
     };
