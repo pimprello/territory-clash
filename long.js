@@ -142,9 +142,10 @@ function infoCard(g, x, y, w, h, metas, i) {
   rr(g, x + 24, yy, w - 48, 86, 22); g.fillStyle = G.a; g.fill(); g.lineWidth = 5; g.strokeStyle = '#FFFFFF'; g.stroke();
   fit(g, 'PAUSE & PICK A WINNER!', w - 90, 44); out(g, 'PAUSE & PICK A WINNER!', cx, yy + 44, WHITE, 8); yy += blocks[3] + gap;
   if (blocks[4]) { fit(g, 'Keep your score in the comments', w - 50, 28, 700, false); g.fillStyle = 'rgba(244,246,251,0.85)'; g.textAlign = 'center'; g.fillText('Keep your score in the comments', cx, yy + 18); yy += blocks[4] + gap; }
-  const rb = !!(m.fun && m.fun.rainbow), dl = rb ? '1 RAINBOW DUCK IS HIDDEN HERE' : '1 GOLDEN DUCK IS HIDDEN HERE';
+  // (2026-12-02: the duck and more are hidden in the map now, eggs.js; the card says so, with an Easter egg, not a duck)
+  const dl = 'EASTER EGGS ARE HIDDEN ON THIS MAP';
   const dz = fit(g, dl, w - 120, 28), dw = g.measureText(dl).width, dx = cx - (dw + 60) / 2;
-  try { require('./fun.js').drawDuck(g, dx + 22, yy + 22, 0.9, i * 0.7, rb); } catch (e) { /* no duck */ }
+  try { require('./fun.js').drawEgg(g, dx + 22, yy + 22, i * 0.7, 0.9); } catch (e) { /* no egg */ }
   g.font = font(dz); g.textAlign = 'left'; g.fillStyle = '#FFC93C'; g.fillText(dl, dx + 60, yy + 22);
 }
 // the right card: every battle in the video, the ones shown with their results (never this one's), this one marked NOW, the
@@ -740,6 +741,8 @@ async function mainOne() {
     '⏱️ Chapters',
     ...chapters,
     '',
+    // (2026-12-02) the Easter eggs hidden in the battlefield that were really on screen (render.js meta.eggLine, eggs.js)
+    ...(m.eggLine ? [m.eggLine, ''] : []),
     '💬 Who did you pick before the end? Tell us in the comments!',
     '',
     `This battle is a simulation played out from the game's own rules and chance: no real footage.`,
@@ -824,8 +827,8 @@ async function main() {
     '',
     '💬 Comment your score! How many winners did you call?',
     '',
-    `🦆 A tiny duck hides in every battle: ${metas.length} in all${metas.some(m => m.fun && m.fun.rainbow) ? ', and one of them is a rare rainbow duck' : ''}. How many did you spot? Comment your duck count!`,
-    '',
+    // (2026-12-02) the Easter eggs hidden in the maps (eggs.js): only the ones that were really on screen are counted
+    ...(n => (n ? [`🥚 ${n} Easter eggs are hidden across these ${metas.length} battles. How many did you spot? Comment your count!`, ''] : []))(metas.reduce((k, m) => k + (m.eggs || []).filter(e => e.seen >= 1).length, 0)),
     `All battles are simulations from the game's own rules and chance: no real footage, and every army, base and kingdom is made up.`,
     '',
     `🔔 New battle every day on Army Clash · Tower Clash · Territory Clash — subscribe and hit the bell!`,

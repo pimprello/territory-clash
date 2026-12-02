@@ -25,6 +25,9 @@
 - Sound: `commentator`, `maxCalls` 8, `callGap` 6 s, `voice` 0.62, `crowd`, `crowdBed` 0.075, `mapMusic`.
 New looks dice: Army and Tower weather `seed ^ 0x5EA7E2` (dusk with it), particles `^ 0x5EA7E3`, `^ 0x5EA7E4`; commentator lines `^ 0xC0AA7E`; Tower troops in waves `^ 0x91C4A5`; Territory picks `^ 0x91C4A6` (Territory's weather and dusk use hashes of the seed).
 
+## `eggs` (2026-12-02): Easter eggs hidden in the map
+Rellz: "duck should be placed in the map like easter egg not on the screen more easter eggs". `eggs.js`, the same in all three games, looks and one quack only (its own dice): the golden duck (a rare rainbow one: `rainbow`, 0.1) and more secrets live IN the map, drawn in the world pass under the troops, never over the screen. `shorts` (3) and `long` (5) are how many a video hides, the duck always one of them; `scale` is their size (Army and Tower 1.15, Territory 1.3, on the island's sea). The others come from what the map can hide: a sleeping cat, a fairy ring, buried treasure, a very slow snail, a garden gnome, a message in a bottle, a frog on a lily pad (in a puddle), a sea monster's tentacle, a swimming sea turtle, a sunken ship, a crashed UFO (rare), a visitor from another Clash channel, and on a holiday its own egg. The description lists only the eggs that were on screen (in the part every phone shows) for a second or more. `on: false` turns them off.
+
 ## `fun` (2026-11-28): the fun layer
 `fun.js`, the same in all three games, looks and sound only: comic captions with cartoon stings (`sfx/fun/`, made by `sfx/make_fun.py`) on big moments, reaction faces up the left edge, a hidden golden duck (one in ten a rainbow duck) with a soft quack, and context prompts (find the duck, like if you're stressed, still sure about your pick, last chance to lock in your pick). `on` (false = none of it), `maxCaps` (captions a video, 4), `capGap` (seconds between captions, 7).
 

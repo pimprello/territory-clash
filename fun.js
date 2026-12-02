@@ -6,9 +6,10 @@
 //              behind it and a cartoon sting under it (sfx/fun/*.wav, mixed by commentary.js); at most `maxCaps` a video, `capGap`
 //              seconds apart, never two at once
 //   reactions  each caption sends a few cartoon reaction faces (laughing, skull, shocked, fire) up the left edge, like a live chat
-//   the duck   every video hides one small golden rubber duck somewhere on the battlefield for about 1.5 s (rewatch bait: the
-//              description asks viewers to comment the time they spotted it)
-//   prompts    context prompts in their own lane, one at a time: "FIND THE HIDDEN GOLDEN DUCK" just after the fight starts, a like
+//   the duck   (2026-12-02, Rellz: "duck should be placed in the map like easter egg not on the screen more easter eggs") no
+//              longer popped over the screen: it and more secrets are hidden IN the map now (eggs.js, drawn in each game's world pass)
+//   prompts    context prompts in their own lane, one at a time: "SPOT THE HIDDEN EASTER EGGS" (an egg, not the duck, in its pill)
+//              just after the fight starts, a like
 //              prompt with a beating heart about a third in ("LIKE IF YOU'RE ENJOYING THE BATTLE"), and "STILL SURE ABOUT YOUR PICK?" about two thirds in (a re-hook
 //              where viewers tend to drop off)
 // Layout: in 1080x1920 units, inside YouTube's safe area (y 190-1560, 90 px from the sides, clear of the like/comment column right
@@ -67,6 +68,22 @@ function drawDuck(g, x, y, s, t, rainbow = false) {
   g.restore();
 }
 
+// a painted Easter egg, about 34 px tall at s = 1 (the prompt's icon), rocking a little
+function drawEgg(g, x, y, t, s = 1) {
+  g.save(); g.translate(x, y); g.scale(s, s); g.rotate(Math.sin(t * 3) * 0.12);
+  g.beginPath(); g.moveTo(0, -17); g.bezierCurveTo(10, -17, 13, 2, 12, 7); g.bezierCurveTo(11, 14, 6, 17, 0, 17); g.bezierCurveTo(-6, 17, -11, 14, -12, 7); g.bezierCurveTo(-13, 2, -10, -17, 0, -17); g.closePath();
+  g.fillStyle = '#FDE68A'; g.fill();
+  g.save(); g.clip();
+  g.fillStyle = '#F472B6'; g.fillRect(-14, -4, 28, 6);
+  g.fillStyle = '#60A5FA'; g.beginPath(); for (let i = 0; i < 6; i++) g.lineTo(-14 + i * 5.6, i % 2 ? 9 : 5); g.lineTo(14, 13); g.lineTo(-14, 13); g.closePath(); g.fill();
+  g.fillStyle = '#A78BFA'; for (const [dx, dy] of [[-5, -10], [4, -12], [6, -7], [-2, -14]]) { g.beginPath(); g.arc(dx, dy, 1.7, 0, Math.PI * 2); g.fill(); }
+  g.restore();
+  g.beginPath(); g.moveTo(0, -17); g.bezierCurveTo(10, -17, 13, 2, 12, 7); g.bezierCurveTo(11, 14, 6, 17, 0, 17); g.bezierCurveTo(-6, 17, -11, 14, -12, 7); g.bezierCurveTo(-13, 2, -10, -17, 0, -17); g.closePath();
+  g.lineWidth = 3; g.strokeStyle = '#1F1300'; g.stroke();
+  g.fillStyle = 'rgba(255,255,255,0.6)'; g.beginPath(); g.ellipse(-5, -8, 2.4, 4.5, 0.3, 0, Math.PI * 2); g.fill();
+  g.restore();
+}
+
 // cartoon reaction faces (no emoji fonts needed)
 function drawFace(g, kind, x, y, r) {
   g.save(); g.translate(x, y); g.lineWidth = 3; g.strokeStyle = '#1F1300'; g.lineJoin = 'round'; g.lineCap = 'round';
@@ -103,16 +120,15 @@ function create(o = {}) {
   const cues = o.cues || [], caps = [], bubbles = [];
   let seen = 0, lastCap = -99, quiet = false;
   const used = {};
-  // the duck: a time and a place, fixed by the seed; clear of the like/comment column and the very edges
+  // (the old on-screen duck: its dice still roll, so everything after them rolls as before; it is never drawn: eggs.js hides the
+  // duck in the map now)
   const dFrom = o.duck && o.duck.from != null ? o.duck.from : 9, dTo = o.duck && o.duck.to != null ? o.duck.to : 40;
   const duck = { t: dFrom + R() * Math.max(1, dTo - dFrom), x: 0, y: 0, dur: 1.5 };
   duck.x = box.x0 + 40 + R() * (box.x1 - box.x0 - 80); duck.y = box.y0 + 40 + R() * (box.y1 - box.y0 - 80);
   if (duck.y > 880) duck.x = Math.min(duck.x, 820);
   duck.flip = R() < 0.5;
-  duck.rainbow = R() < 0.1;   // one video in ten hides a rare rainbow duck instead
+  duck.rainbow = R() < 0.1;
   const prompts = (o.prompts || []).filter(p => p && p.at != null).sort((a, b) => a.at - b.at);
-  // (a rare rainbow duck: the prompt says so, so what's asked matches what's hidden)
-  if (duck.rainbow) for (const p of prompts) if (p.icon === 'duck') p.text = p.text.replace('GOLDEN', 'RAINBOW');
   for (let i = 1; i < prompts.length; i++) prompts[i].at = Math.max(prompts[i].at, prompts[i - 1].at + (prompts[i - 1].dur || 3) + 0.6);
   const laneY = o.laneY ?? 1225;
   // (2026-11-28, "ENTERTAINMENT!!!") a guest star: about one video in three, the narrator of another Clash channel drops in with
@@ -171,9 +187,9 @@ function create(o = {}) {
     if (k < 0 || k > dur) return;
     const a0 = clamp(Math.min(k / 0.3, (dur - k) / 0.35), 0, 1), a = a0 * a0 * (3 - 2 * a0), slide = (1 - ease(k / 0.35)) * -40;
     g.save(); g.globalAlpha = a; g.font = font(32, 800); g.textAlign = 'left'; g.textBaseline = 'middle';
-    const icon = p.icon === 'duck' ? 46 : p.icon === 'heart' || p.icon === 'star' ? 40 : 0, tw = Math.min(g.measureText(p.text).width, 640 - icon), w = tw + 44 + icon, h = 62, x = 100 + slide, y = laneY - h / 2;
+    const icon = p.icon === 'duck' || p.icon === 'egg' ? 44 : p.icon === 'heart' || p.icon === 'star' ? 40 : 0, tw = Math.min(g.measureText(p.text).width, 640 - icon), w = tw + 44 + icon, h = 62, x = 100 + slide, y = laneY - h / 2;
     rr(g, x, y, w, h, h / 2); g.fillStyle = 'rgba(8,11,20,0.9)'; g.fill(); g.lineWidth = 4; g.strokeStyle = p.col || '#FFC93C'; g.stroke();
-    if (p.icon === 'duck') drawDuck(g, x + 36, laneY + 3, 0.72, tv, duck.rainbow);
+    if (p.icon === 'duck' || p.icon === 'egg') drawEgg(g, x + 35, laneY + 1, tv);   // (a painted Easter egg: the duck is in the map now)
     else if (p.icon === 'star') {
       g.save(); g.translate(x + 33, laneY + 1); g.rotate(tv * 1.5); g.beginPath();
       for (let i = 0; i < 10; i++) { const r = i % 2 ? 7 : 16, an = i / 10 * Math.PI * 2 - Math.PI / 2; g.lineTo(Math.cos(an) * r, Math.sin(an) * r); }
@@ -197,12 +213,6 @@ function create(o = {}) {
       quiet = !!opt.quiet;
       while (seen < cues.length) take(cues[seen++]);
       g.save();
-      // the duck (under everything else of this layer)
-      const dk = tv - duck.t;
-      if (dk >= 0 && dk <= duck.dur) {   // (never held back by `quiet`: the description promises a duck, so it always shows; its window ends well before the end)
-        const a = clamp(Math.min(dk / 0.25, (duck.dur - dk) / 0.3), 0, 1);
-        g.globalAlpha = a; g.save(); g.translate(duck.x, duck.y); if (duck.flip) g.scale(-1, 1); drawDuck(g, 0, 0, 0.8, tv, duck.rainbow); g.restore(); g.globalAlpha = 1;
-      }
       // `hold` (2026-11-29): the game has a card of its own up next to the prompt lane (Army Clash's WHO WINS? poll), so the
       // lane waits: a prompt due now waits until it is free (the ones after it move up behind it), and one already up bows out
       // early with its usual fade. Nothing jumps.
@@ -237,12 +247,12 @@ function create(o = {}) {
       g.restore();
     },
     // the stings for commentary.js: [{ t, file }]
-    // the stings for commentary.js: [{ t, file }], with a soft quack as the duck appears (a clue for anyone listening)
-    stings() { return on ? caps.filter(c => c.sting).map(c => ({ t: c.t, file: `fun/${c.sting}.wav` })).concat([{ t: duck.t + 0.15, file: 'fun/quack.wav', gain: 0.6 }], extra) : o.extrasOnly ? extra.slice() : []; },
+    // the stings for commentary.js: [{ t, file }] (the duck's quack comes from eggs.js now, as it wakes up in the map)
+    stings() { return on ? caps.filter(c => c.sting).map(c => ({ t: c.t, file: `fun/${c.sting}.wav` })).concat(extra) : o.extrasOnly ? extra.slice() : []; },
     // a sting the game asks for at a moment of its own (e.g. crickets while Tower Clash skips a quiet stretch)
     sting(t, name, gain = 1) { if (on || o.extrasOnly) extra.push({ t, file: `fun/${name}.wav`, gain }); },
     get guest() { return guest; },
-    get on() { return on; },   // (false for the long battle's extrasOnly: no duck, so no duck line)
+    get on() { return on; },   // (false for the long battle's extrasOnly)
     // (when the mix couldn't fit the guest's line before the end, nothing may claim a guest dropped in)
     dropGuest() { guest = null; },
     // a prompt raised by the game when its moment comes (e.g. "LAST CHANCE TO LOCK IN YOUR PICK" a few seconds before the end);
@@ -257,12 +267,12 @@ function create(o = {}) {
     },
     guestLine() { return guest ? `⭐ Guest star: ${{ army: 'the royal announcer from Army Clash', tower: 'the fortune-teller witch from Tower Clash', territory: 'the royal herald from Territory Clash' }[guest.who]} dropped in on this one!` : ''; },
     duckLine() { return duck.rainbow ? '🌈 A RARE rainbow duck is hidden somewhere in this video. Spotted it? Comment the time!' : DUCK_LINE; },
-    meta() { return on ? { duckAt: Math.round(duck.t * 10) / 10, rainbow: duck.rainbow || undefined, guest: guest ? `${guest.t.toFixed(1)}s ${guest.who}` : undefined, captions: caps.map(c => `${c.t.toFixed(1)}s ${c.text}`), prompts: prompts.map(p => `${p.at.toFixed(1)}s ${p.text}`) } : null; },
+    meta() { return on ? { guest: guest ? `${guest.t.toFixed(1)}s ${guest.who}` : undefined, captions: caps.map(c => `${c.t.toFixed(1)}s ${c.text}`), prompts: prompts.map(p => `${p.at.toFixed(1)}s ${p.text}`) } : null; },
   };
 }
 
 // the line for the description (rewatch bait)
 const DUCK_LINE = '🦆 A tiny golden duck is hidden somewhere in this video. Spotted it? Comment the time!';
 
-module.exports = { create, drawDuck, drawFace, WORDS, WHAT, STING, DUCK_LINE };
+module.exports = { create, drawDuck, drawEgg, drawFace, WORDS, WHAT, STING, DUCK_LINE };
 

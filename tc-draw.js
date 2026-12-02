@@ -212,6 +212,9 @@ function drawWorld(g, s, theme, t, o = {}) {
   island(); g.lineWidth = 30 + 10 * br; g.strokeStyle = `rgba(235,250,255,${0.12 + 0.06 * br})`; g.stroke();
   g.save(); island(); g.setLineDash([10, 18]); g.lineDashOffset = -t * 14; g.lineWidth = 16; g.strokeStyle = 'rgba(255,255,255,0.32)'; g.stroke(); g.restore();
   island(); g.lineWidth = 10; g.strokeStyle = 'rgba(240,252,255,0.3)'; g.stroke();
+  // (2026-12-02) the Easter eggs (eggs.js, handed in by render.js as o.eggs): the golden duck and other secrets out on the open
+  // sea, past the foam, in the island's own coordinates (eggPlaces below); under the land and everything on it
+  if (o.eggs) o.eggs(g);
   // territories
   g.save(); island(); g.clip();
   // a hold two armies are pouring into can change hands every few hundredths of a second; the colour on screen follows the battle
@@ -748,4 +751,41 @@ function drawThumb(g, s, theme, meta) {
   g.restore(); g.textBaseline = 'alphabetic'; g.textAlign = 'left';
 }
 
-module.exports = { init, setScale, drawWorld, drawHUD, drawCrownSplit, drawThumb, crest, portrait, holdIcon, drawSky, skyOf, streamPos, mapPt, MAPZ, HUD_DY, W, H, canvas: (w, h) => { init(); return createCanvas(w, h); }, drawGuess };
+// (2026-12-02) where an Easter egg can hide (eggs.js): out on the open sea round the island, past the shallows and the foam but
+// not lost at the frame's edge, inside the part of the frame every phone shows (o.area, screen units; clear of the like/comment
+// column in a Short). In the island's own coordinates, as drawWorld draws them. Looks only (the egg's own dice R).
+function eggPlaces(s, o = {}) {
+  const coast = coastOf(s), n = coast.length, A = Object.assign({ x0: 140, y0: 490, x1: 940, y1: 1460 }, o.area || {}), col = o.column !== false;
+  const inside = (x, y) => { let c = false; for (let i = 0, j = n - 1; i < n; j = i++) { const a = coast[i], b = coast[j]; if ((a.y > y) !== (b.y > y) && x < (b.x - a.x) * (y - a.y) / (b.y - a.y) + a.x) c = !c; } return c; };
+  const dCoast = (x, y) => {
+    let d = Infinity;
+    for (let i = 0; i < n; i++) {
+      const a = coast[i], b = coast[(i + 1) % n], vx = b.x - a.x, vy = b.y - a.y, L2 = vx * vx + vy * vy || 1, k = Math.max(0, Math.min(1, ((x - a.x) * vx + (y - a.y) * vy) / L2));
+      d = Math.min(d, Math.hypot(x - a.x - vx * k, y - a.y - vy * k));
+    }
+    return d;
+  };
+  const free = (hab, x, y) => {
+    if (hab !== 'sea') return false;
+    const p = mapPt({ x, y });
+    if (p.x < A.x0 || p.x > A.x1 || p.y < A.y0 || p.y > A.y1 || (col && p.x > 840 && p.y > 880)) return false;
+    if (inside(x, y)) return false;
+    const d = dCoast(x, y);
+    return d > (o.near ?? 78) && d < (o.far ?? 300);
+  };
+  return {
+    free,
+    spot(hab, R) {
+      if (hab !== 'sea') return null;
+      for (let i = 0; i < 120; i++) {
+        // a point on screen, turned back into the island's coordinates
+        const sx = A.x0 + R() * (A.x1 - A.x0), sy = A.y0 + R() * (A.y1 - A.y0);
+        const x = BOARD.cx + (sx - BOARD.cx) / MAPZ, y = BOARD.cy + (sy - BOARD.cy - MAPDY) / MAPZ;
+        if (free('sea', x, y)) return { x, y };
+      }
+      return null;
+    },
+  };
+}
+
+module.exports = { eggPlaces, init, setScale, drawWorld, drawHUD, drawCrownSplit, drawThumb, crest, portrait, holdIcon, drawSky, skyOf, streamPos, mapPt, MAPZ, HUD_DY, W, H, canvas: (w, h) => { init(); return createCanvas(w, h); }, drawGuess };
