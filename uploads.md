@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-02 13:39 | This Map Changed Hands 138 Times 🤯 | Frostmere | https://youtube.com/shorts/iI7v4Ux8ASY |
 | 2026-12-01 21:32 | The Pact Lasted 13 Seconds 😳 | Tidecrown | https://youtube.com/shorts/zHYidonDSv8 |
 | 2026-12-01 17:31 | Hold The Hill For 25 Seconds To Win ⛰️ | Rosegarde | https://youtube.com/shorts/x5AGshO2Ofo |
 | 2026-12-01 13:32 | 7 Castles Fell... Who's Left Standing? 🏰 | Stormhowl | https://youtube.com/shorts/i0DzjCACXcM |
