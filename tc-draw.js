@@ -517,6 +517,7 @@ function emoteOf(s, i) {
   }
   return null;
 }
+const HUDPOP = new WeakMap();   // (the HUD's count pops: each war's own memory; looks only)
 function drawHUD(g, s, t, notice, smooth) {
   // (Rellz, 2026-11-21: "remove anything in the ui that is covered by the camera on top") nothing in the top 190 px, where a
   // phone's notch or camera island and YouTube's own top bar sit: the whole scoreboard, clock and notices sit HUD_DY lower
@@ -565,7 +566,14 @@ function drawHUD(g, s, t, notice, smooth) {
     if (em) { const k2 = (s.t - em.t) / 1.8, pz = k2 < 0.2 ? 0.4 + 0.6 * Math.min(1, k2 / 0.2) * 1.1 : 1; g.save(); g.globalAlpha = Math.max(0, Math.min(1, (1 - k2) * 4)); FUNF.drawFace(g, em.f, cx - colW / 2 + 12, 236 - 6 * Math.sin(k2 * Math.PI), 19 * pz); g.restore(); }
     g.textAlign = 'left'; const nm = k.short || k.name; fit(g, nm, big ? 42 : 34, colW - cw - 26, 20);
     text(g, nm, tx, 184, pal(k.key).l, INK, 7);
-    g.font = font(big ? 58 : 50); text(g, String(cnt), tx, 230, WHITE, INK, 8);
+    // (2026-12-02, the UI beautifier: looks only) the count pops when it changes: a quick bounce, gold for a gain, red for a loss
+    { let pm = HUDPOP.get(s); if (!pm) HUDPOP.set(s, pm = []); const pk = pm[i] || (pm[i] = { v: cnt, at: -9, up: true });
+      if (cnt !== pk.v) { pk.up = cnt > pk.v; pk.v = cnt; pk.at = t; }
+      const pa = t - pk.at, on = pa >= 0 && pa < 0.5, pz = on ? 1 + 0.3 * Math.sin(Math.PI * pa / 0.5) : 1, fs = big ? 58 : 50;
+      g.font = font(fs); const tw = g.measureText(String(cnt)).width;
+      // (the same place and baseline as before: left-aligned at tx, on the HUD's middle baseline at y 230)
+      const cy0 = g.textBaseline === 'middle' ? 230 : 230 - fs * 0.35, dy0 = 230 - cy0;
+      g.save(); g.translate(tx + tw / 2, cy0); g.scale(pz, pz); text(g, String(cnt), -tw / 2, dy0, on ? (pk.up ? GOLD : '#FF8A8A') : WHITE, INK, 8); g.restore(); }
     g.globalAlpha = 1;
   });
   // the land bar: every kingdom's share of the island, unclaimed land in grey in the middle

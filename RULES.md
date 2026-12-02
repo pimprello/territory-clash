@@ -46,4 +46,4 @@ The long-form video (`long.js`, every `everyDays` days at `hour`). `format`: `"o
 
 ## atmos (2026-12-01)
 
-The light over the battlefield (`atmos.js`, the same file in all three games; Rellz: "make everything more realistic in every aspect"): `on`, `strength` (1: how strong the shadows and the light are), `clouds` (4: how many cloud shadows drift over the field), `motes` (28: the dust in the sunlight), `speed` (16: how fast the clouds drift, in world units a second). Looks only; `ATMOS=0` turns it off for a test.
+The light over the battlefield (`atmos.js`, the same file in all three games; Rellz: "make everything more realistic in every aspect"): `on`, `strength` (1: how strong the shadows and the light are), `clouds` (4: how many cloud shadows drift over the field), `motes` (28: the dust in the sunlight), `speed` (16: how fast the clouds drift, in world units a second). (2026-12-02) The sun sits on the upper left (`sun` -1, where all the game's shadows already fall from; 1 = upper right); `shafts` (4: soft shafts of light slanting down from it; 0 = none); a pale haze lies over the far edge. Looks only; `ATMOS=0` turns it off for a test.

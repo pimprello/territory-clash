@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-02: the rest of the realism and UI pass (Shorts and long-form)
+
+Rellz: "make everything more realistic in every aspect ... ui beautifier" (1 Dec), then "finish all tasks" (2 Dec).
+
+- **One sun** (`atmos.js`, the same file in all three games): the light now always comes from the upper left, where every shadow in the three games already falls from (trees, rocks, creatures: down and to the right), so the warm side, the cool side and the shadows agree. New in the same pass, all looks only and painted into its quarter-size layer: soft **shafts of light** slanting down across the field from the sun, each breathing slowly (`rules.atmos.shafts`, 4; 0 = none), and a pale **haze** over the far (top) edge of the field.
+- **The HUD's counts pop** (`tc-draw.js`, looks only): when a kingdom's count changes it bounces, gold for a gain and red for a loss, in exactly its old place (each war keeps its own memory, so the cold open never makes the war's first count pop).
+
 ## 2026-12-02: a safety net for the long-form post
 
 - `long.js` (the same file in all three games): if the one long battle can't be made (both tries crashed) within 90 minutes (`rules.long.fallbackMinutes`), the video of several battles is made instead, so the long-form post is never missed. Tested by making the battle fail on purpose: both tries, then the switch.

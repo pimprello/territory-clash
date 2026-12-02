@@ -9,7 +9,7 @@
     ],
     "windowMinutes": 110
   },
-  "atmos": { "on": true, "strength": 1, "clouds": 4, "motes": 28, "speed": 16 },
+  "atmos": { "on": true, "strength": 1, "clouds": 4, "motes": 28, "speed": 16, "sun": -1, "shafts": 4 },
   "post": {
     "on": true,
     "bloom": 0.32,

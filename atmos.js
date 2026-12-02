@@ -2,9 +2,12 @@
 // all three games. Drawn in the world's weather pass (over the troops and buildings, under the names, bars and the UI), in the
 // world's own coordinates so it moves with the camera:
 //   - the shadows of a few high clouds drifting slowly across the ground with the wind
-//   - warm sunlight from one side of the field and a cool shade on the other
+//   - one sun, high on the upper left, where every shadow in the three games already falls from (trees, rocks, creatures,
+//     people: down and to the right): its warm light on that side, a cool shade on the other, and soft shafts of light
+//     slanting down across the field from it, breathing slowly
+//   - a pale haze over the far (top) edge of the field
 //   - motes of dust drifting through the sunlit side
-// The seed picks the sun's side, the wind and the clouds. Looks only: no dice of the battle, nothing the battle reads.
+// The seed picks the wind, the clouds and the shafts. Looks only: no dice of the battle, nothing the battle reads.
 // Speed: the clouds and the light are soft, so they're painted at a quarter of the size into a layer of their own (again only
 // when they've moved, every few frames) and laid over the field in one go.
 'use strict';
@@ -12,12 +15,13 @@ const { createCanvas } = require('canvas');
 
 function create(seed, o = {}) {
   const hh = k => { let x = ((seed >>> 0) ^ Math.imul(k + 1, 0x9E3779B9)) >>> 0; x = Math.imul(x ^ (x >>> 16), 0x45D9F3B); x = Math.imul(x ^ (x >>> 16), 0x45D9F3B); return ((x ^ (x >>> 16)) >>> 0) / 4294967296; };
-  const sun = hh(1) < 0.5 ? -1 : 1;                                   // the sun's side: -1 left, 1 right
+  const sun = o.sun ?? -1;                                            // the sun's side: -1 left (the shadows' side), 1 right
   const wa = (hh(2) - 0.5) * 1.4 + (hh(3) < 0.5 ? 0 : Math.PI);       // the wind's direction (mostly across the field)
   const wind = { x: Math.cos(wa), y: Math.sin(wa) * 0.6 }, speed = o.speed ?? 16;   // world units a second
   const strength = o.strength ?? 1;
   const clouds = Array.from({ length: o.clouds ?? 4 }, (_, i) => ({ u: hh(10 + i), v: hh(20 + i), r: 0.32 + 0.22 * hh(30 + i), sq: 0.5 + 0.3 * hh(40 + i), rot: (hh(50 + i) - 0.5) * 0.9, a: 0.1 + 0.05 * hh(60 + i) }));
   const motes = Array.from({ length: o.motes ?? 28 }, (_, i) => ({ u: hh(100 + i), v: hh(200 + i), r: 0.8 + 1.6 * hh(300 + i), a: 0.14 + 0.22 * hh(400 + i), ph: hh(500 + i) * 6.283, sp: 0.4 + 0.8 * hh(600 + i) }));
+  const shafts = Array.from({ length: o.shafts ?? 4 }, (_, i) => ({ u: 0.08 + 0.84 * ((i + hh(700 + i) * 0.7) / Math.max(1, o.shafts ?? 4)), w: 0.05 + 0.07 * hh(710 + i), a: 0.05 + 0.04 * hh(720 + i), ph: hh(730 + i) * 6.283, sp: 0.15 + 0.2 * hh(740 + i) }));
   let layer = null, lc = null, lastT = -1e9, lastKey = '';
   // the clouds' shadows and the light, in world units (into the quarter-size layer)
   function paint(g, R, t, K, span) {
@@ -36,6 +40,24 @@ function create(seed, o = {}) {
     lg.addColorStop(0, `rgba(255,196,120,${(0.11 * K).toFixed(3)})`); lg.addColorStop(0.45, 'rgba(255,196,120,0)');
     lg.addColorStop(0.7, 'rgba(40,70,150,0)'); lg.addColorStop(1, `rgba(40,70,150,${(0.08 * K).toFixed(3)})`);
     g.fillStyle = lg; g.fillRect(R.x, R.y, R.w, R.h);
+    // the shafts of light: long soft bands slanting down from the sun's corner, each breathing slowly
+    if (o.shafts !== 0) {
+      const ang = Math.atan2(R.h, R.w * 0.9) * (sun > 0 ? -1 : 1), len = Math.hypot(R.w, R.h) * 1.2;
+      for (const s of shafts) {
+        const bw = s.w * span, br = 0.55 + 0.45 * Math.sin(t * s.sp + s.ph), A = s.a * br * K; if (A < 0.004) continue;
+        const ox = sun > 0 ? R.x + R.w * (1 - s.u * 0.9) : R.x + R.w * s.u * 0.9 - R.w * 0.35, oy = R.y - R.h * 0.15;
+        g.save(); g.translate(ox, oy); g.rotate(sun > 0 ? Math.PI - ang : ang);
+        const sg = g.createLinearGradient(0, -bw / 2, 0, bw / 2);
+        sg.addColorStop(0, 'rgba(255,240,205,0)'); sg.addColorStop(0.5, `rgba(255,240,205,${A.toFixed(3)})`); sg.addColorStop(1, 'rgba(255,240,205,0)');
+        g.fillStyle = sg;
+        for (let k = 0; k < 4; k++) { g.globalAlpha = 1 - k * 0.24; g.fillRect(len * 0.22 * k, -bw / 2, len * 0.22 + 1, bw); }   // (strong near the sun, fading away from it)
+        g.globalAlpha = 1; g.restore();
+      }
+    }
+    // the haze over the far edge
+    const hz = g.createLinearGradient(0, R.y, 0, R.y + R.h * 0.3);
+    hz.addColorStop(0, `rgba(214,226,244,${(0.1 * K).toFixed(3)})`); hz.addColorStop(1, 'rgba(214,226,244,0)');
+    g.fillStyle = hz; g.fillRect(R.x, R.y, R.w, R.h * 0.3);
   }
   // R: the field { x, y, w, h } in world units; t: the clock (s); k: 0..1 (less at night, in a blackout...); op.span: the clouds'
   // scale (default the field's size); op.clip false: no edge (for a field that runs off the screen, so a cloud is never cut)
