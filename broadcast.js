@@ -187,6 +187,12 @@ function create(o) {
   const log = [];                   // [{ t (battle s), text, col, at (video s) }]
   const disp = {};                  // rolling numbers
   let phaseShown = -1, phaseAt = -9, modeWas = null, modeAt = 0, callQ = [], callNow = null, callIds = new Set();
+  // (2026-12-02, Rellz: "more enjoyable and entertaining ... more professional") the big moments get a lower third, the way a
+  // broadcast marks them: a chief or a titan falling, a last stand, a betrayal, a boss, a capital taken, overtime. An event is big
+  // when the game says so (e.big) or its words do (BIG); one at a time, 7 s or more apart, only while it is still news (3 s), never
+  // over a chapter card, a callout or the result
+  const BIG = /\b(FALLS|HAS FALLEN|LAST STAND|OVERTIME|TRAITORS?|BETRAY\w*|WIPED OUT|IS OUT|CAPITAL|THE BOSS|BOSS WAVE|SLAYER|MATCH POINT|BELOW 25)\b/;
+  let bigQ = [], bigNow = null, bigLast = -99;
   const roll = (key, v, vt) => { const d = disp[key]; if (d === undefined || !isFinite(d)) { disp[key] = v; disp[key + '@'] = vt; return v; } const k = 1 - Math.exp(-(vt - (disp[key + '@'] ?? vt)) * 9); disp[key] = d + (v - d) * (isFinite(k) ? cl(k) : 1); disp[key + '@'] = vt; return disp[key]; };
   const phaseAt0 = t => { let k = 0; for (let i = 0; i < phases.length; i++) if (t >= phases[i].t0 - 1e-6) k = i; return k; };
 
@@ -348,7 +354,7 @@ function create(o) {
   }
   // a callout card over the bottom of the battlefield (recaps, predictions), one at a time
   function callout(vt) {
-    if (!callNow && callQ.length && (vt - phaseAt > 3.2 || phaseShown < 0)) { callNow = Object.assign({ at: vt }, callQ.shift()); }
+    if (!callNow && !bigNow && callQ.length && (vt - phaseAt > 3.2 || phaseShown < 0)) { callNow = Object.assign({ at: vt }, callQ.shift()); }
     if (!callNow) return;
     const C = callNow, D = C.dur || 5, k = vt - C.at;
     if (k > D) { callNow = null; return; }
@@ -359,6 +365,25 @@ function create(o) {
     g.textAlign = 'center'; g.textBaseline = 'middle';
     fit(g, C.title || '', w - 60, 46); out(g, C.title || '', x + w / 2, y + 44, C.col || GOLD, 7);
     lines.forEach((l, i) => { fit(g, l, w - 60, 30, 700, false); g.fillStyle = WHITE; g.fillText(l, x + w / 2, y + 96 + i * 44); });
+    g.restore();
+  }
+  // the big moment's lower third: a dark glass band low on the battlefield with the side's colour down its edge, sliding in from
+  // the left and back out
+  function moment(vt, st) {
+    while (bigQ.length && vt - bigQ[0].at > 3) bigQ.shift();
+    if (!bigNow && bigQ.length && vt - phaseAt > 3.4 && !callNow && vt - bigLast > 12) { bigNow = Object.assign({}, bigQ.shift(), { at: vt }); bigLast = vt; if (st.onMoment) st.onMoment(vt); }
+    if (!bigNow) return;
+    const B = bigNow, D = 3.3, k = vt - B.at;
+    if (k > D) { bigNow = null; return; }
+    const kin = easeOut(k / 0.4), kout = k > D - 0.4 ? ease((k - (D - 0.4)) / 0.4) : 0, a = Math.min(1, k / 0.15, (D - k) / 0.25);
+    const w = Math.min(ARN.w - 60, 760), h = 96, x = ARN.x + 30 - (1 - kin) * (w * 0.35) - kout * (w * 0.35), y = ARN.y + ARN.h - h - 36;
+    g.save(); g.globalAlpha = cl(a);
+    glass(g, x, y, w, h, 18, 0.9, rgba(B.col || GOLD, 0.9));
+    rr(g, x + 10, y + 12, 8, h - 24, 4); g.fillStyle = B.col || GOLD; g.fill();
+    g.textAlign = 'left'; g.textBaseline = 'middle';
+    g.font = font(22, 800); g.fillStyle = GOLD; g.fillText('BIG MOMENT', x + 34, y + 28);
+    g.font = font(22, 700, false); g.textAlign = 'right'; g.fillStyle = rgba(WHITE, 0.7); g.fillText(mmss(B.t || 0), x + w - 24, y + 28);
+    g.textAlign = 'left'; fit(g, B.text, w - 64, 40); out(g, B.text, x + 34, y + 64, WHITE, 6);
     g.restore();
   }
   // the results card
@@ -404,7 +429,7 @@ function create(o) {
     else {
       // what's new: the graph's history, the log, a new phase, callouts
       if (st.share && (!hist.length || t - hist[hist.length - 1].t >= 0.5)) hist.push({ t, s: st.share.slice() });
-      for (const e of st.events || []) log.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt });
+      for (const e of st.events || []) { log.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); if (st.mode === 'live' && !st.result && (e.big || BIG.test(String(e.text || '').toUpperCase()))) bigQ.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); }
       if (log.length > 40) log.splice(0, log.length - 40);
       const pi = phases.length ? phaseAt0(t) : -1;
       // (st.hold: the battle hasn't started yet, e.g. Army Clash's charge: no chapter card or callout over it)
@@ -418,7 +443,7 @@ function create(o) {
       else rankList(LAY.list, st, vt);
       graph(st, t);
       events(LAY.events, vt);
-      if (st.mode === 'live') { chapter(vt); if (!st.hold) callout(vt); }
+      if (st.mode === 'live') { chapter(vt); if (!st.hold) { callout(vt); if (!st.result) moment(vt, st); } }
       if (st.result) results(st.result, vt);
     }
     // a quick fade from black at each change of layout (and at the very start)

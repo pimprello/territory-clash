@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-02 (night): mastered sound, the sound of the place, a big-moment lower third, and a sweep for bugs
+
+Rellz: "fix all visual bugs minor or major make the video more enjoyable and entertaining to watch and more realistic and better audio quality and more professional for both shorts and longs".
+
+- **Mastered sound** (`master.js`, new, the same in all three games; `rules.master`): every Short and every long is mastered before it goes into the video: a high-pass at 28 Hz, a gain to -14 LUFS (the loudness YouTube plays at) and an oversampled true-peak limiter at -1.5 dBTP, then AAC at 384 kbps, 48 kHz (it was 160 kbps for Shorts and 192 kbps for longs). Measured before: the loudness drifted between -15.8 and -12.3 LUFS from video to video and peaks touched 0 dBFS, which clips once YouTube re-encodes.
+- **The sound of the place** (`ambience.js`, new, the same in all three games; `rules.ambience`): a quiet bed under every video, about 13 dB under the music: waves round Territory Clash's island and on the beach maps, wind on snow, canyon and dunes, birdsong in forests and jungles, a crackling fire in bombed cities and furnaces, crickets in graveyards and swamps, a low hum in space. Its own dice; sound only.
+- **Longs: the big-moment lower third** (`broadcast.js`, the same in all three games): when something big happens (a capital falls, a last stand, a boss, traitors, a slayer, a wipe-out, match point, the base below 25%), a broadcast-style band slides up at the foot of the battlefield: BIG MOMENT, the clock time and what happened, in that side's colour, with a soft whoosh. At most one every 12 s, never over a chapter change or a callout, only while the battle is live. Tower Clash marks its big cards (not the chapter ones), Territory Clash its notices of weight 9 and up.
+- **Bugs fixed** (found in a frame-by-frame sweep of full test Shorts of all three games):
+  - Tower Clash: the scoreboard read WAVE 6/7 under a WAVE 5 card during the fast-forward. A wave's card still on screen now fades out (0.4 s, after at least 0.6 s on screen) as soon as the next wave starts, so the card and the counter always agree (`td.js` `card`).
+  - Army and Tower Clash: tactic tags (HOLD THE LINE!, FALL BACK...) could sit on top of the CHAMPION and hero names; the name tags now also make room for the tags shown in the last quarter-second (`engine.js`).
+  - Army and Tower Clash: fog weather was drawn as flat grey ovals with hard edges; now soft fog banks that fade out at their edges (`engine.js` `fogBank`).
+  - Army and Tower Clash: wild monsters' banners read MONSTERS ANCIENT TITAN · PHASE 2 and MONSTERS DRAGON SLAIN; now WILD ANCIENT TITAN · PHASE 2 and WILD DRAGON SLAIN (the neutral side's name, `TEAMS[MONSTERS].name`).
+  - Army Clash: a drawn duel says THE DUEL IS A DRAW: CHARGE! (it said NO WINNER: CHARGE!).
+  - Territory Clash: a notice about a town must still be true while it is on screen. A test showed EMBERHOLD RETAKES CINDERKEEP! 1.6 s late (it waited its turn behind LAST ORDERS), after Verdance had taken the town back and Emberhold had no land left (the scoreboard read 0). A town's notice is now dropped if the town changes hands again before the notice goes, and a kingdom's if the kingdom is already out (`pick.js` `beats`).
+- From the next posts (the Shorts from 13:00 on 3 Dec, the long on 5 Dec); posted videos don't change.
+
 ## 2026-12-02 (evening): Easter eggs hidden in the map
 
 Rellz: "duck should be placed in the map like easter egg not on the screen more easter eggs".

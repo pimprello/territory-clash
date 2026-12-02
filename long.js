@@ -717,7 +717,10 @@ async function mainOne() {
   // 4. one file, encoded once (the parts are decoded and joined, so they never need to match)
   const list = path.join(WORK, 'list.txt'); fs.writeFileSync(list, segs.map(f => `file '${f}'`).join('\n'));
   const final = path.join(OUT, G.file);
-  if (!sh('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', final])) throw new Error('joining the long-form video failed');
+  if (!sh('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', final])) throw new Error('joining the long-form video failed');
+  // (2026-12-02) the finishing pass for the sound (master.js, the same in all three games): the title card, the battle and the
+  // outro mastered as one, at -14 LUFS with the peaks under -1.5 dBTP (the picture is copied, not re-encoded)
+  { const mr = require('./master.js').mp4(final); console.log(mr.ok ? `Master: ${mr.before.I.toFixed(1)} LUFS, peak ${mr.before.TP.toFixed(1)} dBTP -> -14 LUFS` : 'Master: skipped (the joined sound is kept)'); }
   // chapters: YouTube wants 0:00 first, three or more, each at least 10 s
   const ch = [{ at: 0, name: 'Intro: the stakes' }];
   const endAll = off + bDur + (oOk ? probe(outro) : 0);   // (the result's chapter runs on into the outro)
@@ -760,7 +763,7 @@ async function mainOne() {
 
 // ----- 4) put it together -----
 const POST = require('./post.js'), POSTVF = POST.vf(rules, 1920, 1080, '', { game: GAME });   // (2026-12-01: the cards get the same finishing look)
-const ENC = ['-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2'];
+const ENC = ['-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000', '-ac', '2'];
 async function main() {
   // (2026-12-01) one long battle by default; rules.long.format "many" (or LONG_FORMAT=many) = the old video of several battles
   if ((process.env.LONG_FORMAT || L.format || 'one') === 'one') {
@@ -815,6 +818,7 @@ async function main() {
   const list = path.join(WORK, 'list.txt'); fs.writeFileSync(list, segs.map(s => `file '${s}'`).join('\n'));
   const final = path.join(OUT, G.file);
   if (!sh('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', '-movflags', '+faststart', final])) throw new Error('concat failed');
+  { const mr = require('./master.js').mp4(final); console.log(mr.ok ? `Master: ${mr.before.I.toFixed(1)} LUFS -> -14 LUFS` : 'Master: skipped'); }   // (2026-12-02: the sound mastered as one)
   // chapters (YouTube needs 0:00 first, three or more, each at least 10 s)
   let at = 0; const chapters = metas.map((m, i) => { const line = `${fmt(at)} Battle ${i + 1}: ${m.matchup || ''}`; at += spans[i]; return line; });
   chapters.push(`${fmt(at)} How many did you get right?`);

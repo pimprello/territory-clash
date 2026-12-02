@@ -87,15 +87,16 @@ function beats(s) {
   const K = s.K, C = s.cells, L = s.log, nm = k => kShort(s.kingdoms ? s.kingdoms[k] : K[k].key);
   const N = []; // notices: one at a time (rules.ui.noStack), at least 2.4 s apart, most important first
   const add = (t, w, text, kind, extra) => N.push(Object.assign({ t, w, text, kind }, extra || {}));
-  let firstCap = true;
+  let firstCap = true, li = -1;
   for (const e of L) {
+    li++;
     const a = e.k != null && e.k >= 0 ? K[e.k] : null, b = e.k2 != null && e.k2 >= 0 ? K[e.k2] : null;
     const A = a ? (a.short || a.name) : '', B = b ? (b.short || b.name) : '';
     switch (e.kind) {
-      case 'capture': if (firstCap && e.k2 != null) { firstCap = false; add(e.t, 5, `FIRST BLOOD: ${A} TAKES ${C[e.cell].name}`, 'first'); } else if (e.type === 'crown') add(e.t, 9, `${A} SEIZES THE GREAT CROWN!`, 'crown'); else if (e.k2 >= 0 && e.type === 'fort') add(e.t, 4, `${A} STORMS ${C[e.cell].name}`, 'fort'); break;
+      case 'capture': if (firstCap && e.k2 != null) { firstCap = false; add(e.t, 5, `FIRST BLOOD: ${A} TAKES ${C[e.cell].name}`, 'first'); } else if (e.type === 'crown') add(e.t, 9, `${A} SEIZES THE GREAT CROWN!`, 'crown', { cell: e.cell, li }); else if (e.k2 >= 0 && e.type === 'fort') add(e.t, 4, `${A} STORMS ${C[e.cell].name}`, 'fort'); break;
       // (2026-11-29) a kingdom taking its own capital back says so (a test read CAPITAL FALLS! STORMHOWL TAKES HOWLMARCH when
       // Stormhowl won back its own seat)
-      case 'capital': add(e.t, 10, s.caps && s.caps[e.k] === e.cell ? `${A} RETAKES ${C[e.cell].name}!` : `CAPITAL FALLS! ${A} TAKES ${C[e.cell].name}`, 'capital', { k: e.k, k2: e.k2 }); break;
+      case 'capital': add(e.t, 10, s.caps && s.caps[e.k] === e.cell ? `${A} RETAKES ${C[e.cell].name}!` : `CAPITAL FALLS! ${A} TAKES ${C[e.cell].name}`, 'capital', { k: e.k, k2: e.k2, cell: e.cell, li }); break;
       case 'out': break;
       case 'landless': add(e.t, 9, `${A} HAS NO LAND LEFT`, 'out', { k: e.k }); break;
       case 'betrayal': add(e.t, 10, `BETRAYAL! ${A} TURNS ON ${B}`, 'betrayal'); break;
@@ -148,10 +149,17 @@ function beats(s) {
   // LEAD while the scoreboard read 6 to 9 (the lead had flipped back while the notice waited its turn). The snapshots (every
   // 0.5 s) must show that kingdom alone at the top from when it appears until it goes.
   const holds = (n, t) => n.kind !== 'lead' || (s.snaps || []).filter(p => p.t >= t - 0.25 && p.t <= t + 2.5).every(p => p.sc[n.k] > Math.max(...p.sc.filter((_, j) => j !== n.k)));
+  // (2026-12-02) so must a notice about who holds a town, and one about a kingdom: a test showed EMBERHOLD RETAKES CINDERKEEP
+  // 1.6 s after it happened (it waited its turn behind LAST ORDERS), when Verdance had already taken the town back and Emberhold
+  // had no land left (the scoreboard read 0). A town's notice is dropped if the town changes hands again before the notice has
+  // gone (rules.ui.noticeSeconds), and a kingdom's if the kingdom is already out when it would appear.
+  const SHOWN = (RU.ui || {}).noticeSeconds || 2.2, flipsOf = {}, outAt = {};
+  L.forEach((e, j) => { if ((e.kind === 'capture' || e.kind === 'capital') && e.cell != null) (flipsOf[e.cell] = flipsOf[e.cell] || []).push([j, e.t]); if ((e.kind === 'landless' || e.kind === 'out') && e.k != null && outAt[e.k] == null) outAt[e.k] = e.t; });
+  const stays = (n, t) => !(n.cell != null && n.li != null && (flipsOf[n.cell] || []).some(([j, x]) => j > n.li && x <= t + SHOWN)) && !(n.k != null && n.kind !== 'out' && outAt[n.k] != null && outAt[n.k] <= t);
   const kept = [];
   // (2026-12-02) the war's own length: a long war's news runs to its end (the Shorts' wars are FIGHT, 60 s)
   const FT = s.FIGHT || FIGHT;
-  for (const n of N) for (let d = 0; d <= 2.0; d += 0.2) { const t = n.t + d; if (t < FT - 0.3 && kept.every(k => Math.abs(k.t - t) >= 2.4) && holds(n, t)) { kept.push(Object.assign(n, { t: +t.toFixed(2), late: d > 0 ? +d.toFixed(1) : 0 })); break; } }
+  for (const n of N) for (let d = 0; d <= 2.0; d += 0.2) { const t = n.t + d; if (t < FT - 0.3 && kept.every(k => Math.abs(k.t - t) >= 2.4) && holds(n, t) && stays(n, t)) { kept.push(Object.assign(n, { t: +t.toFixed(2), late: d > 0 ? +d.toFixed(1) : 0 })); break; } }
   kept.sort((x, y) => x.t - y.t);
   return kept.filter((n, i) => !i || n.text !== kept[i - 1].text);
 }

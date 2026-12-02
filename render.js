@@ -17,6 +17,8 @@ const D = require('./tc-data.js');
 const P = require('./pick.js');
 const DR = require('./tc-draw.js');
 const { TCSim, FIGHT: FIGHT0, DT } = require('./tc-sim.js');
+const Ambience = require('./ambience.js');   // (2026-12-02) the quiet sound of the place under the music: sea, wind, forest, fire...
+const Master = require('./master.js');   // (2026-12-02) the finishing pass for the sound: -14 LUFS, true peak, AAC 384k
 const Eggs = require('./eggs.js');   // (2026-12-02) the Easter eggs hidden in the map: the golden duck and more out at sea (looks only)
 const Fun = require('./fun.js');   // (2026-11-28) the fun layer: captions, reaction faces, the hidden duck, prompts (looks and sound only)
 const { daySlots, readJsonl } = require('./plan-day.js');
@@ -364,13 +366,14 @@ async function main() {
       });
       st.share = s.K.map((_, i) => s.cellsOf(i).length / Math.max(1, tot));
       st.events = [];
-      for (; bcNote < plan.notices.length && plan.notices[bcNote].t <= s.t; bcNote++) { const n = plan.notices[bcNote], k = n.k != null ? n.k : null; st.events.push({ t: n.t, text: String(n.text).toUpperCase().slice(0, 48), col: k != null && s.K[k] ? pal(k).c : GOLDC }); }
+      for (; bcNote < plan.notices.length && plan.notices[bcNote].t <= s.t; bcNote++) { const n = plan.notices[bcNote], k = n.k != null ? n.k : null; st.events.push({ t: n.t, text: String(n.text).toUpperCase().slice(0, 48), col: k != null && s.K[k] ? pal(k).c : GOLDC, big: (n.w || 0) >= 9 }); }
       st.callouts = [];
       const alive = live.filter(Boolean).length, lead = s.leader >= 0 ? s.K[s.leader] : null;
       if (t > 6) st.callouts.push({ id: 'stakes', title: `${s.K.length} KINGDOMS · ${tot} HOLDS`, lines: ['THE LAST KINGDOM STANDING RULES THE ISLAND', `OR THE MOST LAND WHEN THE WAR ENDS AT ${mm(FIGHT)}`], col: GOLDC, dur: 6 });
       if (t > BC_T * 0.5) st.callouts.push({ id: 'half', title: 'HALFWAY REPORT', lines: [`${alive} KINGDOM${alive === 1 ? '' : 'S'} STILL STANDING`, lead ? `${(lead.short || lead.name).toUpperCase()} HOLDS THE MOST LAND RIGHT NOW` : 'NOBODY LEADS YET'], col: '#7DD3FC', dur: 6 });
       if (t > BC_T * 0.8) st.callouts.push({ id: 'pick', title: 'LOCK IN YOUR PREDICTION', lines: ['THE WAR IS NEARLY DECIDED', 'WHO RULES THE ISLAND? COMMENT NOW'], col: '#FDA4AF', dur: 5 });
       st.onPhase = (pi, at) => { bcChapters.push({ name: bcPhases[pi].name, at }); bcStings.push([at, 'whoosh', 0.45], [at + 0.38, 'impact', 0.42]); };
+      st.onMoment = at => { bcStings.push([at, 'whoosh', 0.3]); };   // (2026-12-02: a big moment's lower third slides in)
       if (s.done && bcOut) {
         if (bcResultAt == null) { bcResultAt = vt + (bcRpS || 0) + 0.2; bcChapters.push({ name: 'The result', at: vt }); bcStings.push([bcResultAt, 'tada', 0.4]); }
         const w = s.K[s.winner], left = s.cellsOf(s.winner).length;
@@ -741,9 +744,16 @@ async function main() {
       console.log(`Music: ${mp.style}, ${mp.bpm} bpm`);
     }
     const wav = path.join(OUT, 'sound.wav'), final = path.join(OUT, 'territory-clash.mp4');
+    // (2026-12-02, Rellz: "more realistic and better audio quality") the sound of the place under everything (ambience.js, the
+    // same in all three games: sea, wind, forest, fire, night, space), quiet: about 13 dB under the music
+    { const AMB = rules.ambience || {}; if (AMB.on !== false) { try { const b = Ambience.bed({ map: AMB.map || 'sea', seconds: frames / SR, sr: SR, seed: plan.seed, level: AMB.level ?? -35 }); Ambience.addTo(mixed, b); console.log(`Ambience: ${b.kind}`); } catch (e) { console.log('Ambience skipped:', e.message); } } }
     writeWav(wav, mixed.L, mixed.R, frames);
-    await ffmpeg(['-i', silent, '-i', wav, '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-t', DUR.toFixed(3), '-movflags', '+faststart', final]).done;
-    fs.rmSync(silent); fs.rmSync(wav);
+    // (2026-12-02, Rellz: "better audio quality and more professional") the finishing pass for the sound (master.js, the same in
+    // all three games): a steady gain to -14 LUFS, peaks under -1.5 dBTP, AAC at 384 kb/s; the plain mix if it fails
+    const MSR = rules.master || {}, mst = MSR.on === false ? { file: wav, ok: false } : Master.wav(wav, path.join(OUT, 'sound-master.wav'), { I: MSR.lufs, TP: MSR.truePeak });
+    if (mst.ok) console.log(`Master: ${mst.before.I.toFixed(1)} LUFS, peak ${mst.before.TP.toFixed(1)} dBTP -> -14 LUFS (gain ${mst.gain.toFixed(1)} dB)`);
+    await ffmpeg(['-i', silent, '-i', mst.file, '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', ...Master.AAC, '-t', DUR.toFixed(3), '-movflags', '+faststart', final]).done;
+    fs.rmSync(silent); fs.rmSync(wav); if (mst.ok) fs.rmSync(mst.file, { force: true });
   }
   // ----- title, description and tags (from the plan: true, never the result) -----
   // (2026-11-29) for the long-form video's landscape layout (long.js): when the war itself starts (after the face-off and READY...
