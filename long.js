@@ -744,7 +744,17 @@ const POST = require('./post.js'), POSTVF = POST.vf(rules, 1920, 1080, '', { gam
 const ENC = ['-c:v', 'libx264', '-preset', process.env.LONG_PRESET || 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2'];
 async function main() {
   // (2026-12-01) one long battle by default; rules.long.format "many" (or LONG_FORMAT=many) = the old video of several battles
-  if ((process.env.LONG_FORMAT || L.format || 'one') === 'one') return mainOne();
+  if ((process.env.LONG_FORMAT || L.format || 'one') === 'one') {
+    // (2026-12-02) a safety net: if the one long battle can't be made (both tries crashed) and there's still time, the video of
+    // several battles is made instead, so the long-form post is never missed
+    const tf = Date.now();
+    try { return await mainOne(); } catch (e) {
+      const mins = (Date.now() - tf) / 60000;
+      console.log(`::warning title=Long-form::the one long battle failed after ${mins.toFixed(0)} min: ${e && e.message}`);
+      if (mins > (L.fallbackMinutes ?? 90) || process.env.LONG_REUSE) throw e;
+      console.log('::warning title=Long-form::making the video of several battles instead');
+    }
+  }
   const t0 = Date.now();
   const metas = process.env.LONG_REUSE ? fs.readdirSync(WORK).filter(f => /^m\d+\.json$/.test(f)).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1))).map(f => JSON.parse(fs.readFileSync(path.join(WORK, f), 'utf8'))) : renderBattles();
   const segs = [], spans = [];

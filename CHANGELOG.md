@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02: a safety net for the long-form post
+
+- `long.js` (the same file in all three games): if the one long battle can't be made (both tries crashed) within 90 minutes (`rules.long.fallbackMinutes`), the video of several battles is made instead, so the long-form post is never missed. Tested by making the battle fail on purpose: both tries, then the switch.
+
 ## 2026-12-01: one long battle for the long-form videos, and a finishing pass on every frame
 
 Rellz: "majore ui updates across all 3 games longs and shorts and also add post processing to make it look better also make everything more realistic in every aspect ... this applies for long, shorts and all clash games and dont make it 7 battles 1 vid long make it 1 long battle with visible and understandable progression it should be a different style video to shorts"
