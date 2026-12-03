@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-03 21:54 | 3 Kingdoms. 60 Seconds. Only 1 Rules 👑 | Tidecrown | https://youtube.com/shorts/qMTmNgZczUA |
 | 2026-12-03 17:35 | Two Kingdoms Team Up... What Could Go Wrong? 🤝 | Sunspire | https://youtube.com/shorts/HvOVQhsSfPI |
 | 2026-12-03 13:40 | Only ONE Kingdom Can Rule This Island 👑 | Duskveil | https://youtube.com/shorts/rSkJkul710g |
 | 2026-12-02 21:41 | The Treasure Chest Was A MIMIC 😂 | Rosegarde | https://youtube.com/shorts/8510So_1vYg |
