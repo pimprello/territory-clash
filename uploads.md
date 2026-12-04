@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-04 17:26 | The Lead Keeps Changing And I Can't Cope 😭 | Bramblemoor | https://youtube.com/shorts/3rOwO4qeyKg |
 | 2026-12-04 13:44 | The Lead Changed 11 Times 🤯 | Tidecrown | https://youtube.com/shorts/zZUGjyC_UV0 |
 | 2026-12-03 21:54 | 3 Kingdoms. 60 Seconds. Only 1 Rules 👑 | Tidecrown | https://youtube.com/shorts/qMTmNgZczUA |
 | 2026-12-03 17:35 | Two Kingdoms Team Up... What Could Go Wrong? 🤝 | Sunspire | https://youtube.com/shorts/HvOVQhsSfPI |
