@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-05 21:35 | RATS Invaded The Map?! 🐀 | Sunspire | https://youtube.com/shorts/9hXRIgHcWV0 |
 | 2026-12-05 17:40 | New Landlord Just Dropped 🏰😂 | Verdance | https://youtube.com/shorts/BW3H6feVQQ0 |
 | 2026-12-05 13:32 | Tug Of War... For A Whole Island 🪢 | The gilded throne | https://youtube.com/shorts/o_qHlUXjPhI |
 | 2026-12-04 21:31 | A Ghost Knight Led The Charge 👻 | Emberhold | https://youtube.com/shorts/aLt9e7j1x68 |
