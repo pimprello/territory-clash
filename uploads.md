@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-06 13:40 | Can YOU Predict This Map? 🤔 | Stormhowl | https://youtube.com/shorts/Pmtgv_G53D8 |
 | 2026-12-05 21:35 | RATS Invaded The Map?! 🐀 | Sunspire | https://youtube.com/shorts/9hXRIgHcWV0 |
 | 2026-12-05 17:40 | New Landlord Just Dropped 🏰😂 | Verdance | https://youtube.com/shorts/BW3H6feVQQ0 |
 | 2026-12-05 13:32 | Tug Of War... For A Whole Island 🪢 | The gilded throne | https://youtube.com/shorts/o_qHlUXjPhI |
