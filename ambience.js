@@ -65,11 +65,14 @@ function bed(o = {}) {
   } else {
     // wind (and the forest's breeze, the night's, the fire's): noise through a band-pass whose pitch and loudness wander in gusts
     const bl = svf(sr), br2 = svf(sr), gust = wander(R, sr, kind === 'wind' ? 2.6 : 4), pitch = wander(R, sr, 3.3);
+    // (2026-12-06) now and then a real gust: the wind swells for a few seconds, higher and louder, then dies back
+    const swells = []; for (let t = 4 + R() * 6; t < n / sr; t += 9 + R() * 12) swells.push([t, 2.5 + R() * 2.5]);
+    const swellAt = t => { let v = 0; for (const [a, d] of swells) { const u = (t - a) / d; if (u > 0 && u < 1) v = Math.max(v, Math.sin(Math.PI * u) ** 2); } return v; };
     const wv = kind === 'wind' ? 1 : kind === 'fire' ? 0.25 : 0.45;
     const rumble = kind === 'fire' ? brownGen(rng(stir(o.seed ^ 0x44))) : null, rk = lpK(140, sr); let rl = 0;
     for (let i = 0; i < n; i++) {
-      if ((i & 63) === 0) { const fc = 280 + 700 * pitch(); bl.set(fc, 1.1); br2.set(fc * 1.07, 1.1); }
-      const gv = 0.25 + 0.75 * Math.pow(gust(), 1.5);
+      let sw = 0; if ((i & 63) === 0) { sw = kind === 'wind' || kind === 'forest' ? swellAt(i / sr) : 0; const fc = 280 + 700 * pitch() + 260 * sw; bl.set(fc, 1.1); br2.set(fc * 1.07, 1.1); bl.sw = sw; }
+      const gv = (0.25 + 0.75 * Math.pow(gust(), 1.5)) * (1 + 0.9 * (bl.sw || 0));
       const x = bl.step(P1() * 3) * gv * wv, y = br2.step(P2() * 3) * gv * wv;
       let lo = 0; if (rumble) { rl += rk * (rumble() - rl); lo = rl * 0.9; }
       L[i] = x + lo; Rt[i] = y + lo;
@@ -113,15 +116,159 @@ function bed(o = {}) {
       }
     }
   }
-  // the level: RMS set to o.level dBFS (-32), then a fade in and a fade out
+  // the level: RMS set to o.level dBFS (-32); then the extras of the place and the weather, at their own levels against it
   let ss = 0; for (let i = 0; i < n; i += 7) ss += L[i] * L[i] + Rt[i] * Rt[i];
-  const rms = Math.sqrt(ss / (2 * Math.ceil(n / 7))) || 1, gain = Math.pow(10, (o.level ?? -32) / 20) / rms;
+  const rms = Math.sqrt(ss / (2 * Math.ceil(n / 7))) || 1, lv = Math.pow(10, (o.level ?? -32) / 20), gain = lv / rms;
+  for (let i = 0; i < n; i++) { L[i] *= gain; Rt[i] *= gain; }
+  const ex = extrasOf(kind, o), X = { L, R: Rt, n, sr, lv, R0: rng(stir((o.seed >>> 0) ^ 0x5EC0DE)), seed: o.seed >>> 0 };
+  for (const e of ex) { try { EXTRA[e](X, o); } catch (err) { /* an extra never stops the sound */ } }
+  // a fade in and a fade out
   const fi = Math.round((o.fadeIn ?? 0.6) * sr), fo = Math.round((o.fadeOut ?? 1.2) * sr);
   for (let i = 0; i < n; i++) {
     const e = Math.min(1, i / Math.max(1, fi), (n - 1 - i) / Math.max(1, fo));
-    L[i] *= gain * e; Rt[i] *= gain * e;
+    L[i] *= e; Rt[i] *= e;
   }
-  return { L, R: Rt, kind };
+  return { L, R: Rt, kind, extras: ex };
+}
+
+// ----- the extras (2026-12-06, Rellz: "make it more realistic"): each writes into the bed at its own level against the bed's (X.lv)
+// which ones: the place's own (gulls by the sea, frogs in a swamp, owls at night, more birds in a forest) and the weather's (rain,
+// thunder); o.extras adds to them, o.noExtras turns them off
+function extrasOf(kind, o) {
+  if (o.noExtras) return [];
+  const m = String(o.map || '').toLowerCase(), ex = [];
+  if (kind === 'sea') ex.push('gulls');
+  if (m === 'swamp' || m === 'saltreach') ex.push('frogs');
+  if (kind === 'night' || o.night) ex.push('owls');
+  if (kind === 'forest') ex.push('songbirds');
+  if (o.rain) ex.push('rain');
+  if (o.storm) ex.push('thunder');
+  for (const e of o.extras || []) if (!ex.includes(e)) ex.push(e);
+  return ex.filter(e => EXTRA[e]);
+}
+// a one-shot sound written into the bed: f(k, u) gives the sample at k (u = 0..1 through it), panned
+function put(X, at, secs, pan, amp, f) {
+  const s0 = Math.round(at * X.sr), len = Math.round(secs * X.sr), lv = X.lv * amp;
+  for (let k = 0; k < len && s0 + k < X.n; k++) { if (s0 + k < 0) continue; const v = f(k, k / len) * lv; X.L[s0 + k] += v * (1 - pan); X.R[s0 + k] += v * pan; }
+}
+const EXTRA = {
+  // gulls: a falling "kee-ow" with a rough edge, now and then, somewhere over the water
+  gulls(X) {
+    const R = X.R0; let t = 2 + R() * 4;
+    while (t < X.n / X.sr - 1) {
+      const f0 = 1500 + R() * 600, calls = 1 + Math.floor(R() * 3), pan = 0.15 + R() * 0.7;
+      for (let c = 0; c < calls; c++) put(X, t + c * 0.42, 0.34, pan, 2 + R() * 0.8, (k, u) => {
+        const f = f0 * (u < 0.25 ? 1 + u * 0.6 : 1.15 - (u - 0.25) * 0.55), ph = TAU * f * k / X.sr, e = Math.sin(Math.PI * Math.min(1, u * 1.2)) ** 1.5;
+        return (Math.sin(ph) + 0.35 * Math.sin(2 * ph) + 0.18 * Math.sin(3 * ph)) * e * 0.5;
+      });
+      t += 4 + R() * 9;
+    }
+  },
+  // frogs: deep croaks in little runs, from two places
+  frogs(X) {
+    const R = X.R0;
+    for (const pan of [0.3, 0.75]) {
+      let t = 1 + R() * 3; const f0 = 120 + R() * 90;
+      while (t < X.n / X.sr - 1) {
+        const run = 2 + Math.floor(R() * 4);
+        for (let r = 0; r < run; r++) put(X, t + r * 0.24, 0.16, pan, 3.2, (k, u) => {
+          const ph = TAU * f0 * (1 + 0.2 * (1 - u)) * k / X.sr, buzz = Math.sin(TAU * 34 * k / X.sr) > 0 ? 1 : 0.4;
+          return (Math.sin(ph) + 0.5 * Math.sin(2 * ph + 0.3) + 0.3 * Math.sin(3 * ph)) * buzz * Math.sin(Math.PI * u) * 0.5;
+        });
+        t += 2.5 + R() * 5;
+      }
+    }
+  },
+  // owls: hoo... hoo-hoo, far off
+  owls(X, o) {
+    const R = X.R0, from = Math.max(1.5, o.nightFrom || 0); let t = from + R() * 5;
+    while (t < X.n / X.sr - 2) {
+      const f0 = 330 + R() * 90, pan = 0.2 + R() * 0.6;
+      for (const [dt, d] of [[0, 0.42], [0.75, 0.2], [1.02, 0.5]]) put(X, t + dt, d, pan, 2.4, (k, u) => {
+        const f = f0 * (1 + 0.04 * Math.sin(u * Math.PI)), e = Math.sin(Math.PI * u) ** 1.2;
+        return (Math.sin(TAU * f * k / X.sr) + 0.12 * Math.sin(TAU * 2 * f * k / X.sr)) * e * 0.7;
+      });
+      t += 9 + R() * 10;
+    }
+  },
+  // more birds in the woods: a warbling trill and a two-note whistle (the bed already has the chirps)
+  songbirds(X) {
+    const R = X.R0; let t = 2.5 + R() * 4;
+    while (t < X.n / X.sr - 1.5) {
+      const pan = R(), amp = 0.5 + R() * 0.4;
+      if (R() < 0.5) {
+        const f0 = 2600 + R() * 1200, len = 0.6 + R() * 0.5;
+        put(X, t, len, pan, amp, (k, u) => { const f = f0 * (1 + 0.12 * Math.sin(TAU * 22 * u * len)), e = Math.sin(Math.PI * u) ** 0.8; return Math.sin(TAU * f * k / X.sr) * e * 0.5; });
+      } else {
+        const f0 = 1800 + R() * 700;
+        put(X, t, 0.22, pan, amp, (k, u) => Math.sin(TAU * f0 * k / X.sr) * Math.sin(Math.PI * u) * 0.5);
+        put(X, t + 0.3, 0.3, pan, amp, (k, u) => Math.sin(TAU * f0 * 0.8 * k / X.sr) * Math.sin(Math.PI * u) * 0.5);
+      }
+      t += 3 + R() * 6;
+    }
+  },
+  // rain: a steady hiss with drops ticking on top
+  rain(X) {
+    const R = rng(stir(X.seed ^ 0xA11)), R2 = rng(stir(X.seed ^ 0xA12)); let h1 = 0, h2 = 0, l1 = 0, l2 = 0;
+    const kh = lpK(900, X.sr), kl = lpK(7000, X.sr), a = X.lv * 4;
+    for (let i = 0; i < X.n; i++) {
+      const w1 = R() * 2 - 1, w2 = R2() * 2 - 1; h1 += kh * (w1 - h1); h2 += kh * (w2 - h2); l1 += kl * ((w1 - h1) - l1); l2 += kl * ((w2 - h2) - l2);
+      X.L[i] += l1 * a; X.R[i] += l2 * a;
+    }
+    for (let t = R() * 0.1; t < X.n / X.sr; t += 0.02 + R() * 0.09) {
+      const pan = R(), f = 2500 + R() * 3500;
+      put(X, t, 0.012, pan, 0.6 + R() * 0.9, (k, u) => Math.sin(TAU * f * k / X.sr) * Math.exp(-u * 6));
+    }
+  },
+  // thunder: one to three far-off rolls, a low rumble that builds and dies away slowly
+  thunder(X) {
+    const R = rng(stir(X.seed ^ 0x7D)), secs = X.n / X.sr, count = 1 + Math.floor(R() * Math.min(3, secs / 20));
+    for (let c = 0; c < count; c++) {
+      const at = secs * (0.15 + 0.7 * R()), d = 3.5 + R() * 2.5, pan = 0.25 + R() * 0.5, B = brownGen(rng(stir(X.seed ^ (0x7E + c))));
+      let lo = 0; const kl = lpK(160, X.sr);
+      put(X, at, d, pan, 9, (k, u) => { lo += kl * (B() - lo); const e = Math.min(1, u * 6) * Math.exp(-u * 3.2) * (0.75 + 0.25 * Math.sin(u * 37)); return lo * e; });
+    }
+  },
+  // a crowd: many voices as noise through the voice band, moving like a crowd (the long's big moments, o.crowd times)
+  crowd(X, o) {
+    for (const at of o.crowd || []) {
+      const R = rng(stir(X.seed ^ Math.round(at * 100))), bl = svf(X.sr), br = svf(X.sr); bl.set(900, 0.8); br.set(1100, 0.8);
+      put(X, at, 2.8, 0.5, 16, (k, u) => { const e = Math.sin(Math.PI * Math.min(1, u * 1.4)) ** 1.3, mod = 0.7 + 0.3 * Math.sin(TAU * 5.5 * k / X.sr + R() * 0.2); return (bl.step(R() * 2 - 1) + br.step(R() * 2 - 1)) * e * mod; });
+    }
+  },
+};
+
+// a heartbeat (lub-dub) between two times, under the music (the games' close calls): a low thump pair about once a second,
+// quickening and swelling a little towards the end of the stretch
+function heartbeat(mix, sr, from, to, db = -24) {
+  const a = Math.pow(10, db / 20);
+  for (let t = from, i = 0; t < to; i++) {
+    const u = (t - from) / Math.max(0.1, to - from), per = 0.95 - 0.25 * u;
+    for (const [dt, amp] of [[0, 1], [0.17, 0.7]]) {
+      const s0 = Math.round((t + dt) * sr), len = Math.round(0.16 * sr), f0 = 52;
+      for (let k = 0; k < len && s0 + k < mix.L.length; k++) {
+        if (s0 + k < 0) continue;
+        const p = k / len, v = Math.sin(TAU * f0 * (1 + 0.6 * (1 - p)) * k / sr) * Math.exp(-p * 5) * a * amp * (0.75 + 0.25 * u);
+        mix.L[s0 + k] += v; mix.R[s0 + k] += v;
+      }
+    }
+    t += per;
+  }
+}
+
+// the stretch for the heartbeat: samples [t, close] (close: true while it's neck and neck), the last run of at least minLen s
+// after `after` (short gaps bridged), cut to maxLen s; null if there isn't one
+function tension(samples, o = {}) {
+  const minLen = o.minLen ?? 2, maxLen = o.maxLen ?? 9, gap = o.gap ?? 0.6, after = o.after ?? 0, runs = [];
+  let a = null, last = null;
+  for (const [t, c] of samples) {
+    if (t < after) continue;
+    if (c) { if (a === null || t - last > gap) { if (a !== null) runs.push([a, last]); a = t; } last = t; }
+  }
+  if (a !== null) runs.push([a, last]);
+  const ok = runs.filter(([x, y]) => y - x >= minLen); if (!ok.length) return null;
+  const [x, y] = ok[ok.length - 1], to = Math.min(y, o.before ?? Infinity);
+  return to - x >= minLen ? { from: Math.max(x, to - maxLen), to } : null;
 }
 
 // adds the bed into a mix (arrays of samples), from sample `from`
@@ -130,4 +277,4 @@ function addTo(mix, b, from = 0) {
   for (let i = 0; i < n; i++) { mix.L[from + i] += b.L[i]; mix.R[from + i] += b.R[i]; }
 }
 
-module.exports = { bed, addTo, kindOf, KIND };
+module.exports = { bed, addTo, kindOf, KIND, heartbeat, tension, EXTRA };

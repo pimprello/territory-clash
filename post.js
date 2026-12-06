@@ -33,7 +33,7 @@ const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 
 // the dials, with their defaults (rules.post overrides any of them)
 function dials(rules) {
-  const P = Object.assign({ on: true, bloom: 0.32, threshold: 0.6, glow: 1, curve: 1, tint: 1, vignette: 0.3, grain: 3 }, (rules && rules.post) || {});
+  const P = Object.assign({ on: true, bloom: 0.32, threshold: 0.6, glow: 1, curve: 1, tint: 1, vignette: 0.3, grain: 3, sharpen: 0.32, halation: 1 }, (rules && rules.post) || {});
   if (process.env.POST === '0') P.on = false;
   return P;
 }
@@ -44,7 +44,10 @@ function rgbPart(P, w, h, look) {
   if (P.bloom > 0) {
     const qw = Math.max(16, Math.round(w / 16) * 2), qh = Math.max(16, Math.round(h / 16) * 2), th = cl(P.threshold, 0.2, 0.95);
     const sig = Math.max(1, 2.8 * (P.glow ?? 1) * S);
-    parts.push(`split=2[pa][pb];[pb]scale=${qw}:${qh}:flags=area,curves=all='0/0 ${f3(th)}/0 ${f3((th + 1) / 2)}/0.42 1/1',gblur=sigma=${f3(sig)}:steps=2,scale=${w}:${h}:flags=fast_bilinear[pg];[pa][pg]blend=all_mode=screen:all_opacity=${f3(cl(P.bloom))}`);
+    // (2026-12-06) halation: the glow is warmer than the light it comes from (red spreads most, blue least), like film
+    const hal = cl(P.halation ?? 0), hc = (top, mid) => `'0/0 ${f3(th)}/0 ${f3((th + 1) / 2)}/${f3(mid)} 1/${f3(top)}'`;
+    const curvesB = hal > 0 ? `curves=r=${hc(1, 0.42 + 0.05 * hal)}:g=${hc(1 - 0.06 * hal, 0.42 - 0.02 * hal)}:b=${hc(1 - 0.16 * hal, 0.42 - 0.08 * hal)}` : `curves=all='0/0 ${f3(th)}/0 ${f3((th + 1) / 2)}/0.42 1/1'`;
+    parts.push(`split=2[pa][pb];[pb]scale=${qw}:${qh}:flags=area,${curvesB},gblur=sigma=${f3(sig)}:steps=2,scale=${w}:${h}:flags=fast_bilinear[pg];[pa][pg]blend=all_mode=screen:all_opacity=${f3(cl(P.bloom))}`);
   }
   const k = P.curve ?? 1, t = P.tint ?? 1;
   if (k > 0 || t > 0) {
@@ -66,6 +69,8 @@ function vf(rules, w, h, gradeVF = '', o = {}) {
   const look = LOOK[o.game || gameOf(o.root)] || LOOK['army-clash'];
   const rgb = rgbPart(P, w, h, look), yuv = [];
   // the vignette (0 = none; 1 = a natural lens falloff at PI/5), on the brightness
+  // (2026-12-06) a light unsharp mask on the brightness, so fine detail survives YouTube's compression (rules.post.sharpen, 0 = none)
+  if (P.sharpen > 0) { const k = 5; yuv.push(`unsharp=lx=${k}:ly=${k}:la=${f3(cl(P.sharpen, 0, 1.5))}:cx=3:cy=3:ca=0`); }
   if (P.vignette > 0) yuv.push(`vignette=angle=${f3(cl(P.vignette) * Math.PI / 5)}:eval=init`);
   if (P.grain > 0 && o.grain !== false) yuv.push(`noise=c0s=${Math.round(P.grain)}:c0f=t`);
   return (rgb ? `format=gbrp,${rgb},` : '') + base + (yuv.length ? ',' + yuv.join(',') : '');

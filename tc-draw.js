@@ -162,8 +162,16 @@ function coastOf(s) {
   coasts.set(s.outline, out); return out;
 }
 
+// the island's box in its own units (life.js keeps its ships and fish outside it)
+const boxes = new WeakMap();
+function boxOf(s) {
+  if (boxes.has(s.outline)) return boxes.get(s.outline);
+  const c = coastOf(s), b = { x0: Math.min(...c.map(p => p.x)), y0: Math.min(...c.map(p => p.y)), x1: Math.max(...c.map(p => p.x)), y1: Math.max(...c.map(p => p.y)) };
+  boxes.set(s.outline, b); return b;
+}
 function drawWorld(g, s, theme, t, o = {}) {
   init();
+  const T0 = g.getTransform ? g.getTransform() : null;   // (the picture's own units, for the lens glare)
   const C = s.cells, TH = D.THEMES[theme] || D.THEMES.thornvale;
   // the sea (Rellz, 2026-11-16: "make the background like water and look better and aesthetic"): deep water lit from above,
   // slow light ripples drifting across it, glints, turquoise shallows round the island and foam that breathes on the shore.
@@ -215,6 +223,32 @@ function drawWorld(g, s, theme, t, o = {}) {
   // (2026-12-02) the Easter eggs (eggs.js, handed in by render.js as o.eggs): the golden duck and other secrets out on the open
   // sea, past the foam, in the island's own coordinates (eggPlaces below); under the land and everything on it
   if (o.eggs) o.eggs(g);
+  // (rules.life, 2026-12-06) life at sea (life.js; looks only): little ships under sail with their wakes in lanes clear of the island,
+  // a fish leaping now and then, whitecaps coming and going; under the land, so nothing ever sails over it
+  const LIFE = module.exports.LIFE, LR = { x: -60, y: -151, w: 1200, h: 2133 };
+  if (LIFE && !o.noAtmos) LIFE.draw(g, LR, t, 1, { clip: false, box: boxOf(s), only: ['whitecaps', 'fish', 'ships'] });
+  // (2026-12-06) a lighthouse on a rock off the upper-right shore: its lamp blinks by day, and as dusk falls its beam sweeps the sea
+  if (!o.noAtmos) {
+    // (the upper-right of the shore, measured against the island's own shape, and never so high that the HUD would cover it)
+    const cs = coastOf(s), bx = boxOf(s), mx = (bx.x0 + bx.x1) / 2, my = (bx.y0 + bx.y1) / 2, hw = (bx.x1 - bx.x0) / 2 || 1, hh2 = (bx.y1 - bx.y0) / 2 || 1;
+    let best = null, bs = -1e9; for (const p of cs) { if (p.y < bx.y0 + hh2 * 0.3) continue; const sc = (p.x - mx) / hw - (p.y - my) / hh2; if (sc > bs) { bs = sc; best = p; } }
+    best = best || cs[0];
+    const d = Math.hypot(best.x - mx, best.y - my) || 1, lx = best.x + (best.x - mx) / d * 46, ly = best.y + (best.y - my) / d * 46;
+    const sk = s._sky, FT = s.FIGHT || FIGHT, nk = sk && sk.dusk ? Math.max(0, Math.min(1, ((s.t || 0) - FT * 0.35) / (FT * 0.6))) : 0;
+    g.save(); g.translate(lx, ly); g.lineJoin = 'round';
+    g.fillStyle = 'rgba(235,250,255,0.35)'; g.beginPath(); g.ellipse(0, 6, 30 + 3 * Math.sin(t * 1.8), 9, 0, 0, TAU); g.fill();
+    g.fillStyle = '#6E6A63'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.ellipse(0, 2, 22, 9, 0, 0, TAU); g.fill(); g.stroke();
+    g.fillStyle = 'rgba(0,0,0,0.28)'; g.beginPath(); g.moveTo(6, 0); g.lineTo(40, 18); g.lineTo(46, 10); g.lineTo(12, -6); g.closePath(); g.fill();
+    for (let i = 0; i < 4; i++) { g.fillStyle = i % 2 ? '#D93A3A' : '#F5F3EE'; g.beginPath(); g.moveTo(-8 + i, -i * 11); g.lineTo(8 - i, -i * 11); g.lineTo(7 - i, -(i + 1) * 11); g.lineTo(-7 + i, -(i + 1) * 11); g.closePath(); g.fill(); g.lineWidth = 2.5; g.stroke(); }
+    const blink = 0.5 + 0.5 * Math.sin(t * 3.2); g.fillStyle = `rgba(255,${Math.round(220 + 30 * blink)},140,1)`; g.fillRect(-5, -52, 10, 8); g.strokeRect(-5, -52, 10, 8);
+    g.fillStyle = INK; g.beginPath(); g.moveTo(-7, -52); g.lineTo(0, -60); g.lineTo(7, -52); g.closePath(); g.fill();
+    if (nk > 0.05) {
+      const a = t * 1.4, bxv = Math.cos(a), byv = Math.sin(a) * 0.55, L = 420;
+      g.globalCompositeOperation = 'lighter'; const lg = g.createLinearGradient(0, -48, bxv * L, -48 + byv * L); lg.addColorStop(0, `rgba(255,236,170,${(0.45 * nk).toFixed(3)})`); lg.addColorStop(1, 'rgba(255,236,170,0)');
+      g.fillStyle = lg; g.beginPath(); g.moveTo(0, -48); g.lineTo(bxv * L - byv * 70, -48 + byv * L + bxv * 30); g.lineTo(bxv * L + byv * 70, -48 + byv * L - bxv * 30); g.closePath(); g.fill();
+    }
+    g.restore();
+  }
   // territories
   g.save(); island(); g.clip();
   // a hold two armies are pouring into can change hands every few hundredths of a second; the colour on screen follows the battle
@@ -289,6 +323,20 @@ function drawWorld(g, s, theme, t, o = {}) {
     const k = owner(c), P = k >= 0 ? pal(s.K[k].key) : null;
     if (c.mimic > 0 && k < 0 && !o.counts) chestIcon(g, c, t); else holdIcon(g, c, P, t);
   }
+  // (2026-12-06, Rellz: "make it more realistic") smoke from the chimneys of every lived-in town, farm and capital, rising and leaning
+  // with the wind (atmos.js's), each puff growing and fading (looks only)
+  if (!o.noAtmos) {
+    const WND = module.exports.ATMOS ? module.exports.ATMOS.wind : { x: 1, y: 0 };
+    for (const c of C) {
+      if (!['village', 'farm', 'capital'].includes(c.type) || owner(c) < 0) continue;
+      const ox = c.x + 13, oy = c.y - 30;
+      for (let i = 0; i < 4; i++) {
+        const ph = ((t * 0.32 + i / 4 + h01(c.id, 71)) % 1 + 1) % 1, r = 5 + 12 * ph;
+        g.fillStyle = `rgba(${Math.round(110 + 80 * ph)},${Math.round(114 + 80 * ph)},${Math.round(124 + 80 * ph)},${(0.5 * (1 - ph) * Math.min(1, ph * 6)).toFixed(3)})`;
+        g.beginPath(); g.arc(ox + WND.x * 34 * ph + Math.sin(t * 1.3 + i + c.id) * 3, oy - 50 * ph + WND.y * 12 * ph, r, 0, TAU); g.fill();
+      }
+    }
+  }
   for (const c of C) {
     const k = owner(c);
     // a burst of the new colour and gold from the hold the moment it's taken
@@ -304,6 +352,18 @@ function drawWorld(g, s, theme, t, o = {}) {
   // drifting clouds, warm sun on one side and cool shade on the other, dust in the light (atmos.js; looks only), over the holds,
   // the marchers and the moments, under the troop counts (the world's words); the whole screen in the map's units, never cut
   if (module.exports.ATMOS && !o.noAtmos) module.exports.ATMOS.draw(g, { x: -60, y: -151, w: 1200, h: 2133 }, s.t || 0, 1, { span: 960, clip: false });
+  // (rules.life, 2026-12-06) the island's own life (life.js): butterflies, seeds, the wind over the grass (inside the coast), then
+  // gulls and birds over land and sea; at dusk the day's creatures give way to fireflies and bats
+  if (LIFE && !o.noAtmos) {
+    const sk = s._sky, FT = s.FIGHT || FIGHT, nk = sk && sk.dusk ? Math.max(0, Math.min(1, ((s.t || 0) - FT * 0.35) / (FT * 0.6))) : 0, night = Math.max(0, Math.min(1, nk * 1.6 - 0.4));
+    g.save(); island(); g.clip(); LIFE.draw(g, LR, t, 1, { clip: false, night, only: ['grass', 'mist', 'seeds', 'leaves', 'dragonflies', 'butterflies', 'fireflies', 'motes', 'embers'] }); g.restore();
+    LIFE.draw(g, LR, t, 1, { clip: false, night, only: ['gulls', 'birds', 'bats', 'stars'] });
+  }
+  // (2026-12-06) the sun in the lens (atmos.js glare), fixed to the picture: a soft warm glare from the top-left and faint ghosts
+  if (module.exports.ATMOS && module.exports.ATMOS.glare && !o.noAtmos && T0) {
+    const sk = s._sky, FT = s.FIGHT || FIGHT, nk = sk && sk.dusk ? Math.max(0, Math.min(1, ((s.t || 0) - FT * 0.35) / (FT * 0.6))) : 0;
+    g.save(); g.setTransform(T0); module.exports.ATMOS.glare(g, { x: 0, y: 0, w: W, h: H }, t, (1 - 0.85 * nk) * (sk && (sk.wx === 'rain' || sk.wx === 'fog') ? 0.35 : 1)); g.restore();
+  }
   g.textBaseline = 'alphabetic';
   for (const c of C) {
     const k = owner(c), P = k >= 0 ? pal(s.K[k].key) : null;
@@ -520,7 +580,7 @@ function emoteOf(s, i) {
   }
   return null;
 }
-const HUDPOP = new WeakMap();   // (the HUD's count pops: each war's own memory; looks only)
+const HUDPOP = new WeakMap(), HUDRANK = new WeakMap();   // (the HUD's count pops: each war's own memory; looks only)
 function drawHUD(g, s, t, notice, smooth) {
   // (Rellz, 2026-11-21: "remove anything in the ui that is covered by the camera on top") nothing in the top 190 px, where a
   // phone's notch or camera island and YouTube's own top bar sit: the whole scoreboard, clock and notices sit HUD_DY lower
@@ -576,7 +636,20 @@ function drawHUD(g, s, t, notice, smooth) {
       g.font = font(fs); const tw = g.measureText(String(cnt)).width;
       // (the same place and baseline as before: left-aligned at tx, on the HUD's middle baseline at y 230)
       const cy0 = g.textBaseline === 'middle' ? 230 : 230 - fs * 0.35, dy0 = 230 - cy0;
-      g.save(); g.translate(tx + tw / 2, cy0); g.scale(pz, pz); text(g, String(cnt), -tw / 2, dy0, on ? (pk.up ? GOLD : '#FF8A8A') : WHITE, INK, 8); g.restore(); }
+      g.save(); g.translate(tx + tw / 2, cy0); g.scale(pz, pz); text(g, String(cnt), -tw / 2, dy0, on ? (pk.up ? GOLD : '#FF8A8A') : WHITE, INK, 8); g.restore();
+      // (2026-12-06) a kingdom that moves up or down the table gets a green ▲ or a red ▼ by its count for a moment
+      let rk = HUDRANK.get(s); if (!rk) HUDRANK.set(s, rk = { r: [], at: [], up: [] });
+      const myRank = lead.filter(v => v > cnt).length;
+      if (rk.r[i] === undefined) rk.r[i] = myRank;
+      else if (myRank !== rk.r[i]) { if (s.t > 3 && !out) { rk.up[i] = myRank < rk.r[i]; rk.at[i] = t; } rk.r[i] = myRank; }
+      const ra = t - (rk.at[i] ?? -9);
+      if (ra >= 0 && ra < 1.6) {
+        const a = Math.min(1, ra / 0.15, (1.6 - ra) / 0.4), ax = tx + tw + 20, ay = 230 + (rk.up[i] ? -1 : 1) * 3 * Math.sin(Math.min(1, ra / 0.5) * Math.PI);
+        g.save(); g.globalAlpha = a; g.beginPath();
+        if (rk.up[i]) { g.moveTo(ax - 11, ay + 8); g.lineTo(ax + 11, ay + 8); g.lineTo(ax, ay - 11); } else { g.moveTo(ax - 11, ay - 8); g.lineTo(ax + 11, ay - 8); g.lineTo(ax, ay + 11); }
+        g.closePath(); g.fillStyle = rk.up[i] ? '#4ADE80' : '#F87171'; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); g.restore();
+      }
+    }
     g.globalAlpha = 1;
   });
   // the land bar: every kingdom's share of the island, unclaimed land in grey in the middle

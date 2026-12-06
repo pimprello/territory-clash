@@ -5,6 +5,10 @@
 // SEED=<n> MODE=<mode> pick a battle by hand; SCALE=1 renders at 1080x1920; SECS=<n> stops after n seconds of video;
 // STILLS=1 writes still frames to out/ instead of a video (STILL_AT=1,5,30 for video seconds).
 'use strict';
+// (2026-12-06) the long's big moments (broadcast.js lower thirds), for the crowd's roar under each (ambience.js)
+const BC_MOMENTS = [];
+// (2026-12-06) a heartbeat under the music while it's neck and neck late on (ambience.js heartbeat/tension; rules.tension)
+const HBR = [];
 const fs = require('fs');
 const GRADE_VF = (() => { try { const g = (require('./rules.json').video || {}).grade || {}; const sat = g.saturation ?? 1.4, con = g.contrast ?? 1.06, gam = g.gamma ?? 0.97;
   return sat === 1 && con === 1 && gam === 1 ? '' : `,eq=saturation=${sat}:contrast=${con}:gamma=${gam}`; } catch (e) { return ''; } })();
@@ -292,6 +296,13 @@ async function main() {
   const FIGHT = plan.fight || FIGHT0;   // (the long war's own length; the Shorts' wars are 60 s)
   // (rules.atmos, 2026-12-01) the light over the island: clouds' shadows, the sun, dust (atmos.js, the same in all three games)
   DR.ATMOS = rules.atmos && rules.atmos.on !== false && process.env.ATMOS !== '0' ? require('./atmos.js').create(plan.seed, rules.atmos) : null;
+  // (rules.life, 2026-12-06) the living island (life.js, the same in all three games; looks only, its own dice): little ships with
+  // their wakes, jumping fish and whitecaps out at sea (under the land), butterflies, seeds and the wind over the grass on the land,
+  // gulls and birds over everything, each island's own (embers on Ashen, bats and fireflies on Duskfen...)
+  { const LT = { thornvale: ['butterflies', 'seeds', 'leaves'], goldmarch: ['seeds', 'butterflies', 'motes'], ashen: ['embers', 'leaves'], frostwild: [], duskfen: ['fireflies', 'mist'], saltreach: ['dragonflies', 'mist'] },
+      AIRT = { duskfen: ['bats'], ashen: ['birds'], frostwild: ['birds', 'gulls'] };
+    DR.LIFE = rules.life && rules.life.on !== false && process.env.LIFE !== '0' ? require('./life.js').create(plan.seed, Object.assign({}, rules.life, { max: 12, wind: DR.ATMOS && DR.ATMOS.wind,
+      kinds: ['ships', 'fish', 'whitecaps', ...(AIRT[plan.theme] || ['gulls', 'birds']), 'grass', ...(LT[plan.theme] || LT.thornvale)] })) : null; }
   if (HOL && HOL_THEME[HOL.key] && D.THEMES[HOL_THEME[HOL.key]]) plan.theme = HOL_THEME[HOL.key];
   console.log(`${plan.date} ${plan.hour}:00 · ${M.name} · ${ks.join(', ')} · seed ${plan.seed} · tempo x${plan.tempo} · "${plan.title}"`);
   const newSim = () => new TCSim(plan.seed, { kingdoms: ks, mode: plan.mode, tempo: plan.tempo, underdogPower: plan.underdogPower, fight: plan.fight });
@@ -373,7 +384,7 @@ async function main() {
       if (t > BC_T * 0.5) st.callouts.push({ id: 'half', title: 'HALFWAY REPORT', lines: [`${alive} KINGDOM${alive === 1 ? '' : 'S'} STILL STANDING`, lead ? `${(lead.short || lead.name).toUpperCase()} HOLDS THE MOST LAND RIGHT NOW` : 'NOBODY LEADS YET'], col: '#7DD3FC', dur: 6 });
       if (t > BC_T * 0.8) st.callouts.push({ id: 'pick', title: 'LOCK IN YOUR PREDICTION', lines: ['THE WAR IS NEARLY DECIDED', 'WHO RULES THE ISLAND? COMMENT NOW'], col: '#FDA4AF', dur: 5 });
       st.onPhase = (pi, at) => { bcChapters.push({ name: bcPhases[pi].name, at }); bcStings.push([at, 'whoosh', 0.45], [at + 0.38, 'impact', 0.42]); };
-      st.onMoment = at => { bcStings.push([at, 'whoosh', 0.3]); };   // (2026-12-02: a big moment's lower third slides in)
+      st.onMoment = at => { BC_MOMENTS.push(at); bcStings.push([at, 'whoosh', 0.3]); };   // (2026-12-02: a big moment's lower third slides in)
       if (s.done && bcOut) {
         if (bcResultAt == null) { bcResultAt = vt + (bcRpS || 0) + 0.2; bcChapters.push({ name: 'The result', at: vt }); bcStings.push([bcResultAt, 'tada', 0.4]); }
         const w = s.K[s.winner], left = s.cellsOf(s.winner).length;
@@ -397,7 +408,7 @@ async function main() {
   // eggPlaces), drawn with the sea under the land (drawWorld o.eggs), there from the first frame; the description lists only the
   // ones that were really on screen. A war whose title promises a golden duck always hides a golden one.
   const EGR = rules.eggs || {};
-  const EGG = EGR.on === false ? null : Eggs.create(Object.assign({ seed: plan.seed, self: 'territory', n: LONG1 ? (EGR.long ?? 5) : (EGR.shorts ?? 3), holiday: HOL && HOL.key,
+  const EGG = EGR.on === false ? null : Eggs.create(Object.assign({ seed: plan.seed, self: 'territory', n: LONG1 ? (EGR.long ?? 5) : (EGR.shorts ?? 3), holiday: HOL && HOL.key, map: plan.theme, month: new Date().getUTCMonth(), night: plan.theme === 'duskfen' || !!(DR.skyOf && s && DR.skyOf(s, plan.theme, HOL && HOL.key).dusk),
     rainbow: EGR.rainbow, golden: plan.titleKind === 'duck', scale: EGR.scale ?? 1.3, T: FIGHT + 12, rs: RS, font,
     area: LONG1 ? { x0: 70, y0: 462, x1: 1010, y1: 1490 } : undefined, column: !LONG1 },
     DR.eggPlaces(s, LONG1 ? { area: { x0: 135, y0: 505, x1: 945, y1: 1445 }, column: false } : {})));   // (a whole egg inside the picture, never cut by its edge)
@@ -602,6 +613,8 @@ async function main() {
     box: { x0: 130, y0: 440, x1: 950, y1: 1360 }, duck: { from: fv0 + 6, to: fv0 + Math.max(8, fEnd - 7) }, laneY: 1225,
     guest: { self: 'territory', from: fv0 + 12, to: fv0 + fEnd * 0.75, chance: process.env.FUN_GUEST === '1' ? 1 : undefined },   // (FUN_GUEST=1: always, for testing)
     prompts: [...(EGG && EGG.list.length ? [{ at: fv0 + 1.2, dur: 3.2, text: 'SPOT THE HIDDEN EASTER EGGS', icon: 'egg' }] : []),
+      // (2026-12-06, retention) a nudge to watch again: how many of the hidden eggs did you find? (no number: not every egg is always on screen)
+      ...(EGG && EGG.list.length && !LONG1 ? [{ at: fv0 + fEnd * 0.82, dur: 2.6, text: 'HOW MANY EGGS DID YOU FIND?', icon: 'egg', col: '#FDE68A' }] : []),
       { at: fv0 + fEnd * 0.36, dur: 2.6, text: 'LIKE IF YOU\'RE ENJOYING THE BATTLE', icon: 'heart', col: '#FDA4AF' },
       { at: fv0 + fEnd * 0.62, dur: 2.8, text: 'STILL SURE ABOUT YOUR PICK?', col: '#7DD3FC' }],
     words: { titan: ['CAPITAL DOWN', 'EVICTED', 'NEW LANDLORD', 'HOUSE: STOLEN', 'PACK YOUR BAGS'], streak: ['NEW LEADER', 'TAKEOVER', 'PLOT TWIST', 'COMEBACK?!', 'MAIN CHARACTER'] } });
@@ -668,6 +681,7 @@ async function main() {
     if (RP && s.t > FIGHT * 0.5) { const c = RP.ring.length >= RP.n ? RP.ring.shift() : createCanvas(W * RS / 2, H * RS / 2); c.getContext('2d').drawImage(canvas, 0, 0, W * RS / 2, H * RS / 2); RP.ring.push(c); }
     await emit();
     if (mtr) mtr.frame(frameNo / FPS, { phase: 'fight', sfx: ev });
+    if (frameNo % 15 === 0) { const own = s.K.map(() => 0); for (const c of s.cells) if (c.owner >= 0 && c.owner < own.length) own[c.owner]++; HBR.push([frameNo / FPS, own]); }
     if (s.t >= cliffAt) {
       cliffed = true;
       const still = createCanvas(W * RS, H * RS); still.getContext('2d').drawImage(canvas, 0, 0);
@@ -746,7 +760,13 @@ async function main() {
     const wav = path.join(OUT, 'sound.wav'), final = path.join(OUT, 'territory-clash.mp4');
     // (2026-12-02, Rellz: "more realistic and better audio quality") the sound of the place under everything (ambience.js, the
     // same in all three games: sea, wind, forest, fire, night, space), quiet: about 13 dB under the music
-    { const AMB = rules.ambience || {}; if (AMB.on !== false) { try { const b = Ambience.bed({ map: AMB.map || 'sea', seconds: frames / SR, sr: SR, seed: plan.seed, level: AMB.level ?? -35 }); Ambience.addTo(mixed, b); console.log(`Ambience: ${b.kind}`); } catch (e) { console.log('Ambience skipped:', e.message); } } }
+    // (2026-12-06) the heartbeat: neck and neck late on (Army: the top two sides within a few troops; Tower: the base under 25%; Territory: the top two kingdoms within a land or two)
+    { const TN = rules.tension || {}; if (TN.heartbeat !== false && HBR.length > 8) { try {
+      const t0 = HBR[0][0], t1 = HBR[HBR.length - 1][0], smp = HBR.map(([t, v]) => [t, (own => { const q = own.slice().sort((a, b) => b - a), a = q[0] || 0, b = q[1] || 0; return b > 0 && a - b <= Math.max(1, Math.round(0.08 * own.reduce((x, y) => x + y, 0))); })(v)]);
+      const sp = Ambience.tension(smp, { after: t0 + (t1 - t0) * 0.6, before: t1 - 0.3, maxLen: TN.maxLen ?? 9 });
+      if (sp) { Ambience.heartbeat(mixed, SR, sp.from, sp.to, TN.db ?? -24); console.log(`Heartbeat: ${sp.from.toFixed(1)}-${sp.to.toFixed(1)} s`); }
+    } catch (e) { console.log('Heartbeat skipped:', e.message); } } }
+    { const AMB = rules.ambience || {}; if (AMB.on !== false) { try { const sky = (typeof s !== 'undefined' && s && s._sky) || {}, b = Ambience.bed({ map: AMB.map || 'sea', seconds: frames / SR, sr: SR, seed: plan.seed, level: AMB.level ?? -35, rain: sky.wx === 'rain', storm: sky.wx === 'rain' || plan.theme === 'ashen', night: !!sky.dusk || plan.theme === 'duskfen', nightFrom: plan.theme === 'duskfen' ? 0 : frames / SR * 0.6, extras: [...(plan.theme === 'saltreach' || plan.theme === 'duskfen' ? ['frogs'] : []), ...(BC_MOMENTS.length ? ['crowd'] : [])], crowd: BC_MOMENTS.map(x => Math.max(0, x - 0.2)) }); Ambience.addTo(mixed, b); console.log(`Ambience: ${b.kind}${b.extras && b.extras.length ? ' + ' + b.extras.join(', ') : ''}`); } catch (e) { console.log('Ambience skipped:', e.message); } } }
     writeWav(wav, mixed.L, mixed.R, frames);
     // (2026-12-02, Rellz: "better audio quality and more professional") the finishing pass for the sound (master.js, the same in
     // all three games): a steady gain to -14 LUFS, peaks under -1.5 dBTP, AAC at 384 kb/s; the plain mix if it fails
@@ -764,7 +784,7 @@ async function main() {
     // (long-form videos, long.js) who fought and who won, in a few words
     matchup: s.K.map(k => k.name).join(' vs '), colors: s.K.map(k => { const P = E.PALETTES[D.KINGDOMS[k.key].colour] || {}; return P.l || P.c; }), result: `${s.K[s.winner].name} rules the island`,
     // (long-form, LONG_ONE=1) what long.js needs: the chapters (video seconds), the phases, the war's length, the teaser's moment
-    long1: LONG1 ? { T: +BC_T.toFixed(1), phases: bcPhases.map(ph => ({ name: ph.name, t0: +ph.t0.toFixed(1) })), chapters: bcChapters.map(c => ({ name: c.name, at: +c.at.toFixed(2) })), peak: bcPeakVt != null ? +bcPeakVt.toFixed(2) : null, thumbAt: bcThumbVt != null ? +bcThumbVt.toFixed(2) : null,
+    long1: LONG1 ? { T: +BC_T.toFixed(1), moments: BC_MOMENTS.map(x => +x.toFixed(2)), phases: bcPhases.map(ph => ({ name: ph.name, t0: +ph.t0.toFixed(1) })), chapters: bcChapters.map(c => ({ name: c.name, at: +c.at.toFixed(2) })), peak: bcPeakVt != null ? +bcPeakVt.toFixed(2) : null, thumbAt: bcThumbVt != null ? +bcThumbVt.toFixed(2) : null,
       sides: s.K.map(k => k.short || k.name), cols: s.K.map(k => (E.PALETTES[k.colour] || {}).c), arn: BC ? BC.ARN : null, cells: s.cells.length, how: s.how, winner: s.K[s.winner].name } : undefined };
   // (2026-12-02) the Easter eggs: the description lists the ones that were really on screen and asks for the times they were
   // spotted (rewatch bait); the long battle's line goes to long.js (meta.eggLine)

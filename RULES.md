@@ -25,6 +25,15 @@
 - Sound: `commentator`, `maxCalls` 8, `callGap` 6 s, `voice` 0.62, `crowd`, `crowdBed` 0.075, `mapMusic`.
 New looks dice: Army and Tower weather `seed ^ 0x5EA7E2` (dusk with it), particles `^ 0x5EA7E3`, `^ 0x5EA7E4`; commentator lines `^ 0xC0AA7E`; Tower troops in waves `^ 0x91C4A5`; Territory picks `^ 0x91C4A6` (Territory's weather and dusk use hashes of the seed).
 
+## `life` (2026-12-06): the living world
+`life.js`, the same in all three games, looks only (its own dice; every creature's place comes from the clock alone): birds and their shadows, butterflies, fireflies, falling leaves, embers, rain rings, blowing sand, shooting stars, the wind over the grass, seeds, bats, magic motes, heat haze, ground mist, seagulls, dragonflies, and at sea (Territory) ships, fish and whitecaps. Each map's own kinds are in `KINDS` in life.js (Territory picks by island look in render.js). `on` (true), `density` (1: how many of each).
+
+## `tension` (2026-12-06): the heartbeat
+A low heartbeat under the music while it's neck and neck late on (`ambience.js` heartbeat and tension; Army the top two sides within a few troops in the last 40%, Tower the base under 25%, Territory the top two kingdoms within a land or two in the last 40%), at most `maxLen` (9) s, ending at the cliffhanger. `heartbeat` (true), `db` (-24).
+
+## `post.sharpen`, `post.halation` (2026-12-06)
+`sharpen` (0.32): a light unsharp mask on the brightness in the encode (0 = none). `halation` (1): the bloom is warmer than its light, like film (0 = the old white bloom). `long.comingUp` (true): the long's COMING UP open; `long.crf` (17): the long's final encode.
+
 ## `master` (2026-12-02): the finishing pass for the sound
 Rellz: "better audio quality and more professional". `master.js`, the same in all three games, sound only: the mixed sound goes through a high-pass at 28 Hz (rumble nobody hears), a gain to `lufs` (-14, the loudness YouTube plays at) and an oversampled true-peak limiter at `truePeak` (-1.5 dBTP, so YouTube's own re-encode never clips), then into the video as AAC 384 kbps at 48 kHz (YouTube's recommended audio; it was 160 kbps). Shorts in render.js, longs in long.js over the whole joined video. Before it, loudness drifted from -15.8 to -12.3 LUFS between videos and peaks touched 0 dBFS. `on: false` = the old unmastered mix.
 

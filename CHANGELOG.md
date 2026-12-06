@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-06: the 300 upgrades (202 done today, the rest queued in UPGRADES.md)
+
+Rellz: "upgrade all 3 channels in terms of everything for shorts and longs ... i want at least 100 updates make a prompt with 100 bullet points worth of updates for each channel ... then execute it ... increase viewers retention and views". The full list of 300 (100 a channel: 60 for the Shorts, 40 for the longs), with what's done and what's next, is `UPGRADES.md`, the same in all three repos; the daily run works down the unticked ones (AUTOPILOT.md).
+
+- **A living world** (`life.js`, new, the same in all three games; `rules.life`): birds crossing with their shadows, butterflies, fireflies, falling leaves, embers and ash, rain rings on the ground, blowing sand, shooting stars, the wind rolling over the grass, dandelion seeds, bats, magic motes, heat haze, ground mist, seagulls and dragonflies, each map its own; round Territory Clash's island, little sailing ships with wakes, leaping fish and whitecaps (under the land). The day's creatures give way to the night's as dusk falls. Drawn in the weather pass, worked out from the clock alone, its own dice: looks only.
+- **The picture**: the sun in the lens (a soft warm glare and two lens ghosts from the top-left, `atmos.js` glare, screen space), halation on the bloom and a light unsharp mask in the encode (`post.js`: `rules.post.halation`, `rules.post.sharpen`).
+- **Sound**: rain, distant thunder, owls, frogs, gulls' cries, gusts that swell and die back, more birdsong (`ambience.js` extras); a heartbeat under the music when it's neck and neck late on (`ambience.js` heartbeat/tension, `rules.tension`: Army the top two sides within a few troops, Tower the base under 25%, Territory the top two kingdoms within a land or two); a crowd roar under each of the long's big moments; glue compression before the limiter (`master.js`).
+- **Easter eggs** (`eggs.js`): ducklings behind the golden duck, a fox in a bush, a mole, a snowman (snow maps and December), a campfire with a marshmallow, a picnic, a friendly ghost and a ghost ship (night battles only), GG in pebbles, a whale, a rubber ring, a tiny lighthouse, a shark fin.
+- **Rewatch prompt**: late in each Short the fun lane asks HOW MANY EGGS DID YOU FIND? (render.js prompts; no number, since not every egg is always on screen).
+- **Longs** (`long.js`, `broadcast.js`): a COMING UP open from the war's own big moments (never the last phase or the result), NEXT WAR (SIEGE) IN 3 DAYS in the outro, a mid-roll SUBSCRIBE pill, a FINAL PHASE band, a light sweep and a band shine at each chapter, icons in the lower thirds, LEAD CHANGE! flags and a momentum arrow on the glowing graph, a gold clock late on, a red pulse on a card when its side takes a big loss, a 3% push-in during big moments, four more titles each, a first line that asks the viewer to pick, emoji chapters, more hashtags and tags, a punchier thumbnail (more colour, glowing words, a red arrow), CRF 17.
+- **Army and Tower Clash**: multi-kills (DOUBLE KILL, TRIPLE KILL, RAMPAGE, UNSTOPPABLE, with a sting; engine.js `onDeath`, looks and sound only) and the followed troop's kills on the hero tag.
+- **Tower Clash**: PERFECT WAVE! when a wave is beaten without one of its attackers hurting the base (td-sim.js, looks only); boss lower thirds carry a horned icon.
+- **Territory Clash**: rank arrows (▲ ▼) in the HUD, chimney smoke from lived-in towns, a lighthouse off the upper-right shore whose beam sweeps the sea at dusk.
+- From the next posts (the Shorts from 13:00 on 7 Dec, the long on 8 Dec); posted videos don't change.
+
 ## 2026-12-02 (night): mastered sound, the sound of the place, a big-moment lower third, and a sweep for bugs
 
 Rellz: "fix all visual bugs minor or major make the video more enjoyable and entertaining to watch and more realistic and better audio quality and more professional for both shorts and longs".

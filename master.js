@@ -29,7 +29,10 @@ function measure(file, pre, o) {
 
 // a WAV in, a mastered WAV out (48 kHz, 24-bit); returns the file to use and what it measured
 function wav(inWav, outWav, opt = {}) {
-  const o = { I: opt.I ?? -14, TP: opt.TP ?? -1.5, LRA: opt.LRA ?? 11 }, pre = opt.hp === 0 ? '' : `highpass=f=${opt.hp ?? 28}:poles=2,`;
+  // (2026-12-06) the glue: a gentle bus compressor (1.8:1 above -16 dB, slow enough to keep the hits' punch) so the music, the
+  // effects and the voice sit together like a finished track before the gain and the limiter (opt.glue false: none)
+  const o = { I: opt.I ?? -14, TP: opt.TP ?? -1.5, LRA: opt.LRA ?? 11 }, glue = opt.glue === false ? '' : `acompressor=threshold=${opt.glueDb ?? -16}dB:ratio=${opt.glueRatio ?? 1.8}:attack=25:release=280:knee=4:makeup=1,`;
+  const pre = (opt.hp === 0 ? '' : `highpass=f=${opt.hp ?? 28}:poles=2,`) + glue;
   try {
     const m = measure(inWav, pre, o);
     if (!m || m.I < -70) return { file: inWav, ok: false };   // (silence: nothing to master)

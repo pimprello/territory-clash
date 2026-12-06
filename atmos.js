@@ -88,7 +88,26 @@ function create(seed, o = {}) {
     }
     g.restore();
   }
-  return { draw, sun, wind };
+  // (2026-12-06, Rellz: "make it more realistic in terms of graphics") the sun in the lens: a soft warm glare from the top-left
+  // corner of the picture (where the sun is) and two faint lens ghosts along the diagonal, breathing very slowly. Screen space (the
+  // camera's own lens, so it doesn't move with the world), under the world's words and the UI. R: the picture's box in screen units
+  function glare(g, R, t, k = 1) {
+    const K = Math.max(0, Math.min(1, k)) * strength * (o.glare ?? 1); if (K <= 0.01) return;
+    const br = 0.85 + 0.15 * Math.sin(t * 0.35 + hh(9) * 6), cx = sun > 0 ? R.x + R.w + 40 : R.x - 40, cy = R.y - 60, rad = Math.max(R.w, R.h) * 0.62;
+    g.save(); g.beginPath(); g.rect(R.x, R.y, R.w, R.h); g.clip(); g.globalCompositeOperation = 'screen';
+    const gr = g.createRadialGradient(cx, cy, 0, cx, cy, rad);
+    gr.addColorStop(0, `rgba(255,236,200,${(0.2 * K * br).toFixed(3)})`); gr.addColorStop(0.35, `rgba(255,214,160,${(0.07 * K * br).toFixed(3)})`); gr.addColorStop(1, 'rgba(255,214,160,0)');
+    g.fillStyle = gr; g.fillRect(R.x, R.y, R.w, R.h);
+    // the ghosts: soft discs strung along the line from the sun through the middle of the picture
+    const mx = R.x + R.w / 2, my = R.y + R.h / 2;
+    for (const [f, r, c, a] of [[0.55, 70, '170,210,255', 0.05], [0.95, 38, '255,190,140', 0.06], [1.3, 110, '190,255,220', 0.035]]) {
+      const x = cx + (mx - cx) * f, y = cy + (my - cy) * f, rr2 = r * (R.w / 1000), q = g.createRadialGradient(x, y, rr2 * 0.2, x, y, rr2);
+      q.addColorStop(0, `rgba(${c},${(a * K * br).toFixed(3)})`); q.addColorStop(0.8, `rgba(${c},${(a * 0.6 * K * br).toFixed(3)})`); q.addColorStop(1, `rgba(${c},0)`);
+      g.fillStyle = q; g.beginPath(); g.arc(x, y, rr2, 0, Math.PI * 2); g.fill();
+    }
+    g.restore();
+  }
+  return { draw, glare, sun, wind };
 }
 
 module.exports = { create };

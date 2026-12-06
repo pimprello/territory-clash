@@ -176,6 +176,8 @@
     "one": { "outroSeconds": 9, "calls": 7, "shots": 10, "territory": { "seconds": 360 } }
   },
   "fun": {"on": true, "maxCaps": 4, "capGap": 7},
+  "life": {"on": true, "density": 1},
+  "tension": {"heartbeat": true, "db": -24, "maxLen": 9},
   "ambience": {"on": true, "level": -35},
   "master": {"on": true, "lufs": -14, "truePeak": -1.5},
   "eggs": {"on": true, "shorts": 3, "long": 5, "rainbow": 0.1, "scale": 1.3}

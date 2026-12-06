@@ -193,7 +193,18 @@ function create(o) {
   // over a chapter card, a callout or the result
   const BIG = /\b(FALLS|HAS FALLEN|LAST STAND|OVERTIME|TRAITORS?|BETRAY\w*|WIPED OUT|IS OUT|CAPITAL|THE BOSS|BOSS WAVE|SLAYER|MATCH POINT|BELOW 25)\b/;
   let bigQ = [], bigNow = null, bigLast = -99;
+  // (2026-12-06) the graph's changes of lead, and the mid-roll subscribe reminder (once, at about 40% of the battle)
+  const flips = []; let leadNow = -1, subAt = null;
   const roll = (key, v, vt) => { const d = disp[key]; if (d === undefined || !isFinite(d)) { disp[key] = v; disp[key + '@'] = vt; return v; } const k = 1 - Math.exp(-(vt - (disp[key + '@'] ?? vt)) * 9); disp[key] = d + (v - d) * (isFinite(k) ? cl(k) : 1); disp[key + '@'] = vt; return disp[key]; };
+  // a sharp drop in a side's number (a tenth or more, and 3 or more, within about a second): 1 at the drop, fading over 0.8 s
+  const hitPulse = (key, v, vt) => {
+    if (v === undefined || !isFinite(v)) return 0;
+    const P = disp['hp' + key] || (disp['hp' + key] = { q: [], hit: -9 });
+    if (!P.q.length || vt - P.q[P.q.length - 1][0] >= 0.2) { P.q.push([vt, v]); if (P.q.length > 8) P.q.shift(); }
+    const old = P.q.find(([a]) => vt - a <= 1.05) || P.q[0];
+    if (old && vt - P.hit > 1.2 && old[1] - v >= Math.max(3, old[1] * 0.1)) P.hit = vt;
+    return cl(1 - (vt - P.hit) / 0.8);
+  };
   const phaseAt0 = t => { let k = 0; for (let i = 0; i < phases.length; i++) if (t >= phases[i].t0 - 1e-6) k = i; return k; };
 
   // ----- the parts that change -----
@@ -205,7 +216,8 @@ function create(o) {
     g.font = font(20, 700, false); g.fillStyle = rgba(WHITE, 0.7);
     g.fillText(phases.length ? `PHASE ${pi + 1} / ${phases.length}` : 'THE BATTLE', TK.lx, TL.y + 22);
     fit(g, P.name || '', 320, 30); out(g, P.name || '', TK.lx, TL.y + 49, GOLD, 5);
-    g.textAlign = 'right'; const ck = `${mmss(t)} / ${mmss(T)}`; fit(g, ck, 200, 34); out(g, ck, TL.x + TL.w - 22, TL.y + TL.h / 2 + 1, WHITE, 5);
+    // (2026-12-06) the clock warms to gold in the last tenth of the battle's length (its length is on screen already)
+    g.textAlign = 'right'; const ck = `${mmss(t)} / ${mmss(T)}`, late = cl((t / T - 0.9) / 0.03); fit(g, ck, 200, 34); out(g, ck, TL.x + TL.w - 22, TL.y + TL.h / 2 + 1, late > 0.5 ? GOLD : WHITE, 5);
     TK.segs.forEach((s, i) => {
       const f = cl((t - s.t0) / Math.max(0.01, s.t1 - s.t0));
       if (f > 0) {
@@ -243,6 +255,8 @@ function create(o) {
       g.font = font(28, 800); g.fillStyle = WHITE; g.textAlign = 'right'; g.fillText(String(v), x + w - 24, ry);
     });
     if (S.down) { rr(g, x, y, w, h, 22); g.fillStyle = 'rgba(0,0,0,0.45)'; g.fill(); }
+    // (2026-12-06) a sharp loss (a tenth or more in a second): the card's rim flashes red and fades
+    const hk = hitPulse('c' + i, S.num, vt); if (hk > 0) { rr(g, x - 3, y - 3, w + 6, h + 6, 24); g.lineWidth = 6; g.strokeStyle = `rgba(255,70,60,${(0.9 * hk).toFixed(3)})`; g.stroke(); }
   }
   // many sides: a ranked list (rows glide to their new place when the order changes)
   function rankList(r, st, vt) {
@@ -273,6 +287,7 @@ function create(o) {
       g.textAlign = 'right'; fit(g, big, 116, 48); out(g, big, x + w - 28, yy + 36, WHITE, 6);
       if (Q.bar !== undefined && hh > 84) bar(g, x + 80, yy + hh - 30, w - 122, 12, cl(Q.bar), s.col, 0);
       if (Q.tag && hh > 110) { g.font = font(19, 700, false); g.fillStyle = rgba(WHITE, 0.62); g.textAlign = 'left'; g.fillText(Q.tag, x + 80, yy + 88); }
+      const hk = hitPulse('r' + i, Q.num, vt); if (hk > 0 && !Q.down) { rr(g, x + 12, yy - 2, w - 24, hh + 4, 17); g.lineWidth = 5; g.strokeStyle = `rgba(255,70,60,${(0.9 * hk).toFixed(3)})`; g.stroke(); }
       g.restore();
     });
   }
@@ -293,8 +308,31 @@ function create(o) {
       }
       g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 2; g.beginPath(); g.moveTo(gx, mid); g.lineTo(gx + gw, mid); g.stroke();
       g.beginPath(); hist.forEach((p, k) => { const xx = X(p.t), yy = Y(p.s[0]); if (k) g.lineTo(xx, yy); else g.moveTo(xx, yy); });
-      g.lineWidth = 4; g.strokeStyle = WHITE; g.lineJoin = 'round'; g.stroke();
-      const lp = hist[hist.length - 1]; g.beginPath(); g.arc(X(lp.t), Y(lp.s[0]), 7, 0, Math.PI * 2); g.fillStyle = WHITE; g.fill();
+      // (2026-12-06) the line glows, the live end pulses, and every change of lead is flagged
+      g.lineJoin = 'round'; g.lineWidth = 12; g.strokeStyle = 'rgba(255,255,255,0.16)'; g.stroke();
+      g.lineWidth = 4; g.strokeStyle = WHITE; g.stroke();
+      for (const f of flips) {
+        const fx = X(f.t), fy = mid, col = (sides[f.to] || {}).col || '#FFFFFF';
+        g.strokeStyle = 'rgba(255,255,255,0.8)'; g.lineWidth = 2; g.beginPath(); g.moveTo(fx, fy); g.lineTo(fx, fy - 26); g.stroke();
+        g.beginPath(); g.moveTo(fx, fy - 26); g.lineTo(fx + 15, fy - 21); g.lineTo(fx, fy - 16); g.closePath(); g.fillStyle = col; g.fill(); g.lineWidth = 1.5; g.strokeStyle = WHITE; g.stroke();
+      }
+      const lp = hist[hist.length - 1], lx = X(lp.t), ly = Y(lp.s[0]), ring = (t * 0.9) % 1;
+      g.beginPath(); g.arc(lx, ly, 7 + 14 * ring, 0, Math.PI * 2); g.lineWidth = 3 * (1 - ring); g.strokeStyle = `rgba(255,255,255,${(0.8 * (1 - ring)).toFixed(3)})`; g.stroke();
+      g.beginPath(); g.arc(lx, ly, 7, 0, Math.PI * 2); g.fillStyle = WHITE; g.fill();
+      // the momentum arrow: which way the war has swung over the last few seconds, in the gaining side's colour
+      const back4 = hist.find(p => p.t >= lp.t - 4) || hist[0], dv = lp.s[0] - back4.s[0];
+      if (Math.abs(dv) > 0.015 && lx < gx + gw - 30) {
+        const up = dv > 0, col = (sides[up ? 0 : 1] || {}).col || '#FFFFFF', ax = Math.min(gx + gw - 20, lx + 26), ay = ly + (up ? -6 : 6);
+        g.save(); g.translate(ax, ay); g.rotate(up ? -Math.PI / 4 : Math.PI / 4);
+        g.beginPath(); g.moveTo(-12, -5); g.lineTo(4, -5); g.lineTo(4, -12); g.lineTo(16, 0); g.lineTo(4, 12); g.lineTo(4, 5); g.lineTo(-12, 5); g.closePath();
+        g.fillStyle = col; g.fill(); g.lineWidth = 2; g.strokeStyle = WHITE; g.stroke(); g.restore();
+      }
+      const lf = flips[flips.length - 1];
+      if (lf && t - lf.t < 4) {
+        const a = Math.min(1, (t - lf.t) / 0.25, (4 - (t - lf.t)) / 0.5), fx = Math.min(gx + gw - 110, Math.max(gx + 110, X(lf.t)));
+        g.save(); g.globalAlpha = cl(a); rr(g, fx - 100, mid - 74, 200, 40, 20); g.fillStyle = (sides[lf.to] || {}).col || GOLD; g.fill(); g.lineWidth = 3; g.strokeStyle = WHITE; g.stroke();
+        g.font = font(24, 800); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = WHITE; g.fillText('LEAD CHANGE!', fx, mid - 53); g.restore();
+      }
       g.font = font(18, 800); g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillStyle = rgba(WHITE, 0.8);
       g.fillText(`${(sides[0] || {}).short || (sides[0] || {}).name || ''} AHEAD`, gx + 8, gy + 16);
       g.fillText(`${(sides[1] || {}).short || (sides[1] || {}).name || ''} AHEAD`, gx + 8, gy + gh - 34);
@@ -330,15 +368,20 @@ function create(o) {
     g.restore(); g.globalAlpha = 1;
   }
   // the battlefield, cut from the vertical frame
-  function arena(srcCv) {
+  function arena(srcCv, vt) {
     g.save(); rr(g, ARN.x, ARN.y, ARN.w, ARN.h, 20); g.clip();
-    if (one) { g.imageSmoothingEnabled = false; g.drawImage(srcCv, A[0], A[1], A[2], A[3], ARN.x, ARN.y, ARN.w, ARN.h); g.imageSmoothingEnabled = true; }
+    // (2026-12-06) during a big moment's band the picture pushes in a touch (3%) and eases back out (looks only)
+    const bk = bigNow ? vt - bigNow.at : -1, push = bk >= 0 && bk <= 3.3 ? 0.03 * Math.sin(Math.PI * Math.min(1, bk / 3.3)) : 0;
+    if (push > 0.0005) { g.translate(ARN.x + ARN.w / 2, ARN.y + ARN.h / 2); g.scale(1 + push, 1 + push); g.translate(-(ARN.x + ARN.w / 2), -(ARN.y + ARN.h / 2)); }
+    if (one && push <= 0.0005) { g.imageSmoothingEnabled = false; g.drawImage(srcCv, A[0], A[1], A[2], A[3], ARN.x, ARN.y, ARN.w, ARN.h); g.imageSmoothingEnabled = true; }
     else { g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'medium'; g.drawImage(srcCv, A[0] * src.RS, A[1] * src.RS, A[2] * src.RS, A[3] * src.RS, ARN.x, ARN.y, ARN.w, ARN.h); }
     g.restore();
   }
   // a new phase: a band across the middle (slides in, holds, slides out)
   function chapter(vt) {
     const k = vt - phaseAt, D = 3.0; if (phaseShown < 0 || k < 0 || k > D) return;
+    // (2026-12-06) a soft light sweeps across the battlefield as the new phase starts
+    if (k < 0.8) { const q = ease(k / 0.8), sx = ARN.x - 200 + (ARN.w + 400) * q; g.save(); rr(g, ARN.x, ARN.y, ARN.w, ARN.h, 20); g.clip(); const sw = g.createLinearGradient(sx - 160, 0, sx + 160, 0); sw.addColorStop(0, 'rgba(255,255,255,0)'); sw.addColorStop(0.5, `rgba(255,250,235,${(0.2 * Math.sin(Math.PI * q)).toFixed(3)})`); sw.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = sw; g.transform(1, 0, -0.4, 1, (ARN.y + ARN.h / 2) * 0.4, 0); g.fillRect(sx - 160, ARN.y, 320, ARN.h); g.restore(); }
     const P = phases[phaseShown] || {}, inK = easeOut(k / 0.4), outK = ease((k - (D - 0.45)) / 0.45), dx = (1 - inK) * -LW * 0.6 + outK * LW * 0.6;
     const a = Math.min(1, k / 0.15, (D - k) / 0.2);
     g.save(); g.globalAlpha = a; g.translate(dx, 0);
@@ -347,9 +390,13 @@ function create(o) {
     g.fillStyle = gr; g.fillRect(0, y, LW, h);
     g.fillStyle = P.col || TH.mid; g.fillRect(LW * 0.2, y, LW * 0.6, 5); g.fillRect(LW * 0.2, y + h - 5, LW * 0.6, 5);
     g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.font = font(30, 700, false); g.fillStyle = rgba(WHITE, 0.85); g.fillText(`PHASE ${phaseShown + 1} OF ${phases.length}`, LW / 2, y + 36);
+    const fin = phases.length > 1 && phaseShown === phases.length - 1;
+    g.font = font(30, 700, false); g.fillStyle = fin ? '#FF6A5A' : rgba(WHITE, 0.85); g.fillText(fin ? 'FINAL PHASE' : `PHASE ${phaseShown + 1} OF ${phases.length}`, LW / 2, y + 36);
     fit(g, P.name || '', LW * 0.55, 84); out(g, P.name || '', LW / 2, y + 98, WHITE, 10);
     if (P.sub) { fit(g, P.sub, LW * 0.55, 27, 700, false); g.fillStyle = GOLD; g.fillText(P.sub, LW / 2, y + h - 30); }
+    // (2026-12-06) a shine runs across the band as it lands
+    const sk = (k - 0.35) / 0.6;
+    if (sk > 0 && sk < 1) { const sx = LW * (0.15 + 0.7 * sk); g.save(); g.beginPath(); g.rect(0, y, LW, h); g.clip(); const sg = g.createLinearGradient(sx - 90, 0, sx + 90, 0); sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(0.5, 'rgba(255,255,255,0.22)'); sg.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = sg; g.transform(1, 0, -0.35, 1, (y + h / 2) * 0.35, 0); g.fillRect(sx - 90, y, 180, h); g.restore(); }
     g.restore();
   }
   // a callout card over the bottom of the battlefield (recaps, predictions), one at a time
@@ -381,9 +428,39 @@ function create(o) {
     glass(g, x, y, w, h, 18, 0.9, rgba(B.col || GOLD, 0.9));
     rr(g, x + 10, y + 12, 8, h - 24, 4); g.fillStyle = B.col || GOLD; g.fill();
     g.textAlign = 'left'; g.textBaseline = 'middle';
-    g.font = font(22, 800); g.fillStyle = GOLD; g.fillText('BIG MOMENT', x + 34, y + 28);
+    const ic = B.icon || iconOf(B.text); icon(g, ic, x + 46, y + 28, 13);
+    g.font = font(22, 800); g.fillStyle = GOLD; g.fillText('BIG MOMENT', x + 66, y + 28);
     g.font = font(22, 700, false); g.textAlign = 'right'; g.fillStyle = rgba(WHITE, 0.7); g.fillText(mmss(B.t || 0), x + w - 24, y + 28);
     g.textAlign = 'left'; fit(g, B.text, w - 64, 40); out(g, B.text, x + 34, y + 64, WHITE, 6);
+    g.restore();
+  }
+  // (2026-12-06) a small icon for a big moment's kind: a skull (something falls), a crown (capitals, match point), crossed swords
+  // (a last stand, overtime), a dagger (traitors), horns (a boss)
+  const iconOf = txt => { const u = String(txt || '').toUpperCase(); return /TRAITOR|BETRAY/.test(u) ? 'dagger' : /BOSS|SLAYER/.test(u) ? 'horns' : /CAPITAL|MATCH POINT|CROWN/.test(u) ? 'crown' : /LAST STAND|OVERTIME|BELOW 25/.test(u) ? 'swords' : 'skull'; };
+  function icon(g2, kind, cx, cy, r) {
+    g2.save(); g2.translate(cx, cy); g2.fillStyle = GOLD; g2.strokeStyle = INK; g2.lineWidth = 2; g2.lineJoin = 'round';
+    if (kind === 'skull') { g2.beginPath(); g2.arc(0, -2, r * 0.85, 0, Math.PI * 2); g2.fill(); g2.stroke(); g2.fillRect(-r * 0.45, r * 0.45, r * 0.9, r * 0.5); g2.strokeRect(-r * 0.45, r * 0.45, r * 0.9, r * 0.5); g2.fillStyle = INK; g2.beginPath(); g2.arc(-r * 0.33, -2, r * 0.22, 0, Math.PI * 2); g2.arc(r * 0.33, -2, r * 0.22, 0, Math.PI * 2); g2.fill(); }
+    else if (kind === 'crown') { g2.beginPath(); g2.moveTo(-r, r * 0.6); g2.lineTo(-r, -r * 0.5); g2.lineTo(-r * 0.45, 0); g2.lineTo(0, -r * 0.8); g2.lineTo(r * 0.45, 0); g2.lineTo(r, -r * 0.5); g2.lineTo(r, r * 0.6); g2.closePath(); g2.fill(); g2.stroke(); }
+    else if (kind === 'swords') { for (const sd of [-1, 1]) { g2.save(); g2.rotate(sd * Math.PI / 4); g2.fillRect(-r * 0.13, -r * 1.05, r * 0.26, r * 1.6); g2.strokeRect(-r * 0.13, -r * 1.05, r * 0.26, r * 1.6); g2.fillRect(-r * 0.45, r * 0.4, r * 0.9, r * 0.2); g2.restore(); } }
+    else if (kind === 'dagger') { g2.rotate(Math.PI / 5); g2.beginPath(); g2.moveTo(0, -r * 1.1); g2.lineTo(r * 0.22, r * 0.3); g2.lineTo(-r * 0.22, r * 0.3); g2.closePath(); g2.fill(); g2.stroke(); g2.fillRect(-r * 0.5, r * 0.3, r, r * 0.2); g2.fillRect(-r * 0.12, r * 0.5, r * 0.24, r * 0.5); }
+    else { g2.beginPath(); g2.arc(0, r * 0.15, r * 0.6, 0, Math.PI * 2); g2.fill(); g2.stroke(); for (const sd of [-1, 1]) { g2.beginPath(); g2.moveTo(sd * r * 0.4, -r * 0.2); g2.quadraticCurveTo(sd * r * 1.05, -r * 0.4, sd * r * 0.95, -r * 1.1); g2.quadraticCurveTo(sd * r * 0.7, -r * 0.6, sd * r * 0.15, -r * 0.4); g2.closePath(); g2.fill(); g2.stroke(); } }
+    g2.restore();
+  }
+  // (2026-12-06, retention) the mid-roll reminder: SUBSCRIBE FOR THE NEXT WAR, once, a small pill in the battlefield's top corner at
+  // about 40% of the battle, 4.5 s, never over a big moment, a callout or a chapter band
+  function subscribe(vt, t) {
+    if (subAt === null && t >= T * 0.4 && t < T * 0.8 && !bigNow && !callNow && vt - phaseAt > 3.2) subAt = vt;
+    if (subAt === null) return;
+    const k = vt - subAt, D = 4.5; if (k < 0 || k > D) return;
+    const inK = back(k / 0.45), a = Math.min(1, k / 0.15, (D - k) / 0.35), w = 420, h = 64, x = ARN.x + ARN.w - w - 22, y = ARN.y + 22;
+    const zs = Math.max(0.02, cl(inK));   // (never a zero scale: it would break the canvas for good)
+    g.save(); g.globalAlpha = cl(a); g.translate(x + w, y + h / 2); g.scale(zs, zs); g.translate(-(x + w), -(y + h / 2));
+    rr(g, x, y, w, h, 32); g.fillStyle = 'rgba(9,12,26,0.92)'; g.fill(); g.lineWidth = 3; g.strokeStyle = WHITE; g.stroke();
+    rr(g, x + 8, y + 8, 128, h - 16, 24); g.fillStyle = '#E0262B'; g.fill();
+    g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = font(22, 800); g.fillStyle = WHITE; g.fillText('SUBSCRIBE', x + 72, y + h / 2 + 1);
+    const bell = Math.sin(k * 14) * Math.max(0, 1 - k / 1.4) * 0.35; g.save(); g.translate(x + 160, y + h / 2); g.rotate(bell);
+    g.beginPath(); g.moveTo(-9, 7); g.quadraticCurveTo(-9, -9, 0, -10); g.quadraticCurveTo(9, -9, 9, 7); g.closePath(); g.fillStyle = GOLD; g.fill(); g.beginPath(); g.arc(0, 9, 3, 0, Math.PI * 2); g.fill(); g.restore();
+    g.textAlign = 'left'; fit(g, 'FOR THE NEXT WAR', w - 200, 26); out(g, 'FOR THE NEXT WAR', x + 182, y + h / 2 + 1, WHITE, 4);
     g.restore();
   }
   // the results card
@@ -428,22 +505,26 @@ function create(o) {
     if (st.mode === 'window') windowMode(srcCv, st, vt);
     else {
       // what's new: the graph's history, the log, a new phase, callouts
-      if (st.share && (!hist.length || t - hist[hist.length - 1].t >= 0.5)) hist.push({ t, s: st.share.slice() });
-      for (const e of st.events || []) { log.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); if (st.mode === 'live' && !st.result && (e.big || BIG.test(String(e.text || '').toUpperCase()))) bigQ.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); }
+      if (st.share && (!hist.length || t - hist[hist.length - 1].t >= 0.5)) {
+        hist.push({ t, s: st.share.slice() });
+        // (2026-12-06) a change of lead: the leader's share crosses the middle (two sides) and stays over it for a moment
+        if (!many && hist.length > 2) { const lead = st.share[0] > 0.52 ? 0 : st.share[0] < 0.48 ? 1 : -1; if (lead >= 0) { if (leadNow >= 0 && lead !== leadNow && t > 6) flips.push({ t, to: lead }); leadNow = lead; } }
+      }
+      for (const e of st.events || []) { log.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); if (st.mode === 'live' && !st.result && (e.big || BIG.test(String(e.text || '').toUpperCase()))) bigQ.push({ t: e.t ?? t, text: e.text, col: e.col, icon: e.icon, at: vt }); }
       if (log.length > 40) log.splice(0, log.length - 40);
       const pi = phases.length ? phaseAt0(t) : -1;
       // (st.hold: the battle hasn't started yet, e.g. Army Clash's charge: no chapter card or callout over it)
       if (st.mode === 'live' && !st.hold && pi !== phaseShown && pi >= 0) { phaseShown = pi; phaseAt = vt; if (st.onPhase) st.onPhase(pi, vt); }
       for (const c of st.callouts || []) if (!callIds.has(c.id)) { callIds.add(c.id); callQ.push(c); }
       g.drawImage(liveBg, 0, 0);
-      arena(srcCv);
+      arena(srcCv, vt);
       timeline(t, vt);
       const S = st.sides || [];
       if (!many) LAY.cards.forEach((r, i) => sideCard(r, sides[i] || {}, S[i] || {}, i, vt));
       else rankList(LAY.list, st, vt);
       graph(st, t);
       events(LAY.events, vt);
-      if (st.mode === 'live') { chapter(vt); if (!st.hold) { callout(vt); if (!st.result) moment(vt, st); } }
+      if (st.mode === 'live') { chapter(vt); if (!st.hold) { callout(vt); if (!st.result) { moment(vt, st); subscribe(vt, t); } } }
       if (st.result) results(st.result, vt);
     }
     // a quick fade from black at each change of layout (and at the very start)
