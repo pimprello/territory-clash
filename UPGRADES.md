@@ -4,16 +4,16 @@ Rellz: "upgrade all 3 channels in terms of everything for shorts and longs add m
 
 The same file in all three repos: 100 upgrades per channel, 60 for the Shorts and 40 for the longs. `[x]` = done and pushed; `[ ]` = still to do (the next session or the daily run picks these up, top first). An upgrade made in a shared file (life.js, eggs.js, ambience.js, master.js, post.js, atmos.js, broadcast.js, long.js) is built once and lands in every channel; it is listed under each channel it changes. A few bullets that turned out to exist already were replaced by new ones on the day. Every rule still holds: looks never change a battle, nothing gives the result away, UI stays in the phone-safe area, nothing teleports, the sun is on the upper left, no real flags or people.
 
-## Army Clash (A001-A100): 66 done
+## Army Clash (A001-A100): 73 done
 
 ### Shorts: hook and retention
 - [x] A001 **Multi-kills**: DOUBLE KILL, TRIPLE KILL, RAMPAGE and UNSTOPPABLE pop over a troop that takes lives within 1.6 s of each other (at most one every 4 s), with an impact or air-horn sting (engine.js onDeath, render.js).
 - [x] A002 **Rewatch prompt**: late in the fight the fun lane asks HOW MANY EGGS DID YOU FIND? (render.js prompts; no number, since not every egg is always on screen).
 - [x] A003 **Heartbeat**: a low heartbeat under the music while the top two sides are within a few troops of each other late on (ambience.js heartbeat/tension, rules.tension).
 - [x] A004 **Kills on the hero tag**: the troop the camera follows shows its kill count from 3 kills (engine.js).
-- [ ] A005 **More hooks**: a bigger pool of opening captions for the cold open.
+- [x] A005 **More hooks**: eleven opening captions for the cold open instead of eight (WAIT FOR IT..., NOBODY SAW THIS COMING..., MOMENTS EARLIER... and more; coldopen.js).
 - [ ] A006 **CLOSE ONE!** tag when both sides are within 3 troops after the halfway.
-- [ ] A007 **End card question** that names both sides (cliffhanger.js).
+- [x] A007 **End card question**: PURPLE OR WHITE? over WHO WINS?! on the cliffhanger card (cliffhanger.js `pick`).
 - [ ] A008 **Loop-friendly last frame**: the cliffhanger's last moment eases toward the first frame's colours.
 
 ### Shorts: a living world (life.js, the same in all three games)
@@ -45,8 +45,8 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [ ] A032 **Breathing**: standing troops bob very slightly.
 
 ### Shorts: UI
-- [ ] A033 **Score shake** when a side loses 3+ troops at once.
-- [ ] A034 **Leader glow** on the strength bar with a ▲.
+- [x] A033 **Score shake**: a side's count shakes and flushes red when it loses 3+ troops within half a second (engine.js).
+- [x] A034 **Leader glow**: the leading side's end of the strength bar glows, with a white knob where the two meet (engine.js drawBar2).
 - [ ] A035 **Readable numbers**: damage numbers on a soft shadow.
 - [ ] A036 **Notice icons** by kind.
 - [ ] A037 **Final seconds**: the clock pulses before the cliffhanger.
@@ -85,7 +85,7 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A062 **Next war countdown**: the outro says NEXT WAR IN 3 DAYS (rules.long.everyDays) (long.js).
 - [x] A063 **Mid-roll subscribe**: a SUBSCRIBE FOR THE NEXT WAR pill with a ringing bell slides into the battlefield's corner at about 40% of the battle, once, for 4.5 s (broadcast.js).
 - [x] A064 **FINAL PHASE**: the last chapter band says FINAL PHASE in red (broadcast.js).
-- [ ] A065 **WAVE n / 5 INCOMING** card as each wave of reinforcements arrives.
+- [x] A065 **WAVE n OF 5 INCOMING**: each wave of reinforcements' chapter band now says which wave it is (render.js `kick`, broadcast.js).
 - [x] A066 **Phase sweep**: a soft light sweeps across the battlefield as each chapter starts (broadcast.js).
 - [x] A067 **Crowd roar** swells under each big moment's lower third (ambience.js crowd, render.js).
 - [x] A068 **LEAD CHANGE!** flashes on the strength graph when the lead changes hands (broadcast.js).
@@ -113,10 +113,10 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A090 **Cleaner encode**: the long is encoded at CRF 17 (long.js).
 - [x] A091 **Sharper picture**: a light unsharp mask in the encode (post.js).
 - [x] A092 **Halation and the sun in the lens** in the long too (post.js, atmos.js).
-- [ ] A093 **Result build-up**: a drum roll under the last two seconds before the result card.
+- [x] A093 **Result build-up**: a drum roll speeds up and swells over the last two seconds before the result card, ending on one big hit (ambience.js drumroll).
 - [ ] A094 **Halfway recap** with the true numbers so far on the halfway card.
 - [ ] A095 **Title card polish**: the sides land with dust and a ground shake.
-- [ ] A096 **Ambient crowd** murmur under the whole long, rising with the strength gap.
+- [x] A096 **Ambient crowd**: a low crowd murmur, breathing slowly, under the whole long (ambience.js murmur).
 - [ ] A097 **Clearer side colours**: one colour per side everywhere (graph, cards, lower thirds).
 - [ ] A098 **Army recap cards** at each chapter: who gained and lost the most in the last phase.
 - [ ] A099 **Replay of the biggest moment** in slow motion at the halfway.
@@ -124,7 +124,7 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 
 ---
 
-## Tower Clash (T001-T100): 68 done
+## Tower Clash (T001-T100): 72 done
 
 ### Shorts: hook and retention
 - [x] T001 **PERFECT WAVE!**: a card when a wave (the third on) is beaten without one of its attackers hurting the base, at most one every 12 s (td-sim.js, looks only).
@@ -133,8 +133,8 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T004 **Multi-kills**: DOUBLE KILL, TRIPLE KILL, RAMPAGE over a tower or troop that takes lives in quick succession, with a sting (engine.js, render.js).
 - [x] T005 **Kills on the hero tag** from 3 kills (engine.js).
 - [ ] T006 **ONE HIT FROM FALLING** tag when the base is under 10%.
-- [ ] T007 **More hooks** for the cold open.
-- [ ] T008 **End card question** naming the base and the boss (cliffhanger.js).
+- [x] T007 **More hooks** for the cold open (coldopen.js).
+- [x] T008 **End card question**: THE TOWERS OR THE HORDE? over WHO WINS?! (cliffhanger.js `pick`).
 
 ### Shorts: a living world (life.js, shared)
 - [x] T009 **Birds** cross the map now and then, wings beating, their shadows falling down-right from the sun (life.js).
@@ -233,10 +233,10 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T090 **Cleaner encode**: the long is encoded at CRF 17 (long.js).
 - [x] T091 **Sharper picture**: a light unsharp mask in the encode (post.js).
 - [x] T092 **Halation and the sun in the lens** in the long too (post.js, atmos.js).
-- [ ] T093 **Result build-up**: a drum roll under the last two seconds before the result card.
+- [x] T093 **Result build-up**: a drum roll into the result card (ambience.js drumroll).
 - [ ] T094 **Halfway recap** with the true numbers so far on the halfway card.
 - [ ] T095 **Title card polish**: the sides land with dust and a ground shake.
-- [ ] T096 **Ambient crowd** murmur under the whole long, rising with the strength gap.
+- [x] T096 **Ambient crowd** murmur under the whole long (ambience.js murmur).
 - [ ] T097 **Clearer side colours**: one colour per side everywhere (graph, cards, lower thirds).
 - [ ] T098 **Act recap cards** at each chapter: who gained and lost the most in the last phase.
 - [ ] T099 **Replay of the biggest moment** in slow motion at the halfway.
@@ -244,7 +244,7 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 
 ---
 
-## Territory Clash (R001-R100): 68 done
+## Territory Clash (R001-R100): 74 done
 
 ### Shorts: hook and retention
 - [x] R001 **Rank arrows**: a green ▲ or red ▼ by a kingdom's count in the HUD when it moves up or down the table (tc-draw.js).
@@ -252,9 +252,9 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R003 **Heartbeat** under the music while the top two kingdoms are within a land or two late on (ambience.js, rules.tension).
 - [ ] R004 **CAPITAL UNDER SIEGE** tag when a capital is attacked by a much bigger army.
 - [ ] R005 **NECK AND NECK** tag when the top two are level late on.
-- [ ] R006 **More hooks** for the cold open.
+- [x] R006 **More hooks** for the cold open (coldopen.js).
 - [ ] R007 **Fallen kingdom row** slides down and greys in the HUD.
-- [ ] R008 **End card question** naming the top two kingdoms (cliffhanger.js).
+- [x] R008 **End card question**: the top two kingdoms by name over WHO RULES?! (cliffhanger.js `pick`).
 
 ### Shorts: a living island (life.js, shared)
 - [x] R009 **Seagulls** glide over sea and land, their shadows below (life.js).
@@ -280,8 +280,8 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R027 **Halation** on the bloom (post.js).
 - [x] R028 **Sharper picture**: unsharp mask in the encode (post.js).
 - [ ] R029 **Marching dust** behind columns.
-- [ ] R030 **Town lights** at dusk.
-- [ ] R031 **Capital glint** every few seconds.
+- [x] R030 **Town lights**: as dusk falls, lived-in towns light their windows (tc-draw.js).
+- [x] R031 **Capital glint**: each capital's crown glints every few seconds (tc-draw.js).
 - [ ] R032 **Shore foam swells** with the waves.
 
 ### Shorts: UI
@@ -353,10 +353,10 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R090 **Cleaner encode**: the long is encoded at CRF 17 (long.js).
 - [x] R091 **Sharper picture**: a light unsharp mask in the encode (post.js).
 - [x] R092 **Halation and the sun in the lens** in the long too (post.js, atmos.js).
-- [ ] R093 **Result build-up**: a drum roll under the last two seconds before the result card.
+- [x] R093 **Result build-up**: a drum roll into the result card (ambience.js drumroll).
 - [ ] R094 **Halfway recap** with the true numbers so far on the halfway card.
 - [ ] R095 **Title card polish**: the sides land with dust and a ground shake.
-- [ ] R096 **Ambient crowd** murmur under the whole long, rising with the strength gap.
+- [x] R096 **Ambient crowd** murmur under the whole long (ambience.js murmur).
 - [ ] R097 **Clearer side colours**: one colour per side everywhere (graph, cards, lower thirds).
 - [ ] R098 **Kingdom recap cards** at each chapter: who gained and lost the most in the last phase.
 - [ ] R099 **Replay of the biggest moment** in slow motion at the halfway.

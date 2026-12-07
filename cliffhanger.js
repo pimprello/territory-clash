@@ -20,6 +20,7 @@ class Cliff {
     this.W = o.W; this.H = o.H; this.RS = o.RS || 1; this.fps = o.fps || 60;
     this.seconds = o.seconds || 3.4; this.n = Math.round(this.seconds * this.fps);
     this.question = o.question || 'WHO WINS?!';
+    this.pick = o.pick || '';   // (2026-12-06, UPGRADES) the sides by name over the question: PURPLE OR WHITE?
     this.cta = o.cta || ['SUBSCRIBE', 'TO SEE THE ENDING'];
     this.fontFn = o.font || ((s, w = 800) => `italic ${w} ${s}px "Barlow Condensed", "Arial Black", sans-serif`);
     this.tapAt = o.tapAt || 2.05;
@@ -83,6 +84,12 @@ class Cliff {
       ctx.save(); ctx.translate(W / 2, cy); ctx.rotate(-0.05 + 0.01 * Math.sin(t * 3)); ctx.scale(s, s); ctx.globalAlpha = Math.min(1, q * 2);
       this.text(ctx, this.question, 0, 0, 170, '#FFD23F', '#0B0F1A', 22);
       ctx.restore();
+    }
+    const pk = clamp((t - 0.35) / 0.3, 0, 1);
+    if (this.pick && pk > 0) {
+      ctx.save(); ctx.globalAlpha = pk; ctx.translate(W / 2, H * 0.36 - 150 - (1 - easeOutCubic(pk)) * 24);
+      ctx.font = this.fontFn(62); const sc = Math.min(1, 860 / Math.max(1, ctx.measureText(this.pick).width));
+      ctx.scale(sc, sc); this.text(ctx, this.pick, 0, 0, 62, '#FFFFFF', '#0B0F1A', 12); ctx.restore();
     }
     // SUBSCRIBE TO SEE THE ENDING
     const c = clamp((t - 0.55) / 0.3, 0, 1);

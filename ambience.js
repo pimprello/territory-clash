@@ -229,6 +229,11 @@ const EXTRA = {
       put(X, at, d, pan, 9, (k, u) => { lo += kl * (B() - lo); const e = Math.min(1, u * 6) * Math.exp(-u * 3.2) * (0.75 + 0.25 * Math.sin(u * 37)); return lo * e; });
     }
   },
+  // a murmur: a big crowd far off, under the whole long (o.extras 'murmur'), breathing slowly
+  murmur(X) {
+    const R = rng(stir(X.seed ^ 0x3A3A)), bl = svf(X.sr), br = svf(X.sr), sw = wander(R, X.sr, 6); bl.set(700, 0.7); br.set(820, 0.7);
+    for (let i = 0; i < X.n; i++) { const m = 0.55 + 0.45 * sw(); X.L[i] += bl.step(R() * 2 - 1) * X.lv * 1.8 * m; X.R[i] += br.step(R() * 2 - 1) * X.lv * 1.8 * m; }
+  },
   // a crowd: many voices as noise through the voice band, moving like a crowd (the long's big moments, o.crowd times)
   crowd(X, o) {
     for (const at of o.crowd || []) {
@@ -237,6 +242,16 @@ const EXTRA = {
     }
   },
 };
+
+// (2026-12-06) a drum roll before the long's result card: snare-like hits that speed up and swell from `from` to `to`, then one
+// big hit on the card
+function drumroll(mix, sr, from, to, db = -22) {
+  const a = Math.pow(10, db / 20), R = rng(stir(Math.round(from * 1000) ^ 0xD8)), n = mix.L.length;
+  const hit = (t, amp, len, tone) => { const s0 = Math.round(t * sr), L = Math.round(len * sr); let lo = 0; const k = lpK(tone, sr);
+    for (let i = 0; i < L && s0 + i < n; i++) { if (s0 + i < 0) continue; const u = i / L, w = R() * 2 - 1; lo += k * (w - lo); const v = (w * 0.55 + lo * 0.9 + Math.sin(TAU * 190 * i / sr) * 0.35 * Math.exp(-u * 9)) * Math.exp(-u * 7) * amp * a; mix.L[s0 + i] += v; mix.R[s0 + i] += v; } };
+  for (let t = from; t < to; ) { const u = (t - from) / Math.max(0.1, to - from); hit(t, 0.35 + 0.65 * u * u, 0.07, 3000); t += 1 / (9 + 22 * u); }
+  hit(to, 2.2, 0.6, 900);
+}
 
 // a heartbeat (lub-dub) between two times, under the music (the games' close calls): a low thump pair about once a second,
 // quickening and swelling a little towards the end of the stretch
@@ -277,4 +292,4 @@ function addTo(mix, b, from = 0) {
   for (let i = 0; i < n; i++) { mix.L[from + i] += b.L[i]; mix.R[from + i] += b.R[i]; }
 }
 
-module.exports = { bed, addTo, kindOf, KIND, heartbeat, tension, EXTRA };
+module.exports = { bed, addTo, kindOf, KIND, heartbeat, tension, drumroll, EXTRA };

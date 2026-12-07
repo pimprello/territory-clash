@@ -134,7 +134,7 @@ class ColdOpen {
   hook(j, f) {
     const H0 = this.o.hook; if (H0 === false) return;
     // (by default a pair picked by the video's seed, so the channel doesn't open every Short with the same words)
-    const P0 = ['WAIT FOR IT...', "DON'T BLINK...", 'WATCH THIS...', 'KEEP WATCHING...'], P1 = ['HOW DID IT COME TO THIS?', 'HOW DID WE GET HERE?', 'RUN IT BACK...', "LET'S REWIND..."];
+    const P0 = ['WAIT FOR IT...', "DON'T BLINK...", 'WATCH THIS...', 'KEEP WATCHING...', 'NOBODY SAW THIS COMING...', 'LOOK CLOSELY...', 'THIS GETS CRAZY...', 'STAY TILL THE END...'], P1 = ['HOW DID IT COME TO THIS?', 'HOW DID WE GET HERE?', 'RUN IT BACK...', "LET'S REWIND...", 'BACK TO THE START...', 'MOMENTS EARLIER...', 'IT STARTED SO CALM...'];
     const L = Array.isArray(H0) ? H0 : [P0[Math.floor(hash(this.seed, 71) * P0.length)], P1[Math.floor(hash(this.seed, 73) * P1.length)]];
     const { ctx, W, H, T } = this, S = W / 1080, sec = T.n / T.fps;
     const show = (text, f0, f1, col, out) => {

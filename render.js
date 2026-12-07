@@ -685,7 +685,7 @@ async function main() {
     if (s.t >= cliffAt) {
       cliffed = true;
       const still = createCanvas(W * RS, H * RS); still.getContext('2d').drawImage(canvas, 0, 0);
-      const C = new Cliff({ W, H, RS, fps: FPS, seed: plan.seed, seconds: CLR.seconds || 3.4, question: 'WHO RULES?!', cta: ['SUBSCRIBE', 'TO SEE THE ENDING'], font });
+      const C = new Cliff({ W, H, RS, fps: FPS, seed: plan.seed, seconds: CLR.seconds || 3.4, question: 'WHO RULES?!', pick: (() => { const own = s.K.map((_, k) => s.cells.filter(c => c.owner === k).length), top = own.map((n, k) => [n, k]).sort((a, b) => b[0] - a[0]).slice(0, 2); return top.length === 2 && top[1][0] > 0 ? `${s.K[top[0][1]].name} OR ${s.K[top[1][1]].name}?`.toUpperCase() : ''; })(), cta: ['SUBSCRIBE', 'TO SEE THE ENDING'], font });
       C.sounds(synth, frameNo / FPS);
       for (let j = 0; j < C.n; j++) { C.frame(ctx, j, still); if (stills && [40, 110, C.n - 2].includes(j)) fs.writeFileSync(path.join(OUT, `still-cliff-${j}.png`), canvas.toBuffer('image/png')); await emit(); if (mtr) mtr.frame(frameNo / FPS, { phase: 'fight', sfx: [] }); }
       s.run();
@@ -761,12 +761,14 @@ async function main() {
     // (2026-12-02, Rellz: "more realistic and better audio quality") the sound of the place under everything (ambience.js, the
     // same in all three games: sea, wind, forest, fire, night, space), quiet: about 13 dB under the music
     // (2026-12-06) the heartbeat: neck and neck late on (Army: the top two sides within a few troops; Tower: the base under 25%; Territory: the top two kingdoms within a land or two)
-    { const TN = rules.tension || {}; if (TN.heartbeat !== false && HBR.length > 8) { try {
+    // (2026-12-06) the long's drum roll into the result card (ambience.js drumroll)
+  if (LONG1 && typeof bcResultAt === 'number' && bcResultAt > 3) { try { Ambience.drumroll(mixed, SR, bcResultAt - 2.1, bcResultAt, -22); console.log(`Drum roll: ${(bcResultAt - 2.1).toFixed(1)} s`); } catch (e) { console.log('Drum roll skipped:', e.message); } }
+  { const TN = rules.tension || {}; if (TN.heartbeat !== false && HBR.length > 8) { try {
       const t0 = HBR[0][0], t1 = HBR[HBR.length - 1][0], smp = HBR.map(([t, v]) => [t, (own => { const q = own.slice().sort((a, b) => b - a), a = q[0] || 0, b = q[1] || 0; return b > 0 && a - b <= Math.max(1, Math.round(0.08 * own.reduce((x, y) => x + y, 0))); })(v)]);
       const sp = Ambience.tension(smp, { after: t0 + (t1 - t0) * 0.6, before: t1 - 0.3, maxLen: TN.maxLen ?? 9 });
       if (sp) { Ambience.heartbeat(mixed, SR, sp.from, sp.to, TN.db ?? -24); console.log(`Heartbeat: ${sp.from.toFixed(1)}-${sp.to.toFixed(1)} s`); }
     } catch (e) { console.log('Heartbeat skipped:', e.message); } } }
-    { const AMB = rules.ambience || {}; if (AMB.on !== false) { try { const sky = (typeof s !== 'undefined' && s && s._sky) || {}, b = Ambience.bed({ map: AMB.map || 'sea', seconds: frames / SR, sr: SR, seed: plan.seed, level: AMB.level ?? -35, rain: sky.wx === 'rain', storm: sky.wx === 'rain' || plan.theme === 'ashen', night: !!sky.dusk || plan.theme === 'duskfen', nightFrom: plan.theme === 'duskfen' ? 0 : frames / SR * 0.6, extras: [...(plan.theme === 'saltreach' || plan.theme === 'duskfen' ? ['frogs'] : []), ...(BC_MOMENTS.length ? ['crowd'] : [])], crowd: BC_MOMENTS.map(x => Math.max(0, x - 0.2)) }); Ambience.addTo(mixed, b); console.log(`Ambience: ${b.kind}${b.extras && b.extras.length ? ' + ' + b.extras.join(', ') : ''}`); } catch (e) { console.log('Ambience skipped:', e.message); } } }
+    { const AMB = rules.ambience || {}; if (AMB.on !== false) { try { const sky = (typeof s !== 'undefined' && s && s._sky) || {}, b = Ambience.bed({ map: AMB.map || 'sea', seconds: frames / SR, sr: SR, seed: plan.seed, level: AMB.level ?? -35, rain: sky.wx === 'rain', storm: sky.wx === 'rain' || plan.theme === 'ashen', night: !!sky.dusk || plan.theme === 'duskfen', nightFrom: plan.theme === 'duskfen' ? 0 : frames / SR * 0.6, extras: [...(plan.theme === 'saltreach' || plan.theme === 'duskfen' ? ['frogs'] : []), ...(BC_MOMENTS.length ? ['crowd', 'murmur'] : [])], crowd: BC_MOMENTS.map(x => Math.max(0, x - 0.2)) }); Ambience.addTo(mixed, b); console.log(`Ambience: ${b.kind}${b.extras && b.extras.length ? ' + ' + b.extras.join(', ') : ''}`); } catch (e) { console.log('Ambience skipped:', e.message); } } }
     writeWav(wav, mixed.L, mixed.R, frames);
     // (2026-12-02, Rellz: "better audio quality and more professional") the finishing pass for the sound (master.js, the same in
     // all three games): a steady gain to -14 LUFS, peaks under -1.5 dBTP, AAC at 384 kb/s; the plain mix if it fails

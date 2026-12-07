@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-07: the upgrade queue, round 2 (17 more; 219 of 300 done)
+
+Rellz: "Continue with the updates". Ticked in UPGRADES.md:
+- **End card question** (`cliffhanger.js` `pick`, shared): the sides by name over WHO WINS?! (Army: PURPLE OR WHITE?; Tower: THE TOWERS OR THE HORDE?; Territory: the top two kingdoms at the freeze, which the HUD already shows).
+- **More hooks**: eleven cold-open captions instead of eight (`coldopen.js`).
+- **Longs**: a drum roll that speeds up and swells into the result card, ending on a big hit (`ambience.js` drumroll); a low crowd murmur under the whole long (`ambience.js` murmur); Army's wave chapters say WAVE n OF 5 INCOMING (render.js `kick`, `broadcast.js`).
+- **Army Clash**: a side's count shakes and flushes red when it loses 3+ troops in half a second; the strength bar's leading end glows, with a white knob where the two sides meet (`engine.js`).
+- **Territory Clash**: towns light their windows as dusk falls; each capital's crown glints every few seconds (`tc-draw.js`).
+- From the next posts; posted videos don't change.
+
 ## 2026-12-06: the 300 upgrades (202 done today, the rest queued in UPGRADES.md)
 
 Rellz: "upgrade all 3 channels in terms of everything for shorts and longs ... i want at least 100 updates make a prompt with 100 bullet points worth of updates for each channel ... then execute it ... increase viewers retention and views". The full list of 300 (100 a channel: 60 for the Shorts, 40 for the longs), with what's done and what's next, is `UPGRADES.md`, the same in all three repos; the daily run works down the unticked ones (AUTOPILOT.md).

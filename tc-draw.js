@@ -326,6 +326,22 @@ function drawWorld(g, s, theme, t, o = {}) {
   // (2026-12-06, Rellz: "make it more realistic") smoke from the chimneys of every lived-in town, farm and capital, rising and leaning
   // with the wind (atmos.js's), each puff growing and fading (looks only)
   if (!o.noAtmos) {
+    // (2026-12-06, UPGRADES R030/R031) as dusk falls, lived-in towns light their windows; each capital's crown glints now and then
+    const skN = s._sky, FTN = s.FIGHT || FIGHT, nkN = skN && skN.dusk ? Math.max(0, Math.min(1, ((s.t || 0) - FTN * 0.35) / (FTN * 0.6))) : 0;
+    for (const c of C) {
+      const k = owner(c); if (k < 0) continue;
+      if (nkN > 0.1 && ['village', 'farm', 'capital'].includes(c.type)) {
+        const fl = 0.85 + 0.15 * Math.sin(t * 7 + c.id * 3), a = Math.min(1, (nkN - 0.1) / 0.4) * fl;
+        g.save(); g.globalCompositeOperation = 'lighter';
+        for (const [wx2, wy2] of [[-9, -6], [6, -7]]) { g.fillStyle = `rgba(255,190,90,${(0.22 * a).toFixed(3)})`; g.beginPath(); g.arc(c.x + wx2, c.y + wy2, 9, 0, TAU); g.fill(); g.fillStyle = `rgba(255,226,150,${(0.85 * a).toFixed(3)})`; g.fillRect(c.x + wx2 - 2.5, c.y + wy2 - 2.5, 5, 5); }
+        g.restore();
+      }
+      if (c.type === 'capital') {
+        const P2 = 4.2, ph = ((t + h01(c.id, 73) * P2) % P2) / 0.55;
+        if (ph < 1) { const r = 15 * Math.sin(Math.PI * ph), x = c.x + 7, y = c.y - 44; g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = `rgba(255,248,215,${(0.9 * Math.sin(Math.PI * ph)).toFixed(3)})`;
+          g.beginPath(); g.moveTo(x, y - r); g.lineTo(x + r * 0.18, y - r * 0.18); g.lineTo(x + r, y); g.lineTo(x + r * 0.18, y + r * 0.18); g.lineTo(x, y + r); g.lineTo(x - r * 0.18, y + r * 0.18); g.lineTo(x - r, y); g.lineTo(x - r * 0.18, y - r * 0.18); g.closePath(); g.fill(); g.restore(); }
+      }
+    }
     const WND = module.exports.ATMOS ? module.exports.ATMOS.wind : { x: 1, y: 0 };
     for (const c of C) {
       if (!['village', 'farm', 'capital'].includes(c.type) || owner(c) < 0) continue;

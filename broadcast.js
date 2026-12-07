@@ -391,7 +391,7 @@ function create(o) {
     g.fillStyle = P.col || TH.mid; g.fillRect(LW * 0.2, y, LW * 0.6, 5); g.fillRect(LW * 0.2, y + h - 5, LW * 0.6, 5);
     g.textAlign = 'center'; g.textBaseline = 'middle';
     const fin = phases.length > 1 && phaseShown === phases.length - 1;
-    g.font = font(30, 700, false); g.fillStyle = fin ? '#FF6A5A' : rgba(WHITE, 0.85); g.fillText(fin ? 'FINAL PHASE' : `PHASE ${phaseShown + 1} OF ${phases.length}`, LW / 2, y + 36);
+    g.font = font(30, 700, false); g.fillStyle = fin ? '#FF6A5A' : rgba(WHITE, 0.85); g.fillText(fin ? 'FINAL PHASE' : P.kick || `PHASE ${phaseShown + 1} OF ${phases.length}`, LW / 2, y + 36);
     fit(g, P.name || '', LW * 0.55, 84); out(g, P.name || '', LW / 2, y + 98, WHITE, 10);
     if (P.sub) { fit(g, P.sub, LW * 0.55, 27, 700, false); g.fillStyle = GOLD; g.fillText(P.sub, LW / 2, y + h - 30); }
     // (2026-12-06) a shine runs across the band as it lands
