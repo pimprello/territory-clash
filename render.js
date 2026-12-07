@@ -381,8 +381,13 @@ async function main() {
       st.callouts = [];
       const alive = live.filter(Boolean).length, lead = s.leader >= 0 ? s.K[s.leader] : null;
       if (t > 6) st.callouts.push({ id: 'stakes', title: `${s.K.length} KINGDOMS · ${tot} HOLDS`, lines: ['THE LAST KINGDOM STANDING RULES THE ISLAND', `OR THE MOST LAND WHEN THE WAR ENDS AT ${mm(FIGHT)}`], col: GOLDC, dur: 6 });
-      if (t > BC_T * 0.5) st.callouts.push({ id: 'half', title: 'HALFWAY REPORT', lines: [`${alive} KINGDOM${alive === 1 ? '' : 'S'} STILL STANDING`, lead ? `${(lead.short || lead.name).toUpperCase()} HOLDS THE MOST LAND RIGHT NOW` : 'NOBODY LEADS YET'], col: '#7DD3FC', dur: 6 });
+      if (t > BC_T * 0.5) st.callouts.push({ id: 'half', title: 'HALFWAY REPORT', lines: [`${alive} KINGDOM${alive === 1 ? '' : 'S'} STILL STANDING`, lead ? `${(lead.short || lead.name).toUpperCase()} HOLDS THE MOST LAND RIGHT NOW` : 'NOBODY LEADS YET', `THE LAND HAS CHANGED HANDS ${s.stat.captures} TIMES SO FAR`], col: '#7DD3FC', dur: 6.5 });
       if (t > BC_T * 0.8) st.callouts.push({ id: 'pick', title: 'LOCK IN YOUR PREDICTION', lines: ['THE WAR IS NEARLY DECIDED', 'WHO RULES THE ISLAND? COMMENT NOW'], col: '#FDA4AF', dur: 5 });
+      // (2026-12-07, UPGRADES R098) a recap card at each new chapter: who gained and who lost the most land in the phase that just ended
+      { let pi = 0; bcPhases.forEach((p, i) => { if (t >= p.t0) pi = i; }); const SN = bcState.snap || (bcState.snap = []); if (SN[pi] === undefined) SN[pi] = s.K.map((_, i) => s.cellsOf(i).length);
+        const a = SN[pi - 1], c = SN[pi];
+        if (pi >= 1 && a && !s.done) { const d = c.map((v, i) => v - a[i]), up = d.indexOf(Math.max(...d)), dn = d.indexOf(Math.min(...d)), nm = i => (s.K[i].short || s.K[i].name).toUpperCase();
+          st.callouts.push({ id: 'recap' + pi, title: `PHASE ${pi} RECAP`, lines: [d[up] > 0 ? `${nm(up)} GAINED THE MOST: +${d[up]} HOLD${d[up] === 1 ? '' : 'S'}` : 'NOBODY GAINED LAND', d[dn] < 0 ? `${nm(dn)} LOST THE MOST: ${d[dn]} HOLD${d[dn] === -1 ? '' : 'S'}` : 'NOBODY LOST LAND'], col: pal(d[up] > 0 ? up : 0).c || '#C4B5FD', dur: 5 }); } }
       st.onPhase = (pi, at) => { bcChapters.push({ name: bcPhases[pi].name, at }); bcStings.push([at, 'whoosh', 0.45], [at + 0.38, 'impact', 0.42]); };
       st.onMoment = at => { BC_MOMENTS.push(at); bcStings.push([at, 'whoosh', 0.3]); };   // (2026-12-02: a big moment's lower third slides in)
       if (s.done && bcOut) {

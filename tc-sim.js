@@ -127,6 +127,9 @@ class TCSim {
     this.mode = D.MODES[opts.mode] ? opts.mode : 'war'; const M = D.MODES[this.mode];
     // (rules.warfare, tc-war.js) the deeper war: rivers, forests, gold, champions, plague... its own dice
     this.W2 = opts.warfare ?? ((RULES.warfare || {}).on !== false); this.W2R = S(0x2A7F01);
+    // (2026-12-07, UPGRADES R041/R042/R046, rules.logic: false = old seeds unchanged; no dice) smarter kingdoms: guard the crown,
+    // finish a nearly beaten rival, take revenge on whoever took the capital
+    this.LG = opts.logic !== undefined ? opts.logic : (RULES.logic && RULES.logic.on !== false ? RULES.logic : null); this.revenge = {};
     this.K = opts.kingdoms.map(k => Object.assign({ key: k }, D.KINGDOMS[k]));
     this.tempo = opts.tempo || 1;
     const nCells = opts.cells || Math.round(M.cells[0] + this.MR() * (M.cells[1] - M.cells[0]));
@@ -255,6 +258,10 @@ class TCSim {
         if (K.trait === 'opportunist' && b.owner >= 0 && engaged(b.owner)) v *= 1.45;
         if (K.trait === 'raider') v *= 12 / (Math.max(0, need) + 6);
         if (breaking && b.owner === (P.a === k ? P.b : P.a)) v *= 3;
+        if (this.LG && b.owner >= 0) {
+          if (this.LG.finish && this.cellsOf(b.owner).length <= 2) v *= 1.4;
+          if (this.LG.revenge && this.revenge[k] === b.owner) v *= 1.3;
+        }
         if (fog) v *= 10 / (Math.max(0, need) + 4);
         if (this.W2) v *= this.warValue(k, b);
         const sea = !a.nb.includes(b.id);
@@ -265,10 +272,11 @@ class TCSim {
     // defend a hold that is about to fall
     for (const b of mine) {
       const th = threat.get(b.id) || 0;
-      if (th <= 0 || th < b.n * this.defOf(b) - 2) continue;
+      const crown = this.LG && this.LG.crown && b.type === 'capital';
+      if (th <= 0 || th < b.n * this.defOf(b) * (crown ? 0.6 : 1) - 2) continue;
       for (const j of b.nb) {
         const a = C[j]; if (a.owner !== k || a.n < 8 || (threat.get(a.id) || 0) > 0) continue;
-        const n = Math.floor(a.n * 0.6), sc = 2.0 * D.HOLDS[b.type].value * Math.min(1.5, n / Math.max(4, th));
+        const n = Math.floor(a.n * 0.6), sc = 2.0 * D.HOLDS[b.type].value * Math.min(1.5, n / Math.max(4, th)) * (crown ? 1.5 : 1);
         if (!best || sc > best.sc) best = { sc, a, b, n, why: 'defend' };
       }
     }
@@ -360,6 +368,7 @@ class TCSim {
       if (this.pk) this.pkCaptured(s, c, prev);
       // the stream that was leaving the fallen hold stops (its troops already on the road keep going)
       for (const o of this.streams) if (o.from === c.id && o.k === prev) o.left = 0;
+      if (c.type === 'capital' && prev >= 0 && this.LG && this.LG.revenge) this.revenge[prev] = k;
       if (c.type === 'capital' && prev >= 0) { this.stat.capitals++; (this.stat.capFell || (this.stat.capFell = new Set())).add(c.id); this.note('capital', { k, k2: prev, cell: c.id, own: this.caps[prev] === c.id }); }
       else this.note('capture', { k, k2: prev, cell: c.id, type: c.type });
       if (this.W2) this.warCapture(c, k, prev, s);

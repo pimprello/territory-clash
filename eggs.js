@@ -51,9 +51,11 @@ const EGG = {
   lighthouse: { hab: ['sea'], name: 'a tiny lighthouse' },
   ghostship: { hab: ['sea'], name: 'a ghost ship', when: o => !!o.night },
   fin: { hab: ['sea'], name: 'a shark fin', moves: 140 },
+  // (2026-12-07, UPGRADES R058) the snowman's floating version, for an island whose eggs are all at sea
+  berg: { hab: ['sea'], name: 'a snowman on an iceberg', when: o => o.month === 11 || /^(snow|frozen|frostwild)$/.test(o.map || '') },
 };
 const POOL = [['cat', 3], ['shrooms', 3], ['chest', 3], ['snail', 2.2], ['gnome', 2.2], ['bottle', 1.8], ['frog', 3], ['tentacle', 3], ['turtle', 2.6], ['wreck', 2.6], ['ufo', 0.6], ['visitor', 1.5],
-  ['fox', 2.4], ['mole', 2.2], ['snowman', 3], ['campfire', 2], ['picnic', 2], ['ghost', 3], ['pebbles', 1.4], ['whale', 2.6], ['ring', 2], ['lighthouse', 2], ['ghostship', 2.4], ['fin', 2.6]];
+  ['fox', 2.4], ['mole', 2.2], ['snowman', 3], ['campfire', 2], ['picnic', 2], ['ghost', 3], ['pebbles', 1.4], ['whale', 2.6], ['ring', 2], ['lighthouse', 2], ['ghostship', 2.4], ['fin', 2.6], ['berg', 3]];
 // the other channels' visitors: Tower Clash's little tower (violet), Territory Clash's keep (emerald), Army Clash's toy soldier (sky blue)
 const VISIT = { tower: ['soldier', 'castle'], army: ['tower', 'castle'], territory: ['soldier', 'tower'] };
 const VNAME = { tower: 'a tiny tower from Tower Clash', castle: 'a tiny castle from Territory Clash', soldier: 'a toy soldier from Army Clash' };
@@ -582,6 +584,17 @@ const ART = {
     g.strokeStyle = '#5A3A22'; g.lineWidth = 1.5; g.lineCap = 'round';
     g.beginPath(); g.moveTo(-9, -12); g.lineTo(-17, -18); g.moveTo(-14, -16); g.lineTo(-16, -21); g.moveTo(9, -12); g.lineTo(17, -17 + Math.sin(t * 2 + e.ph) * 2); g.stroke();
     g.fillStyle = '#1D2230'; g.beginPath(); g.rect(-6, -31, 12, 2); g.rect(-4, -38, 8, 7); g.fill();
+  },
+  berg(g, t, e) {
+    // a small iceberg bobbing on the sea, its right side in shade (the sun is on the upper left), a snowman standing on top
+    const bob = Math.sin(t * 1.3 + e.ph) * 1.5;
+    g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(0, 3, 27, 7, 0, 0, TAU); g.fill();
+    g.save(); g.translate(0, bob);
+    g.fillStyle = '#EAF5FF'; g.strokeStyle = '#7FA8C9'; g.lineWidth = 1.4; g.beginPath(); g.moveTo(-23, 2); g.lineTo(-16, -8); g.lineTo(-6, -12); g.lineTo(8, -11); g.lineTo(18, -6); g.lineTo(24, 2); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = '#BFDDF3'; g.beginPath(); g.moveTo(7, -11); g.lineTo(18, -6); g.lineTo(24, 2); g.lineTo(9, 2); g.closePath(); g.fill();
+    g.fillStyle = 'rgba(120,180,220,0.45)'; g.beginPath(); g.ellipse(0, 2.5, 23, 2.4, 0, 0, TAU); g.fill();
+    g.save(); g.translate(-2, -10); g.scale(0.72, 0.72); this.snowman(g, t, e); g.restore();
+    g.restore();
   },
   campfire(g, t, e) {
     const gl = g.createRadialGradient(0, -4, 1, 0, -4, 26); gl.addColorStop(0, `rgba(255,170,70,${(0.32 + 0.08 * Math.sin(t * 9)).toFixed(3)})`); gl.addColorStop(1, 'rgba(255,170,70,0)');

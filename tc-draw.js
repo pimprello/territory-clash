@@ -359,6 +359,17 @@ function drawWorld(g, s, theme, t, o = {}) {
     const dS2 = o.owners ? null : shown.get(c), fl = dS2 && dS2.prev !== undefined ? t - dS2.at : 9;
     if (fl >= 0 && fl < 0.6 && k >= 0) { const Pk = pal(s.K[k].key); for (let q = 0; q < 12; q++) { const a = q / 12 * TAU + h01(c.id, q), r = 18 + 90 * (1 - Math.pow(1 - fl / 0.6, 2)), z = 7 * (1 - fl / 0.6);
       g.fillStyle = q % 3 ? Pk.l : GOLD; g.beginPath(); g.arc(c.x + Math.cos(a) * r, c.y - 10 + Math.sin(a) * r * 0.8, z, 0, TAU); g.fill(); } }
+    // (2026-12-07, UPGRADES R039, looks only) a ripple ring in the new owner's colour spreads over the land it just took
+    if (fl >= 0 && fl < 0.9 && k >= 0) { const e = 1 - Math.pow(1 - fl / 0.9, 3), Pk = pal(s.K[k].key); for (const [r0, w0] of [[22, 6], [8, 3]]) {
+      g.beginPath(); g.ellipse(c.x, c.y - 6, r0 + 120 * e, (r0 + 120 * e) * 0.8, 0, 0, TAU); g.lineWidth = w0 * (1 - fl / 0.9) + 0.5; g.strokeStyle = rgba(Pk.l, 0.85 * (1 - fl / 0.9)); g.stroke(); } }
+    // (2026-12-07, UPGRADES R038, looks only) a capital flies a banner in its kingdom's colours, waving in the wind
+    if (c.type === 'capital' && k >= 0) { const Pk = pal(s.K[k].key), px = c.x - 36, py = c.y - 22, top = py - 58;
+      g.beginPath(); g.moveTo(px, py); g.lineTo(px, top); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); g.lineWidth = 2; g.strokeStyle = '#D8C7A0'; g.stroke();
+      g.beginPath(); g.moveTo(px, top + 2); for (let q = 0; q <= 8; q++) { const u = q / 8; g.lineTo(px - 2 - 34 * u, top + 2 + Math.sin(t * 5 + u * 4 + c.id) * 3 * u); }
+      for (let q = 8; q >= 0; q--) { const u = q / 8; g.lineTo(px - 2 - 34 * u + (q === 8 ? 6 : 0), top + 22 - (q === 8 ? 10 : 0) + Math.sin(t * 5 + u * 4 + c.id) * 3 * u); }
+      g.closePath(); g.fillStyle = Pk.c; g.fill(); g.lineWidth = 2.5; g.strokeStyle = INK; g.stroke();
+      g.beginPath(); g.moveTo(px - 2, top + 11); for (let q = 0; q <= 8; q++) { const u = q / 8; g.lineTo(px - 2 - 30 * u, top + 11 + Math.sin(t * 5 + u * 4 + c.id) * 3 * u); } g.lineWidth = 3.5; g.strokeStyle = Pk.l; g.stroke();
+      g.beginPath(); g.arc(px, top - 1, 3.2, 0, TAU); g.fillStyle = GOLD; g.fill(); }
     if (c.type === 'capital' && k >= 0) crest(g, s.K[k].key, c.x + 40, c.y - 46, 34);
   }
   if (s.pkS && !o.noStreams) drawPicksTop(g, s, t);
@@ -390,9 +401,26 @@ function drawWorld(g, s, theme, t, o = {}) {
     const ca = t - cs.t, bump = ca < 0.35 ? Math.sin(Math.PI * ca / 0.35) * (cs.hit ? 0.28 : 0.1) : 0, hot = cs.hit && ca < 0.3 ? 1 - ca / 0.3 : 0;
     g.font = font(c.type === 'capital' ? 34 : 29); const w = Math.max(48, g.measureText(str).width + 26), hh = c.type === 'capital' ? 40 : 34, y0 = c.y + 14;
     g.save(); g.translate(c.x, y0 + hh / 2); g.scale(1 + bump, 1 + bump); g.translate(-c.x, -(y0 + hh / 2));
+    g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 9; g.shadowOffsetY = 3;   // (2026-12-07, UPGRADES R034) on a soft shadow
     rr(g, c.x - w / 2, y0, w, hh, hh / 2); g.fillStyle = hot ? `rgb(${Math.round(4 + 200 * hot)},${Math.round(6 + 20 * hot)},${Math.round(11 + 30 * hot)})` : 'rgba(4,6,11,0.88)'; g.fill(); g.lineWidth = 4; g.strokeStyle = P ? P.l : '#C9CED8'; g.stroke();
+    g.shadowColor = 'transparent';
     g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = WHITE; g.fillText(str, c.x, y0 + hh / 2 + 1);
     g.restore();
+    // (2026-12-07, UPGRADES R033, looks only) a big swing in a hold's count (8 or more within about half a second) floats up as +N / -N
+    if (cs.base === undefined || t < (cs.bt ?? 0)) { cs.base = n; cs.bt = t; }
+    else if (t - cs.bt >= 0.5) { if (Math.abs(n - cs.base) >= 8) { cs.dv = n - cs.base; cs.dt = t; } cs.base = n; cs.bt = t; }
+    const da = t - (cs.dt ?? -9);
+    if (da >= 0 && da < 1.1 && cs.dv) { g.save(); g.globalAlpha = Math.min(1, da / 0.12, (1.1 - da) / 0.35); g.font = font(26); g.textAlign = 'left'; g.textBaseline = 'middle';
+      text(g, (cs.dv > 0 ? '+' : '') + cs.dv, c.x + w / 2 + 6, y0 + hh / 2 - 6 - 22 * Math.min(1, da / 0.8), cs.dv > 0 ? GOLD : '#FF8A8A', INK, 6); g.restore(); }
+    // (2026-12-07, UPGRADES R004, looks only, read live) CAPITAL UNDER SIEGE: enemy troops on their way to a capital outnumber its
+    // garrison two to one (at least 12 of them); the tag fades in and out with the threat
+    if (c.type === 'capital' && k >= 0 && !o.noStreams) {
+      let inc = 0; for (const st of s.streams) if (st.to === c.id && st.k !== k) inc += st.packets.length + st.left;
+      const want = inc >= 12 && inc > 2 * n ? 1 : 0; cs.sg = (cs.sg || 0) + (want - (cs.sg || 0)) * 0.18;
+      if (cs.sg > 0.03) { g.save(); g.globalAlpha = cs.sg; g.font = font(20, 800, false); const tw = g.measureText('UNDER SIEGE').width + 26, ty = y0 + hh + 18, pz = 1 + 0.05 * Math.sin(t * 8);
+        g.translate(c.x, ty); g.scale(pz, pz); rr(g, -tw / 2, -14, tw, 28, 14); g.fillStyle = 'rgba(150,12,30,0.92)'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#FFC2C9'; g.stroke();
+        g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = WHITE; g.fillText('UNDER SIEGE', 0, 1); g.restore(); }
+    }
   }
   g.textBaseline = 'alphabetic';
   g.restore();
@@ -460,6 +488,9 @@ function drawStream(g, s, st, t, pass = 'all', crowd = null) {
     // (rules.picks) the hero at the front of an order (a golem's halves, a pack of rats: every troop), a ghost walking through
     const hero = st.hero && (st.allHero || i === 0) ? st.hero : null, ghost = st.phaseT > s.t, type = hero || K.line, U = (E && E.UNIT[type]) || { r: 10 };
     list.push({ y: p.y + ny * side, z: (hero ? 2 : 1) + (U.r || 10) / 100, draw: () => {
+      // (2026-12-07, UPGRADES R029, looks only) dust kicked up behind the column: every third marcher leaves two puffs drifting back
+      if (i % 3 === 0 && gate > 0.5) for (let q = 0; q < 2; q++) { const ph = (t * 1.6 + h01(st.id, i + q * 7) + q * 0.5) % 1, dx = Math.cos(ang), dy = Math.sin(ang);
+        g.beginPath(); g.arc(x - dx * (10 + 18 * ph), p.y + ny * side + 8 - dy * (10 + 18 * ph) - 7 * ph, 3 + 7 * ph, 0, TAU); g.fillStyle = `rgba(205,185,145,${(0.3 * (1 - ph) * Math.min(1, ph * 5)).toFixed(3)})`; g.fill(); }
       // a soft shadow under each marcher grounds the column
       g.beginPath(); g.ellipse(x, p.y + ny * side + 10, 9, 3.2, 0, 0, TAU); g.fillStyle = 'rgba(0,0,0,0.22)'; g.fill();
       g.globalAlpha = (ghost ? 0.55 : 1) * gate;
@@ -597,6 +628,16 @@ function emoteOf(s, i) {
   return null;
 }
 const HUDPOP = new WeakMap(), HUDRANK = new WeakMap();   // (the HUD's count pops: each war's own memory; looks only)
+const NECK = new WeakMap();
+function ribbonIcon(g, k, x, y, r) {
+  g.save(); g.translate(x, y); g.lineJoin = 'round'; g.lineWidth = 4; g.strokeStyle = INK;
+  if (k === 'crown') { g.beginPath(); g.moveTo(-r, r * 0.6); g.lineTo(-r, -r * 0.5); g.lineTo(-r * 0.45, 0); g.lineTo(0, -r * 0.85); g.lineTo(r * 0.45, 0); g.lineTo(r, -r * 0.5); g.lineTo(r, r * 0.6); g.closePath(); g.fillStyle = GOLD; g.stroke(); g.fill(); }
+  else if (k === 'skull') { g.beginPath(); g.arc(0, -3, r * 0.85, 0, TAU); g.fillStyle = WHITE; g.stroke(); g.fill(); g.strokeRect(-r * 0.45, r * 0.4, r * 0.9, r * 0.55); g.fillRect(-r * 0.45, r * 0.4, r * 0.9, r * 0.55);
+    g.fillStyle = INK; for (const sx of [-1, 1]) { g.beginPath(); g.arc(sx * r * 0.33, -3, r * 0.22, 0, TAU); g.fill(); } }
+  else { g.rotate(-0.6); g.beginPath(); g.moveTo(0, -r * 1.1); g.lineTo(r * 0.22, r * 0.2); g.lineTo(-r * 0.22, r * 0.2); g.closePath(); g.fillStyle = '#E5E7EB'; g.stroke(); g.fill();
+    g.fillStyle = GOLD; g.fillRect(-r * 0.5, r * 0.2, r, r * 0.18); g.strokeRect(-r * 0.5, r * 0.2, r, r * 0.18); g.fillStyle = '#7C2D12'; g.fillRect(-r * 0.12, r * 0.38, r * 0.24, r * 0.5); }
+  g.restore();
+}
 function drawHUD(g, s, t, notice, smooth) {
   // (Rellz, 2026-11-21: "remove anything in the ui that is covered by the camera on top") nothing in the top 190 px, where a
   // phone's notch or camera island and YouTube's own top bar sit: the whole scoreboard, clock and notices sit HUD_DY lower
@@ -645,6 +686,9 @@ function drawHUD(g, s, t, notice, smooth) {
     if (em) { const k2 = (s.t - em.t) / 1.8, pz = k2 < 0.2 ? 0.4 + 0.6 * Math.min(1, k2 / 0.2) * 1.1 : 1; g.save(); g.globalAlpha = Math.max(0, Math.min(1, (1 - k2) * 4)); FUNF.drawFace(g, em.f, cx - colW / 2 + 12, 236 - 6 * Math.sin(k2 * Math.PI), 19 * pz); g.restore(); }
     g.textAlign = 'left'; const nm = k.short || k.name; fit(g, nm, big ? 42 : 34, colW - cw - 26, 20);
     text(g, nm, tx, 184, pal(k.key).l, INK, 7);
+    // (2026-12-07, UPGRADES R007, looks only) a fallen kingdom: its name is struck through, the line drawn across in 0.4 s
+    if (out) { const sk = Math.min(1, Math.max(0, (s.t - (s.out[i] ?? s.t)) / 0.4)), nw = Math.min(colW - cw - 26, g.measureText(nm).width); g.save(); g.globalAlpha = 1;
+      g.beginPath(); g.moveTo(tx - 4, 186); g.lineTo(tx - 4 + (nw + 8) * sk, 182); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); g.lineWidth = 3.5; g.strokeStyle = '#F87171'; g.stroke(); g.restore(); g.globalAlpha = out ? 0.45 : 1; }
     // (2026-12-02, the UI beautifier: looks only) the count pops when it changes: a quick bounce, gold for a gain, red for a loss
     { let pm = HUDPOP.get(s); if (!pm) HUDPOP.set(s, pm = []); const pk = pm[i] || (pm[i] = { v: cnt, at: -9, up: true });
       if (cnt !== pk.v) { pk.up = cnt > pk.v; pk.v = cnt; pk.at = t; }
@@ -680,6 +724,20 @@ function drawHUD(g, s, t, notice, smooth) {
   order.slice(half).forEach(i => seg((shares[i] / total) * bw, pal(K[i].key)));
   g.fillStyle = 'rgba(255,255,255,0.22)'; g.fillRect(bx, by + 3, bw, 9);
   g.restore();
+  // (2026-12-07, UPGRADES R040, looks only) the leader's share of the island, written on its own stretch of the land bar
+  if (leaders === 1 && s.t > 3) {
+    const li = lead.indexOf(top), sx0 = (() => { let xx = bx; const fw = i => (shares[i] / total) * bw; for (const i of order.slice(0, half)) { if (i === li) return xx; xx += fw(i); } xx += (neutral / total) * bw; for (const i of order.slice(half)) { if (i === li) return xx; xx += fw(i); } return xx; })();
+    const sw = (shares[li] / total) * bw, pc = Math.round(100 * shares[li] / total);
+    if (sw >= 64 && pc > 0) { g.save(); g.font = font(26); g.textAlign = 'center'; g.textBaseline = 'middle'; text(g, `${pc}%`, sx0 + sw / 2, by + bh / 2 + 1, WHITE, INK, 6); g.restore(); }
+  }
+  // (2026-12-07, UPGRADES R005, looks only) NECK AND NECK: late in the war, the top two level or a single hold apart; a seal on the
+  // panel's bottom edge, out of the way of the notice ribbon (it steps aside while a notice shows)
+  { const FT = s.FIGHT || FIGHT, srt = lead.slice().sort((a, b) => b - a), noteOn = notice && t - notice.at < 2.2 && t >= notice.at - 0.05;
+    const want = n >= 2 && s.t > FT * 0.6 && srt[1] > 0 && srt[0] - srt[1] <= 1 && !noteOn ? 1 : 0;
+    let nn = NECK.get(s); if (!nn) NECK.set(s, nn = { a: 0, t: t }); const dt = Math.max(0, Math.min(0.1, t - nn.t)); nn.t = t; nn.a += (want - nn.a) * Math.min(1, dt * 9);
+    if (nn.a > 0.02) { g.save(); g.globalAlpha = nn.a; const pz = 1 + 0.04 * Math.sin(t * 7); g.translate(W / 2, 332); g.scale(pz * (0.85 + 0.15 * nn.a), pz * (0.85 + 0.15 * nn.a));
+      g.font = font(28); const tw2 = g.measureText('NECK AND NECK').width + 44; rr(g, -tw2 / 2, -21, tw2, 42, 21); g.fillStyle = 'rgba(40,24,6,0.95)'; g.fill(); g.lineWidth = 4; g.strokeStyle = GOLD; g.stroke();
+      g.textAlign = 'center'; g.textBaseline = 'middle'; text(g, 'NECK AND NECK', 0, 1, GOLD, INK, 6); g.restore(); } }
   // (rules.picks, Tug of War) the land bar is the rope: a knot rides where the two kingdoms' land meets
   if (s.pkS && s.pkS.tug && n === 2) {
     const kx = bx + (shares[0] / total) * bw, ky = by + bh / 2;
@@ -697,7 +755,10 @@ function drawHUD(g, s, t, notice, smooth) {
       for (const sd of [-1, 1]) { const ex = sd < 0 ? bx0 : bx1; g.beginPath(); g.moveTo(ex, y - 20); g.lineTo(ex + sd * 46, y - 20); g.lineTo(ex + sd * 30, y + 4); g.lineTo(ex + sd * 46, y + 28); g.lineTo(ex, y + 28); g.closePath(); g.fillStyle = dark; g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); }
       rr(g, bx0, y - 32, w, 64, 10); const ng = g.createLinearGradient(0, y - 32, 0, y + 32); ng.addColorStop(0, hot ? '#EF3B52' : '#2C2540'); ng.addColorStop(1, col); g.fillStyle = ng; g.fill(); g.lineWidth = 5; g.strokeStyle = hot ? '#FFC2C9' : GOLD; g.stroke();
       g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(bx0 + 8, y - 26, w - 16, 10);
-      g.textAlign = 'center'; fit(g, notice.text, 44, 940); text(g, notice.text, W / 2, y + 2, WHITE, INK, 7);
+      // (2026-12-07, UPGRADES R035) an icon by kind at the ribbon's left end: a crown for a capital, a skull for a kingdom out, a dagger for a betrayal
+      const icK = notice.kind === 'capital' ? 'crown' : notice.kind === 'out' ? 'skull' : notice.kind === 'betrayal' ? 'dagger' : null;
+      if (icK) ribbonIcon(g, icK, bx0 + 34, y, 17);
+      g.textAlign = 'center'; fit(g, notice.text, 44, icK ? 880 : 940); text(g, notice.text, W / 2 + (icK ? 22 : 0), y + 2, WHITE, INK, 7);
       g.globalAlpha = 1;
     }
   }

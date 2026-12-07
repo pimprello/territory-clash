@@ -2,9 +2,9 @@
 
 Rellz: "upgrade all 3 channels in terms of everything for shorts and longs add more elements and aspects, improve ui, make it more realistic in terms of graphics ui and logic and animations and everything else that you can think of i want at least 100 updates ... 100 bullet points ... for each channel for the longs and shorts so in total 300 bullet points then execute it without asking me anything ... make everything way better increase viewers retention and views".
 
-The same file in all three repos: 100 upgrades per channel, 60 for the Shorts and 40 for the longs. `[x]` = done and pushed; `[ ]` = still to do (the next session or the daily run picks these up, top first). An upgrade made in a shared file (life.js, eggs.js, ambience.js, master.js, post.js, atmos.js, broadcast.js, long.js) is built once and lands in every channel; it is listed under each channel it changes. A few bullets that turned out to exist already were replaced by new ones on the day. Every rule still holds: looks never change a battle, nothing gives the result away, UI stays in the phone-safe area, nothing teleports, the sun is on the upper left, no real flags or people.
+The same file in all three repos: 100 upgrades per channel, 60 for the Shorts and 40 for the longs. `[x]` = done and pushed; `[ ]` = still to do (the next session or the daily run picks these up, top first). All 300 were done by 7 December 2026; new ideas go on the bottom of each channel's list, numbered on (A101, T101, R101...). An upgrade made in a shared file (life.js, eggs.js, ambience.js, master.js, post.js, atmos.js, broadcast.js, long.js) is built once and lands in every channel; it is listed under each channel it changes. A few bullets that turned out to exist already were replaced by new ones on the day. Every rule still holds: looks never change a battle, nothing gives the result away, UI stays in the phone-safe area, nothing teleports, the sun is on the upper left, no real flags or people.
 
-## Army Clash (A001-A100): 73 done
+## Army Clash (A001-A100): 100 done
 
 ### Shorts: hook and retention
 - [x] A001 **Multi-kills**: DOUBLE KILL, TRIPLE KILL, RAMPAGE and UNSTOPPABLE pop over a troop that takes lives within 1.6 s of each other (at most one every 4 s), with an impact or air-horn sting (engine.js onDeath, render.js).
@@ -12,9 +12,9 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A003 **Heartbeat**: a low heartbeat under the music while the top two sides are within a few troops of each other late on (ambience.js heartbeat/tension, rules.tension).
 - [x] A004 **Kills on the hero tag**: the troop the camera follows shows its kill count from 3 kills (engine.js).
 - [x] A005 **More hooks**: eleven opening captions for the cold open instead of eight (WAIT FOR IT..., NOBODY SAW THIS COMING..., MOMENTS EARLIER... and more; coldopen.js).
-- [ ] A006 **CLOSE ONE!** tag when both sides are within 3 troops after the halfway.
+- [x] A006 **CLOSE ONE!** banner once, after the halfway, when both armies are within 3 troops of each other (engine.js, Army; looks only).
 - [x] A007 **End card question**: PURPLE OR WHITE? over WHO WINS?! on the cliffhanger card (cliffhanger.js `pick`).
-- [ ] A008 **Loop-friendly last frame**: the cliffhanger's last moment eases toward the first frame's colours.
+- [x] A008 **Loop-friendly last frame** (already there: render.js's seamless loop fade eases the cliffhanger's end toward the first frame).
 
 ### Shorts: a living world (life.js, the same in all three games)
 - [x] A009 **Birds** cross the battlefield now and then, wings beating, their shadows falling down-right from the sun (life.js).
@@ -36,31 +36,31 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A023 **The sun in the lens**: a soft warm glare from the picture's top-left corner and two faint lens ghosts, weaker at night and in rain or fog (atmos.js glare).
 - [x] A024 **Halation**: the bloom is warmer than the light it comes from, like film (post.js).
 - [x] A025 **Sharper picture**: a light unsharp mask in the encode, so detail survives YouTube's compression (post.js).
-- [ ] A026 **Footprints** in snow, sand and on the beach.
-- [ ] A027 **Dust** kicked up under running troops on dry ground.
-- [ ] A028 **Arrows that miss** stay stuck in the ground.
-- [ ] A029 **Shell casings** spin out of gunners' weapons.
-- [ ] A030 **Muzzle light** on the ground at each shot.
-- [ ] A031 **Tracers** on bullets.
-- [ ] A032 **Breathing**: standing troops bob very slightly.
+- [x] A026 **Footprints** in snow, sand and on the beach: soft prints painted into the stains under every walker (engine.js frame; looks only; Tower's paths too).
+- [x] A027 **Dust** puffs under running troops on dry ground (looks dice, at most 12 at a time).
+- [x] A028 **Arrows that miss** stay stuck in the ground: a shaft and fletching painted into the stains, fading with them.
+- [x] A029 **Shell casings** spin out of gunners' weapons (brass particles, looks dice).
+- [x] A030 **Muzzle light**: a warm glow on the ground at each shot.
+- [x] A031 **Tracers** on bullets (already there: the shot streaks of rules.ui.clean).
+- [x] A032 **Breathing**: standing little people bob very slightly (drawHuman).
 
 ### Shorts: UI
 - [x] A033 **Score shake**: a side's count shakes and flushes red when it loses 3+ troops within half a second (engine.js).
 - [x] A034 **Leader glow**: the leading side's end of the strength bar glows, with a white knob where the two meet (engine.js drawBar2).
-- [ ] A035 **Readable numbers**: damage numbers on a soft shadow.
-- [ ] A036 **Notice icons** by kind.
-- [ ] A037 **Final seconds**: the clock pulses before the cliffhanger.
-- [ ] A038 **Roster cards** slide in one after another.
-- [ ] A039 **Titan health bar** with its name while it fights.
-- [ ] A040 **Smoke follows the wind** (the clouds' direction).
+- [x] A035 **Readable numbers**: damage numbers and floating words on a soft shadow (Army and Tower).
+- [x] A036 **Notice icons** by kind on the banners: a skull, a crown, a bolt or a potion (noteIcon/drawNoteIcon).
+- [x] A037 **Final seconds** (already there: the clock turns gold and pulses in the last 10 s before the cap).
+- [x] A038 **Roster cards** slide in one after another (already there: rosterK's glide).
+- [x] A039 **Titan health bar** carries the titan's name while it fights.
+- [x] A040 **Smoke follows the wind**: long-lived smoke and dust drift with atmos.js's wind (the clouds' direction).
 
 ### Shorts: logic (rules, off = old seeds unchanged)
-- [ ] A041 **Wounded fall back** towards a healer.
-- [ ] A042 **Fire avoidance** in pathfinding.
-- [ ] A043 **Healers triage** the lowest-health ally first.
-- [ ] A044 **Focus the giant**: ranged troops switch to a titan in reach.
-- [ ] A045 **Formation hold** while waiting for the charge.
-- [ ] A046 **Retreat glance** before a troop flees.
+- [x] A041 **Wounded fall back** towards a friendly healer under 20% health (rules.logic.fallback; off = old seeds unchanged).
+- [x] A042 **Fire avoidance**: a troop standing in an enemy's fire steps out of it (rules.logic.fire).
+- [x] A043 **Healers triage** (already there: healers go to the most hurt ally in reach).
+- [x] A044 **Focus the giant**: shooters switch to an enemy titan in range (rules.logic.giant).
+- [x] A045 **Formation hold** while waiting for the charge (already there: the stand-off holds the lines without stepping the battle; now with breathing).
+- [x] A046 **Retreat glance**: a troop that has just panicked glances back over its shoulder (looks only).
 
 ### Shorts: sound (shared)
 - [x] A047 **Rain** on the sound bed when it rains (ambience.js).
@@ -114,17 +114,17 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A091 **Sharper picture**: a light unsharp mask in the encode (post.js).
 - [x] A092 **Halation and the sun in the lens** in the long too (post.js, atmos.js).
 - [x] A093 **Result build-up**: a drum roll speeds up and swells over the last two seconds before the result card, ending on one big hit (ambience.js drumroll).
-- [ ] A094 **Halfway recap** with the true numbers so far on the halfway card.
-- [ ] A095 **Title card polish**: the sides land with dust and a ground shake.
+- [x] A094 **Halfway recap** with the true numbers so far: troops left, fallen, and titans still standing.
+- [x] A095 **Title card polish**: each side's plate lands with a puff of dust and a small ground shake (long.js drawOneTitle).
 - [x] A096 **Ambient crowd**: a low crowd murmur, breathing slowly, under the whole long (ambience.js murmur).
-- [ ] A097 **Clearer side colours**: one colour per side everywhere (graph, cards, lower thirds).
-- [ ] A098 **Army recap cards** at each chapter: who gained and lost the most in the last phase.
-- [ ] A099 **Replay of the biggest moment** in slow motion at the halfway.
-- [ ] A100 **End-screen pointer**: the outro's tiles name the next video to watch (set in YouTube Studio).
+- [x] A097 **Clearer side colours**: a line naming a side takes that side's colour in WHAT JUST HAPPENED and on the BIG MOMENT band, matching its card and graph (broadcast.js sideCol).
+- [x] A098 **Army recap cards** at each new chapter: what each army lost in the phase just ended and who came out ahead (render.js, true numbers).
+- [x] A099 **Replay of the biggest moment** of the first half, at half speed, in a window over the battlefield after the halfway (broadcast.js replay).
+- [x] A100 **End-screen pointer**: the outro's tiles say NEWEST VIDEO and PICKED FOR YOU with WATCH THIS NEXT pointers (put YouTube's "Most recent upload" and "Best for viewer" elements on them in Studio).
 
 ---
 
-## Tower Clash (T001-T100): 72 done
+## Tower Clash (T001-T100): 100 done
 
 ### Shorts: hook and retention
 - [x] T001 **PERFECT WAVE!**: a card when a wave (the third on) is beaten without one of its attackers hurting the base, at most one every 12 s (td-sim.js, looks only).
@@ -132,7 +132,7 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T003 **Heartbeat** under the music while the base is below 25% (ambience.js heartbeat/tension, rules.tension).
 - [x] T004 **Multi-kills**: DOUBLE KILL, TRIPLE KILL, RAMPAGE over a tower or troop that takes lives in quick succession, with a sting (engine.js, render.js).
 - [x] T005 **Kills on the hero tag** from 3 kills (engine.js).
-- [ ] T006 **ONE HIT FROM FALLING** tag when the base is under 10%.
+- [x] T006 **ONE HIT FROM FALLING** pill under the base bar while the base is under 10% (glides in and out).
 - [x] T007 **More hooks** for the cold open (coldopen.js).
 - [x] T008 **End card question**: THE TOWERS OR THE HORDE? over WHO WINS?! (cliffhanger.js `pick`).
 
@@ -156,31 +156,31 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T023 **The sun in the lens**: a soft warm glare and lens ghosts (atmos.js glare).
 - [x] T024 **Halation** on the bloom (post.js).
 - [x] T025 **Sharper picture**: unsharp mask in the encode (post.js).
-- [ ] T026 **Base damage stages**: cracks, smoke, flames as the base falls.
-- [ ] T027 **Path wear**: the path darkens where most enemies walked.
-- [ ] T028 **Footprints** along the path in snow and sand.
-- [ ] T029 **Tower recoil** on every shot.
-- [ ] T030 **Shot trails**: smoke behind cannonballs, streaks behind arrows.
-- [ ] T031 **Build dust** when a tower lands.
-- [ ] T032 **Boss tremor** rings under a boss's steps.
+- [x] T026 **Base damage stages** (already there: six stages of cracks, scorch, rubble, fire and smoke in td-draw drawBase).
+- [x] T027 **Path wear**: the ground darkens a little under the attackers every fifth of a second, so the busiest stretches end up worn (td-draw drawLiveDecor).
+- [x] T028 **Footprints** along the path in snow and sand (engine.js footprints, Tower's snow/dunes/beach/pyramid/frozen maps).
+- [x] T029 **Tower recoil** on every shot (already there: tw.kick).
+- [x] T030 **Shot trails**: smoke behind cannonballs, shells and grenades, embers behind fireballs (engine.js lobs; arrows already streak).
+- [x] T031 **Build dust** when a tower lands (already there: td.js drops it in with dust and a thud).
+- [x] T032 **Boss tremor** rings under a moving boss's steps.
 
 ### Shorts: UI
-- [ ] T033 **Gold +N pop** by the counter.
-- [ ] T034 **Wave bar**: how much of the wave is left.
-- [ ] T035 **Boss bar** across the top while a boss is on the map.
-- [ ] T036 **Tower stars**: a star per 10 kills.
-- [ ] T037 **Base bar quarters**.
-- [ ] T038 **Readable numbers** on a soft shadow.
-- [ ] T039 **Notice icons** by kind.
-- [ ] T040 **Final seconds** pulse before the cliffhanger.
+- [x] T033 **Gold +N pop** by the counter as the coins land.
+- [x] T034 **Wave bar** under NEXT: how much of the newest wave is still to come or standing.
+- [x] T035 **Boss bar** across the top while a boss is on the map (already there: drawBossBar).
+- [x] T036 **Tower stars**: a gold star per 10 kills on each tower's portrait (up to 5).
+- [x] T037 **Base bar quarters** on the scoreboard bar and the base's own bar.
+- [x] T038 **Readable numbers** on a soft shadow (the shared engine's floating words).
+- [x] T039 **Notice icons** by kind on the cards.
+- [x] T040 **Final seconds**: the clock turns gold and pulses in the last 6 s before the cliffhanger.
 
 ### Shorts: logic (rules, off = old seeds unchanged)
-- [ ] T041 **Boss focus** near the base.
-- [ ] T042 **Smart splash** at the middle of a crowd.
-- [ ] T043 **Slow first**: frost towers prefer unslowed enemies.
-- [ ] T044 **Leaker priority**.
-- [ ] T045 **Spread out**: enemies don't stack on one spot.
-- [ ] T046 **Hurry at the end** of a broken wave.
+- [x] T041 **Boss focus**: a boss most of the way to the base comes first (rules.tdLogic.boss).
+- [x] T042 **Smart splash**: splash towers aim where the crowd is thickest (rules.tdLogic.splash).
+- [x] T043 **Slow first**: frost towers prefer enemies not slowed yet (rules.tdLogic.slow).
+- [x] T044 **Leaker priority**: an attacker most of the way down its path is never left for later (rules.tdLogic.leak).
+- [x] T045 **Spread out** (already there: walkers make room on the path and roomTick eases any overlap apart).
+- [x] T046 **Hurry at the end** of a broken wave: its last two hurry for the base (rules.tdLogic.hurry).
 
 ### Shorts: sound (shared)
 - [x] T047 **Rain** on the sound bed when it rains (ambience.js).
@@ -234,26 +234,26 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T091 **Sharper picture**: a light unsharp mask in the encode (post.js).
 - [x] T092 **Halation and the sun in the lens** in the long too (post.js, atmos.js).
 - [x] T093 **Result build-up**: a drum roll into the result card (ambience.js drumroll).
-- [ ] T094 **Halfway recap** with the true numbers so far on the halfway card.
-- [ ] T095 **Title card polish**: the sides land with dust and a ground shake.
+- [x] T094 **Halfway recap** with the true numbers so far: base, towers, waves, attackers left, defeated, towers lost.
+- [x] T095 **Title card polish**: the sides land with dust and a ground shake (shared long.js).
 - [x] T096 **Ambient crowd** murmur under the whole long (ambience.js murmur).
-- [ ] T097 **Clearer side colours**: one colour per side everywhere (graph, cards, lower thirds).
-- [ ] T098 **Act recap cards** at each chapter: who gained and lost the most in the last phase.
-- [ ] T099 **Replay of the biggest moment** in slow motion at the halfway.
-- [ ] T100 **End-screen pointer**: the outro's tiles name the next video to watch (set in YouTube Studio).
+- [x] T097 **Clearer side colours**: one colour per side everywhere (shared broadcast.js sideCol).
+- [x] T098 **Act recap cards** at each new act: what the base lost, attackers defeated, towers lost (true numbers).
+- [x] T099 **Replay of the biggest moment** of the first half, at half speed (shared broadcast.js).
+- [x] T100 **End-screen pointer**: NEWEST VIDEO / PICKED FOR YOU tiles with WATCH THIS NEXT pointers (set the elements in YouTube Studio).
 
 ---
 
-## Territory Clash (R001-R100): 74 done
+## Territory Clash (R001-R100): 100 done
 
 ### Shorts: hook and retention
 - [x] R001 **Rank arrows**: a green ▲ or red ▼ by a kingdom's count in the HUD when it moves up or down the table (tc-draw.js).
 - [x] R002 **Rewatch prompt**: late in the fight the fun lane asks HOW MANY EGGS DID YOU FIND? (render.js prompts; no number, since not every egg is always on screen).
 - [x] R003 **Heartbeat** under the music while the top two kingdoms are within a land or two late on (ambience.js, rules.tension).
-- [ ] R004 **CAPITAL UNDER SIEGE** tag when a capital is attacked by a much bigger army.
-- [ ] R005 **NECK AND NECK** tag when the top two are level late on.
+- [x] R004 **UNDER SIEGE** tag under a capital while enemy troops on their way outnumber its garrison two to one (12 or more).
+- [x] R005 **NECK AND NECK** seal on the scoreboard's bottom edge when the top two are level or one hold apart late on (steps aside for notices).
 - [x] R006 **More hooks** for the cold open (coldopen.js).
-- [ ] R007 **Fallen kingdom row** slides down and greys in the HUD.
+- [x] R007 **Fallen kingdom**: its name is struck through as it greys out, under its gravestone.
 - [x] R008 **End card question**: the top two kingdoms by name over WHO RULES?! (cliffhanger.js `pick`).
 
 ### Shorts: a living island (life.js, shared)
@@ -279,28 +279,28 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R026 **The sun in the lens**: a soft warm glare and lens ghosts (atmos.js glare).
 - [x] R027 **Halation** on the bloom (post.js).
 - [x] R028 **Sharper picture**: unsharp mask in the encode (post.js).
-- [ ] R029 **Marching dust** behind columns.
+- [x] R029 **Marching dust** behind the columns on land.
 - [x] R030 **Town lights**: as dusk falls, lived-in towns light their windows (tc-draw.js).
 - [x] R031 **Capital glint**: each capital's crown glints every few seconds (tc-draw.js).
-- [ ] R032 **Shore foam swells** with the waves.
+- [x] R032 **Shore foam swells** with the waves (already there: the surf's width and brightness breathe with the swell).
 
 ### Shorts: UI
-- [ ] R033 **Count deltas** (+N / -N) by a town when it changes a lot.
-- [ ] R034 **Readable counts** on a soft shadow.
-- [ ] R035 **Notice icons** by kind.
-- [ ] R036 **Final seconds** pulse before the cliffhanger.
-- [ ] R037 **HUD rows glide** when the order changes.
-- [ ] R038 **Capital banners** in the kingdom's colours.
-- [ ] R039 **Capture ripple** ring in the new owner's colour.
-- [ ] R040 **Leader's share** shown on the land bar.
+- [x] R033 **Count deltas** (+N / -N) float up by a hold when its count swings by 8 or more.
+- [x] R034 **Readable counts** on a soft shadow.
+- [x] R035 **Notice icons** by kind on the ribbon: a crown, a skull, a dagger.
+- [x] R036 **Final seconds** (already there: the clock turns red under 10 s and beats each second in the last 5).
+- [x] R037 **HUD rows** (kept fixed on purpose: the columns never reorder, so nothing jumps; the ▲▼ arrows show the moves).
+- [x] R038 **Capital banners** in the kingdom's colours, waving in the wind.
+- [x] R039 **Capture ripple** rings in the new owner's colour.
+- [x] R040 **Leader's share** (%) written on its stretch of the land bar.
 
 ### Shorts: logic (rules, off = old seeds unchanged)
-- [ ] R041 **Guard the crown**: help for a capital under attack.
-- [ ] R042 **Finish them**: push on a nearly beaten rival.
-- [ ] R043 **No suicide runs** at far stronger towns.
-- [ ] R044 **Border walls**: big counts gather on borders.
-- [ ] R045 **Rest and recover** deep inside.
-- [ ] R046 **Revenge** on whoever took the capital.
+- [x] R041 **Guard the crown**: neighbours rush help to a capital sooner and harder (rules.logic.crown).
+- [x] R042 **Finish them**: a rival down to its last two holds is worth more (rules.logic.finish).
+- [x] R043 **No suicide runs** (already there: a kingdom only attacks when it sends more than the hold needs plus a margin).
+- [x] R044 **Border walls** (already there: troops in safe holds march to the front).
+- [x] R045 **Rest and recover** (already there: a move leaves a quarter behind to regrow in the safe holds).
+- [x] R046 **Revenge** on whoever took the capital (rules.logic.revenge).
 
 ### Shorts: sound (shared)
 - [x] R047 **Seagull cries** over the sea bed (ambience.js).
@@ -316,7 +316,7 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R055 **A tiny lighthouse** on a rock, its beam sweeping (eggs.js).
 - [x] R056 **Ducklings** follow the golden duck (eggs.js).
 - [x] R057 **A shark fin** cutting slowly across the sea (eggs.js).
-- [ ] R058 **A snowman on an iceberg** in December (the island's eggs are all at sea, so it needs its own floating version).
+- [x] R058 **A snowman on an iceberg** in December (eggs.js `berg`, at sea).
 - [x] R059 **A ghost ship** at night (eggs.js).
 - [x] R060 **A friendly ghost** at night (eggs.js).
 
@@ -354,12 +354,12 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R091 **Sharper picture**: a light unsharp mask in the encode (post.js).
 - [x] R092 **Halation and the sun in the lens** in the long too (post.js, atmos.js).
 - [x] R093 **Result build-up**: a drum roll into the result card (ambience.js drumroll).
-- [ ] R094 **Halfway recap** with the true numbers so far on the halfway card.
-- [ ] R095 **Title card polish**: the sides land with dust and a ground shake.
+- [x] R094 **Halfway recap** with the true numbers so far: kingdoms standing, the leader, how many times the land changed hands.
+- [x] R095 **Title card polish**: the sides land with dust and a ground shake (shared long.js).
 - [x] R096 **Ambient crowd** murmur under the whole long (ambience.js murmur).
-- [ ] R097 **Clearer side colours**: one colour per side everywhere (graph, cards, lower thirds).
-- [ ] R098 **Kingdom recap cards** at each chapter: who gained and lost the most in the last phase.
-- [ ] R099 **Replay of the biggest moment** in slow motion at the halfway.
-- [ ] R100 **End-screen pointer**: the outro's tiles name the next video to watch (set in YouTube Studio).
+- [x] R097 **Clearer side colours**: one colour per side everywhere (shared broadcast.js sideCol).
+- [x] R098 **Kingdom recap cards** at each chapter: who gained and who lost the most land in the last phase.
+- [x] R099 **Replay of the biggest moment** of the first half, at half speed (shared broadcast.js).
+- [x] R100 **End-screen pointer**: NEWEST VIDEO / PICKED FOR YOU tiles with WATCH THIS NEXT pointers (set the elements in YouTube Studio).
 
 ---

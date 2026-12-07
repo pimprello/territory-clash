@@ -28,6 +28,9 @@ New looks dice: Army and Tower weather `seed ^ 0x5EA7E2` (dusk with it), particl
 ## `life` (2026-12-06): the living world
 `life.js`, the same in all three games, looks only (its own dice; every creature's place comes from the clock alone): birds and their shadows, butterflies, fireflies, falling leaves, embers, rain rings, blowing sand, shooting stars, the wind over the grass, seeds, bats, magic motes, heat haze, ground mist, seagulls, dragonflies, and at sea (Territory) ships, fish and whitecaps. Each map's own kinds are in `KINDS` in life.js (Territory picks by island look in render.js). `on` (true), `density` (1: how many of each).
 
+## `logic` (2026-12-07): smarter kingdoms
+`crown` (neighbours send help to a capital sooner, and it counts for more), `finish` (a rival down to its last two holds is worth 1.4x to attack), `revenge` (a kingdom that lost its capital values the taker's land 1.3x). Battle logic with no dice; `on: false` = old seeds unchanged (tc-sim.js reads it, like `warfare`).
+
 ## `tension` (2026-12-06): the heartbeat
 A low heartbeat under the music while it's neck and neck late on (`ambience.js` heartbeat and tension; Army the top two sides within a few troops in the last 40%, Tower the base under 25%, Territory the top two kingdoms within a land or two in the last 40%), at most `maxLen` (9) s, ending at the cliffhanger. `heartbeat` (true), `db` (-24).
 

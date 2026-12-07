@@ -344,11 +344,20 @@ function drawOutro(g, t, metas, T = 12, o = {}) {
     g.fillStyle = GOLD; g.textAlign = 'center'; g.fillText(sub, W / 2, 241); g.restore();
   }
   // room for YouTube's end screen: two video tiles (left, right) and the subscribe button (middle)
-  [[120, 'WATCH NEXT', -1], [1180, 'BEST BATTLE', 1]].forEach(([x, label, sd], k) => {
+  // (2026-12-07, UPGRADES A100/T100/R100) each tile is named for the end-screen element meant to sit on it (set in YouTube Studio:
+  // "Most recent upload" on the left, "Best for viewer" on the right), and a bouncing pointer says which to watch next
+  const tiles = o.tiles || [['NEWEST VIDEO', 'WATCH THIS NEXT'], ['PICKED FOR YOU', 'OR THIS ONE']];
+  [[120, tiles[0], -1], [1180, tiles[1], 1]].forEach(([x, lab, sd], k) => {
     const p = ease((t - 0.55 - k * 0.1) / 0.4); if (p <= 0) return;
     g.save(); g.globalAlpha = p; g.translate(sd * 260 * (1 - p), 0);
     rr(g, x, 380, 620, 349, 18); g.fillStyle = 'rgba(9,12,26,0.5)'; g.fill(); g.lineWidth = 5; g.setLineDash([18, 12]); g.lineDashOffset = -t * 30; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.stroke(); g.setLineDash([]);
-    g.font = font(40, 700, false); g.fillStyle = 'rgba(255,255,255,0.92)'; g.textAlign = 'center'; g.fillText(label, x + 310, 555); g.restore();
+    g.font = font(40, 700, false); g.fillStyle = 'rgba(255,255,255,0.92)'; g.textAlign = 'center'; g.fillText(lab[0], x + 310, 555);
+    const pa = ease((t - 1.3 - k * 0.25) / 0.35);
+    if (pa > 0 && lab[1]) { const bob = 8 * Math.sin(t * 5 + k), cx = x + 310, cy = 350 + bob; g.globalAlpha = p * pa;
+      fit(g, lab[1], 520, 34); const tw = g.measureText(lab[1]).width + 50; rr(g, cx - tw / 2, cy - 54, tw, 50, 25); g.fillStyle = k ? 'rgba(9,12,26,0.9)' : '#E0262B'; g.fill(); g.lineWidth = 3; g.strokeStyle = WHITE; g.stroke();
+      g.fillStyle = WHITE; g.fillText(lab[1], cx, cy - 28);
+      g.beginPath(); g.moveTo(cx - 16, cy - 4); g.lineTo(cx + 16, cy - 4); g.lineTo(cx, cy + 16); g.closePath(); g.fillStyle = k ? WHITE : '#E0262B'; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); }
+    g.restore();
   });
   const bp = back((t - 0.8) / 0.35);
   if (bp > 0.01) {
@@ -625,8 +634,12 @@ function renderOne() {
 }
 // the title card (4.5 s): the stakes slam in, the sides slide in with VS, the numbers pop, a riser into the battle
 const ONE_T = 4.5;
+const easeOutQ = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
 function drawOneTitle(g, t, info) {
-  const W = 1920, H = 1080, sk = t > SLAM ? 16 * Math.exp(-(t - SLAM) * 7) : 0, sx = Math.sin(t * 61) * sk, sy = Math.cos(t * 53) * sk * 0.7, z = 1.08 - 0.08 * ease(t / 0.6);
+  // (2026-12-07, UPGRADES A095/T095/R095) each side's plate lands with a puff of dust and a small shake of the ground
+  const np0 = (info.sides || []).length, lands = np0 === 2 ? [[1.3, 520, 660 + 90, 700], [1.45, 1400, 660 + 90, 700]] : np0 > 2 ? (info.sides || []).map((_, k) => { const gapX = 40, pw = Math.min(420, (1760 - (np0 - 1) * gapX) / np0); return [1.3 + k * 0.1, 1920 / 2 - ((np0 - 1) * (pw + gapX)) / 2 + k * (pw + gapX), 660 + 75, pw]; }) : [];
+  const lsk = lands.reduce((a, [L]) => a + (t > L ? 7 * Math.exp(-(t - L) * 10) : 0), 0);
+  const W = 1920, H = 1080, sk = (t > SLAM ? 16 * Math.exp(-(t - SLAM) * 7) : 0) + lsk, sx = Math.sin(t * 61) * sk, sy = Math.cos(t * 53) * sk * 0.7, z = 1.08 - 0.08 * ease(t / 0.6);
   g.setTransform(1, 0, 0, 1, 0, 0); g.textBaseline = 'middle'; g.globalAlpha = 1;
   g.save(); g.translate(W / 2 + sx, H / 2 + sy); g.scale(z, z); g.translate(-W / 2, -H / 2);
   burst(g, W, H, W / 2, H * 0.42, t * 0.1, t * 3);
@@ -645,6 +658,11 @@ function drawOneTitle(g, t, info) {
     const n = info.chips.length, cx = W / 2 + (k - (n - 1) / 2) * 330, cy = 440;
     g.save(); g.translate(cx, cy); g.scale(p, p); glass(g, -150, -40, 300, 80, 40, 0.92); fit(g, c, 260, 40); out(g, c, 0, 2, WHITE, 6); g.restore();
   });
+  // (A095) the dust, behind the plates: billowing out from under each as it lands
+  for (const [L, cx, by, pw] of lands) { const k = (t - L) / 0.9; if (k <= 0 || k >= 1) continue;
+    for (let q = 0; q < 18; q++) { const h1 = (Math.sin(q * 12.9898 + cx) * 43758.5453) % 1, h2 = (Math.sin(q * 78.233 + cx) * 12345.678) % 1, sd = q % 2 ? 1 : -1, f = Math.abs(h1);
+      const r = (18 + 26 * Math.abs(h2)) * (0.5 + 1.1 * easeOutQ(k)), dx = sd * (pw * 0.5 * f + 90 * easeOutQ(k) * (0.4 + f)), dy = -10 - 50 * easeOutQ(k) * Math.abs(h2);
+      g.beginPath(); g.arc(cx + dx, by - 20 + dy, r, 0, Math.PI * 2); g.fillStyle = `rgba(236,226,206,${(0.66 * Math.pow(1 - k, 1.4)).toFixed(3)})`; g.fill(); } }
   // the sides
   const parts = info.sides || [], np = parts.length, cols = info.cols || [];
   const plate = (cx, cy, w, h, text, col, a) => {
@@ -902,4 +920,4 @@ async function main() {
 }
 // (2026-11-29) run as a script; required, it hands out its card makers so they can be checked as stills
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
-else module.exports = { outroCard, drawOutro, thumbnail, panel, landPlan, landPanel, landFrames, landGraph, titleCard, drawTitle, burst, GAMES, comingUp, thumbOne, ONE };
+else module.exports = { outroCard, drawOutro, thumbnail, panel, landPlan, landPanel, landFrames, landGraph, titleCard, drawTitle, drawOneTitle, burst, GAMES, comingUp, thumbOne, ONE };

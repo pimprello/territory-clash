@@ -192,7 +192,7 @@ function create(o) {
   // when the game says so (e.big) or its words do (BIG); one at a time, 7 s or more apart, only while it is still news (3 s), never
   // over a chapter card, a callout or the result
   const BIG = /\b(FALLS|HAS FALLEN|LAST STAND|OVERTIME|TRAITORS?|BETRAY\w*|WIPED OUT|IS OUT|CAPITAL|THE BOSS|BOSS WAVE|SLAYER|MATCH POINT|BELOW 25)\b/;
-  let bigQ = [], bigNow = null, bigLast = -99;
+  let bigQ = [], bigNow = null, bigLast = -99, replaying = false;
   // (2026-12-06) the graph's changes of lead, and the mid-roll subscribe reminder (once, at about 40% of the battle)
   const flips = []; let leadNow = -1, subAt = null;
   const roll = (key, v, vt) => { const d = disp[key]; if (d === undefined || !isFinite(d)) { disp[key] = v; disp[key + '@'] = vt; return v; } const k = 1 - Math.exp(-(vt - (disp[key + '@'] ?? vt)) * 9); disp[key] = d + (v - d) * (isFinite(k) ? cl(k) : 1); disp[key + '@'] = vt; return disp[key]; };
@@ -206,6 +206,39 @@ function create(o) {
     return cl(1 - (vt - P.hit) / 0.8);
   };
   const phaseAt0 = t => { let k = 0; for (let i = 0; i < phases.length; i++) if (t >= phases[i].t0 - 1e-6) k = i; return k; };
+  // (2026-12-07, UPGRADES A097/T097/R097) one colour per side everywhere: a line that names a side (its short name or its name)
+  // takes that side's colour in WHAT JUST HAPPENED and on the BIG MOMENT band, the same colour as its card and its graph
+  const SIDEK = sides.map((sd, i) => ({ i, keys: [sd.short, sd.name].filter(x => x && String(x).length >= 3).map(x => String(x).toUpperCase().replace(/^THE /, '')) }));
+  const sideCol = txt => { const u = String(txt || '').toUpperCase(); let hit = null; for (const S of SIDEK) if (S.keys.some(k => u.includes(k))) { if (hit !== null && hit !== S.i) return null; hit = S.i; } return hit === null ? null : (sides[hit] || {}).col || null; };
+  // (2026-12-07, UPGRADES A099/T099/R099) the replay: the battlefield's last 1.2 s is kept (small, 15 a second); when a big moment
+  // comes, that and the next 1.2 s are saved, and the biggest moment of the first half plays again once, at half speed, in a window
+  // over the battlefield's top-left corner after the halfway mark (never over a chapter band, a callout or another big moment)
+  const RPS = 360, RPN = 18, ring = [], ringPool = []; let ringAt = -9, rec = null, best = null, replayAt = null;
+  const scoreOf = txt => { const u = String(txt || '').toUpperCase(); return /CAPITAL|WIPED|IS OUT|THE BOSS|TITAN|HAS FALLEN|FALLS/.test(u) ? 3 : /LAST STAND|BETRAY|TRAITOR|MATCH POINT/.test(u) ? 2 : 1; };
+  const grab = (srcCv, pool) => { const c = pool.pop() || createCanvas(RPS, RPS), b = c.getContext('2d'); b.imageSmoothingEnabled = true; b.drawImage(srcCv, A[0] * src.RS, A[1] * src.RS, A[2] * src.RS, A[3] * src.RS, 0, 0, RPS, RPS); return c; };
+  function replayKeep(srcCv, vt, t) {
+    if (vt - ringAt < 1 / 15 - 1e-4) return; ringAt = vt;
+    if (t < T * 0.5) { ring.push(grab(srcCv, ringPool)); if (ring.length > RPN) ringPool.push(ring.shift()); }
+    if (rec) { rec.frames.push(grab(srcCv, [])); if (rec.frames.length >= RPN * 2) { if (!best || rec.score >= best.score) best = rec; rec = null; } }
+  }
+  function replayStart(B, t) { if (t >= T * 0.5 || rec) return; const sc = scoreOf(B.text); if (best && sc < best.score) return; rec = { frames: ring.map(c => { const d = createCanvas(RPS, RPS); d.getContext('2d').drawImage(c, 0, 0); return d; }), text: B.text, t: B.t || t, col: B.col, score: sc }; }
+  function replay(vt, t) {
+    if (replayAt === null && best && t >= T * 0.52 && t < T * 0.85 && !bigNow && !callNow && vt - phaseAt > 3.4) replayAt = vt;
+    if (replayAt === null) return false;
+    const R = best, D = R.frames.length / 7.5 + 0.6, k = vt - replayAt; if (k < 0 || k > D) { if (k > D && R.frames.length) { R.frames.length = 0; } return false; }
+    const a = Math.min(1, k / 0.3, (D - k) / 0.3), z = 0.9 + 0.1 * easeOut(k / 0.35), sz = 400, x = ARN.x + 24, y = ARN.y + 24;
+    const fi = Math.min(R.frames.length - 1, Math.max(0, Math.floor((k - 0.3) * 7.5)));
+    g.save(); g.globalAlpha = cl(a); g.translate(x, y); g.scale(z, z);
+    soft(g, 0, 0, sz, sz + 56, 18); rr(g, -6, -6, sz + 12, sz + 68, 20); g.fillStyle = 'rgba(8,10,18,0.94)'; g.fill(); g.lineWidth = 4; g.strokeStyle = rgba(R.col || GOLD, 0.95); g.stroke();
+    g.save(); rr(g, 0, 0, sz, sz, 14); g.clip(); if (R.frames[fi]) g.drawImage(R.frames[fi], 0, 0, sz, sz); g.fillStyle = 'rgba(40,20,0,0.12)'; g.fillRect(0, 0, sz, sz); g.restore();
+    g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = font(20, 800); const pw = g.measureText('REPLAY · ½ SPEED').width + 28;
+    rr(g, 12, 12, pw, 36, 18); g.fillStyle = '#E0262B'; g.fill(); g.fillStyle = WHITE; g.fillText('REPLAY · ½ SPEED', 26, 31);
+    if (Math.floor(k * 2) % 2 === 0) { g.beginPath(); g.arc(sz - 22, 30, 8, 0, Math.PI * 2); g.fillStyle = '#E0262B'; g.fill(); }
+    fit(g, R.text, sz - 84, 26); out(g, R.text, 12, sz + 30, WHITE, 5);
+    g.textAlign = 'right'; g.font = font(18, 700, false); g.fillStyle = rgba(WHITE, 0.7); g.fillText(mmss(R.t), sz - 12, sz + 30);
+    g.restore();
+    return true;
+  }
 
   // ----- the parts that change -----
   function timeline(t, vt) {
@@ -401,7 +434,7 @@ function create(o) {
   }
   // a callout card over the bottom of the battlefield (recaps, predictions), one at a time
   function callout(vt) {
-    if (!callNow && !bigNow && callQ.length && (vt - phaseAt > 3.2 || phaseShown < 0)) { callNow = Object.assign({ at: vt }, callQ.shift()); }
+    if (!callNow && !bigNow && !replaying && callQ.length && (vt - phaseAt > 3.2 || phaseShown < 0)) { callNow = Object.assign({ at: vt }, callQ.shift()); }
     if (!callNow) return;
     const C = callNow, D = C.dur || 5, k = vt - C.at;
     if (k > D) { callNow = null; return; }
@@ -418,7 +451,7 @@ function create(o) {
   // the left and back out
   function moment(vt, st) {
     while (bigQ.length && vt - bigQ[0].at > 3) bigQ.shift();
-    if (!bigNow && bigQ.length && vt - phaseAt > 3.4 && !callNow && vt - bigLast > 12) { bigNow = Object.assign({}, bigQ.shift(), { at: vt }); bigLast = vt; if (st.onMoment) st.onMoment(vt); }
+    if (!bigNow && bigQ.length && vt - phaseAt > 3.4 && !callNow && !replaying && vt - bigLast > 12) { bigNow = Object.assign({}, bigQ.shift(), { at: vt }); bigLast = vt; if (st.onMoment) st.onMoment(vt); replayStart(bigNow, st.t ?? 0); }
     if (!bigNow) return;
     const B = bigNow, D = 3.3, k = vt - B.at;
     if (k > D) { bigNow = null; return; }
@@ -449,7 +482,7 @@ function create(o) {
   // (2026-12-06, retention) the mid-roll reminder: SUBSCRIBE FOR THE NEXT WAR, once, a small pill in the battlefield's top corner at
   // about 40% of the battle, 4.5 s, never over a big moment, a callout or a chapter band
   function subscribe(vt, t) {
-    if (subAt === null && t >= T * 0.4 && t < T * 0.8 && !bigNow && !callNow && vt - phaseAt > 3.2) subAt = vt;
+    if (subAt === null && t >= T * 0.4 && t < T * 0.8 && !bigNow && !callNow && !replaying && vt - phaseAt > 3.2) subAt = vt;
     if (subAt === null) return;
     const k = vt - subAt, D = 4.5; if (k < 0 || k > D) return;
     const inK = back(k / 0.45), a = Math.min(1, k / 0.15, (D - k) / 0.35), w = 420, h = 64, x = ARN.x + ARN.w - w - 22, y = ARN.y + 22;
@@ -510,7 +543,7 @@ function create(o) {
         // (2026-12-06) a change of lead: the leader's share crosses the middle (two sides) and stays over it for a moment
         if (!many && hist.length > 2) { const lead = st.share[0] > 0.52 ? 0 : st.share[0] < 0.48 ? 1 : -1; if (lead >= 0) { if (leadNow >= 0 && lead !== leadNow && t > 6) flips.push({ t, to: lead }); leadNow = lead; } }
       }
-      for (const e of st.events || []) { log.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); if (st.mode === 'live' && !st.result && (e.big || BIG.test(String(e.text || '').toUpperCase()))) bigQ.push({ t: e.t ?? t, text: e.text, col: e.col, icon: e.icon, at: vt }); }
+      for (const e0 of st.events || []) { const e = Object.assign({}, e0, { col: sideCol(e0.text) || e0.col }); log.push({ t: e.t ?? t, text: e.text, col: e.col, at: vt }); if (st.mode === 'live' && !st.result && (e.big || BIG.test(String(e.text || '').toUpperCase()))) bigQ.push({ t: e.t ?? t, text: e.text, col: e.col, icon: e.icon, at: vt }); }
       if (log.length > 40) log.splice(0, log.length - 40);
       const pi = phases.length ? phaseAt0(t) : -1;
       // (st.hold: the battle hasn't started yet, e.g. Army Clash's charge: no chapter card or callout over it)
@@ -518,13 +551,14 @@ function create(o) {
       for (const c of st.callouts || []) if (!callIds.has(c.id)) { callIds.add(c.id); callQ.push(c); }
       g.drawImage(liveBg, 0, 0);
       arena(srcCv, vt);
+      if (st.mode === 'live' && !st.hold && !st.result && o.replay !== false) replayKeep(srcCv, vt, t);
       timeline(t, vt);
       const S = st.sides || [];
       if (!many) LAY.cards.forEach((r, i) => sideCard(r, sides[i] || {}, S[i] || {}, i, vt));
       else rankList(LAY.list, st, vt);
       graph(st, t);
       events(LAY.events, vt);
-      if (st.mode === 'live') { chapter(vt); if (!st.hold) { callout(vt); if (!st.result) { moment(vt, st); subscribe(vt, t); } } }
+      if (st.mode === 'live') { chapter(vt); if (!st.hold) { if (!st.result && o.replay !== false) replaying = replay(vt, t); else replaying = false; callout(vt); if (!st.result) { moment(vt, st); subscribe(vt, t); } } }
       if (st.result) results(st.result, vt);
     }
     // a quick fade from black at each change of layout (and at the very start)
