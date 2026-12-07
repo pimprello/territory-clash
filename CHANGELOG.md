@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-07 (morning): new ideas after the 300 (16 more, in UPGRADES.md as A101-A106, T101-T106, R101-R104)
+
+Rellz: "Continue". With the list done, new ideas go on the bottom of each channel's list and are built the same day.
+- **Army and Tower Clash** (`engine.js`, looks and sound only): FIRST BLOOD! over the first fallen troop with a sting; OVERKILL! when one blow is worth four times the victim's health (one every 6 s); blood trails behind badly wounded troops. Army also gets tremor rings under walking titans and trampled ground that darkens where the armies walked (a layer of its own that never fades).
+- **Tower Clash** (`td-draw.js`): chevrons flow along every path in the first seconds so the route reads at a glance; the keep's banner slides down its pole as the base loses health.
+- **Territory Clash** (`tc-draw.js`; `tc-sim.js` only notes the previous owner, for the drawing): x3 ON A ROLL! when a kingdom takes three or more rivals' holds within 6 s; a hold taken from a rival smoulders for a few seconds; a fallen capital's old crown topples off as the new one takes its place.
+- **Longs, all three** (`broadcast.js`, shared; render.js gives the numbers): FINAL STATS tiles pop in one after another under the result card, with the war's true totals (Army: troops fell, phases, the winner's troops left, best multi-kill; Tower: waves, defeated, towers built, destroyed, upgrades; Territory: holds held, land changed hands, capitals fell, kingdoms fell). The card is shorter when it has no lines.
+- Checked: a test Short of each of Army and Tower (no crashes; FIRST BLOOD and the chevrons on screen), Territory stills, and the result card with its tiles. From the next posts; posted videos don't change.
+
 ## 2026-12-07: the upgrade queue, round 3 (the last 81; all 300 of 300 done)
 
 Rellz: "I want you finish updating based on the rest of the list". Every line of UPGRADES.md is now ticked (a few turned out to be there already and say so).

@@ -501,7 +501,8 @@ function create(o) {
     const k = vt - (R.at ?? vt), a = ease(k / 0.6), z = 0.85 + 0.15 * back(k / 0.5);
     rr(g, ARN.x, ARN.y, ARN.w, ARN.h, 20); g.fillStyle = `rgba(0,0,0,${0.62 * a})`; g.fill();
     if (k < 0.15) return;
-    const w = 820, h = 360 + (R.lines || []).length * 46, x = LW / 2 - w / 2, y = ARN.y + (ARN.h - h) / 2;
+    const ns = (R.stats || []).length, th = ns ? 140 : 0;
+    const w = 820, h = (R.lines || []).length ? 360 + R.lines.length * 46 : 286, x = LW / 2 - w / 2, y = ARN.y + (ARN.h - h - th) / 2;
     g.save(); g.globalAlpha = a; g.translate(LW / 2, y + h / 2); g.scale(z, z); g.translate(-LW / 2, -(y + h / 2));
     glass(g, x, y, w, h, 28, 0.92, rgba(R.col || GOLD, 1));
     g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -510,6 +511,14 @@ function create(o) {
     if (R.sub) { fit(g, R.sub, w - 80, 34, 800); out(g, R.sub, LW / 2, y + 226, WHITE, 6); }
     (R.lines || []).forEach((l, i) => { fit(g, l, w - 100, 30, 700, false); g.fillStyle = rgba(WHITE, 0.88); g.fillText(l, LW / 2, y + 292 + i * 46); });
     g.restore();
+    // (2026-12-07, UPGRADES A106/T106/R106) FINAL STATS: a row of tiles under the result card, each popping in after the last,
+    // with the war's true totals (render.js gives them: R.stats = [[label, value], ...])
+    if (ns) { const tw = Math.min(200, (Math.min(ARN.w - 40, 960) - (ns - 1) * 16) / ns), tx0 = LW / 2 - (ns * tw + (ns - 1) * 16) / 2, ty = y + h + 26;
+      g.save(); g.textAlign = 'center'; g.textBaseline = 'middle';
+      R.stats.forEach(([lab, val], i) => { const p = back((k - 1.0 - i * 0.18) / 0.35); if (p <= 0.01) return; const cx = tx0 + i * (tw + 16) + tw / 2;
+        g.save(); g.globalAlpha = Math.min(1, p); g.translate(cx, ty + 54); g.scale(Math.max(0.02, p), Math.max(0.02, p)); glass(g, -tw / 2, -54, tw, 108, 18, 0.9, rgba(R.col || GOLD, 0.9));
+        fit(g, String(val), tw - 24, 50); out(g, String(val), 0, -14, R.col || GOLD, 7); fit(g, lab, tw - 20, 19, 700, false); g.fillStyle = rgba(WHITE, 0.85); g.fillText(lab, 0, 30); g.restore(); });
+      g.restore(); }
   }
   // before the battle: the vertical frame in a window, with the stakes either side
   function windowMode(srcCv, st, vt) {

@@ -364,7 +364,7 @@ class TCSim {
     c.n -= (s.punch || 1) / this.defOf(c);
     if (c.n < 0) {
       const prev = c.owner;
-      c.owner = k; c.n = 0.5; c.flipT = this.t; this.stat.captures++;
+      c.owner = k; c.n = 0.5; c.flipT = this.t; this.stat.captures++; c.prevOwner = prev;   // (prevOwner: for the drawing only)
       if (this.pk) this.pkCaptured(s, c, prev);
       // the stream that was leaving the fallen hold stops (its troops already on the road keep going)
       for (const o of this.streams) if (o.from === c.id && o.k === prev) o.left = 0;

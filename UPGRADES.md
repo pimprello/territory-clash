@@ -4,7 +4,7 @@ Rellz: "upgrade all 3 channels in terms of everything for shorts and longs add m
 
 The same file in all three repos: 100 upgrades per channel, 60 for the Shorts and 40 for the longs. `[x]` = done and pushed; `[ ]` = still to do (the next session or the daily run picks these up, top first). All 300 were done by 7 December 2026; new ideas go on the bottom of each channel's list, numbered on (A101, T101, R101...). An upgrade made in a shared file (life.js, eggs.js, ambience.js, master.js, post.js, atmos.js, broadcast.js, long.js) is built once and lands in every channel; it is listed under each channel it changes. A few bullets that turned out to exist already were replaced by new ones on the day. Every rule still holds: looks never change a battle, nothing gives the result away, UI stays in the phone-safe area, nothing teleports, the sun is on the upper left, no real flags or people.
 
-## Army Clash (A001-A100): 100 done
+## Army Clash (A001-A106): 106 done
 
 ### Shorts: hook and retention
 - [x] A001 **Multi-kills**: DOUBLE KILL, TRIPLE KILL, RAMPAGE and UNSTOPPABLE pop over a troop that takes lives within 1.6 s of each other (at most one every 4 s), with an impact or air-horn sting (engine.js onDeath, render.js).
@@ -122,9 +122,17 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A099 **Replay of the biggest moment** of the first half, at half speed, in a window over the battlefield after the halfway (broadcast.js replay).
 - [x] A100 **End-screen pointer**: the outro's tiles say NEWEST VIDEO and PICKED FOR YOU with WATCH THIS NEXT pointers (put YouTube's "Most recent upload" and "Best for viewer" elements on them in Studio).
 
+### New ideas (2026-12-07, after the 300)
+- [x] A101 **FIRST BLOOD!** over the battle's first fallen troop, with a sting (engine.js onDeath; looks and sound only).
+- [x] A102 **Titan footsteps**: tremor rings spread across the ground under a walking titan.
+- [x] A103 **Blood trails**: a badly wounded troop (under 30%) leaves drops behind it as it walks (with rules.ui.blood).
+- [x] A104 **OVERKILL!** when one blow is worth four times the victim's full health (one every 6 s).
+- [x] A105 **Trampled ground**: the field darkens a little where the armies walked, on a layer that never fades.
+- [x] A106 **FINAL STATS** tiles under the long's result card: troops fell, phases, the winner's troops left, the best multi-kill (broadcast.js R.stats).
+
 ---
 
-## Tower Clash (T001-T100): 100 done
+## Tower Clash (T001-T106): 106 done
 
 ### Shorts: hook and retention
 - [x] T001 **PERFECT WAVE!**: a card when a wave (the third on) is beaten without one of its attackers hurting the base, at most one every 12 s (td-sim.js, looks only).
@@ -242,9 +250,17 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T099 **Replay of the biggest moment** of the first half, at half speed (shared broadcast.js).
 - [x] T100 **End-screen pointer**: NEWEST VIDEO / PICKED FOR YOU tiles with WATCH THIS NEXT pointers (set the elements in YouTube Studio).
 
+### New ideas (2026-12-07, after the 300)
+- [x] T101 **FIRST BLOOD!** over the first fallen attacker, with a sting (shared engine).
+- [x] T102 **Path chevrons** flow along every path in the first seconds, so the route reads at a glance.
+- [x] T103 **The keep's banner** slides down its pole as the base loses health.
+- [x] T104 **OVERKILL!** on a blow worth four times the victim's health (shared engine).
+- [x] T105 **Blood trails** behind badly wounded attackers (shared engine).
+- [x] T106 **FINAL STATS** tiles under the long's result card: waves, defeated, towers built, destroyed, upgrades.
+
 ---
 
-## Territory Clash (R001-R100): 100 done
+## Territory Clash (R001-R104): 104 done
 
 ### Shorts: hook and retention
 - [x] R001 **Rank arrows**: a green ▲ or red ▼ by a kingdom's count in the HUD when it moves up or down the table (tc-draw.js).
@@ -361,5 +377,11 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R098 **Kingdom recap cards** at each chapter: who gained and who lost the most land in the last phase.
 - [x] R099 **Replay of the biggest moment** of the first half, at half speed (shared broadcast.js).
 - [x] R100 **End-screen pointer**: NEWEST VIDEO / PICKED FOR YOU tiles with WATCH THIS NEXT pointers (set the elements in YouTube Studio).
+
+### New ideas (2026-12-07, after the 300)
+- [x] R101 **x3 ON A ROLL!** over the latest of three or more holds a kingdom took from rivals within 6 s.
+- [x] R102 **Smouldering holds**: a hold taken from a rival smokes for a few seconds.
+- [x] R103 **Crown topple**: a fallen capital's old crown tumbles off as the new one takes its place.
+- [x] R104 **FINAL STATS** tiles under the long's result card: holds held, land changed hands, capitals fell, kingdoms fell.
 
 ---

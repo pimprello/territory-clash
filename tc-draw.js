@@ -359,6 +359,13 @@ function drawWorld(g, s, theme, t, o = {}) {
     const dS2 = o.owners ? null : shown.get(c), fl = dS2 && dS2.prev !== undefined ? t - dS2.at : 9;
     if (fl >= 0 && fl < 0.6 && k >= 0) { const Pk = pal(s.K[k].key); for (let q = 0; q < 12; q++) { const a = q / 12 * TAU + h01(c.id, q), r = 18 + 90 * (1 - Math.pow(1 - fl / 0.6, 2)), z = 7 * (1 - fl / 0.6);
       g.fillStyle = q % 3 ? Pk.l : GOLD; g.beginPath(); g.arc(c.x + Math.cos(a) * r, c.y - 10 + Math.sin(a) * r * 0.8, z, 0, TAU); g.fill(); } }
+    // (2026-12-07, UPGRADES R102, looks only) a hold taken from a rival smoulders for a few seconds: grey wisps rising and drifting
+    if (fl >= 0 && fl < 5 && k >= 0 && (c.prevOwner ?? -1) >= 0 && c.prevOwner !== k) { const fa = Math.min(1, (5 - fl) / 1.5);
+      for (let q = 0; q < 4; q++) { const ph = (t * 0.5 + q / 4 + c.id * 0.17) % 1, wx = c.x - 22 + q * 15 + Math.sin(t * 1.3 + q) * 5 + ph * 16, wy = c.y - 18 - ph * 70;
+        g.beginPath(); g.arc(wx, wy, 6 + ph * 14, 0, TAU); g.fillStyle = `rgba(70,66,62,${(0.34 * (1 - ph) * Math.min(1, ph * 6) * fa).toFixed(3)})`; g.fill(); } }
+    // (2026-12-07, UPGRADES R103, looks only) a fallen capital's old crown topples off and falls away as the new one takes its place
+    if (c.type === 'capital' && fl >= 0 && fl < 1.2 && (c.prevOwner ?? -1) >= 0 && c.prevOwner !== k) { const e = fl / 1.2;
+      g.save(); g.globalAlpha = 1 - e * e; g.translate(c.x + 40 + 40 * e, c.y - 46 + 160 * e * e); g.rotate(e * 2.2); crest(g, s.K[c.prevOwner].key, 0, 0, 34); g.restore(); }
     // (2026-12-07, UPGRADES R039, looks only) a ripple ring in the new owner's colour spreads over the land it just took
     if (fl >= 0 && fl < 0.9 && k >= 0) { const e = 1 - Math.pow(1 - fl / 0.9, 3), Pk = pal(s.K[k].key); for (const [r0, w0] of [[22, 6], [8, 3]]) {
       g.beginPath(); g.ellipse(c.x, c.y - 6, r0 + 120 * e, (r0 + 120 * e) * 0.8, 0, 0, TAU); g.lineWidth = w0 * (1 - fl / 0.9) + 0.5; g.strokeStyle = rgba(Pk.l, 0.85 * (1 - fl / 0.9)); g.stroke(); } }
@@ -412,6 +419,14 @@ function drawWorld(g, s, theme, t, o = {}) {
     const da = t - (cs.dt ?? -9);
     if (da >= 0 && da < 1.1 && cs.dv) { g.save(); g.globalAlpha = Math.min(1, da / 0.12, (1.1 - da) / 0.35); g.font = font(26); g.textAlign = 'left'; g.textBaseline = 'middle';
       text(g, (cs.dv > 0 ? '+' : '') + cs.dv, c.x + w / 2 + 6, y0 + hh / 2 - 6 - 22 * Math.min(1, da / 0.8), cs.dv > 0 ? GOLD : '#FF8A8A', INK, 6); g.restore(); }
+    // (2026-12-07, UPGRADES R101, looks only, read live) ON A ROLL: the latest of three or more holds a kingdom took from its rivals
+    // within 6 s gets x3 ON A ROLL! (x4, x5...) over its count for 1.6 s
+    if (k >= 0 && t - (c.flipT ?? -9) < 1.6 && (c.prevOwner ?? -1) >= 0) {
+      let nRoll = 0, latest = true; for (const d of s.cells) if (d.owner === k && (d.prevOwner ?? -1) >= 0 && d.prevOwner !== k && c.flipT - (d.flipT ?? -9) < 6 && d.flipT <= c.flipT + 1e-9) { nRoll++; } 
+      for (const d of s.cells) if (d !== c && d.owner === k && (d.flipT ?? -9) > c.flipT) latest = false;
+      if (nRoll >= 3 && latest) { const ra = t - c.flipT, pz = ra < 0.25 ? 0.6 + 1.6 * ra : 1; g.save(); g.globalAlpha = Math.min(1, (1.6 - ra) / 0.3); g.translate(c.x, y0 - 30 - 10 * Math.min(1, ra / 1.2)); g.scale(pz, pz);
+        g.font = font(30); g.textAlign = 'center'; g.textBaseline = 'middle'; text(g, `x${nRoll} ON A ROLL!`, 0, 0, GOLD, INK, 7); g.restore(); }
+    }
     // (2026-12-07, UPGRADES R004, looks only, read live) CAPITAL UNDER SIEGE: enemy troops on their way to a capital outnumber its
     // garrison two to one (at least 12 of them); the tag fades in and out with the threat
     if (c.type === 'capital' && k >= 0 && !o.noStreams) {
