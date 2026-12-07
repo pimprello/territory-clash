@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-07 17:53 | This Map Changed Hands 164 Times 🤯 | Rosegarde | https://youtube.com/shorts/kCAVHN3VRv4 |
 | 2026-12-07 14:00 | One Rope. Two Kingdoms. Who Pulls Harder? 🪢 | Verdance | https://youtube.com/shorts/-F_qp8bYy5E |
 | 2026-12-06 21:37 | Bitter Rivals. One Island. No Mercy 😤 | The gilded throne | https://youtube.com/shorts/7J4f6tIeh7g |
 | 2026-12-06 17:25 | It Came Down To The Final Second ⏳ | The hollow crown | https://youtube.com/shorts/U_DqLRLtjR8 |
