@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-08 13:44 | There's A Golden Duck Hiding On This Map 🦆 | Sunspire | https://youtube.com/shorts/gDJuY2jqUbE |
 | 2026-12-07 21:39 | 2 Castles Fell... Who's Left Standing? 🏰 | Frostmere | https://youtube.com/shorts/qc_xRZbenQE |
 | 2026-12-07 17:53 | This Map Changed Hands 164 Times 🤯 | Rosegarde | https://youtube.com/shorts/kCAVHN3VRv4 |
 | 2026-12-07 14:00 | One Rope. Two Kingdoms. Who Pulls Harder? 🪢 | Verdance | https://youtube.com/shorts/-F_qp8bYy5E |
