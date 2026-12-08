@@ -22,7 +22,13 @@ function textOut(ctx, s, x, y, fill, stroke, lw, maxW) {
   if (maxW) { ctx.strokeText(s, x, y, maxW); ctx.fillStyle = fill; ctx.fillText(s, x, y, maxW); }
   else { ctx.strokeText(s, x, y); ctx.fillStyle = fill; ctx.fillText(s, x, y); }
 }
-function fitFont(ctx, s, size, maxW, min = 24) { ctx.font = font(size); while (size > min && ctx.measureText(s).width > maxW) { size -= 2; ctx.font = font(size); } return size; }
+// (2026-12-08, render time: the face-off asked the same sizes again every frame; measured once now)
+const FIT = new Map();
+function fitFont(ctx, s, size, maxW, min = 24) {
+  const key = `${size}|${maxW}|${min}|${s}`, hit = FIT.get(key); if (hit !== undefined) { ctx.font = font(hit); return hit; }
+  const s0 = size; ctx.font = font(size); while (size > min && ctx.measureText(s).width > maxW) { size -= 2; ctx.font = font(size); }
+  if (FIT.size > 500) FIT.clear(); FIT.set(`${s0}|${maxW}|${min}|${s}`, size); return size;
+}
 
 // a jagged bolt from (x1,y1) to (x2,y2) by midpoint displacement; returns the points
 function boltPts(R, x1, y1, x2, y2, disp, depth) {
@@ -119,7 +125,10 @@ function drawFaceoff(ctx, t, o) {
     const fdx = foe.cx - L0.cx, fdy = foe.cy - L0.cy, fl = Math.hypot(fdx, fdy) || 1;
     const bob = Math.sin(t * 3.1 + idx * 2.1) * 7 * kIn;
     const cx = L0.cx + fdx / fl * lunge * 34, cy = L0.cy + fdy / fl * lunge * 34 + bob, r = L0.r * (1 + lunge * 0.05);
-    ctx.save(); ctx.shadowColor = side.col.l; ctx.shadowBlur = r * 0.3; ctx.beginPath(); ctx.arc(cx, cy, r + 14, 0, TAU); ctx.fillStyle = '#0B0F1A'; ctx.fill(); ctx.restore();
+    // (2026-12-08, render time: the glow round the ring was a blurred canvas shadow, ~0.13 s a frame at 4K; now a soft gradient halo)
+    { const R0 = r + 14, b = r * 0.3, hg = ctx.createRadialGradient(cx, cy, R0 - 2, cx, cy, R0 + b);
+      hg.addColorStop(0, rgba(side.col.l, 0.55)); hg.addColorStop(0.4, rgba(side.col.l, 0.22)); hg.addColorStop(1, rgba(side.col.l, 0));
+      ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, R0 + b, 0, TAU); ctx.fillStyle = hg; ctx.fill(); ctx.beginPath(); ctx.arc(cx, cy, R0, 0, TAU); ctx.fillStyle = '#0B0F1A'; ctx.fill(); ctx.restore(); }
     const rg = ctx.createRadialGradient(cx - r * 0.3, cy - r * 0.35, r * 0.1, cx, cy, r);
     rg.addColorStop(0, side.col.l); rg.addColorStop(0.6, side.col.c); rg.addColorStop(1, side.col.d);
     ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.fillStyle = rg; ctx.fill();

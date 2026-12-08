@@ -162,7 +162,19 @@ function create(seed, o = {}) {
       const c0x = R.x + R.w / 2 - wx * L / 2, c0y = R.y + R.h / 2 - wy * L / 2, cx = c0x + wx * L * ph, cy = c0y + wy * L * ph, W = 260 * S;
       const lg = g.createLinearGradient(cx - wx * W, cy - wy * W, cx + wx * W, cy + wy * W);
       lg.addColorStop(0, 'rgba(255,255,220,0)'); lg.addColorStop(0.5, `rgba(255,255,220,${(0.045 * K).toFixed(3)})`); lg.addColorStop(1, 'rgba(255,255,220,0)');
-      g.globalAlpha = 1; g.fillStyle = lg; g.fillRect(R.x, R.y, R.w, R.h);
+      g.globalAlpha = 1; g.fillStyle = lg;
+      // (2026-12-08, render time) only the band the wave covers (the gradient is clear past its ends), cut to the field: a fill of
+      // the whole field at 4K was a fifth of a second's work every few frames for nothing
+      const D = Math.hypot(R.w, R.h);
+      let P4 = [[cx - wx * W - wy * D, cy - wy * W + wx * D], [cx + wx * W - wy * D, cy + wy * W + wx * D], [cx + wx * W + wy * D, cy + wy * W - wx * D], [cx - wx * W + wy * D, cy - wy * W - wx * D]];
+      for (const [ax, sg, v] of [[0, 1, R.x], [0, -1, R.x + R.w], [1, 1, R.y], [1, -1, R.y + R.h]]) {
+        const out = [], inn = q => (q[ax] - v) * sg >= 0;
+        for (let i = 0; i < P4.length; i++) { const A = P4[i], B = P4[(i + 1) % P4.length];
+          if (inn(A)) out.push(A);
+          if (inn(A) !== inn(B)) { const f = (v - A[ax]) / (B[ax] - A[ax]); out.push([A[0] + (B[0] - A[0]) * f, A[1] + (B[1] - A[1]) * f]); } }
+        P4 = out; if (P4.length < 3) return;
+      }
+      g.beginPath(); g.moveTo(P4[0][0], P4[0][1]); for (let i = 1; i < P4.length; i++) g.lineTo(P4[i][0], P4[i][1]); g.closePath(); g.fill();
     },
     seeds(g, R, t, K) {
       g.strokeStyle = 'rgba(255,255,255,0.85)'; g.lineWidth = 0.7;

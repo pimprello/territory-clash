@@ -13,6 +13,25 @@
 'use strict';
 const { createCanvas } = require('canvas');
 
+// (2026-12-08, render time) node-canvas stretches the whole destination of a scaled picture, even where it falls off the canvas, so
+// the light layer laid over a zoomed-in field cost ~0.4 s a frame at 4K: lay only the part that can land on the canvas (its corners
+// mapped back through the transform, with a little spare so the cut's filtering stays off-screen). The same pixels, far faster
+function visImg(g, img, dx, dy, dw, dh) {
+  const sw = img.width, sh = img.height, m = g.getTransform(), cv = g.canvas, det = m.a * m.d - m.b * m.c;
+  if (!cv || !det || !(dw > 0) || !(dh > 0)) { g.drawImage(img, dx, dy, dw, dh); return; }
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const px of [0, cv.width]) for (const py of [0, cv.height]) {
+    const qx = px - m.e, qy = py - m.f, ux = (m.d * qx - m.c * qy) / det, uy = (m.a * qy - m.b * qx) / det;
+    if (ux < x0) x0 = ux; if (ux > x1) x1 = ux; if (uy < y0) y0 = uy; if (uy > y1) y1 = uy;
+  }
+  const ex = 2 * dw / sw + 2 / Math.hypot(m.a, m.b), ey = 2 * dh / sh + 2 / Math.hypot(m.c, m.d);
+  const ix0 = Math.max(dx, x0 - ex), iy0 = Math.max(dy, y0 - ey), ix1 = Math.min(dx + dw, x1 + ex), iy1 = Math.min(dy + dh, y1 + ey);
+  if (!(ix1 > ix0 && iy1 > iy0)) return;
+  if (ix0 <= dx && iy0 <= dy && ix1 >= dx + dw && iy1 >= dy + dh) { g.drawImage(img, dx, dy, dw, dh); return; }
+  const kx = sw / dw, ky = sh / dh;
+  g.drawImage(img, (ix0 - dx) * kx, (iy0 - dy) * ky, (ix1 - ix0) * kx, (iy1 - iy0) * ky, ix0, iy0, ix1 - ix0, iy1 - iy0);
+}
+
 function create(seed, o = {}) {
   const hh = k => { let x = ((seed >>> 0) ^ Math.imul(k + 1, 0x9E3779B9)) >>> 0; x = Math.imul(x ^ (x >>> 16), 0x45D9F3B); x = Math.imul(x ^ (x >>> 16), 0x45D9F3B); return ((x ^ (x >>> 16)) >>> 0) / 4294967296; };
   const sun = o.sun ?? -1;                                            // the sun's side: -1 left (the shadows' side), 1 right
@@ -75,7 +94,7 @@ function create(seed, o = {}) {
     g.save();
     if (op.clip !== false) { g.beginPath(); g.rect(R.x, R.y, R.w, R.h); g.clip(); }
     g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'low';
-    g.drawImage(layer, R.x, R.y, R.w, R.h);
+    visImg(g, layer, R.x, R.y, R.w, R.h);
     // dust in the sunlight
     g.globalCompositeOperation = 'lighter';
     for (const m of motes) {

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-08 (afternoon): render time after the fix-up
+
+The first posts with the fix-up (13:00) all went out, but Tower Clash's render took 71 minutes (about 40 before), Army Clash's 50 and Territory Clash's 42, against a 100-minute limit. Profiled at 4K (`node --cpu-prof`) and fixed; looks unchanged:
+- **The cause: node-canvas stretches the whole destination of a scaled picture, even the part that falls off the canvas.** The living backdrop stretched a 96 px picture over a 2496-unit square every frame (~0.4 s a frame at 4K: half of Tower's frame time). It is now stretched once onto a canvas the size of the frame plus its drift and laid down 1:1 a whole pixel at a time (a 1 px step on a picture that soft can't be seen; its slow breathing in and out is gone, the drift stays): ~20 ms a frame (Army and Tower `engine.js` `drawBackdrop`).
+- **`visImg` (engine.js, `api.visImg`; a copy in atmos.js):** draws only the part of a big layer that can land on the canvas (the canvas's corners mapped back through the camera), with a little spare round the cut so its filtering stays off-screen: the same pixels. Used for the map's obstacle layer laid back over the ground effects (Army ~0.45 s a frame when zoomed in), the light layer of atmos.js (all three, ~0.43 s in Army), and Tower's path wear (`td-draw.js`).
+- **life.js (all three):** the wind's bright wave over the grass fills only the band it covers, cut to the field, instead of the whole field every frame.
+- **faceoff.js (all three):** the glow round each champion's ring was a blurred canvas shadow (~0.13 s a frame at 4K); now a soft gradient halo that looks the same. The names' sizes are measured once instead of every frame.
+- Measured on the same battles at 4K: Tower 690 s → ~340 s for its first 7 s, Army 695 s → 511 s.
+
 ## 2026-12-08: camera, walking, the builders, the opening duel, titans that talk, no intro bars, music, narration, backdrops, render speed
 
 Rellz: "Fix/improve: camera movement, all animations especially walking and running, overlaying issues. Fix the builders animation in tower clash, in army clash we didn't get to see a cool 1v1 at the start because he died straight away, fix narration make it sound better with effects and create a sound profile for all titans make their voice appropriate to whatever titan they are so that when they send a speech bubble in tower clash we can hear them and in army clash or territory they can talk, remove black bars that come in the intro, improve music quality make it different range of different music that reflects the maps fix all visual issues. Make the backgrounds for all 3 game look visually better idea and maybe blur it a bit and make it move you have full creative control. Fix sound fix animation fix layering fix everything".
