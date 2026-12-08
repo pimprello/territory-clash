@@ -28,6 +28,7 @@ const Fun = require('./fun.js');   // (2026-11-28) the fun layer: captions, reac
 const { daySlots, readJsonl } = require('./plan-day.js');
 const Music = require('./music.js');
 const Commentary = require('./commentary.js');
+const Titans = require('./titans.js');
 const Holiday = require('./holiday.js'), HOL = Holiday.of();
 // Rellz's picks (rules.picks, 2026-11-16, tc-picks.js): the battle reads them itself; here the looks, the replay, the MVP and the sound
 // a holiday's look for the island (looks only: Christmas snow on the Frostwild, Halloween's Duskfen...)
@@ -56,6 +57,26 @@ const LONG1 = process.env.LONG === '1' && process.env.LONG_ONE === '1', LG1 = (r
 const OUTRO_S = LONG1 ? (LG1.outroSeconds || 9) : VID.outroSeconds || 3;
 const OUT = path.join(__dirname, 'out');
 const { createCanvas } = require('canvas');
+// (2026-12-08, Rellz: "make the backgrounds for all 3 game look visually better idea and maybe blur it a bit and make it move") a
+// tilt-shift: the far sea at the top and the bottom of the frame (behind the scoreboard and under YouTube's caption, outside the
+// island) goes softly out of focus, so the island stands out like a model on a table and the eye stays on the war. The blur is made
+// by halving the band three times (each step averages four pixels, so the moving waves never shimmer) and growing it back, faded
+// in from the edge. Looks only (rules.video.tilt: [top band end, bottom band start] in frame units, or false)
+let TILT = VID.tilt === false ? null : (VID.tilt || [430, 1470]); const TILTC = {};
+function tiltShift(g, cv) {
+  const [yTop, yBot] = TILT;
+  for (const [y0, y1, top] of [[0, yTop, true], [yBot, H, false]]) {
+    const sh = Math.round((y1 - y0) * RS), sw = Math.round(W * RS); if (sh < 8) continue;
+    const key = `${top}`; let C = TILTC[key];
+    if (!C) { C = TILTC[key] = { s: [1, 2, 3].map(k => createCanvas(Math.max(1, Math.round(sw / 2 ** k)), Math.max(1, Math.round(sh / 2 ** k)))), band: createCanvas(sw, sh) }; }
+    let src = cv, sx = 0, sy = Math.round(y0 * RS), w0 = sw, h0 = sh;
+    for (const c of C.s) { const q = c.getContext('2d'); q.imageSmoothingEnabled = true; q.clearRect(0, 0, c.width, c.height); q.drawImage(src, sx, sy, w0, h0, 0, 0, c.width, c.height); src = c; sx = 0; sy = 0; w0 = c.width; h0 = c.height; }
+    const b = C.band.getContext('2d'); b.globalCompositeOperation = 'source-over'; b.clearRect(0, 0, sw, sh); b.imageSmoothingEnabled = true; b.imageSmoothingQuality = 'medium'; b.drawImage(src, 0, 0, w0, h0, 0, 0, sw, sh);
+    const gr = b.createLinearGradient(0, 0, 0, sh); if (top) { gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(0.55, 'rgba(0,0,0,0.85)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); } else { gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.45, 'rgba(0,0,0,0.85)'); gr.addColorStop(1, 'rgba(0,0,0,1)'); }
+    b.globalCompositeOperation = 'destination-in'; b.fillStyle = gr; b.fillRect(0, 0, sw, sh); b.globalCompositeOperation = 'source-over';
+    g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(C.band, 0, Math.round(y0 * RS)); g.restore();
+  }
+}
 const TAU = Math.PI * 2;
 const clamp01 = x => Math.max(0, Math.min(1, x));
 const ease = x => 1 - Math.pow(1 - clamp01(x), 3);
@@ -552,6 +573,26 @@ async function main() {
   bcHold = false;
   let logAt = 0, firstKo = false, lastTick = 99;
   // (rules.picks) the commentator's cues and the crowd's swells, from the battle's log; the frames kept for the replay
+  // (2026-12-08, Rellz: "create a sound profile for all titans ... in army clash or territory they can talk") each kingdom's
+  // champion talks, in a speech bubble with its own voice (titans.js, sfx/titans/<champion>-*.wav): its motto on its kingdom's first
+  // capture from a rival, a cry for help when its capital calls a retreat, its triumph when it wins a duel, its run of captures,
+  // its despair when its capital falls. One at a time, at most rules.titanVoices.max a video. Looks and sound only.
+  const TVR = rules.titanVoices || {}, talkList = [];
+  const TT = TVR.on === false ? null : Titans.talker({ font: (sz, w = 800) => font(sz, w), max: LONG1 ? (TVR.longMax ?? 10) : (TVR.max ?? 3), gap: LONG1 ? (TVR.longGap ?? 18) : (TVR.gap ?? 7), from: 2, top: 400, bottom: LONG1 ? 1480 : 1130, size: 32 });   // (bubbles kept above the poll)
+  const tcSaid = new Set(), rollT = {};
+  const champTalk = (e, tv) => {
+    if (!TT) return;
+    const champOf = k => k != null && k >= 0 && s.K[k] ? D.KINGDOMS[s.K[k].key].champion : null, at = c => c != null && s.cells[c] ? DR.mapPt(s.cells[c]) : null;
+    const say = (k, m, p, once = true) => { const who = champOf(k); if (!who || !p || (once && tcSaid.has(m))) return; const r = TT.say({ x: p.x, y: p.y, r: 24 }, who, m, s.t, k * 31 + plan.seed % 89, LONG1 ? null : cliffAt);
+      if (r) { tcSaid.add(m); console.log(`Champion: ${who} ${m} at ${s.t.toFixed(1)} s: ${r.text}`); talkList.push({ t: tv, file: r.file, len: r.len, pan: (p.x - W / 2) / 700 }); } };
+    if (e.kind === 'capture' && e.k2 != null && e.k2 >= 0) {
+      say(e.k, 'duel', at(e.cell));
+      const R = rollT[e.k] = (rollT[e.k] || []).filter(x => e.t - x < 6).concat(e.t); if (R.length >= 3) say(e.k, 'roll', at(e.cell), false);
+    }
+    if (e.kind === 'capital') say(e.k2, 'fall', at(e.cell), false);
+    if (e.kind === 'retreat') say(e.k, 'siege', at(e.cell));
+    if (e.kind === 'duel') say(e.k, 'win', e.x != null ? DR.mapPt({ x: e.x, y: e.y }) : at(e.cell));
+  };
   const pkCalls = [], pkCrowd = [], PKC = { split: 'split', traitor: 'traitor', ghost: 'spell', spell: 'spell', plague: 'spell', mimic: 'bighit', walls: 'gate', laststand: 'last', matchpoint: 'last', rats: 'bighit' };
   let pkFirst = false;
   const RP = PK && PK.replay !== false && !stills && !LONG1 ? { n: Math.round((PK.replaySecs ?? 0.8) * FPS), ring: [] } : null;
@@ -648,6 +689,7 @@ async function main() {
       if (e.kind === 'pk' && PKC[e.what]) { pkCalls.push({ t: tv, kind: PKC[e.what], what: e.what });   // (what: so fun.js's caption fits the exact event)
         if (['split', 'walls', 'mimic'].includes(e.what)) pkCrowd.push({ t: tv, k: 2 }); }
     }
+    if (TT && s.t < cliffAt) for (let i = logAt; i < s.log.length; i++) champTalk(s.log[i], tv);
     const ev = sounds(synth, s, logAt, tv, SX); logAt = s.log.length;
     // the last five seconds: a clock tick each second, rising in pitch (drawn as the clock's beat in the HUD)
     { const left = FIGHT - s.t, sec = Math.ceil(left); if (left > 0 && sec <= 5 && sec !== lastTick) { lastTick = sec; SX.tick(tv, sec); } }
@@ -666,6 +708,8 @@ async function main() {
     const vx = Math.max(W / (2 * camZ), Math.min(W - W / (2 * camZ), camX)), vy0 = camZ > 1.01 ? lockY * (1 - mixY) + camY * mixY : camY, vy = Math.max(H / (2 * camZ), Math.min(H - H / (2 * camZ), vy0));
     ctx.setTransform(RS * camZ, 0, 0, RS * camZ, RS * (W / 2 - vx * camZ), RS * (H / 2 - vy * camZ));
     DR.drawWorld(ctx, s, plan.theme, s.t, eggsAt(frameNo / FPS));
+    // (the champions' speech bubbles: the world's own words, over the map, under the scoreboard and the screen's UI)
+    if (TT) { ctx.save(); TT.draw(ctx, s.t, u => u, RS); ctx.restore(); }
     ctx.setTransform(RS, 0, 0, RS, 0, 0);
     // defensive reset: clear any leaked canvas state from drawWorld() so overlays are never invisible
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
@@ -673,7 +717,9 @@ async function main() {
     else if (vigA > 0.01) drawVignette(ctx, vigA, frameNo / FPS);
     // (the long battle: none of the Shorts' screen UI, no scoreboard, notices or poll, over the island; broadcast.js draws its own.
     // The troop counts on the map are the world's own words and stay)
-    DR.drawSky(ctx, s, plan.theme, s.t, HOL && HOL.key); if (!LONG1) DR.drawHUD(ctx, s, s.t, notice, shares);
+    DR.drawSky(ctx, s, plan.theme, s.t, HOL && HOL.key);
+    if (TILT && !LONG1) tiltShift(ctx, canvas);
+    if (!LONG1) DR.drawHUD(ctx, s, s.t, notice, shares);
     if ((rules.ui || {}).guess !== false && !LONG1) DR.drawGuess(ctx, s, s.t, (rules.ui || {}).guessAt ?? 10);
     if (FUN) {
       ctx.setTransform(RS, 0, 0, RS, 0, 0);
@@ -747,7 +793,7 @@ async function main() {
     if (FUN) for (const [st0, nm, gn] of bcStings) FUN.sting(st0, nm, gn);   // (the long war's chapter and result stings)
     if (PK && (PK.commentator !== false || PK.crowd !== false)) {
       const said = Commentary.mix(synth.L, synth.R, { sr: SR, cues: PK.commentator !== false ? pkCalls : [], crowd: pkCrowd, seed: plan.seed, startAt: fight0 + 1, endAt: Math.min(DUR, out0 + 2.5),
-        bed: PK.crowd !== false ? (PK.crowdBed ?? 0.075) / gain : 0, voice: (PK.voice ?? 0.62) / gain, max: LONG1 ? (LG1.calls ?? 7) : PK.maxCalls ?? 8, min: PK.minPrio ?? 0, hook: PK.hookAt ?? null, stings: (FUN ? FUN.stings() : []).concat(EGG ? EGG.stings() : []), avoid: FUN && FUN.duck.rainbow ? ['hook-duck'] : [], guest: FUN ? FUN.guest : null, gap: PK.callGap ?? 6 ,
+        bed: PK.crowd !== false ? (PK.crowdBed ?? 0.075) / gain : 0, voice: (PK.voice ?? 0.62) / gain, max: LONG1 ? (LG1.calls ?? 7) : PK.maxCalls ?? 8, min: PK.minPrio ?? 0, hook: PK.hookAt ?? null, stings: (FUN ? FUN.stings() : []).concat(EGG ? EGG.stings() : []), avoid: FUN && FUN.duck.rainbow ? ['hook-duck'] : [], guest: FUN ? FUN.guest : null, gap: PK.callGap ?? 6, talk: talkList, talkGain: TVR.gain ?? 1,
         ...(BL ? { bus: vBus, fade: BL.fade || [0.06, 0.35], wet: BL.wet ?? 0.4, soft: BL.soft !== false, beat: mp && BL.onBeat !== false ? mp.beat : 0, dips: vDips } : {}) });
       if (FUN && FUN.guest && !said.some(x => / guest$/.test(x))) FUN.dropGuest();   // (2026-11-29: no line, no claim of a guest)
       console.log(`Commentator: ${said.length ? said.join(', ') : 'quiet'}; crowd ${PK.crowd !== false ? `on, ${pkCrowd.length} swells` : 'off'}`);

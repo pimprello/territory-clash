@@ -4,7 +4,7 @@ Rellz: "upgrade all 3 channels in terms of everything for shorts and longs add m
 
 The same file in all three repos: 100 upgrades per channel, 60 for the Shorts and 40 for the longs. `[x]` = done and pushed; `[ ]` = still to do (the next session or the daily run picks these up, top first). All 300 were done by 7 December 2026; new ideas go on the bottom of each channel's list, numbered on (A101, T101, R101...). An upgrade made in a shared file (life.js, eggs.js, ambience.js, master.js, post.js, atmos.js, broadcast.js, long.js) is built once and lands in every channel; it is listed under each channel it changes. A few bullets that turned out to exist already were replaced by new ones on the day. Every rule still holds: looks never change a battle, nothing gives the result away, UI stays in the phone-safe area, nothing teleports, the sun is on the upper left, no real flags or people.
 
-## Army Clash (A001-A106): 106 done
+## Army Clash (A001-A115): 115 done
 
 ### Shorts: hook and retention
 - [x] A001 **Multi-kills**: DOUBLE KILL, TRIPLE KILL, RAMPAGE and UNSTOPPABLE pop over a troop that takes lives within 1.6 s of each other (at most one every 4 s), with an impact or air-horn sting (engine.js onDeath, render.js).
@@ -130,9 +130,20 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] A105 **Trampled ground**: the field darkens a little where the armies walked, on a layer that never fades.
 - [x] A106 **FINAL STATS** tiles under the long's result card: troops fell, phases, the winner's troops left, the best multi-kill (broadcast.js R.stats).
 
+### The fix-up (2026-12-08)
+- [x] A107 **Camera moves start gently**: a new shot builds up to its speed instead of jolting (Director softCam).
+- [x] A108 **Walking and running**: strides follow the ground covered, legs ease in and out, feet lift, the free arm swings, runners lean in; gallops and sways too.
+- [x] A109 **The opening duel lasts**: about 7 s instead of 2-5, with nothing but the other champion able to hurt a duelist (rules.combat.duelStart.minSecs).
+- [x] A110 **Titans talk**: speech bubbles with each titan's own voice (titans.js, sfx/titans/).
+- [x] A111 **A clearer, richer narrator** (commentary.js voiceFx).
+- [x] A112 **No black bars in the intro** (coldopen.js).
+- [x] A113 **Better music**: band-limited oscillators and a finishing pass (music.js).
+- [x] A114 **A living backdrop**: the map blurred and drifting behind the frame, lights floating up (engine.js drawBackdrop).
+- [x] A115 **Renders back to speed**: no full-field extra layer or blurred shadows every frame.
+
 ---
 
-## Tower Clash (T001-T106): 106 done
+## Tower Clash (T001-T115): 115 done
 
 ### Shorts: hook and retention
 - [x] T001 **PERFECT WAVE!**: a card when a wave (the third on) is beaten without one of its attackers hurting the base, at most one every 12 s (td-sim.js, looks only).
@@ -258,9 +269,20 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] T105 **Blood trails** behind badly wounded attackers (shared engine).
 - [x] T106 **FINAL STATS** tiles under the long's result card: waves, defeated, towers built, destroyed, upgrades.
 
+### The fix-up (2026-12-08)
+- [x] T107 **Camera moves start gently** (shared Director).
+- [x] T108 **Walking and running** (shared engine).
+- [x] T109 **The builders**: whole little people walking, running, hammering and strolling home.
+- [x] T110 **The boss talks**: its taunt, a line at half health and its last words, heard in its own voice.
+- [x] T111 **A clearer, richer narrator** (commentary.js).
+- [x] T112 **No black bars in the intro** (coldopen.js).
+- [x] T113 **Map-matched music**: the newer themes (spooky, heroic, shanty, cosmic, rainbow, candy, sky, jungle) on the maps they fit.
+- [x] T114 **A living backdrop** (shared engine).
+- [x] T115 **Renders back to speed** (shared engine, atmos.js).
+
 ---
 
-## Territory Clash (R001-R104): 104 done
+## Territory Clash (R001-R109): 109 done
 
 ### Shorts: hook and retention
 - [x] R001 **Rank arrows**: a green ▲ or red ▼ by a kingdom's count in the HUD when it moves up or down the table (tc-draw.js).
@@ -383,5 +405,12 @@ The same file in all three repos: 100 upgrades per channel, 60 for the Shorts an
 - [x] R102 **Smouldering holds**: a hold taken from a rival smokes for a few seconds.
 - [x] R103 **Crown topple**: a fallen capital's old crown tumbles off as the new one takes its place.
 - [x] R104 **FINAL STATS** tiles under the long's result card: holds held, land changed hands, capitals fell, kingdoms fell.
+
+### The fix-up (2026-12-08)
+- [x] R105 **Champions talk** in their own voices, with speech bubbles.
+- [x] R106 **A clearer, richer narrator** (commentary.js).
+- [x] R107 **Map-matched, humanised music** (the shared music.js now has the themes Territory asked for).
+- [x] R108 **Tilt-shift**: the far sea softly out of focus, the island in focus.
+- [x] R109 **Renders back to speed**: the troop counts' shadow is no longer a blur.
 
 ---

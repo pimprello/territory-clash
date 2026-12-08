@@ -114,7 +114,7 @@ function plan(cues, { max = 8, gap = 6, startAt = 0, endAt = Infinity, seed = 1,
 // under it, see dips, instead of the effects ducking it); `fade` [in, out] seconds of fade on every line; `wet` sends it into a
 // hall (a long, soft tail like the music's) so it sits inside the soundtrack; `beat` lands each line on the music's next half beat
 // when that's within 0.25 s; `dips` collects [start, end] of every line (seconds) for the music.
-function hall(L, R, wet, sr) {
+function hall(L, R, wet, sr, pre = 0) {
   const k = sr / 44100, len = L.length;
   const run = (inp, spread) => {
     const combs = [1116, 1188, 1277, 1356, 1422, 1491, 1557, 1617].map(n => ({ b: new Float32Array(Math.floor((n + spread) * k * 1.3)), i: 0, st: 0 }));
@@ -129,7 +129,25 @@ function hall(L, R, wet, sr) {
     return out;
   };
   const vl = run(L, 0), vr = run(R, 23);
-  for (let s = 0; s < len; s++) { L[s] += vl[s] * wet; R[s] += vr[s] * wet; }
+  for (let s = len - 1; s >= 0; s--) { const q = s - pre; if (q < 0) break; L[s] += vl[q] * wet; R[s] += vr[q] * wet; }
+}
+function voiceFx(L, R, sr) {
+  band(L, R, sr, 100, 9000);
+  // presence: a bit more of 2-4 kHz
+  for (const X of [L, R]) {
+    let h1 = 0, hy = 0, l1 = 0; const kh = Math.exp(-2 * Math.PI * 2000 / sr), kl = 1 - Math.exp(-2 * Math.PI * 4200 / sr);
+    for (let i = 0; i < X.length; i++) { const x = X[i], y = kh * (hy + x - h1); h1 = x; hy = y; l1 += (y - l1) * kl; X[i] = x + 0.45 * l1; }
+  }
+  // an even level: envelope follower (5 ms attack, 140 ms release), 3:1 above a threshold set from the loudest moment
+  let pk = 0; for (let i = 0; i < L.length; i++) pk = Math.max(pk, Math.abs(L[i]), Math.abs(R[i]));
+  if (pk > 1e-6) {
+    const thr = pk * 0.32, ra = Math.exp(-1 / (0.005 * sr)), rr = Math.exp(-1 / (0.14 * sr)), mk = 1 / (0.32 + (1 - 0.32) / 3) * 0.9;
+    let e = 0;
+    for (let i = 0; i < L.length; i++) { const v = Math.max(Math.abs(L[i]), Math.abs(R[i])); e = v > e ? ra * e + (1 - ra) * v : rr * e + (1 - rr) * v; const g = (e <= thr ? 1 : (thr + (e - thr) / 3) / e) * mk; L[i] *= g; R[i] *= g; }
+  }
+  // the double: a copy 11 ms late on the left and 17 ms late on the right, quiet, for width
+  const dl = Math.round(0.011 * sr), dr = Math.round(0.017 * sr), cl = Float32Array.from(L), cr = Float32Array.from(R);
+  for (let i = L.length - 1; i >= 0; i--) { if (i >= dl) L[i] += cr[i - dl] * 0.16; if (i >= dr) R[i] += cl[i - dr] * 0.16; }
 }
 function band(L, R, sr, lo, hi) {
   const h = Math.exp(-2 * Math.PI * lo / sr), l = 1 - Math.exp(-2 * Math.PI * hi / sr);
@@ -142,9 +160,12 @@ function band(L, R, sr, lo, hi) {
   }
 }
 function mix(L, R, { sr, cues = [], crowd = [], dir = path.join(__dirname, 'sfx'), seed = 1, startAt = 0, endAt, voice = 0.62, bed = 0.075, max = 8, gap = 6,
-  swell = { kill: 3, big: 6, attack: 0.2, release: 1.5 }, lines: set = 'default', bus = null, fade = null, wet = 0, beat = 0, dips = null, soft = false, min = 0, hook = null, avoid = [], guest = null, stings = [], stingGain = 0.32 } = {}) {
+  swell = { kill: 3, big: 6, attack: 0.2, release: 1.5 }, lines: set = 'default', bus = null, fade = null, wet = 0, beat = 0, dips = null, soft = false, min = 0, hook = null, avoid = [], guest = null, stings = [], stingGain = 0.32, talk = [], talkGain = 1, vfx = true } = {}) {
   const len = L.length, end = endAt ?? len / sr, said = [], S = SETS[set] || SETS.default, VL = bus ? bus.L : L, VR = bus ? bus.R : R;
-  const lines = plan(cues, { max, gap, startAt, endAt: end, seed, lines: S.lines, min, hook, avoid, guest });
+  // (2026-12-08) the titans' and champions' own lines (titans.js, sfx/titans/) take their moment: a narrator line that would
+  // talk over one makes way (the bubble on screen says what they say)
+  const talkT = (talk || []).filter(x => x && x.t != null && x.t < end - 0.5);
+  const lines = plan(cues, { max, gap, startAt, endAt: end, seed, lines: S.lines, min, hook, avoid, guest }).filter(l => l.kind === 'hook' || l.kind === 'end' || !talkT.some(x => l.t + 0.15 < x.t + (x.len || 2.2) + 0.4 && x.t < l.t + 2.6));
   for (const l of lines) {
     let w; try { w = readWav(l.kind === 'guest' ? path.join(__dirname, 'sfx', guest.file) : path.join(dir, S.file(l.line)), sr); } catch (e) { continue; }
     // the voice comes in 0.15 s after what it calls (it reacts), and never runs past the end; with `beat`, on the next half beat
@@ -159,10 +180,20 @@ function mix(L, R, { sr, cues = [], crowd = [], dir = path.join(__dirname, 'sfx'
     if (dips) dips.push([t0, t0 + n / sr]);
     said.push(`${l.t.toFixed(1)}s ${l.line}`);
   }
+  // the titans' lines: on the main mix (each file has its own character's effects: a cave, a church, a crackle...), the music
+  // dipping under them like under the narrator's
+  for (const x of talkT) {
+    let w; try { w = readWav(path.join(__dirname, 'sfx', x.file), sr); } catch (e) { continue; }
+    const s0 = Math.round(x.t * sr), n = w[0].length, g = voice * talkGain * (x.gain ?? 1), pan = Math.max(-0.6, Math.min(0.6, x.pan || 0));
+    const gl = g * Math.cos((pan + 1) * Math.PI / 4) * Math.SQRT2, gr = g * Math.sin((pan + 1) * Math.PI / 4) * Math.SQRT2;
+    for (let i = 0; i < n && s0 + i < len; i++) { if (s0 + i < 0) continue; const f = Math.min(1, i / (0.01 * sr), (n - i) / (0.04 * sr)); L[s0 + i] += w[0][i] * gl * f; R[s0 + i] += w[1][i] * gr * f; }
+    if (dips) dips.push([x.t, x.t + n / sr]);
+    said.push(`${x.t.toFixed(1)}s talk ${path.basename(x.file, '.wav')}`);
+  }
   // (2026-11-28) the fun layer's cartoon stings (fun.js: a bonk, a boing, a slide whistle under each caption) go into the
   // effects, never on top of a spoken line
   for (const st of stings || []) {
-    if (lines.some(l => Math.abs(st.t - l.t) < 1.2)) continue;
+    if (lines.some(l => Math.abs(st.t - l.t) < 1.2) || talkT.some(x => st.t > x.t - 0.6 && st.t < x.t + (x.len || 2) + 0.3)) continue;
     // (from sfx/ itself, whatever folder the voice comes from: Tower Clash's witch lives in sfx/oracle, and its stings were lost)
     let w; try { w = readWav(path.join(__dirname, 'sfx', st.file), sr); } catch (e) { continue; }
     const s0 = Math.round(st.t * sr);
@@ -172,8 +203,12 @@ function mix(L, R, { sr, cues = [], crowd = [], dir = path.join(__dirname, 'sfx'
   // (all three games, Rellz 2026-11-23: "blended into the music not a main part ... add some reverb") `soft` rounds the voice
   // off before the hall: the rumble and the hiss are taken out (a gentle band of about 140 Hz to 5 kHz), so it sounds like a
   // voice far off in the same hall as the music, not one right at the microphone
-  if (bus && soft && said.length) band(VL, VR, sr, 140, 5200);
-  if (bus && wet > 0 && said.length) hall(VL, VR, wet, sr);
+  // (2026-12-08, Rellz: "fix narration make it sound better with effects") the narrator's chain: no longer a narrow band that made
+  // it sound like a radio in the next room, but a clean voice (rumble out below 100 Hz, a soft top above 9 kHz), a little presence
+  // so the words are clear, an even level (a gentle compressor), a wide stereo double, and a short pre-delay before the hall so
+  // the words land first and the room follows
+  if (bus && soft && said.length) { if (vfx) voiceFx(VL, VR, sr); else band(VL, VR, sr, 140, 5200); }
+  if (bus && wet > 0 && said.length) hall(VL, VR, wet, sr, vfx ? Math.round(0.028 * sr) : 0);
   // the crowd: a murmuring bed under the fight that swells (in dB, attack and release in seconds) on kills and big moments
   if (bed > 0) {
     let w = null; try { w = readWav(path.join(dir, 'crowd-bed.wav'), sr); } catch (e) { /* no crowd */ }

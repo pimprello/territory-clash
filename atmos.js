@@ -93,11 +93,14 @@ function create(seed, o = {}) {
   // camera's own lens, so it doesn't move with the world), under the world's words and the UI. R: the picture's box in screen units
   function glare(g, R, t, k = 1) {
     const K = Math.max(0, Math.min(1, k)) * strength * (o.glare ?? 1); if (K <= 0.01) return;
-    const br = 0.85 + 0.15 * Math.sin(t * 0.35 + hh(9) * 6), cx = sun > 0 ? R.x + R.w + 40 : R.x - 40, cy = R.y - 60, rad = Math.max(R.w, R.h) * 0.62;
+    const br = 0.85 + 0.15 * Math.sin(t * 0.35 + hh(9) * 6), cx = sun > 0 ? R.x + R.w + 40 : R.x - 40, cy = R.y - 60, rad = Math.max(R.w, R.h) * 0.62 * 0.75;
     g.save(); g.beginPath(); g.rect(R.x, R.y, R.w, R.h); g.clip(); g.globalCompositeOperation = 'screen';
+    // (2026-12-08: the glow ends where it had all but faded (three quarters of the old radius), and only that corner is filled:
+    // filling the whole picture with a gradient that was nearly clear over most of it cost a lot at 4K for nothing)
     const gr = g.createRadialGradient(cx, cy, 0, cx, cy, rad);
-    gr.addColorStop(0, `rgba(255,236,200,${(0.2 * K * br).toFixed(3)})`); gr.addColorStop(0.35, `rgba(255,214,160,${(0.07 * K * br).toFixed(3)})`); gr.addColorStop(1, 'rgba(255,214,160,0)');
-    g.fillStyle = gr; g.fillRect(R.x, R.y, R.w, R.h);
+    gr.addColorStop(0, `rgba(255,236,200,${(0.2 * K * br).toFixed(3)})`); gr.addColorStop(0.47, `rgba(255,214,160,${(0.07 * K * br).toFixed(3)})`); gr.addColorStop(1, 'rgba(255,214,160,0)');
+    const bx0 = Math.max(R.x, cx - rad), by0 = Math.max(R.y, cy - rad), bx1 = Math.min(R.x + R.w, cx + rad), by1 = Math.min(R.y + R.h, cy + rad);
+    g.fillStyle = gr; if (bx1 > bx0 && by1 > by0) g.fillRect(bx0, by0, bx1 - bx0, by1 - by0);
     // the ghosts: soft discs strung along the line from the sun through the middle of the picture
     const mx = R.x + R.w / 2, my = R.y + R.h / 2;
     for (const [f, r, c, a] of [[0.55, 70, '170,210,255', 0.05], [0.95, 38, '255,190,140', 0.06], [1.3, 110, '190,255,220', 0.035]]) {

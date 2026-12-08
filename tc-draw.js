@@ -408,9 +408,10 @@ function drawWorld(g, s, theme, t, o = {}) {
     const ca = t - cs.t, bump = ca < 0.35 ? Math.sin(Math.PI * ca / 0.35) * (cs.hit ? 0.28 : 0.1) : 0, hot = cs.hit && ca < 0.3 ? 1 - ca / 0.3 : 0;
     g.font = font(c.type === 'capital' ? 34 : 29); const w = Math.max(48, g.measureText(str).width + 26), hh = c.type === 'capital' ? 40 : 34, y0 = c.y + 14;
     g.save(); g.translate(c.x, y0 + hh / 2); g.scale(1 + bump, 1 + bump); g.translate(-c.x, -(y0 + hh / 2));
-    g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 9; g.shadowOffsetY = 3;   // (2026-12-07, UPGRADES R034) on a soft shadow
+    // (2026-12-07, UPGRADES R034) on a soft shadow: (2026-12-08) two offset dark pills, down and to the right from the sun, instead
+    // of a blurred canvas shadow, which at 4K cost a quarter of every frame's drawing time
+    rr(g, c.x - w / 2 + 2, y0 + 4, w + 1, hh, hh / 2); g.fillStyle = 'rgba(0,0,0,0.16)'; g.fill(); rr(g, c.x - w / 2 + 1, y0 + 2, w, hh, hh / 2); g.fillStyle = 'rgba(0,0,0,0.18)'; g.fill();
     rr(g, c.x - w / 2, y0, w, hh, hh / 2); g.fillStyle = hot ? `rgb(${Math.round(4 + 200 * hot)},${Math.round(6 + 20 * hot)},${Math.round(11 + 30 * hot)})` : 'rgba(4,6,11,0.88)'; g.fill(); g.lineWidth = 4; g.strokeStyle = P ? P.l : '#C9CED8'; g.stroke();
-    g.shadowColor = 'transparent';
     g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = WHITE; g.fillText(str, c.x, y0 + hh / 2 + 1);
     g.restore();
     // (2026-12-07, UPGRADES R033, looks only) a big swing in a hold's count (8 or more within about half a second) floats up as +N / -N

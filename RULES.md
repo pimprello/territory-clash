@@ -15,6 +15,12 @@
 | `thumbnail`, `intro`, `wake` | The thumbnail, the face-off and the map-wakes / MARCH! opening. |
 | `ui.noStack`, `ui.noticeSeconds` | One notice at a time; how long each stays. |
 
+## `titanVoices` (2026-12-08): titans and champions talk
+`on`, `max` (lines a Short, 3), `gap` (seconds between, 7; Tower `tdGap` 4: its boss's lines), `gain` (1), `longMax`/`longGap` (the long battle). The lines and voices are in titans.js; the sounds in sfx/titans/ (sfx/make_titans.py). Looks and sound only.
+
+## `video.backdrop` (2026-12-08, Army and Tower) / `video.tilt` (Territory)
+`backdrop`: `on`, `brand` (how much of the channel's own frame lies over the blurred, drifting map, 0.62), `lights` (16 soft lights floating up). `tilt`: [where the top band ends, where the bottom band starts] in frame units ([430, 1470]), or false. Looks only.
+
 ## `picks` (Rellz's 26 picks, 2026-11-17, the same dial names in all three games)
 
 `on` turns them all on or off (off: every old seed plays exactly as before; `PICKS=0` turns them off for one render). One dial per idea, each `true`/`false` unless a number:
