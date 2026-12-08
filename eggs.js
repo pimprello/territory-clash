@@ -111,13 +111,16 @@ function create(o = {}) {
   }
 
   // drawn in the game's world pass, under the troops, with the world's transform on (the egg's place is in world units).
-  // opt.track false: a picture that isn't the video's running battle (a cold open's flash-forward): drawn, but not counted as seen
+  // opt.track false: a picture that isn't the video's running battle (a cold open's flash-forward): drawn, but not counted as seen;
+  // opt.hide(x, y): true where the ground is covered (lava), and the egg there is neither drawn nor counted
   function draw(g, tv, opt = {}) {
     if (!list.length) return;
     const track = opt.track !== false, dt = !track || lastTv == null ? 0 : clamp(tv - lastTv, 0, 0.1); if (track) lastTv = tv;
     const m = g.getTransform ? g.getTransform() : null;
     for (const e of list) {
       if (e.x1 !== undefined) { const k = clamp(tv / T, 0, 1); e.x = e.x0 + (e.x1 - e.x0) * k; e.y = e.y0 + (e.y1 - e.y0) * k; }
+      // (2026-12-08) opt.hide(x, y): an egg under something that covers the ground (lava) is neither drawn nor counted as seen
+      if (opt.hide && opt.hide(e.x, e.y)) continue;
       // where it is on screen (1080x1920 units): counted as seen only inside the part of the frame every phone shows
       if (m && track) {
         const sx = (m.a * e.x + m.c * e.y + m.e) / rs, sy = (m.b * e.x + m.d * e.y + m.f) / rs, z = Math.hypot(m.a, m.b) / rs;

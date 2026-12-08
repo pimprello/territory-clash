@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 (evening): eggs under lava
+
+`eggs.js` (the same file in all three games) takes an optional `hide(x, y)`: an Easter egg on ground that something covers is neither drawn nor counted as seen. Army Clash and Tower Clash pass it for their new realistic lava (`lava.js`); Territory Clash has no lava and passes nothing, so its eggs are unchanged.
+
 ## 2026-12-08 (afternoon): render time after the fix-up
 
 The first posts with the fix-up (13:00) all went out, but Tower Clash's render took 71 minutes (about 40 before), Army Clash's 50 and Territory Clash's 42, against a 100-minute limit. Profiled at 4K (`node --cpu-prof`) and fixed; looks unchanged:
