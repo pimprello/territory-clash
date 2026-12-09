@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-09 13:43 | 3 Kingdoms Team Up vs 1 TITAN Empire 👹 | Duskveil | https://youtube.com/shorts/F8_UpMZ9KQI |
 | 2026-12-08 21:41 | Never Trust A Treasure Chest 😂📦 | Emberhold | https://youtube.com/shorts/JPNh0_dB_pY |
 | 2026-12-08 17:51 | The Wolf Kingdom Wants The Forest 🐺 | Stormhowl | https://youtube.com/shorts/L6986aseI2U |
 | 2026-12-08 13:44 | There's A Golden Duck Hiding On This Map 🦆 | Sunspire | https://youtube.com/shorts/gDJuY2jqUbE |
