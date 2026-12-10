@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-10 13:42 | The Lead Keeps Changing And I Can't Cope 😭 | The gilded throne | https://youtube.com/shorts/xKgWFQ2Jo30 |
 | 2026-12-09 21:39 | A GHOST KNIGHT Joined The War 👻 | The hollow crown | https://youtube.com/shorts/BiVEvs7iAdU |
 | 2026-12-09 17:52 | Betrayed After 18 Seconds 🗡️ | Verdance | https://youtube.com/shorts/wHk8VoG3j20 |
 | 2026-12-09 13:43 | 3 Kingdoms Team Up vs 1 TITAN Empire 👹 | Duskveil | https://youtube.com/shorts/F8_UpMZ9KQI |
