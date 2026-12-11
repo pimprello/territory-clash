@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-11 17:39 | The Lead Changed 11 Times 🤯 | Bramblemoor | https://youtube.com/shorts/p_ICOyw4WqI |
 | 2026-12-11 13:30 | RATS Invaded The Map?! 🐀 | Bramblemoor | https://youtube.com/shorts/RvBiPncx2gE |
 | 2026-12-10 21:45 | Tug Of War... For A Whole Island 🪢 | Duskveil | https://youtube.com/shorts/YemGGeiC-wM |
 | 2026-12-10 17:37 | Someone Just Got EVICTED From Their Castle 😂 | The hollow crown | https://youtube.com/shorts/X1lPgt8rXQY |
