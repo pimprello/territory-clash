@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-12: shorter, faster to the war (retention)
+
+Rellz: "do research before updating and add your own ideas, do bug fixes, make this prompt better, send it to yourself then execute; the goal is to increase viewer retention and make it look beautiful". The improved prompt, the research and the second-by-second look at a real render are in `RETENTION.md`.
+
+- **A 58-second Short instead of 71** (research: the first 1-2 s and completion decide a Short's reach; 15-35 s completes best): the war is 50 s (`rules.video.fightSeconds`, was 60; `pick.js` passes it to every Short's war, never to the long), the cold open 3.0 s (3.4), the face-off 1.9 s (2.6), READY/MARCH 1.5 s (2.0), the cliffhanger card 3.0 s (3.4). The war now starts at about 6.7 s instead of 8.3 s. Balance at 50 s (`balance.js 60`, which now uses the same length): every kingdom ×0.75-×1.19.
+- **Bug fixes:** the scoreboard clock counted down from a fixed 60 whatever the war's length (now the war's own, so it reads 0:50); the AI's last-10-seconds hurry used the fixed 60 (a long war hurried at 50 s in, not at its end); `stills.js` and the review beat sheet ignored a war's own length.
+
 ## 2026-12-08 (evening): eggs under lava
 
 `eggs.js` (the same file in all three games) takes an optional `hide(x, y)`: an Easter egg on ground that something covers is neither drawn nor counted as seen. Army Clash and Tower Clash pass it for their new realistic lava (`lava.js`); Territory Clash has no lava and passes nothing, so its eggs are unchanged.

@@ -46,7 +46,9 @@ function chooseKingdoms(mode, R, past, gap, force) {
 }
 
 // (2026-12-01) the long-form video's one long war (mode 'long'): how long it may last (LONG_SECS, or rules.long.one.territory.seconds)
-const longFight = mode => (D.MODES[mode] && D.MODES[mode].long ? Number(process.env.LONG_SECS || (((RU.long || {}).one || {}).territory || {}).seconds || 360) : undefined);
+const longFight = mode => (D.MODES[mode] && D.MODES[mode].long ? Number(process.env.LONG_SECS || (((RU.long || {}).one || {}).territory || {}).seconds || 360)
+  // (Rellz, 2026-12-12: "increase viewer retention") a Short's war is rules.video.fightSeconds (50 s; 60 before), not for the long
+  : process.env.LONG ? undefined : (((RU.video || {}).fightSeconds || 60) !== 60 ? RU.video.fightSeconds : undefined));
 // ----- audition: candidate seeds × tempos; keep the most dramatic -----
 function audition(seed0, mode, kingdoms, n = Math.max(1, (RU.quality || {}).candidates || 5)) {
   const R = rng((seed0 ^ 0xA0D1710) >>> 0);
@@ -266,10 +268,10 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   sheet.push([2.6, 'THE MAP WAKES', `White flash onto the island (${tc(map.name)}). Capitals raise their banners one by one, kingdom crests over them; READY… (war horn).`]);
   sheet.push([3.7, 'MARCH!', 'MARCH! slams in with each colour slashing across and the war cry (Army Clash\'s charge sound); the first orders draw themselves from every capital.']);
   for (const n of notices) sheet.push([+(n.t + PRE).toFixed(1), n.kind.toUpperCase(), n.text]);
-  sheet.push([+((s.how === 'conquest' ? s.endT : FIGHT) + PRE).toFixed(1), s.how === 'conquest' ? 'CONQUEST' : 'THE BELL', `${s.how === 'conquest' ? 'The last rival falls: CONQUEST! slams in (a boom, not the bell);' : 'The bell tolls;'} the land bar locks; each kingdom's territories tick up one by one beside its crest. ${s.how === 'bell' ? (s.margin === 0 ? 'Level on land: the troop count decides it.' : s.margin === 1 ? 'Decided by a single territory.' : '') : ''}`]);
-  sheet.push([+(FIGHT + PRE + 0.8).toFixed(1), 'RESULT (review only)', `${kShort(win)} RULES THE ISLAND · ${K.map((_, k) => `${kShort(ks[k])} ${s.score(k)}`).join(' · ')}${s.how === 'bell' && s.margin === 0 ? ' (level on land, won on troops)' : ''}${mode === 'ember' ? (s.underdogSurvived ? ` · ${kShort(ks[0])} SURVIVED` : ` · ${kShort(ks[0])} FELL`) : ''}`]);
-  sheet.push([+(FIGHT + PRE + OUTRO - 0.45).toFixed(1), 'LOOP', 'The borders ink-wash back to the opening map and the frame crossfades into the face-off\'s first frame, so the replay is seamless.']);
-  const total = FIGHT + PRE + OUTRO;
+  sheet.push([+((s.how === 'conquest' ? s.endT : (s.FIGHT || FIGHT)) + PRE).toFixed(1), s.how === 'conquest' ? 'CONQUEST' : 'THE BELL', `${s.how === 'conquest' ? 'The last rival falls: CONQUEST! slams in (a boom, not the bell);' : 'The bell tolls;'} the land bar locks; each kingdom's territories tick up one by one beside its crest. ${s.how === 'bell' ? (s.margin === 0 ? 'Level on land: the troop count decides it.' : s.margin === 1 ? 'Decided by a single territory.' : '') : ''}`]);
+  sheet.push([+((s.FIGHT || FIGHT) + PRE + 0.8).toFixed(1), 'RESULT (review only)', `${kShort(win)} RULES THE ISLAND · ${K.map((_, k) => `${kShort(ks[k])} ${s.score(k)}`).join(' · ')}${s.how === 'bell' && s.margin === 0 ? ' (level on land, won on troops)' : ''}${mode === 'ember' ? (s.underdogSurvived ? ` · ${kShort(ks[0])} SURVIVED` : ` · ${kShort(ks[0])} FELL`) : ''}`]);
+  sheet.push([+((s.FIGHT || FIGHT) + PRE + OUTRO - 0.45).toFixed(1), 'LOOP', 'The borders ink-wash back to the opening map and the frame crossfades into the face-off\'s first frame, so the replay is seamless.']);
+  const total = (s.FIGHT || FIGHT) + PRE + OUTRO;
   return { seed: best.seed, tempo: best.tempo, underdogPower: best.up, fight: longFight(mode), drama: +best.d.toFixed(1), mode, kingdoms: ks, theme: s.themeKey, sim: s, notices, sheet, title, titleKind, altTitles, description, tags, thumbT: thumbMoment(s), seconds: total, winner: win, how: s.how, margin: s.margin, rival };
 }
 

@@ -351,7 +351,7 @@ class TCSim {
     this.streams = this.streams.filter(s => s.left > 0 || s.packets.length);
     if (this.pk) this.pkTick();
     // minds
-    this.K.forEach((K, k) => { if (this.out[k] != null) return; if (this.t >= this.nextThink[k]) { this.think(k); this.nextThink[k] = this.t + (K.cadence * (0.85 + this.AIR() * 0.3) * (this.t >= FIGHT - 10 ? 0.75 : 1)) / Math.sqrt(T); } });
+    this.K.forEach((K, k) => { if (this.out[k] != null) return; if (this.t >= this.nextThink[k]) { this.think(k); this.nextThink[k] = this.t + (K.cadence * (0.85 + this.AIR() * 0.3) * (this.t >= this.FIGHT - 10 ? 0.75 : 1)) / Math.sqrt(T); } });
     // eliminations, the lead, the end
     if (Math.round(this.t * 120) % 12 === 0) this.bookkeep();
   }

@@ -9,7 +9,7 @@ const DR = require('./tc-draw.js');
 const D = require('./tc-data.js');
 
 function frameAt(plan, t) {
-  const s = new TCSim(plan.seed, { kingdoms: plan.kingdoms, mode: plan.mode, tempo: plan.tempo, underdogPower: plan.underdogPower }).runTo(t);
+  const s = new TCSim(plan.seed, { kingdoms: plan.kingdoms, mode: plan.mode, tempo: plan.tempo, underdogPower: plan.underdogPower, fight: plan.fight }).runTo(t);
   return s;
 }
 function noticeAt(plan, t) { let n = null; for (const x of plan.notices) if (x.t <= t && t < x.t + 2.2) n = { at: x.t, text: x.text, kind: x.kind }; return n; }

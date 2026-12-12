@@ -16,7 +16,7 @@ for (const mode of modes) {
     if (M.rivals) { const r = D.RIVALS[i % D.RIVALS.length]; ks = R() < 0.5 ? [r.a, r.b] : [r.b, r.a]; }
     else { ks = []; let guard = 0; while (ks.length < M.k && guard++ < 500) { const k = D.KINGDOM_KEYS[Math.floor(R() * 12)]; if (!ks.includes(k) && ks.every(o => gap(D.KINGDOMS[o].colour, D.KINGDOMS[k].colour) >= 30)) ks.push(k); } }
     let s;
-    try { s = new TCSim((R() * 4294967296) >>> 0, { kingdoms: ks, mode, tempo: 1 }).run(); } catch (e) { a.crashes++; console.log(e.stack); continue; }
+    try { s = new TCSim((R() * 4294967296) >>> 0, { kingdoms: ks, mode, tempo: 1, fight: (require('./rules.json').video || {}).fightSeconds }).run(); } catch (e) { a.crashes++; console.log(e.stack); continue; }
     a.n++; a.conquest += s.how === 'conquest'; a.end += s.endT; a.caps += s.stat.capitals; a.leads += s.stat.leadChanges; a.captures += s.stat.captures; a.margin0 += s.margin <= 1;
     if (s.stat.firstOut != null && s.stat.firstOut < 18) a.earlyOut++;
     if (M.underdog) a.under += !!s.underdogSurvived;
