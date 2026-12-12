@@ -843,7 +843,7 @@ async function main() {
   // (2026-12-02) the Easter eggs: the description lists the ones that were really on screen and asks for the times they were
   // spotted (rewatch bait); the long battle's line goes to long.js (meta.eggLine)
   const eggLine = EGG ? EGG.line(LONG1) : '';
-  { const more = [LONG1 ? '' : eggLine, FUN && FUN.on && FUN.guest ? FUN.guestLine() : ''].filter(Boolean).join('\n'); if (more) meta.description = `${meta.description}\n\n${more}`.slice(0, 4900); }
+  { const more = [LONG1 ? '' : eggLine, FUN && FUN.on && FUN.guest ? FUN.guestLine() : ''].filter(Boolean).join('\n'); if (more) { const CTA = require('./seo.js').CTA; meta.description = (meta.description.includes(CTA) ? meta.description.replace(CTA, `${more}\n\n${CTA}`) : `${meta.description}\n\n${more}`).slice(0, 4900); } }
   if (FUN && FUN.on) meta.fun = FUN.meta();
   if (EGG) { meta.eggs = EGG.meta(); if (eggLine) meta.eggLine = eggLine; }
   fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));

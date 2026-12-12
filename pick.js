@@ -4,6 +4,7 @@
 // Used by package.js (the daily review packages) and, once it exists, render.js (the video).
 'use strict';
 const D = require('./tc-data.js');
+const SEO = require('./seo.js');   // (2026-12-12: titles, descriptions, tags and hashtags to what gets videos found and clicked)
 const { TCSim, rng, FIGHT } = require('./tc-sim.js');
 
 const RU = require('./rules.json'), CO_R = RU.coldOpen || {};
@@ -182,9 +183,10 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   // gets in one glance, still true and never the result. Each kind has a few wordings; the seed picks one.
   const bet = s.log.find(e => e.kind === 'betrayal'), pact = s.log.find(e => e.kind === 'pact');
   const leads = s.log.filter(e => e.kind === 'lead').length, capFell = s.stat.capFell ? s.stat.capFell.size : 0;
+  const SECS = Math.round(s.FIGHT || FIGHT);   // (2026-12-12: the war's real length in the titles: the Shorts' wars are 50 s now)
   const one = (kind, opts) => cands.push([kind, opts[(seed >>> 7) % opts.length]]);
   if (mode === 'war') one('war', [`${ks.length} Kingdoms. 1 Island. Only 1 Survives 😱`, 'Only ONE Kingdom Can Rule This Island 👑', `${ks.length} Kingdoms Go To War... Who Takes It All? ⚔️`]);
-  if (mode === 'three') one('three', ['3 Kingdoms. 60 Seconds. Only 1 Rules 👑', '3 Armies Want The SAME Island 😤', 'Pick A Kingdom Before It Starts ⚔️']);
+  if (mode === 'three') one('three', [`3 Kingdoms. ${SECS} Seconds. Only 1 Rules 👑`, '3 Armies Want The SAME Island 😤', 'Pick A Kingdom Before It Starts ⚔️']);
   if (mode === 'feud') one('feud', ['Bitter Rivals. One Island. No Mercy 😤', 'These Two Kingdoms HATE Each Other ⚔️', 'Only One Of These Kingdoms Survives 😱']);
   if (mode === 'pact') one('pact', ['They Swore A Pact... Big Mistake? 🤝', 'Two Kingdoms Team Up... What Could Go Wrong? 🤝']);
   if (bet && pact) one('betrayal', [`The Pact Lasted ${Math.round(bet.t - pact.t)} Seconds 😳`, `Betrayed After ${Math.round(bet.t - pact.t)} Seconds 🗡️`]);
@@ -194,8 +196,8 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   if (mode === 'tug') one('tug', ['Tug Of War... For A Whole Island 🪢', 'One Rope. Two Kingdoms. Who Pulls Harder? 🪢']);
   if (mode === 'siege') one('siege', ['Can These Walls Hold? 🏰', 'They Built The Strongest Castle... Is It Enough? 🏰']);
   if (mode === 'boss') one('boss', ['3 Kingdoms Team Up vs 1 TITAN Empire 👹', 'Can 3 Kingdoms Stop The Titan? 👹']);
-  if (capFell >= 2) one('capitals', [`${capFell} Capitals Fell In 60 Seconds 😱`, `${capFell} Castles Fell... Who's Left Standing? 🏰`]);
-  if (leads >= 10) one('leads', [`The Lead Changed ${leads} Times 🤯`, `${leads} Lead Changes In 60 Seconds 🤯`]);
+  if (capFell >= 2) one('capitals', [`${capFell} Capitals Fell In ${SECS} Seconds 😱`, `${capFell} Castles Fell... Who's Left Standing? 🏰`]);
+  if (leads >= 10) one('leads', [`The Lead Changed ${leads} Times 🤯`, `${leads} Lead Changes In ${SECS} Seconds 🤯`]);
   if (s.how === 'bell' && s.margin <= 1 && mode !== 'feud') one('bell', ['Decided By ONE Territory ⏳', 'It Came Down To The Final Second ⏳']);
   // (2026-11-28, Rellz: "make more clickbait videos ... as many funny creative clickbait ideas") more hooks, each still true
   const has = k => ks.includes(k), st = s.stat || {};
@@ -203,7 +205,7 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   else if (has('tidecrown') && has('emberhold')) one('elements', ['Sea vs Fire: Who Rules The Island? 🌊🔥', 'The Ocean Kingdom vs The Fire Kingdom 🌊🔥']);
   else if (has('stormhowl') && has('verdance')) one('elements', ['Wolves vs The Forest Kingdom 🐺🌳', 'The Wolf Kingdom Wants The Forest 🐺']);
   if (has('hollow')) one('hollow', ['The Skull Kingdom Is Back... 💀', 'Nobody Expected The Skull Kingdom 💀']);
-  if (st.captures >= 60) one('captures', [`This Map Changed Hands ${st.captures} Times 🤯`, `${st.captures} Territories Taken In 60 Seconds 😵`]);
+  if (st.captures >= 60) one('captures', [`This Map Changed Hands ${st.captures} Times 🤯`, `${st.captures} Territories Taken In ${SECS} Seconds 😵`]);
   if (st.firstOut != null && st.firstOut < 30) one('firstout', ['One Kingdom Was Gone In Under 30 Seconds 😱', 'Someone Got Wiped Out FAST... 😬']);
   // (2026-11-28, Rellz: "make the videos funnier ... clickbait ... viewer retention") funny hooks, each still true
   const pkw = w => s.log.some(e => e.kind === 'pk' && e.what === w);
@@ -215,11 +217,18 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   if (leads >= 6 && leads < 10) one('chaos', ['Nobody Can Keep The Lead 😂', 'The Lead Keeps Changing And I Can\'t Cope 😭']);
   one('duck', ['There\'s A Golden Duck Hiding On This Map 🦆', 'Find The Golden Duck Before The War Ends 🦆']);
   one('watch', ['Watch The Whole Map Change Colour 🗺️', 'Pick A Colour Before It Starts 🎨', 'Can YOU Predict This Map? 🤔', 'The Last 10 Seconds Are INSANE 🤯']);
-  const fresh = cands.filter(c => !recent.has(c[0]));
-  const pool = fresh.length ? fresh : cands;
+  // (2026-12-12, Rellz: "clickbait titles", seo.js) the questions people search and answer, each true and never the result
+  one('wouldwin', [`${ks.length} Kingdoms, 1 Island: Who Would Win? 🤔`, `Who Would Win This Island? ${ks.length} Kingdoms Fight 🗺️`, `Which Kingdom Would YOU Pick? 👇`]);
+  one('guess', ['Bet You Can\'t Guess Who Wins This Map 🤔', 'Only 1 Kingdom Survives... Guess Which 👑', 'Guess The Winner Before The Bell ⏳']);
+  // (2026-12-12) a title posted in the last 60 videos is never used again while another is left (repeats did far worse on
+  // the other channels the second time out)
+  { const used = new Set(past.slice(-60).map(v => v.title)); for (const c of cands) if (used.has(c[1])) { const alt = cands.find(d => d[0] === c[0] && !used.has(d[1])); if (!alt) c.push('used'); } }
+  const unused = cands.filter(c => c[2] !== 'used'), base = unused.length ? unused : cands;
+  const fresh = base.filter(c => !recent.has(c[0]));
+  const pool = fresh.length ? fresh : base;
   // the strongest true hook first: a betrayal or fallen capitals beat the generic question
   // (2026-11-29: every war has a mimic chest and bomb rats, so their titles are fillers near the end, not headlines)
-  const prio = ['betrayal', 'elements', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'crown', 'leads', 'chaos', 'ghost', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
+  const prio = ['betrayal', 'elements', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'wouldwin', 'crown', 'leads', 'guess', 'chaos', 'ghost', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
   pool.sort((a, b) => prio.indexOf(a[0]) - prio.indexOf(b[0]));
   const [titleKind, title] = pool[0];
   const altTitles = cands.filter(c => c[1] !== title).map(c => c[1]);
@@ -232,7 +241,7 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   const map = D.THEMES[s.themeKey];
   const related = past.filter(v => v.id).pop();
   const lead = mode === 'feud' && rival
-    ? `${names[0]} and ${names[1]} have hated each other since the Crown shattered (${tc(rival.name)}: ${rival.line.toLowerCase()}). Sixty seconds, one island, every territory a fight. Who takes the land? Call it in the comments before the end!`
+    ? `${names[0]} and ${names[1]} have hated each other since the Crown shattered (${tc(rival.name)}: ${rival.line.toLowerCase()}). ${SECS === 60 ? 'Sixty' : SECS} seconds, one island, every territory a fight. Who takes the land? Call it in the comments before the end!`
     : mode === 'pact' ? `${listOf(names)} wake on the same island, and two of them swear a pact against the other two. Every order is a drag across the map; every territory is a fight. Who rules the island at the bell? Call it in the comments before the end!`
     : mode === 'ember' ? `${names[0]} starts with nothing but its capital. ${listOf(names.slice(1))} start with three territories each. Can the smallest kingdom survive to the bell? Call it in the comments before the end!`
     : mode === 'hill' ? `${listOf(names)} fight over the hill in the middle of the island: hold it for 25 seconds in all and you win at the bell, whatever your land. Who holds it? Call it in the comments before the end!`
@@ -241,27 +250,21 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
     : mode === 'boss' ? `${names[0]} is a Titan Empire with a giant capital; ${listOf(names.slice(1))} hold an alliance against it for the first 30 seconds. Who rules the island? Call it in the comments before the end!`
     : mode === 'crown' ? `${listOf(names)} race for the Great Crown in the middle of the island: whoever holds it at the bell counts it as five territories. Who takes it? Call it in the comments before the end!`
     : `${listOf(names)} wake on the same island. Every order is a drag across the map; every territory is a fight. Who rules the island at the bell? Call it in the comments before the end!`;
-  const description = [
-    `👑 ${lead}`,
-    '',
-    `💬 Who takes the island? Drop your pick in the comments BEFORE the bell rings!`,
-    '',
-    `A 60-second territory war simulation on ${tc(map.name)}. Every territory grows troops; kingdoms drag armies across borders to capture land, and armies that clash on a road cancel out. ${M.line} Outcomes from game rules and chance — no real footage, kingdoms are made up.`,
-    '',
-    `🗺️ Kingdoms: ${ks.map((k, i) => `${i ? kName(k).replace(/^The /, 'the ') : kName(k)} ${D.KINGDOMS[k].icon}`).join(' · ')}`,
-    '',
-    `🔔 New battle every day on Army Clash · Tower Clash · Territory Clash — subscribe and hit the bell!`,
-    '',
-    `#shorts #territoryclash #strategygame #conquest #mapgame #kingdoms #whowins #simulation #clashuniverse #${names[0].toLowerCase().replace(/^the /, '').replace(/ /g, '')}vs${names[1] ? names[1].toLowerCase().replace(/^the /, '').replace(/ /g, '') : 'all'}`,
-  ].join('\n');
-  const tags = [...new Set([
-    'territory war', 'territory clash', 'conquest', 'kingdoms', 'map game', 'strategy game',
-    'battle simulation', 'who wins', 'io game', 'capture the map', 'territory battle', 'kingdom war',
-    'map conquest', 'land battle', 'strategy shorts', 'epic conquest', 'viral strategy', 'shorts', 'viral shorts', 'clash game', 'clash universe',
+  // (2026-12-12, seo.js) the hook line first, with the words people search for, then the question, the war in a few lines, why
+  // subscribe, and 5 hashtags at the end (research: 3-5)
+  const description = SEO.short({
+    hook: `🗺️ ${ks.length} kingdoms, 1 island: who would win? A ${Math.round(s.FIGHT || FIGHT)}-second territory war simulation 👑`,
+    ask: `💬 Who takes the island? Drop your pick in the comments BEFORE the bell rings!`,
+    lines: [`👑 ${lead.replace(/ Call it in the comments before the end!$/, '')}`, '', `Played out on ${tc(map.name)}. Every territory grows troops; kingdoms drag armies across borders to capture land, and armies that clash on a road cancel out. ${M.line} Outcomes from game rules and chance — no real footage, kingdoms are made up.`, '', `🗺️ Kingdoms: ${ks.map((k, i) => `${i ? kName(k).replace(/^The /, 'the ') : kName(k)} ${D.KINGDOMS[k].icon}`).join(' · ')}`],
+    cta: SEO.CTA,
+    tagsLine: SEO.hashtags(['shorts', 'territoryclash', 'mapgame', 'conquest', 'whowouldwin']),
+  });
+  const tags = SEO.tags([
+    SEO.SEARCH.territory, 'territory clash', 'kingdoms', 'strategy game', 'battle simulation', 'capture the map', 'territory battle', 'map war', 'land battle', 'epic conquest', 'clash universe',
     ...names.map(n => n.toLowerCase().replace(/^the /, '')),
     map.name.toLowerCase().replace(/^the /, ''), M.name.toLowerCase(),
     mode === 'feud' ? 'rivals' : mode === 'pact' ? 'alliance betrayal' : mode === 'ember' ? 'underdog battle' : mode === 'crown' ? 'crown battle' : 'kingdom conquest',
-  ])];
+  ]);
   // ----- the beat sheet (video time = battle time + PRE) -----
   const sheet = [];
   sheet.push([0, 'FACE-OFF', ks.length === 2 ? `Electric face-off (faceoff.js, as Army/Tower Clash): ${names[0]}'s ${K[0].champion} (top, ${K[0].colour}) vs ${names[1]}'s ${K[1].champion} (bottom, ${K[1].colour}); lightning seam, VS slam. Question: ${M.hook}` : `Crown-split face-off (NEW, faceoff.js variant): the screen splits into ${ks.length} wedges round a centre, each kingdom's champion in a ring on its colour with its crest and motto; lightning down every seam, WAR slams in the middle. Question: ${M.hook}`]);

@@ -15,6 +15,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const { createCanvas, loadImage, registerFont } = require('canvas');
+const SEO = require('./seo.js');   // (2026-12-12: titles, descriptions, tags and hashtags to what gets videos found and clicked)
 registerFont(path.join(__dirname, 'fonts/BarlowCondensed-ExtraBoldItalic.ttf'), { family: 'Barlow Condensed', weight: '800', style: 'italic' });
 registerFont(path.join(__dirname, 'fonts/BarlowCondensed-Bold.ttf'), { family: 'Barlow Condensed', weight: '700', style: 'normal' });
 
@@ -556,36 +557,45 @@ async function titleCard(metas, i, file) {
 const ONE = {
   'army-clash': {
     env: () => { const SP = (() => { try { return require('./specials.js'); } catch (e) { return []; } })(); return Object.assign({ MODE: 'none' }, SP.length ? { SPECIAL: SP[(NLONG * 5 + 3) % SP.length].id } : { WILD: '1' }); },
-    titles: m => { const l = m.long1 || {}, [a, b] = (l.sides || ['RED', 'BLUE']).map(tcase), mins = Math.max(1, Math.round((m.seconds || 300) / 60));
-      return [`${a} vs ${b}: The Longest Battle Yet ⚔️`, `${mins} Minute${mins === 1 ? '' : 's'} Of Non-Stop War: ${a} vs ${b} 😱`, `${l.waves || 10} Waves Each... Who Wins This War? ⚔️`, `The Full War: ${a} vs ${b} (No Cuts) 🏆`, `${a} vs ${b}... Who's Still Standing At The End? 💀`,
-        `${a} vs ${b}: ${l.waves || 10} Waves Of Reinforcements, ONE Winner 🏆`, `I Let ${a} And ${b} Fight For ${mins} Minutes... 😳`, `Every Wave Gets Bigger: ${a} vs ${b} ⚔️`, `Can ${a} Outlast ${b}? (Full War) 💀`]; },
+    // (2026-12-12, seo.js) the search words early ("vs", "who would win", "full battle"), a number, a hook, under 70 characters
+    titles: m => { const l = m.long1 || {}, [a, b] = (l.sides || ['RED', 'BLUE']).map(tcase), mins = Math.max(1, Math.round((m.seconds || 300) / 60)), w = l.waves || 5;
+      return [`${a} vs ${b}: Who Would Win A ${mins}-Minute War? ⚔️`, `I Made ${a} Fight ${b} For ${mins} Minutes... 😳`, `${a} vs ${b}: The FULL Battle (${w} Waves, No Cuts) ⚔️`,
+        `Who Would Win? ${a} vs ${b} (Full ${mins}-Minute War) 🏆`, `${w} Waves Each: ${a} vs ${b}... Who Wins? ⚔️`, `${a} vs ${b}: Every Wave Gets BIGGER 😱`,
+        `Can ${a} Outlast ${b}? (Full War) 💀`, `${a} vs ${b}: ${mins} Minutes Of Non-Stop War 😱`]; },
     ask: m => { const [a, b] = ((m.long1 || {}).sides || ['RED', 'BLUE']).map(tcase); return `👇 Who wins: ${a} or ${b}? Pick a side before you watch and comment it!`; },
+    first: m => { const l = m.long1 || {}, [a, b] = (l.sides || ['RED', 'BLUE']).map(tcase), mins = Math.max(1, Math.round((m.seconds || 300) / 60)); return `⚔️ ${a} vs ${b}: who would win? A full ${mins}-minute army battle simulation, ${l.waves || 5} waves of reinforcements each, no cuts.`; },
     hook: m => `One battle, start to finish, with no cuts: two armies throw wave after wave of reinforcements at each other until one of them has nothing left. Watch the strength graph and the phase timeline to see the war swing. Comment who you think wins BEFORE the end!`,
     thumb: m => ({ big: 'THE FULL WAR', mid: `${(m.long1 || {}).waves || 10} WAVES EACH`, q: 'WHO WINS?' }),
     tags: ['army battle', 'battle simulation', 'army simulation', 'who wins', 'army clash', 'epic battle', 'full battle', 'long battle', 'war simulation', 'strategy game', 'clash game', 'clash universe', 'battle simulator', 'army vs army', 'who would win', 'war game', 'simulation battle'],
-    hashtags: '#armyclash #battlesimulation #strategy #whowins #epicbattle #clashuniverse',
+    hashtags: '#armyclash #battlesimulation #whowouldwin',
   },
   'tower-clash': {
     env: () => ({ SLOT: String(POSTED + 17 + NLONG * 11) }),
-    titles: m => { const l = m.long1 || {}, w = l.waves || 28, boss = tcase(l.boss || 'The Boss');
-      return [`${w} Waves. One Base. Can It Survive The Whole Siege? 🏰`, `Can This Base Survive ${w} Waves? (Full Siege, No Cuts) 😱`, `The Longest Siege Yet: ${w} Waves vs ${boss} 🔥`, `${w} Waves And ${boss}... Will The Base Hold? 🏰`, `Survive Or Fall? The ${w}-Wave Siege ⚔️`,
-        `I Built A Base To Survive ${w} Waves... Did It? 😳`, `${boss} Is Coming. Will The Base Still Stand? 👹`, `Wave 1 To Wave ${w}: The Full Siege 🏰`, `Four Bosses, ${w} Waves, One Base 🔥`]; },
+    // (2026-12-12, seo.js) "tower defense" and "survive" early, the number of waves, a hook, under 70 characters
+    titles: m => { const l = m.long1 || {}, w = l.waves || 28, boss = tcase(l.boss || 'The Boss'), acts = (l.phases || []).length || 4;
+      return [`Can This Base Survive ${w} Waves? (Full Tower Defense) 🏰`, `Would YOUR Base Survive ${w} Waves? 😳`, `I Built A Base To Survive ${w} Waves... Did It? 😳`,
+        `Tower Defense: ${w} Waves, ${acts} Bosses, 1 Base 🔥`, `${w} Waves And ${boss}... Will The Base Hold? 🏰`, `The Longest Siege Yet: ${w} Waves (No Cuts) 🔥`,
+        `Wave 1 To Wave ${w}: Does The Base Survive? 🏰`, `${boss} Is Coming. Will The Base Still Stand? 👹`]; },
     ask: m => `👇 Does the base survive all ${(m.long1 || {}).waves || 28} waves? Call it before you watch and comment it!`,
+    first: m => { const l = m.long1 || {}; return `🏰 Will the base survive? A full tower defense battle: ${l.waves || 28} waves in ${(l.phases || []).length || 4} acts against ${tcase(l.boss || 'the boss')} and more, start to finish with no cuts.`; },
     hook: m => { const l = m.long1 || {}; return `One siege, start to finish, with no cuts: ${l.waves || 28} waves in ${(l.phases || []).length || 4} acts, a boss at the end of every act and the biggest one last. The defenders build, upgrade and rebuild between waves; the attackers keep coming. Watch the strength graph and the timeline to see it swing. Will the base survive? Comment BEFORE the end!`; },
     thumb: m => ({ big: `${(m.long1 || {}).waves || 28} WAVES`, mid: 'ONE BASE', q: 'WILL IT SURVIVE?' }),
     tags: ['tower defense', 'tower defence', 'will the base survive', 'tower clash', 'battle simulation', 'strategy game', 'long siege', 'boss battle', 'full battle', 'tower defense full game', 'clash game', 'clash universe', 'tower defense game', 'base defense', 'wave defense', 'siege', 'td game'],
-    hashtags: '#towerdefense #towerclash #strategy #willthebasesurvive #strategygame #clashuniverse',
+    hashtags: '#towerdefense #towerclash #willthebasesurvive',
   },
   'territory-clash': {
     env: () => ({ MODE: 'long', SLOT: String(POSTED + 13 + NLONG * 7) }),
+    // (2026-12-12, seo.js) "who would win", "map war" and the number of kingdoms early, a hook, under 70 characters
     titles: m => { const l = m.long1 || {}, k = (l.sides || []).length || 4, mins = Math.max(1, Math.round((l.T || 300) / 60));
-      return [`${k} Kingdoms. 1 Island. Only 1 Can Rule 👑`, `${k} Kingdoms Fight For ONE Island... Who's Left? 🗺️`, `The Full ${mins}-Minute War For The Island (No Cuts) ⚔️`, `${k} Crowns, 1 Island, Only 1 Ruler 👑`, `The Longest War Yet: Who Rules The Island? ⚔️`,
-        `I Let ${k} Kingdoms Fight Over One Island For ${mins} Minutes 😳`, `Watch The Map Change: ${k} Kingdoms, 1 Winner 🗺️`, `Every Capital Falls... Except One 👑`, `${k} Kingdoms Enter. Who Rules The Island? 🏰`]; },
+      return [`${k} Kingdoms, 1 Island: Who Would Win? (${mins}-Minute Map War) 👑`, `I Let ${k} Kingdoms Fight Over One Island For ${mins} Minutes 😳`, `${k} Kingdoms Fight For ONE Island... Who's Left? 🗺️`,
+        `Map War Simulation: ${k} Kingdoms, Only 1 Rules 👑`, `Watch The Whole Map Change: ${k} Kingdoms, 1 Winner 🗺️`, `Every Capital Falls... Except One 👑`,
+        `${k} Crowns, 1 Island, Only 1 Ruler 👑`, `The Full ${mins}-Minute War For The Island (No Cuts) ⚔️`]; },
     ask: m => `👇 Which kingdom rules the island at the end? Pick one before you watch and comment it!`,
+    first: m => { const l = m.long1 || {}, k = (l.sides || []).length || 4; return `👑 ${k} kingdoms, 1 island: who would win? A full map war simulation, start to finish with no cuts, until one kingdom rules the island.`; },
     hook: m => { const l = m.long1 || {}; return `One war, start to finish, with no cuts: ${(l.sides || []).length || 5} kingdoms fight over one island of ${l.cells || 36} holds until only one is left standing, or the war ends. Every time a kingdom falls, a new chapter starts. Watch the land graph and the rankings to see the borders swing. Who rules the island at the end? Comment BEFORE it's over!`; },
     thumb: m => ({ big: `${((m.long1 || {}).sides || []).length || 5} KINGDOMS`, mid: 'ONE ISLAND', q: 'WHO RULES?' }),
     tags: ['territory war', 'territory clash', 'map game', 'kingdom war', 'conquest', 'who wins', 'strategy game', 'map conquest', 'full war', 'long battle', 'clash game', 'clash universe', 'map conquest game', 'kingdom simulator', 'territory war game', 'island war', 'empire simulator'],
-    hashtags: '#territoryclash #mapgame #strategy #kingdoms #whowins #clashuniverse',
+    hashtags: '#territoryclash #mapgame #whowouldwin',
   },
 };
 const tcase = s => String(s || '').toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(Of|The|And)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
@@ -810,8 +820,10 @@ async function mainOne() {
   // (2026-12-06) each chapter gets an emoji that fits it
   const emo = n => /result/i.test(n) ? '🏆' : /intro|stakes/i.test(n) ? '🎬' : /boss|titan|giant|behemoth|colossus/i.test(n) ? '👹' : /final|last/i.test(n) ? '🔥' : /falls|fallen|crown|kingdom|capital/i.test(n) ? '👑' : /wave|charge|reinforce/i.test(n) ? '🌊' : /half/i.test(n) ? '⏳' : '⚔️';
   const chapters = ch.map(c => `${fmt(c.at)} ${emo(c.name)} ${c.name}`);
-  const titles = O.titles(m), title = titles[NLONG % titles.length];
+  // (2026-12-12, seo.js) the title: in turn as before, but never one an earlier long already used, kept under 70 characters
+  const usedL = new Set(LONGS.map(x => x.title)), titles = O.titles(m), title = SEO.title(titles.map((_, k) => titles[(NLONG + k) % titles.length]).find(t => !usedL.has(t)) || titles[NLONG % titles.length], 70);
   const description = [
+    ...(O.first ? [O.first(m), ''] : []),
     ...(O.ask ? [O.ask(m), ''] : []),
     `🏆 ${O.hook(m)}`,
     '',
@@ -829,7 +841,7 @@ async function mainOne() {
     O.hashtags,
   ].join('\n');
   await thumbOne(m, O.thumb(m));
-  fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify({ title, description, tags: O.tags, long: true, battles: [{ seed: m.seed, matchup: m.matchup, result: m.result }] }, null, 1));
+  fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify({ title, description: description.replace('🔔 New battle every day on Army Clash · Tower Clash · Territory Clash — subscribe and hit the bell!', SEO.CTA), tags: SEO.tags([(m.matchup || '').toLowerCase(), SEO.SEARCH[GAME.split('-')[0]] || [], O.tags, 'full battle', 'long battle']), long: true, battles: [{ seed: m.seed, matchup: m.matchup, result: m.result }] }, null, 1));
   fs.writeFileSync(path.join(OUT, 'long.json'), JSON.stringify({ n: NLONG + 1, title, battles: 1, seconds: +probe(final).toFixed(1) }));
   console.log(`Long-form video (one battle) done in ${((Date.now() - t0) / 60000).toFixed(1)} min: ${final} (${fmt(probe(final))}), "${title}"`);
   console.log(chapters.join('\n'));
@@ -914,7 +926,7 @@ async function main() {
     G.hashtags,
   ].join('\n');
   fs.writeFileSync(path.join(OUT, 'thumb.jpg'), await thumbnail(metas));
-  fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify({ title, description, tags: G.tags, long: true, battles: metas.map(m => ({ seed: m.seed, matchup: m.matchup, result: m.result })) }, null, 1));
+  fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify({ title: SEO.title(title, 70), description, tags: SEO.tags([SEO.SEARCH[GAME.split('-')[0]] || [], G.tags]), long: true, battles: metas.map(m => ({ seed: m.seed, matchup: m.matchup, result: m.result })) }, null, 1));
   fs.writeFileSync(path.join(OUT, 'long.json'), JSON.stringify({ n: NLONG + 1, title, battles: metas.length, seconds: +probe(final).toFixed(1) }));
   console.log(`Long-form video done in ${((Date.now() - t0) / 60000).toFixed(1)} min: ${final} (${fmt(probe(final))}), "${title}"`);
 }

@@ -49,8 +49,9 @@ function of(date = new Date(), env = process.env) {
   if (env && env.HOLIDAY) return env.HOLIDAY === 'none' ? null : all.find(h => h.key === env.HOLIDAY) || null;
   return all.find(h => h.days.some(([mm, dd]) => mm === m && dd === d)) || null;
 }
-// "Title" -> "🎄 Christmas Special: Title", kept within YouTube's 100 characters
-function title(h, t) { if (!h) return t; const p = `${h.emoji} ${h.name} Special: `; return (p + t).length <= 100 ? p + t : `${h.emoji} ${t}`.slice(0, 100); }
+// "Title" -> "🎄 Christmas: Title", kept within YouTube's 100 characters (2026-12-12, seo.js: the feed shows only ~40 characters,
+// so the holiday word is short and the hook follows straight after it; it was "🎄 Christmas Special: ")
+function title(h, t) { if (!h) return t; const p = `${h.emoji} ${h.name}: `; return (p + t).length <= 100 ? p + t : `${h.emoji} ${t}`.slice(0, 100); }
 function map(h, avail) { if (!h) return null; const set = new Set(avail); return h.maps.find(k => set.has(k)) || null; }
 
 module.exports = { of, title, map, easter, london, LIST };

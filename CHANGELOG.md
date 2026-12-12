@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12: titles, descriptions, tags and hashtags (seo.js, SEO.md)
+
+Rellz: "increase views and subs and impressions ... make descriptions better and especially titles for both longs and shorts ... tags ... clickbait titles do your research first". Researched first (SEO.md), then: new shared `seo.js`; Shorts descriptions start with a hook line holding the search words ("who would win", "battle simulation", "tower defense", "map war"), then the question, the details, a subscribe line, and 5 hashtags (was 9 to 10); tags cleaned of filler and capped; Army titles picked by kind weighted by views, the clickbait slot names who fights, "Went DOWN" retired, "Who Would Win?" titles added; Tower: six new hooks in the shape of its best titles, no title from the last 60 videos again; Territory: "who would win" and "guess" hooks, titles give the war's real length (50 s, not 60), no repeats; longs: new titles (search words early, under 70 characters, never one an earlier long used), a keyword first line, 3 hashtags, cleaned tags; upload.js sets the language; holiday titles say "🎄 Christmas: " so the hook still fits the feed.
+
 ## 2026-12-12: shorter, faster to the war (retention)
 
 Rellz: "do research before updating and add your own ideas, do bug fixes, make this prompt better, send it to yourself then execute; the goal is to increase viewer retention and make it look beautiful". The improved prompt, the research and the second-by-second look at a real render are in `RETENTION.md`.
