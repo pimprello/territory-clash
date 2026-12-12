@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-12 21:40 | 175 Territories Taken In 60 Seconds 😵 | Duskveil | https://youtube.com/shorts/GmVESWMPgpU |
 | 2026-12-12 17:48 | Can These Walls Hold? 🏰 | Stormhowl | https://youtube.com/shorts/AUia71RRSZ8 |
 | 2026-12-12 13:49 | 4 Kingdoms. 1 Island. Only 1 Survives 😱 | Tidecrown | https://youtube.com/shorts/2Z-iWPeacyE |
 | 2026-12-11 22:00 | They Swore A Pact... Big Mistake? 🤝 | Rosegarde | https://youtube.com/shorts/ewSq3z2GwrA |
