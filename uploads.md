@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-13 21:35 | Only 1 Kingdom Survives... Guess Which 👑 | Duskveil | https://youtube.com/shorts/yKx5TR4gD9c |
 | 2026-12-13 17:26 | Which Kingdom Would YOU Pick? 👇 | The gilded throne | https://youtube.com/shorts/na8dBPksCz8 |
 | 2026-12-13 13:27 | These Two Kingdoms HATE Each Other ⚔️ | The hollow crown | https://youtube.com/shorts/ivLsFFA-86o |
 | 2026-12-12 21:40 | 175 Territories Taken In 60 Seconds 😵 | Duskveil | https://youtube.com/shorts/GmVESWMPgpU |
