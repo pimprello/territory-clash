@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-14 18:10 | Watch The Whole Map Change Colour 🗺️ | Sunspire | https://youtube.com/shorts/_IJ8jEgtsCc |
 | 2026-12-14 13:44 | The Ocean Kingdom vs The Fire Kingdom 🌊🔥 | Tidecrown | https://youtube.com/shorts/rR0o4155PBA |
 | 2026-12-13 21:35 | Only 1 Kingdom Survives... Guess Which 👑 | Duskveil | https://youtube.com/shorts/yKx5TR4gD9c |
 | 2026-12-13 17:26 | Which Kingdom Would YOU Pick? 👇 | The gilded throne | https://youtube.com/shorts/na8dBPksCz8 |
