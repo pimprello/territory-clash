@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-15 17:40 | 102 Territories Taken In 50 Seconds 😵 | Rosegarde | https://youtube.com/shorts/ewsJiFWXkQ0 |
 | 2026-12-15 13:32 | Guess The Winner Before The Bell ⏳ | Bramblemoor | https://youtube.com/shorts/rLrnZjrk1U8 |
 | 2026-12-14 21:39 | Find The Golden Duck Before The War Ends 🦆 | The gilded throne | https://youtube.com/shorts/N9nRAtr25WQ |
 | 2026-12-14 18:10 | Watch The Whole Map Change Colour 🗺️ | Sunspire | https://youtube.com/shorts/_IJ8jEgtsCc |
