@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-15 13:32 | Guess The Winner Before The Bell ⏳ | Bramblemoor | https://youtube.com/shorts/rLrnZjrk1U8 |
 | 2026-12-14 21:39 | Find The Golden Duck Before The War Ends 🦆 | The gilded throne | https://youtube.com/shorts/N9nRAtr25WQ |
 | 2026-12-14 18:10 | Watch The Whole Map Change Colour 🗺️ | Sunspire | https://youtube.com/shorts/_IJ8jEgtsCc |
 | 2026-12-14 13:44 | The Ocean Kingdom vs The Fire Kingdom 🌊🔥 | Tidecrown | https://youtube.com/shorts/rR0o4155PBA |
