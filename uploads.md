@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-16 13:44 | One Kingdom Was Gone In Under 30 Seconds 😱 | Duskveil | https://youtube.com/shorts/lmHa_lKvFiw |
 | 2026-12-15 21:36 | Only One Of These Kingdoms Survives 😱 | Sunspire | https://youtube.com/shorts/hiUl4Fza0CY |
 | 2026-12-15 17:40 | 102 Territories Taken In 50 Seconds 😵 | Rosegarde | https://youtube.com/shorts/ewsJiFWXkQ0 |
 | 2026-12-15 13:32 | Guess The Winner Before The Bell ⏳ | Bramblemoor | https://youtube.com/shorts/rLrnZjrk1U8 |
