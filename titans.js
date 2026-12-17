@@ -154,7 +154,7 @@ function talker({ font, max = 3, gap = 7, from = 2.5, quiet = 0.3, minDur = 2.2,
       const len = lenOf(l.file), d = Math.max(minDur, len + pad);
       if (quietAt != null && now + d > quietAt - quiet) return null;
       S.cur = { u, l, t0: now, end: now + d, len, at: at || null }; S.last = now; S.n++; S.said.push(`${who}:${moment}`);
-      return { file: l.file, len, text: l.caps, who, moment };
+      return { file: l.file, len, text: l.caps, plain: l.text, who, moment };
     },
     // place(u, cur) => { x, y } in world units (the speaker's head); draws in the world pass, under the screen's UI
     draw(ctx, now, place, rs = 1) {
