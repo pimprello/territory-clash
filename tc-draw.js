@@ -178,7 +178,7 @@ function drawWorld(g, s, theme, t, o = {}) {
   // slow light ripples drifting across it, glints, turquoise shallows round the island and foam that breathes on the shore.
   // Looks only, placed by hash and moved by the video clock.
   const sg = g.createLinearGradient(0, 0, 0, H); sg.addColorStop(0, mix(TH.sea[0], '#2A8FB0', 0.22)); sg.addColorStop(0.55, TH.sea[0]); sg.addColorStop(1, TH.sea[1]);
-  g.fillStyle = sg; g.fillRect(0, 0, W, H);
+  g.fillStyle = sg; g.fillRect(-40, -40, W + 80, H + 80);   // (a margin, for the nuke's shake)
   const lit = g.createRadialGradient(W * 0.42, H * 0.4, 60, W * 0.42, H * 0.4, H * 0.62); lit.addColorStop(0, 'rgba(120,220,255,0.16)'); lit.addColorStop(1, 'rgba(120,220,255,0)'); g.fillStyle = lit; g.fillRect(0, 0, W, H);
   // (Rellz, 2026-11-21: "especially the background water make it styled better") a painted sea in the family style: depth
   // contours ringing the island like an old map (each band a shade darker, drifting slowly), little curled wave marks in loose
@@ -271,9 +271,10 @@ function drawWorld(g, s, theme, t, o = {}) {
       g.lineWidth = 10 * (1 - fl / 0.5) + 2; g.strokeStyle = `rgba(255,255,255,${0.8 * (1 - fl / 0.5)})`; g.stroke(); g.restore();
       cellPath(g, c);
     } else { g.fillStyle = landFill(P); g.fill(); }
-    // bevel: a darker band inside every territory, lighter on the top-left edge
-    g.save(); g.clip(); g.lineWidth = 16; g.strokeStyle = P ? rgba(P.d, 0.55) : 'rgba(0,0,0,0.12)'; g.stroke();
-    g.translate(-3, -3); g.lineWidth = 5; g.strokeStyle = 'rgba(255,255,255,0.16)'; g.stroke(); g.restore();
+    // (2026-12-17, Rellz: "everything should have the 3d effect except the land, it looks too bevelled and embossed") the land is
+    // flat now: no dark band inside each territory and no lit edge (the borders alone part them); a faint soft rim keeps the
+    // shapes readable without raising them
+    g.save(); g.clip(); g.lineWidth = 6; g.strokeStyle = P ? rgba(P.d, 0.22) : 'rgba(0,0,0,0.06)'; g.stroke(); g.restore();
     // neutral land keeps its scenery (looks only, placed by hash)
     if (!P) for (let q = 0; q < 7; q++) {
       const px = c.x + (h01(c.id, q) - 0.5) * 150, py = c.y + (h01(c.id, q + 20) - 0.5) * 150;
@@ -556,17 +557,40 @@ function drawPicksGround(g, s, t) {
 }
 // (rules.picks) over the holds: shields, the hill and its score, last stands, lightning and frost
 // ----- EVOLUTION (tc-evo.js, Rellz 2026-12-12): its weapons on the map. Looks only, from the war's own record and hashes. -----
+// (2026-12-17) the land mask for the shader (render.js LMASK, post.js o.mask): the bare land black, everything else white (the sea,
+// and on the land the holds with their counts, the marchers and the arrows, so they keep their depth). In the map's own units,
+// with the same transform drawWorld uses; at an eighth of the frame, so it is cheap and soft
+function drawLandMask(g, s) {
+  const C = s.cells;
+  g.save(); g.translate(BOARD.cx, BOARD.cy + MAPDY); g.scale(MAPZ, MAPZ); g.translate(-BOARD.cx, -BOARD.cy);
+  const coast = coastOf(s); g.beginPath(); coast.forEach((p, i) => (i ? g.lineTo(p.x, p.y) : g.moveTo(p.x, p.y))); g.closePath(); g.fillStyle = '#000000'; g.fill();
+  g.fillStyle = '#FFFFFF';
+  for (const c of C) { g.beginPath(); g.ellipse(c.x, c.y - 6, 58, 62, 0, 0, TAU); g.fill(); }
+  for (const st of s.streams) { for (const d of st.packets) { const p = streamPos(s, st, d); g.beginPath(); g.arc(p.x, p.y - 4, 20, 0, TAU); g.fill(); } }
+  g.lineWidth = 26; g.strokeStyle = '#FFFFFF'; g.lineCap = 'round';
+  for (const st of s.streams) { const a = C[st.from], b = C[st.to]; if (st.sea) continue; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke(); }
+  g.restore();
+}
+
+// (2026-12-17) the coast's clip first: a coastal cell's shape runs out over the sea, and the plague's green and the fire's glow showed
+// there as a wedge of colour on the water
+function coastClip(g, s) { const coast = coastOf(s); g.beginPath(); coast.forEach((p, i) => (i ? g.lineTo(p.x, p.y) : g.moveTo(p.x, p.y))); g.closePath(); g.clip(); }
 function drawEvoGround(g, s, t) {
   const C = s.cells, T = s.t;
+  // a nuke's scorched crater stays on the land for the rest of the war, its embers dying down
+  for (const p of s.evo.pending) if (p.id === 'nuke' && T >= p.at) { const c = C[p.cell], age = T - p.at;
+    g.save(); coastClip(g, s); cellPath(g, c); g.clip(); const cg = g.createRadialGradient(c.x, c.y, 10, c.x, c.y, 140); cg.addColorStop(0, 'rgba(30,20,16,0.7)'); cg.addColorStop(0.6, 'rgba(50,34,26,0.35)'); cg.addColorStop(1, 'rgba(50,34,26,0)'); g.fillStyle = cg; g.fillRect(c.x - 140, c.y - 140, 280, 280);
+    if (age < 8) for (let q = 0; q < 10; q++) { const tw = 0.5 + 0.5 * Math.sin(T * 6 + q * 1.7); g.globalAlpha = (1 - age / 8) * tw; g.beginPath(); g.arc(c.x + (h01(p.cell, q + 300) - 0.5) * 120, c.y + (h01(p.cell, q + 310) - 0.5) * 90, 2.5, 0, TAU); g.fillStyle = '#FF8A3A'; g.fill(); }
+    g.restore(); }
   for (const c of C) {
     const pl = (c.evoPlagueT || 0) - T, bu = (c.burnT || 0) - T;
     if (pl > 0) { const a = Math.min(1, pl / 0.8, (6 - pl) / 0.5);
-      g.save(); cellPath(g, c); g.clip(); g.globalAlpha = 0.32 * a; g.fillStyle = '#7FAE3A'; g.fill();
+      g.save(); coastClip(g, s); cellPath(g, c); g.clip(); g.globalAlpha = 0.32 * a; g.fillStyle = '#7FAE3A'; g.fill();
       for (let q = 0; q < 7; q++) { const ph = (T * 0.6 + h01(c.id, q + 900)) % 1, px = c.x + (h01(c.id, q + 910) - 0.5) * 150, py = c.y + 30 - ph * 90;
         g.globalAlpha = 0.6 * a * Math.sin(ph * Math.PI); g.beginPath(); g.arc(px, py, 6 + 9 * ph, 0, TAU); g.fillStyle = '#B6E36A'; g.fill(); g.lineWidth = 2; g.strokeStyle = 'rgba(40,70,20,0.6)'; g.stroke(); }
       g.restore(); }
     if (bu > 0) { const a = Math.min(1, bu / 0.6, (4 - Math.min(4, bu)) / 0.3 + 0.2);
-      g.save(); cellPath(g, c); g.clip(); g.globalAlpha = 0.28 * a; g.fillStyle = '#FF6A1A'; g.fill(); g.restore();
+      g.save(); coastClip(g, s); cellPath(g, c); g.clip(); g.globalAlpha = 0.28 * a; g.fillStyle = '#FF6A1A'; g.fill(); g.restore();
       for (let q = 0; q < 6; q++) { const px = c.x + (h01(c.id, q + 940) - 0.5) * 130, py = c.y + (h01(c.id, q + 950) - 0.5) * 110, fl = 0.75 + 0.25 * Math.sin(T * 17 + q * 2.1), hh = 26 * fl;
         g.save(); g.globalAlpha = a; g.beginPath(); g.moveTo(px - 9, py); g.quadraticCurveTo(px - 10, py - hh * 0.6, px, py - hh); g.quadraticCurveTo(px + 10, py - hh * 0.6, px + 9, py); g.closePath();
         g.fillStyle = '#FF8A1A'; g.fill(); g.lineWidth = 2; g.strokeStyle = 'rgba(80,20,0,0.7)'; g.stroke();
@@ -600,19 +624,7 @@ function drawEvoAir(g, s, t) {
       if ((p.id === 'catapult' || p.id === 'cannons' || p.id === 'arrows') && age < 0.7) { const k2 = age / 0.7; g.save(); g.globalAlpha = 1 - k2;
         for (let q = 0; q < 8; q++) { const an = q / 8 * TAU + h01(p.cell, q), r = 10 + 46 * k2; g.beginPath(); g.arc(b.x + Math.cos(an) * r, b.y - 4 + Math.sin(an) * r * 0.6, 7 * (1 - k2) + 2, 0, TAU); g.fillStyle = p.id === 'arrows' ? '#FF8A1A' : '#B8A68C'; g.fill(); }
         g.beginPath(); g.ellipse(b.x, b.y, 20 + 60 * k2, (20 + 60 * k2) * 0.55, 0, 0, TAU); g.lineWidth = 5 * (1 - k2) + 1; g.strokeStyle = '#FFF6D6'; g.stroke(); g.restore(); }
-      if (p.id === 'nuke' && age < 3.2) {
-        // the flash, the shockwave across the island, then the mushroom cloud rising and drifting apart
-        if (age < 0.5) { const fk = 1 - age / 0.5, gr = g.createRadialGradient(b.x, b.y, 10, b.x, b.y, 420); gr.addColorStop(0, `rgba(255,255,240,${0.95 * fk})`); gr.addColorStop(0.4, `rgba(255,220,120,${0.6 * fk})`); gr.addColorStop(1, 'rgba(255,200,100,0)'); g.fillStyle = gr; g.fillRect(b.x - 420, b.y - 420, 840, 840); }
-        if (age < 1.2) { const k2 = age / 1.2; g.beginPath(); g.ellipse(b.x, b.y, 30 + 330 * k2, (30 + 330 * k2) * 0.62, 0, 0, TAU); g.lineWidth = 18 * (1 - k2) + 2; g.strokeStyle = `rgba(255,245,220,${0.9 * (1 - k2)})`; g.stroke(); }
-        const up = Math.min(1, age / 1.1), fade = Math.min(1, (3.2 - age) / 0.9), top = b.y - 40 - 170 * up;
-        g.save(); g.globalAlpha = fade;
-        g.beginPath(); g.moveTo(b.x - 18, b.y); g.quadraticCurveTo(b.x - 10, (b.y + top) / 2, b.x - 22, top + 20); g.lineTo(b.x + 22, top + 20); g.quadraticCurveTo(b.x + 10, (b.y + top) / 2, b.x + 18, b.y); g.closePath();
-        const sg = g.createLinearGradient(0, top, 0, b.y); sg.addColorStop(0, '#FFB347'); sg.addColorStop(1, '#8A5A3A'); g.fillStyle = sg; g.fill();
-        for (let q = 0; q < 9; q++) { const an = q / 9 * TAU, rr2 = 34 + 40 * up, px = b.x + Math.cos(an) * rr2 * 0.9, py = top + Math.sin(an) * rr2 * 0.42, r = 26 + 22 * up;
-          const cg = g.createRadialGradient(px, py - r * 0.3, 4, px, py, r); cg.addColorStop(0, '#FFE6A8'); cg.addColorStop(0.5, '#FF9A3A'); cg.addColorStop(1, 'rgba(120,60,30,0.9)'); g.fillStyle = cg; g.beginPath(); g.arc(px, py, r, 0, TAU); g.fill(); }
-        g.beginPath(); g.ellipse(b.x, b.y, 70 + 50 * up, 22 + 14 * up, 0, 0, TAU); g.fillStyle = 'rgba(140,90,60,0.55)'; g.fill();
-        g.restore();
-      }
+      if (p.id === 'nuke' && age < 4.6) drawNukeBlast(g, b, age, p.cell);
       if (p.id === 'dragon' && age < 1.4) { const k2 = age / 1.4; g.save(); g.globalAlpha = 1 - k2; for (const id of p.cells || []) { const c = C[id]; for (let q = 0; q < 5; q++) { const an = q / 5 * TAU + h01(id, q), r = 14 + 40 * k2; g.beginPath(); g.arc(c.x + Math.cos(an) * r, c.y - 6 + Math.sin(an) * r * 0.6, 9 * (1 - k2) + 2, 0, TAU); g.fillStyle = '#FF7A1A'; g.fill(); } } g.restore(); }
     }
   }
@@ -628,6 +640,61 @@ function drawEvoAir(g, s, t) {
   }
 }
 // the dragon: wings beating, a long tail, its shadow on the land, breathing fire as it nears the town
+// (2026-12-17, Rellz: "the nuke ... animations are horrible, fix it and make it better") the blast, in four acts over 4.6 s: a white
+// flash and a fireball swelling from white-hot to orange; a shockwave racing out across the ground with a skirt of dust; a column of
+// smoke climbing under a rolling cap (a ring of billowing puffs turning slowly, lit from the sun on the upper left, glowing orange
+// from inside at first and cooling to brown-grey smoke); burning debris thrown out in arcs; then it all drifts apart and fades
+const NUKE_MIX = (a, b, t, al = 1) => { const A = hexRgb(a), B = hexRgb(b); return `rgba(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')},${al})`; };
+function drawNukeBlast(g, b, age, id) {
+  const ez = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3), fade = Math.min(1, (4.6 - age) / 1.8), cool = Math.min(1, age / 2.4);
+  g.save();
+  // the flash
+  if (age < 0.45) { const fk = 1 - age / 0.45, gr = g.createRadialGradient(b.x, b.y - 20, 10, b.x, b.y - 20, 900); gr.addColorStop(0, `rgba(255,255,245,${fk})`); gr.addColorStop(0.35, `rgba(255,236,170,${0.75 * fk})`); gr.addColorStop(1, 'rgba(255,220,140,0)'); g.fillStyle = gr; g.fillRect(b.x - 900, b.y - 920, 1800, 1800); }
+  // the shockwave and its dust skirt
+  if (age < 1.6) { const k = ez(age / 1.6), R = 30 + 400 * k;
+    g.beginPath(); g.ellipse(b.x, b.y, R, R * 0.6, 0, 0, TAU); g.lineWidth = 22 * (1 - k) + 2; g.strokeStyle = `rgba(255,246,225,${0.85 * (1 - k)})`; g.stroke();
+    for (let q = 0; q < 26; q++) { const an = q / 26 * TAU + h01(id, q) * 0.3, rr = R * (0.88 + 0.12 * h01(id, q + 30)), pr = (12 + 18 * h01(id, q + 60)) * (0.6 + k);
+      g.globalAlpha = 0.55 * (1 - k); g.beginPath(); g.arc(b.x + Math.cos(an) * rr, b.y + Math.sin(an) * rr * 0.6, pr, 0, TAU); g.fillStyle = '#B9A58A'; g.fill(); }
+    g.globalAlpha = 1; }
+  g.globalAlpha = fade;
+  // the ground scar under it all, and the base of the column spreading
+  g.beginPath(); g.ellipse(b.x, b.y + 4, 70 + 40 * ez(age / 1.5), 24 + 12 * ez(age / 1.5), 0, 0, TAU); g.fillStyle = 'rgba(60,40,30,0.55)'; g.fill();
+  const rise = ez(age / 2.6), capY = b.y - 50 - 165 * rise, CR = 38 + 58 * ez(age / 2.2), spin = age * 0.55;
+  const smoke = q => NUKE_MIX(q < 0.5 ? '#FFB347' : '#E8743A', q < 0.5 ? '#9A8676' : '#5E4E46', cool);
+  const puff = (x, y, r0, lit, glow) => {
+    const r = r0 * 1.12;
+    const pg = g.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+    // (soft edges: each puff melts into the next, so the cloud reads as smoke and not a heap of balls)
+    pg.addColorStop(0, lit); pg.addColorStop(0.55, NUKE_MIX('#C8B4A2', '#8A7A6E', cool)); pg.addColorStop(0.82, NUKE_MIX('#8A5030', '#4A3C36', cool, 0.85)); pg.addColorStop(1, NUKE_MIX('#8A5030', '#4A3C36', cool, 0));
+    g.fillStyle = pg; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill();
+    if (glow > 0) { g.globalAlpha = fade * glow; const gg = g.createRadialGradient(x, y + r * 0.3, 0, x, y + r * 0.3, r); gg.addColorStop(0, 'rgba(255,170,60,0.9)'); gg.addColorStop(1, 'rgba(255,120,30,0)'); g.fillStyle = gg; g.fillRect(x - r, y - r, r * 2, r * 2); g.globalAlpha = fade; }
+  };
+  const glow = Math.max(0, 1 - age / 2.2);
+  // the cap's back half (the puffs behind the column), then the column, then the front half
+  const ring = [];
+  for (let q = 0; q < 18; q++) { const an = q / 18 * TAU + spin, wob = 0.85 + 0.25 * h01(id, q + 90); ring.push({ an, x: b.x + Math.cos(an) * CR, y: capY + Math.sin(an) * CR * 0.38, r: CR * 0.42 * wob, front: Math.sin(an) > 0 }); }
+  for (const pu of ring) if (!pu.front) puff(pu.x, pu.y, pu.r, smoke(0.3), glow * 0.6);
+  // the column: puffs stacked from the ground to the cap, swelling as they climb, leaning a little with the wind
+  // (a skirt of dust rolling out round its foot first, then the column: many soft puffs overlapping, thin at the foot and swelling
+  // into the cap, so it reads as one rising stalk and not a stack of balls)
+  for (let q = 0; q < 10; q++) { const an = q / 10 * TAU + id, rr = (22 + 30 * ez(age / 1.6)) * (0.8 + 0.4 * h01(id, q + 140));
+    puff(b.x + Math.cos(an) * rr, b.y + Math.sin(an) * rr * 0.4 - 6, (14 + 8 * ez(age / 1.6)) * 1.15, smoke(0.7), glow * 0.5); }
+  if (age > 0.15) for (let q = 0; q < 20; q++) { const u = q / 19, x = b.x + Math.sin(u * 4 + age * 1.6 + id) * 4 + u * 6 * rise, y = b.y - 14 + (capY + CR * 0.25 - b.y + 14) * u, r = (11 + 15 * u * u) * (0.75 + 0.25 * rise) * (0.92 + 0.16 * h01(id, q + 120));
+    puff(x, y, r, smoke(0.6), glow * (1 - u) * 0.9); }
+  // the cap's dark underside, a ring a little lower and narrower than the cap itself, so the mushroom has its overhang
+  for (let q = 0; q < 12; q++) { const an = q / 12 * TAU - spin * 0.7; puff(b.x + Math.cos(an) * CR * 0.7, capY + CR * 0.32 + Math.sin(an) * CR * 0.22, CR * 0.3, NUKE_MIX('#C26A3A', '#6A5A52', cool), glow * 0.7); }
+  // the core of the cap (the fireball, then the cap's heart)
+  if (age < 1.2) { const fk = ez(age / 0.9), r0 = 20 + 90 * fk, fy = b.y - 20 - (b.y - capY - 20) * Math.min(1, age / 1.2);
+    const fg = g.createRadialGradient(b.x, fy, 0, b.x, fy, r0); fg.addColorStop(0, '#FFFFF0'); fg.addColorStop(0.35, '#FFE680'); fg.addColorStop(0.7, '#FF9A2A'); fg.addColorStop(1, 'rgba(220,70,20,0)');
+    g.globalAlpha = fade * (1 - Math.max(0, (age - 0.7) / 0.5)); g.fillStyle = fg; g.beginPath(); g.arc(b.x, fy, r0, 0, TAU); g.fill(); g.globalAlpha = fade; }
+  puff(b.x, capY - CR * 0.1, CR * 0.62, smoke(0.2), glow);
+  for (const pu of ring) if (pu.front) puff(pu.x, pu.y, pu.r, smoke(0.2), glow * 0.8);
+  // burning debris thrown out in arcs
+  if (age < 1.4) for (let q = 0; q < 16; q++) { const an = h01(id, q + 200) * TAU, sp = 160 + 200 * h01(id, q + 220), tt = age, x = b.x + Math.cos(an) * sp * tt, y = b.y - 10 + Math.sin(an) * sp * 0.5 * tt - (260 * tt - 300 * tt * tt);
+    g.globalAlpha = fade * Math.max(0, 1 - age / 1.4); g.beginPath(); g.arc(x, y, 3.5, 0, TAU); g.fillStyle = q % 3 ? '#FFB347' : '#FFF2B0'; g.fill(); }
+  g.restore();
+}
+
 function drawDragon(g, s, a, b, u, T, k) {
   const P = pal(s.K[k].key), x = a.x + (b.x - a.x) * u, y = a.y + (b.y - a.y) * u - 140 - Math.sin(u * Math.PI) * 40, ang = Math.atan2(b.y - a.y, b.x - a.x), fl = Math.sin(T * 14);
   g.beginPath(); g.ellipse(a.x + (b.x - a.x) * u + 20, a.y + (b.y - a.y) * u + 10, 46, 14, ang, 0, TAU); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fill();
@@ -1056,4 +1123,4 @@ function eggPlaces(s, o = {}) {
   };
 }
 
-module.exports = { eggPlaces, init, setScale, drawWorld, drawHUD, drawCrownSplit, drawThumb, crest, portrait, holdIcon, drawSky, skyOf, streamPos, mapPt, MAPZ, HUD_DY, W, H, canvas: (w, h) => { init(); return createCanvas(w, h); }, drawGuess };
+module.exports = { drawLandMask, drawNukeBlast, eggPlaces, init, setScale, drawWorld, drawHUD, drawCrownSplit, drawThumb, crest, portrait, holdIcon, drawSky, skyOf, streamPos, mapPt, MAPZ, HUD_DY, W, H, canvas: (w, h) => { init(); return createCanvas(w, h); }, drawGuess };

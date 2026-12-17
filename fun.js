@@ -167,10 +167,12 @@ function create(o = {}) {
     caps.push({ t: c.t, kind: c.kind, text, y, rot, col: BURST[c.kind] || '#FBBF24', sting });
     const kinds = c.kind === 'titan' || c.kind === 'void' ? ['skull', 'shock', 'skull', 'laugh'] : c.kind === 'streak' || c.kind === 'spell' ? ['fire', 'shock', 'love', 'laugh'] : ['laugh', 'skull', 'love', 'shock'];
     const n = 3 + Math.floor(R() * 3);
-    for (let i = 0; i < n; i++) bubbles.push({ t: c.t + 0.1 + i * 0.22 + R() * 0.1, kind: kinds[i % kinds.length], x: 118 + R() * 46, sway: R() * 6.28, r: 21 + R() * 7 });
+    // (Territory Clash, 2026-12-17, Rellz: "the emoji animations are horrible") the reaction faces float up the right side with the
+    // hearts, like a live stream's reactions, two or three of them (the dice roll as before, so the rest of the layer is unchanged)
+    for (let i = 0; i < n; i++) { const bx = 735 + R() * 30, sw = R() * 6.28, br = 24 + R() * 6, bt = c.t + 0.15 + i * 0.32 + R() * 0.1; if (i < 3) bubbles.push({ t: bt, kind: kinds[i % kinds.length], x: bx, sway: sw, r: br }); }
     // (2026-12-17) Instagram-Live hearts up the right side with it: sometimes one, sometimes a few, sometimes a whole burst (their own
     // dice, from the caption's time: the fun layer's dice roll as before)
-    if (IE) { const hh = (Math.round(c.t * 1000) ^ seed ^ 0x4EA27) >>> 0, q = (hh % 100) / 100, hn = q < 0.3 ? 1 : q < 0.65 ? 3 + (hh >>> 8) % 3 : 9 + (hh >>> 9) % 7; hearts.push(...IE.burst(c.t + 0.05, hn, 740, 1470, hh)); }
+    if (IE) { const hh = (Math.round(c.t * 1000) ^ seed ^ 0x4EA27) >>> 0, q = (hh % 100) / 100, hn = q < 0.35 ? 1 : q < 0.75 ? 2 + (hh >>> 8) % 3 : 5 + (hh >>> 9) % 3; hearts.push(...IE.burst(c.t + 0.05, hn, 765, 1470, hh)); }
   }
 
   function drawCaption(g, c, tv) {
@@ -247,18 +249,20 @@ function create(o = {}) {
       }
       for (const p of prompts) drawPrompt(g, p, tv);
       for (const b of bubbles) {
-        const k = (tv - b.t) / 1.8;
+        // a smooth rise that slows as it goes, a gentle sway that grows, a soft pop in (a touch over size, settling) and a slow fade
+        const k = (tv - b.t) / 2.4;
         if (k < 0 || k > 1) continue;
-        g.globalAlpha = clamp(Math.min(k * 8, (1 - k) * 3), 0, 1);
-        drawFace(g, b.kind, b.x + Math.sin(b.sway + k * 7) * 12, 1290 - 400 * ease(k), b.r * (0.7 + 0.3 * back(Math.min(1, k * 5))));
+        const up = 1 - Math.pow(1 - k, 2.2), pop = k < 0.09 ? Math.sin((k / 0.09) * Math.PI / 2) * 1.12 : k < 0.18 ? 1.12 - 0.12 * ((k - 0.09) / 0.09) : 1;
+        g.globalAlpha = clamp(Math.min(k * 14, (1 - k) / 0.38), 0, 1);
+        drawFace(g, b.kind, b.x + Math.sin(b.sway + k * 4.2) * 16 * Math.min(1, k * 2.5), 1470 - 520 * up, b.r * pop * (1 - 0.15 * k));
       }
       g.globalAlpha = 1;
       if (IE) {
         // between captions, the odd heart or a little burst every few seconds, like viewers tapping on a live stream
-        for (let i = Math.max(1, Math.floor(tv / 3.2) - 1); i <= Math.floor(tv / 3.2); i++) {
+        for (let i = Math.max(1, Math.floor(tv / 4.5) - 1); i <= Math.floor(tv / 4.5); i++) {
           if (ambient.has(i)) continue;
           const hh = (i * 2654435761 ^ seed ^ 0x11FE) >>> 0, q = (hh % 100) / 100;
-          ambient.set(i, q < 0.25 ? [] : IE.burst(i * 3.2 + ((hh >>> 7) % 100) / 50, q < 0.7 ? 1 : 2 + (hh >>> 11) % 3, 740, 1470, hh));
+          ambient.set(i, q < 0.4 ? [] : IE.burst(i * 4.5 + ((hh >>> 7) % 100) / 50, q < 0.8 ? 1 : 2 + (hh >>> 11) % 2, 765, 1470, hh));
         }
         IE.drawHearts(g, hearts, tv); for (const [, hs] of ambient) IE.drawHearts(g, hs, tv);
         g.globalAlpha = 1;

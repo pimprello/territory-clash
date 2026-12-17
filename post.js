@@ -70,9 +70,14 @@ function shadePart(P, w, h, o = {}) {
     if (ao > 0) maps.push(`;[hb]gblur=sigma=${f3(7 * S)}[hbb];[ha][hbb]blend=all_mode=grainextract,lut=c0='clip(128+min(0\\,val-128)*${f3(1 + 4 * ao)},0,255)'[ma]`);
     g += maps.join('');
     const m = rel > 0 && ao > 0 ? ';[mr][ma]blend=all_mode=grainmerge[mm]' : rel > 0 ? ';[mr]null[mm]' : ';[ma]null[mm]';
-    g += m + `;[mm]scale=${w}:${h}:flags=bicubic,format=gbrp[mf];[s0][mf]blend=all_mode=softlight`;
+    // (Territory Clash, 2026-12-17, Rellz: "everything should have the 3d effect except the land, it looks too bevelled and embossed")
+    // o.mask: each frame arrives with h/8 extra rows under it, whose first w/8 columns are a grey mask (white = shade, black = the
+    // bare land); the relief and AO map is faded to neutral where the mask is black, then the extra rows are cropped off. Without
+    // o.mask nothing changes (the other games' frames are as before).
+    g += m + (o.mask ? `;[mm][mk]blend=all_expr='128+(A-128)*B/255'[mmk];[mmk]` : ';[mm]') + `scale=${w}:${h}:flags=bicubic,format=gbrp[mf];[s0][mf]blend=all_mode=softlight`;
     chain = g;
   }
+  if (o.mask) chain = `split=2[full][mk0];[mk0]crop=${w / 8}:${h / 8}:0:${h},format=gray,scale=${qw}:${qh}:flags=bicubic[mk];[full]crop=${w}:${h}:0:0` + (chain ? ',' + chain : '');
   if ((D.motion ?? 0) > 0 && o.motion !== false) { const m = cl(D.motion, 0, 1); chain += (chain ? ',' : '') + `tmix=frames=2:weights='${f3(m)} 1'`; }   // (tmix's first weight is the older frame: checked)
   return chain;
 }
@@ -105,7 +110,7 @@ function vf(rules, w, h, gradeVF = '', o = {}) {
   const P = dials(rules);
   if (!P.on) return base;
   const look = LOOK[o.game || gameOf(o.root)] || LOOK['army-clash'];
-  const sh = shadePart(P, w, h, { motion: o.grain !== false && o.motion !== false }), rgb0 = rgbPart(P, w, h, look), rgb = [sh, rgb0].filter(Boolean).join(','), yuv = [];
+  const sh = shadePart(P, w, h, { motion: o.grain !== false && o.motion !== false, mask: !!o.mask }), rgb0 = rgbPart(P, w, h, look), rgb = [sh, rgb0].filter(Boolean).join(','), yuv = [];
   // the vignette (0 = none; 1 = a natural lens falloff at PI/5), on the brightness
   // (2026-12-06) a light unsharp mask on the brightness, so fine detail survives YouTube's compression (rules.post.sharpen, 0 = none)
   if (P.sharpen > 0) { const k = 5; yuv.push(`unsharp=lx=${k}:ly=${k}:la=${f3(cl(P.sharpen, 0, 1.5))}:cx=3:cy=3:ca=0`); }

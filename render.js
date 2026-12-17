@@ -367,13 +367,26 @@ async function main() {
   const style = ms ? ms[plan.seed % 2] : styles[((plan.slot || 0) + day) % styles.length];
   const mp = muOn ? Music.plan(plan.seed, style, Object.assign({ human: MU.human !== false }, PK && PK.mapMusic !== false ? { map: plan.theme, festive: !!(HOL && HOL.key === 'christmas') } : {})) : null, mtr = muOn ? Music.tracker() : null;
   const silent = path.join(OUT, 'video-only.mp4');
+  // (2026-12-17, Rellz: "everything should have the 3d effect except the land, it looks too bevelled and embossed") the shader's
+  // relief and depth (post.js) skip the bare land: every Short's frame carries a small mask under it (h/8 rows; white = shade it,
+  // black = bare land, the holds, marchers and arrows on it white again), drawn with the same camera as the island
+  const PSH = ((rules.post || {}).shade) || {}, LMASK = !LONG1 && !stills && (rules.post || {}).on !== false && PSH.on !== false && (PSH.relief > 0 || PSH.ao > 0) && (rules.post || {}).landMask !== false && process.env.LAND_MASK !== '0';
+  const MW = W * RS / 8, MH = H * RS / 8, maskCv = LMASK ? createCanvas(MW, MH) : null, maskG = maskCv && maskCv.getContext('2d'), maskBuf = LMASK ? Buffer.alloc(W * RS * MH * 4, 255) : null;
+  let maskLive = false;
+  const maskWhite = () => { if (!maskG) return; maskG.setTransform(1, 0, 0, 1, 0, 0); maskG.fillStyle = '#FFFFFF'; maskG.fillRect(0, 0, MW, MH); };
+  maskWhite();
+  // a held picture's mask (the battle's first frame behind the wake, the frozen frame of the cliffhanger), drawn as that picture is
+  const maskHold = (m, x, y, w, h) => { if (!m) return; maskWhite(); maskG.setTransform(1, 0, 0, 1, 0, 0); maskG.drawImage(m, x / 8, y / 8, w / 8, h / 8); maskLive = true; };
+  const maskSnap = () => { if (!maskCv) return null; const c = createCanvas(MW, MH); c.getContext('2d').drawImage(maskCv, 0, 0); return c; };
+  // the long's broadcast skips the relief (its land would be embossed and it has no mask)
+  const rulesLong = LONG1 ? Object.assign({}, rules, { post: Object.assign({}, rules.post || {}, { shade: Object.assign({}, PSH, { relief: 0, ao: Math.min(PSH.ao ?? 0.45, 0.2) }) }) }) : rules;
   const enc = stills ? null : ffmpeg([
-    '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', LONG1 ? '1920x1080' : `${W * RS}x${H * RS}`, '-r', String(FPS), '-i', '-',
+    '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', LONG1 ? '1920x1080' : `${W * RS}x${H * RS + (LMASK ? MH : 0)}`, '-r', String(FPS), '-i', '-',
     // (2026-11-28, Rellz: "make it more saturated") a colour grade on the way out, the same in all three games: richer colour and
     // a touch more contrast (rules.video.grade; saturation 1 and contrast 1 = the old look). Looks only.
     // (2026-12-01, Rellz: "add post processing to make it look better") then the finishing pass (post.js, the same in all three
     // games): bloom, a filmic curve, the channel's grade, a vignette and a fine grain. rules.post.on false = the old chain exactly
-    '-vf', LONG1 ? POST.vf(rules, 1920, 1080, GRADE_VF) : POST.vf(rules, W * RS, H * RS, GRADE_VF),
+    '-vf', LONG1 ? POST.vf(rulesLong, 1920, 1080, GRADE_VF) : POST.vf(rules, W * RS, H * RS, GRADE_VF, { mask: LMASK }),
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', RS > 1 ? '19' : '18', '-maxrate', RS > 1 ? '34M' : '12M', '-bufsize', RS > 1 ? '68M' : '24M',
     '-profile:v', 'high', '-level', RS > 1 ? '5.2' : '4.2', '-g', String(FPS * 2), '-fps_mode', 'cfr',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
@@ -458,7 +471,16 @@ async function main() {
     const tv = frameNo / FPS;
     const out = LONG1 && BC ? BC.frame(canvas, bcState(bcMode, tv, bcHold)) : canvas;
     if (stills) { if (stillAt.some(x => Math.abs(tv - x) < 0.5 / FPS)) fs.writeFileSync(path.join(OUT, `still-${tv.toFixed(1).padStart(5, '0')}.png`), out.toBuffer('image/png')); }
-    else { const fr = out.toBuffer('raw'); if (!enc.p.stdin.write(fr)) await once(enc.p.stdin, 'drain'); }
+    else {
+      const fr = out.toBuffer('raw'); if (!enc.p.stdin.write(fr)) await once(enc.p.stdin, 'drain');
+      if (LMASK) {
+        // the mask rows: the mask in the first W*RS/8 columns, white beyond; a frame with no island drawn this frame is all white
+        if (!maskLive) maskWhite(); maskLive = false;
+        const mr = maskCv.toBuffer('raw'), rowB = W * RS * 4, mB = MW * 4;
+        for (let y = 0; y < MH; y++) mr.copy(maskBuf, y * rowB, y * mB, y * mB + mB);
+        if (!enc.p.stdin.write(Buffer.from(maskBuf))) await once(enc.p.stdin, 'drain');
+      }
+    }
     if (frameNo === 0) { firstCv = createCanvas(W * RS, H * RS); firstCv.getContext('2d').drawImage(canvas, 0, 0); }
     frameNo++;
   };
@@ -475,6 +497,7 @@ async function main() {
   // the battle's first frame (behind the face-off, and its flash)
   const b0 = createCanvas(W * RS, H * RS), b0c = b0.getContext('2d'); b0c.setTransform(RS, 0, 0, RS, 0, 0); DR.drawWorld(b0c, s, plan.theme, 0, eggsAt(0)); DR.drawHUD(b0c, s, 0, null);
   const bg1 = createCanvas(W, H); bg1.getContext('2d').drawImage(b0, 0, 0, W, H);
+  let b0Mask = null; if (LMASK) { maskWhite(); maskG.setTransform(RS / 8, 0, 0, RS / 8, 0, 0); DR.drawLandMask(maskG, s); b0Mask = maskSnap(); maskWhite(); }
 
   // ----- 00. the thumbnail as the video's opening frames (Rellz, 2026-11-22: "thumbnails stopped working"). YouTube accepts the
   // uploaded thumbnail, but where it shows a Short (the Shorts shelf and feed, and any channel without custom Shorts thumbnails
@@ -593,6 +616,7 @@ async function main() {
       const sh = kk > 0 ? 7 * Math.exp(-kk * 4) : 0, sx = Math.sin(t * 57) * sh, sy = Math.cos(t * 49) * sh;
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#04070D'; ctx.fillRect(0, 0, W * RS, H * RS);
       ctx.save(); ctx.translate(W * RS / 2 + sx * RS, H * RS / 2 + sy * RS); ctx.scale(z, z); ctx.drawImage(b0, -W * RS / 2, -H * RS / 2); ctx.restore();
+      maskHold(b0Mask, W * RS / 2 + sx * RS - W * RS * z / 2, H * RS / 2 + sy * RS - H * RS * z / 2, W * RS * z, H * RS * z);
       ctx.setTransform(RS, 0, 0, RS, 0, 0);
       // (Rellz, 2026-11-21: "remove black bars") no film bars: a warm vignette closes in on READY… instead
       drawVignette(ctx, (kk < 0 ? ease(t / atL) : 1 - clamp01((t - (WAKE_S - 0.4)) / 0.4)) * 0.8, t);
@@ -738,10 +762,13 @@ async function main() {
     // the island is shorter than the picture, so a close camera only pans sideways; up and down it keeps the island's middle a
     // little below the screen's middle, clear of the scoreboard at the top
     const isY = islandMid(), AY = 1075, lockY = isY - (AY - H / 2) / camZ, mixY = sa ? 0.35 : 0;
-    const vx = Math.max(W / (2 * camZ), Math.min(W - W / (2 * camZ), camX)), vy0 = camZ > 1.01 ? lockY * (1 - mixY) + camY * mixY : camY, vy = Math.max(H / (2 * camZ), Math.min(H - H / (2 * camZ), vy0));
+    // (2026-12-17) the ground shakes when a nuke lands: a sharp jolt dying away over a second and a half (the world only: the UI stays put)
+    let shX = 0, shY = 0; if (s.evo) for (const p of s.evo.pending) if (p.id === 'nuke' && s.t >= p.at && s.t < p.at + 1.5) { const k = (s.t - p.at) / 1.5, a = 14 * Math.pow(1 - k, 2); shX += a * Math.sin(s.t * 71); shY += a * 0.7 * Math.sin(s.t * 53 + 1.3); }
+    const vx = Math.max(W / (2 * camZ), Math.min(W - W / (2 * camZ), camX)) + shX / camZ, vy0 = camZ > 1.01 ? lockY * (1 - mixY) + camY * mixY : camY, vy = Math.max(H / (2 * camZ), Math.min(H - H / (2 * camZ), vy0)) + shY / camZ;
     if (CINE1 && BC && BC.begin) BC.begin(ctx, frameNo / FPS);
     ctx.setTransform(RS * camZ, 0, 0, RS * camZ, RS * (W / 2 - vx * camZ), RS * (H / 2 - vy * camZ));
     DR.drawWorld(ctx, s, plan.theme, s.t, eggsAt(frameNo / FPS));
+    if (LMASK && !CINE1) { maskWhite(); maskG.setTransform(camZ / 8 * RS, 0, 0, camZ / 8 * RS, RS / 8 * (W / 2 - vx * camZ), RS / 8 * (H / 2 - vy * camZ)); DR.drawLandMask(maskG, s); maskLive = true; }
     // (the champions' speech bubbles: the world's own words, over the map, under the scoreboard and the screen's UI)
     if (TT) { ctx.save(); TT.draw(ctx, s.t, u => u, RS); ctx.restore(); }
     ctx.setTransform(RS, 0, 0, RS, 0, 0);
@@ -771,9 +798,10 @@ async function main() {
     if (s.t >= cliffAt) {
       cliffed = true;
       const still = createCanvas(W * RS, H * RS); still.getContext('2d').drawImage(canvas, 0, 0);
+      const stillMask = LMASK ? maskSnap() : null;
       const C = new Cliff({ W, H, RS, fps: FPS, seed: plan.seed, seconds: CLR.seconds || 3.4, question: 'WHO RULES?!', pick: (() => { const own = s.K.map((_, k) => s.cells.filter(c => c.owner === k).length), top = own.map((n, k) => [n, k]).sort((a, b) => b[0] - a[0]).slice(0, 2); return top.length === 2 && top[1][0] > 0 ? `${s.K[top[0][1]].name} OR ${s.K[top[1][1]].name}?`.toUpperCase() : ''; })(), cta: ['SUBSCRIBE', 'TO SEE THE ENDING'], font });
       C.sounds(synth, frameNo / FPS);
-      for (let j = 0; j < C.n; j++) { C.frame(ctx, j, still); if (stills && [40, 110, C.n - 2].includes(j)) fs.writeFileSync(path.join(OUT, `still-cliff-${j}.png`), canvas.toBuffer('image/png')); await emit(); if (mtr) mtr.frame(frameNo / FPS, { phase: 'fight', sfx: [] }); }
+      for (let j = 0; j < C.n; j++) { C.frame(ctx, j, still); if (stillMask) { const t = j / FPS, P = W * RS, Q = H * RS, jolt = Math.exp(-t * 14) * Math.sin(t * 70) * 10 * RS, z = 1 + 0.07 * (1 - Math.pow(1 - Math.min(1, t / (CLR.seconds || 3.4)), 3)) + 0.03 * Math.exp(-t * 10); maskHold(stillMask, (P - P * z) / 2 + jolt, (Q - Q * z) / 2, P * z, Q * z); } if (stills && [40, 110, C.n - 2].includes(j)) fs.writeFileSync(path.join(OUT, `still-cliff-${j}.png`), canvas.toBuffer('image/png')); await emit(); if (mtr) mtr.frame(frameNo / FPS, { phase: 'fight', sfx: [] }); }
       s.run();
       console.log(`cliffhanger: froze at ${cliffAt.toFixed(1)} s (${s.K[s.winner].name} wins, ${s.how})`);
       break;

@@ -161,6 +161,9 @@ function get(kind) {
   const big = createCanvas(S * 2, S * 2), bg = big.getContext('2d'); bg.scale(2, 2); d(bg);
   const c = createCanvas(S, S), g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(big, 0, 0, S, S);
   const sh = createCanvas(S, S), sg = sh.getContext('2d'); sg.drawImage(c, 0, 0); sg.globalCompositeOperation = 'source-in'; sg.fillStyle = '#0B0602'; sg.fillRect(0, 0, S, S);
+  // (2026-12-17) a soft shadow, not a hard sticker's edge: blurred once here by a few steps down and back up (made once, so free per frame)
+  const sm = createCanvas(S / 8, S / 8), mg = sm.getContext('2d'); mg.imageSmoothingQuality = 'high'; mg.drawImage(sh, 0, 0, S / 8, S / 8);
+  sg.globalCompositeOperation = 'copy'; sg.imageSmoothingQuality = 'high'; for (const o of [-3, 3, 0]) { sg.globalAlpha = o ? 0.5 : 1; sg.drawImage(sm, o, -o, S, S); } sg.globalAlpha = 1;
   const out = { img: c, shadow: sh }; cache.set(kind, out); return out;
 }
 // draw one at (x, y), about 2r across, with its shadow down and right from the sun
@@ -168,7 +171,7 @@ function draw(g, kind, x, y, r, rot = 0) {
   const e = get(kind); if (!e) return false;
   const s = r * 2.2;
   g.save(); g.translate(x, y); if (rot) g.rotate(rot);
-  const a = g.globalAlpha; g.globalAlpha = a * 0.28; g.drawImage(e.shadow, -s / 2 + r * 0.1, -s / 2 + r * 0.16, s, s);
+  const a = g.globalAlpha; g.globalAlpha = a * 0.3; g.drawImage(e.shadow, -s / 2 + r * 0.08, -s / 2 + r * 0.14, s, s);
   g.globalAlpha = a; g.drawImage(e.img, -s / 2, -s / 2, s, s);
   g.restore(); return true;
 }
@@ -177,15 +180,18 @@ function draw(g, kind, x, y, r, rot = 0) {
 const COLS = ['red', 'red', 'red', 'pink', 'pink', 'purple', 'orange', 'yellow', 'blue', 'green'];
 function burst(t, n, x, y, seed) {
   let h = (seed >>> 0) || 1; const R = () => { h ^= h << 13; h >>>= 0; h ^= h >>> 17; h ^= h << 5; h >>>= 0; return h / 4294967296; };
-  return Array.from({ length: n }, (_, i) => ({ t: t + (n > 1 ? i * (0.05 + R() * 0.1) : 0), x: x + (R() - 0.5) * 24, y, col: COLS[Math.floor(R() * COLS.length)], r: 20 + R() * 12, rise: 420 + R() * 220, life: 1.9 + R() * 0.9, sway: 14 + R() * 22, ph: R() * TAU, spin: (R() - 0.5) * 0.5, drift: (R() - 0.5) * 60 }));
+  return Array.from({ length: n }, (_, i) => ({ t: t + (n > 1 ? i * (0.11 + R() * 0.12) : 0), x: x + (R() - 0.5) * 30, y, col: COLS[Math.floor(R() * COLS.length)], r: 19 + R() * 8, rise: 440 + R() * 160, life: 2.3 + R() * 0.7, sway: 10 + R() * 14, ph: R() * TAU, spin: (R() - 0.5) * 0.3, drift: (R() - 0.5) * 40 }));
 }
+// (Territory Clash, 2026-12-17, Rellz: "the emoji animations are horrible") smoother: each heart pops in a touch over size and
+// settles, rises fast then slows (ease-out), sways gently with a sway that grows and then calms, shrinks a little as it fades out
 function drawHearts(g, hearts, tv) {
   for (const h of hearts) {
     const k = (tv - h.t) / h.life; if (k < 0 || k > 1) continue;
-    const pop = k < 0.12 ? 0.3 + 0.95 * Math.sin((k / 0.12) * Math.PI * 0.62) : 1, e = 1 - Math.pow(1 - k, 1.6);
-    const x = h.x + Math.sin(h.ph + k * 5.5) * h.sway * Math.min(1, k * 3) + h.drift * k, y = h.y - h.rise * e;
-    g.save(); g.globalAlpha *= Math.min(1, k * 10, (1 - k) / 0.35);
-    draw(g, 'heart_' + h.col, x, y, h.r * pop, h.spin * Math.sin(h.ph + k * 4));
+    const pop = k < 0.07 ? Math.sin((k / 0.07) * Math.PI / 2) * 1.15 : k < 0.15 ? 1.15 - 0.15 * ((k - 0.07) / 0.08) : 1 - 0.18 * Math.max(0, (k - 0.6) / 0.4);
+    const e = 1 - Math.pow(1 - k, 2.4), sw = Math.sin(Math.PI * Math.min(1, k * 1.2));
+    const x = h.x + Math.sin(h.ph + k * 4.2) * h.sway * sw + h.drift * e, y = h.y - h.rise * e;
+    g.save(); g.globalAlpha *= Math.min(1, k * 16, (1 - k) / 0.4);
+    draw(g, 'heart_' + h.col, x, y, h.r * pop, h.spin * Math.sin(h.ph + k * 3));
     g.restore();
   }
 }

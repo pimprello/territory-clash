@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-17 (night): flat land, a real nuke, smoother emoji
+
+Rellz: "everything should have the 3d effect except the land it looks too beveled and embossed also the nuke and emoji animations are horrible, fix it and make it better".
+
+- **Flat land, 3D everything else** (Shorts): the post pass's relief and shading (`rules.post.shade`) now skip the land. render.js draws a small land mask each frame (`tc-draw.js drawLandMask`: the coast black, the castles, towns, troops, packets and streams white) and sends it to ffmpeg as extra rows under the picture; `post.js` (Territory's copy: `vf(..., { mask })`, off unless asked, so the other games are unchanged) crops it off and uses it to keep the land flat while castles, trees, mountains, troops, the scoreboard and the sea keep their depth. The wake and the cliffhanger's frozen frame get their own masks. The land's drawn bevel became a faint rim. `LAND_MASK=0` or `rules.post.landMask: false` turns it off. The long keeps its own camera, with no relief on the land.
+- **The nuke, redone** (`tc-draw.js drawNukeBlast`): a white flash, a fireball that rises and cools, a shockwave racing out over the ground with a skirt of dust, burning debris thrown out in arcs, a dust skirt round the foot, a stalk of soft smoke and a rolling mushroom cap with a dark overhang. The cap glows orange from inside and cools to grey-brown, all lit from the sun on the upper left. The blast lasts 4.6 s and leaves a scorched crater with dying embers. The ground shakes for 1.5 s; the screen's UI stays still.
+- **Smoother emoji and hearts** (`fun.js`, `iemoji.js`): fewer hearts at a time (1, 2-4 or 5-7), each one popping in a touch over size and settling. They rise fast and then slow, with a sway that grows and calms, and shrink a little as they fade. The reaction faces now float up the right side with the hearts, like live-stream reactions, two or three at a time. Ambient hearts come less often. The emoji have soft shadows instead of hard sticker edges. All of it stays out of the like column.
+- Fixes: the plague's green and the fire's glow no longer spill over the sea as a coloured wedge (now clipped to the coast). The sea is drawn past the frame's edges, so the shake never shows an edge.
+- Looks only; no battle changes.
 ## 2026-12-17 (evening): the captions spoken, squeaky commanders, one voice at a time (narrate.js, sfx/speak.py)
 
 Rellz: "make the narrator actually speak throught the netflix captions should be said outloud and the captions speach marks on screen should be the asquaky sped up voice effect, try to avoid overlapping voices and sound effects and always make the narrator lyrics captions accurate to the audio voice being played, aff effects to make th every type of audio better and enhanced in context".
