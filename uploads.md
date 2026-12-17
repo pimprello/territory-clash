@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-17 17:27 | They Bought A NUKE?! ☢️ | Rosegarde | https://youtube.com/shorts/ND2LNpFIngI |
 | 2026-12-17 13:38 | Every Kingdom Evolves... Who Evolves Best? 🧬 | Verdance | https://youtube.com/shorts/gwA8yeAGDxU |
 | 2026-12-16 21:34 | Nobody Can Keep The Lead 😂 | Frostmere | https://youtube.com/shorts/As_fUnD6CSE |
 | 2026-12-16 17:33 | King Of The Hill... For 25 Seconds ⛰️ | Duskveil | https://youtube.com/shorts/sqwO0kvBPmw |
