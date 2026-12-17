@@ -119,7 +119,8 @@
   },
   "intro": {
     "on": true,
-    "seconds": 1.9
+    "seconds": 1.9,
+    "style": "map"
   },
   "wake": {
     "on": true,

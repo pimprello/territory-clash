@@ -74,3 +74,8 @@ The long-form video (`long.js`, every `everyDays` days at `hour`). `format`: `"o
 ## atmos (2026-12-01)
 
 The light over the battlefield (`atmos.js`, the same file in all three games; Rellz: "make everything more realistic in every aspect"): `on`, `strength` (1: how strong the shadows and the light are), `clouds` (4: how many cloud shadows drift over the field), `motes` (28: the dust in the sunlight), `speed` (16: how fast the clouds drift, in world units a second). (2026-12-02) The sun sits on the upper left (`sun` -1, where all the game's shadows already fall from; 1 = upper right); `shafts` (4: soft shafts of light slanting down from it; 0 = none); a pale haze lies over the far edge. Looks only; `ATMOS=0` turns it off for a test.
+
+## `intro.style`, `post.shade` (2026-12-17)
+
+- **`intro.style`**: which intro opens every Short (`intros.js`, the same file in all three games): `banners` (Army Clash: war banners and crossed swords), `tarot` (Tower Clash: tarot cards and a crystal ball), `map` (Territory Clash: a war map and wax seals), or `lightning` (the old electric face-off in `faceoff.js`). `INTRO_STYLE=<name>` overrides it for a test.
+- **`post.shade`** `{ on, relief, ao, motion }` (defaults `true`, 0.5, 0.45, 0.5): the shader pass at the start of `post.js`: relief lighting from the sun on the upper left, ambient occlusion, and motion blur (0 = none, 1 = the last frame weighs as much as this one). `SHADE=0` turns it off for a test.

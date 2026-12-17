@@ -7,6 +7,9 @@
 // Its own dice (a hash of the seed and the frame), never the battle's.
 'use strict';
 const { createCanvas } = require('canvas');
+// (2026-12-17) each channel's own intro (intros.js, the same file in all three games): o.style 'banners' / 'tarot' / 'map';
+// 'lightning' or none = this electric face-off
+let INTROS = null; try { INTROS = require('./intros.js'); } catch (e) { INTROS = null; }
 
 const FONT = '"Barlow Condensed", "DejaVu Sans", sans-serif';
 const font = (size, weight = 800, italic = true) => `${italic ? 'italic ' : ''}${weight} ${size}px ${FONT}`;
@@ -76,6 +79,7 @@ const bump = (t, t0, len) => (t <= t0 || t >= t0 + len ? 0 : Math.sin((t - t0) /
 //      bg (battle's first frame, W x H), battle0 (battle's first frame at full resolution, for the flash into it) }
 // ctx has no transform applied (device pixels); t is seconds into the intro
 function drawFaceoff(ctx, t, o) {
+  if (o.style && INTROS && INTROS.has(o.style)) return INTROS.draw(o.style, ctx, t, o);
   const { W, H, RS } = o, dur = o.dur;
   const R = rng((o.seed ^ Math.floor(t * 30) * 2654435761) >>> 0);   // the arcs change every other frame
   const hit = 0.42;                                                    // the seam strikes and VS slams here
@@ -238,7 +242,8 @@ function drawFaceoff(ctx, t, o) {
 }
 
 // the intro's sounds, on the battle's synth: a whoosh as the sides fly in, thunder and a boom as the seam strikes, crackles after
-function faceoffSounds(synth, dur, at = 0) {
+function faceoffSounds(synth, dur, at = 0, style, n) {
+  if (style && INTROS && INTROS.has(style)) return INTROS.sounds(style, synth, dur, at, n);
   synth.play({ type: 'whoosh' }, at + 0.02);
   synth.play({ type: 'thunder' }, at + 0.40);
   synth.play({ type: 'boom', gain: 0.8 }, at + 0.42);

@@ -10,6 +10,17 @@
 //   4. the colour grade the games already had (rules.video.grade: saturation, contrast, gamma), unchanged
 //   5. a gentle vignette that pulls the eye to the middle of the battle
 //   6. a fine moving grain on the brightness only, so smooth gradients never band
+//   0. (2026-12-17, Rellz: "make all games more realistic add a shader mod to make it a more realistic game like 3d hd graphics
+//      and smoother real life animations") the shader pass, before everything else (rules.post.shade):
+//      - relief: every shape lit as if it had depth, from the one sun on the upper left (atmos.js): a height map from the frame's
+//        brightness, softened, and its slope towards the sun laid back over the frame (lit upper-left edges, shaded lower-right
+//        ones), so flat drawings read as raised, rounded things standing on the ground
+//      - ambient occlusion: a pixel darker than what is round it is darkened a little more (the ground in the shade round troops,
+//        towers and walls, the creases of things), and a brighter one lifted: depth, the way a 3D renderer's AO gives it
+//      - motion blur: each frame is blended with the one before it, like a film camera's open shutter, so fast moves look smooth
+//        and natural instead of stepping (60 fps keeps it crisp)
+//      All three at a fraction of the frame's size where they can be, then laid over it; in ffmpeg, which runs beside the drawing
+//      on its own cores (the drawing is the slow part), so the renders stay as fast
 //
 // Steps 1-3 work on the frame's own RGB (no colour conversion), then it goes to the BT.709 video colours as before, then 4-6.
 // Per-channel curves stand in for a colour-balance filter (the same tint, a fraction of the time at 4K). Looks only: drawing
@@ -34,11 +45,38 @@ const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 // the dials, with their defaults (rules.post overrides any of them)
 function dials(rules) {
   const P = Object.assign({ on: true, bloom: 0.32, threshold: 0.6, glow: 1, curve: 1, tint: 1, vignette: 0.3, grain: 3, sharpen: 0.32, halation: 1 }, (rules && rules.post) || {});
+  P.shade = Object.assign({ on: true, relief: 0.5, ao: 0.45, motion: 0.5 }, P.shade || {});
+  if (process.env.SHADE === '0') P.shade.on = false;
   if (process.env.POST === '0') P.on = false;
   return P;
 }
 
 // the RGB part (steps 1-3), for frames of w x h; '' when there's nothing to do
+// the shader pass (step 0), for frames of w x h in gbrp; '' when it is off. o.motion false: no motion blur (a still)
+// One small grey map carries both the relief (the slope of a softened brightness map towards the sun on the upper left) and the
+// ambient occlusion (a softened brightness against a much softer one: what is darker than its surroundings goes darker still,
+// the ground hugging every troop, wall and tower), both around grey; the map is made at a quarter of the size, enlarged once and
+// laid over the frame with one overlay, so at 4K it costs one full-size blend.
+function shadePart(P, w, h, o = {}) {
+  const D = P.shade || {}; if (!D.on) return '';
+  const S = Math.max(w, h) / 1920, ev = n => Math.max(2, Math.round(n / 2) * 2);
+  const rel = cl(D.relief ?? 0, 0, 1), ao = cl(D.ao ?? 0, 0, 1), qw = ev(w / 4), qh = ev(h / 4);
+  let chain = '';
+  if (rel > 0 || ao > 0) {
+    const k = f3(1 + 3 * rel), maps = [];
+    let g = `split=2[s0][sm];[sm]scale=${qw}:${qh}:flags=area,format=gray,gblur=sigma=${f3(0.9 * S)}`;
+    g += rel > 0 && ao > 0 ? ',split=3[hr][ha][hb]' : rel > 0 ? '[hr]' : ',split=2[ha][hb]';
+    if (rel > 0) maps.push(`;[hr]convolution='-1 -1 0 -1 0 1 0 1 1:0 0 0 0 1 0 0 0 0:0 0 0 0 1 0 0 0 0:0 0 0 0 1 0 0 0 0':${k}:1:1:1:128:0:0:0[mr]`);
+    if (ao > 0) maps.push(`;[hb]gblur=sigma=${f3(7 * S)}[hbb];[ha][hbb]blend=all_mode=grainextract,lut=c0='clip(128+min(0\\,val-128)*${f3(1 + 4 * ao)},0,255)'[ma]`);
+    g += maps.join('');
+    const m = rel > 0 && ao > 0 ? ';[mr][ma]blend=all_mode=grainmerge[mm]' : rel > 0 ? ';[mr]null[mm]' : ';[ma]null[mm]';
+    g += m + `;[mm]scale=${w}:${h}:flags=bicubic,format=gbrp[mf];[s0][mf]blend=all_mode=softlight`;
+    chain = g;
+  }
+  if ((D.motion ?? 0) > 0 && o.motion !== false) { const m = cl(D.motion, 0, 1); chain += (chain ? ',' : '') + `tmix=frames=2:weights='${f3(m)} 1'`; }   // (tmix's first weight is the older frame: checked)
+  return chain;
+}
+
 function rgbPart(P, w, h, look) {
   const parts = [], S = Math.max(w, h) / 1920;
   if (P.bloom > 0) {
@@ -67,7 +105,7 @@ function vf(rules, w, h, gradeVF = '', o = {}) {
   const P = dials(rules);
   if (!P.on) return base;
   const look = LOOK[o.game || gameOf(o.root)] || LOOK['army-clash'];
-  const rgb = rgbPart(P, w, h, look), yuv = [];
+  const sh = shadePart(P, w, h, { motion: o.grain !== false && o.motion !== false }), rgb0 = rgbPart(P, w, h, look), rgb = [sh, rgb0].filter(Boolean).join(','), yuv = [];
   // the vignette (0 = none; 1 = a natural lens falloff at PI/5), on the brightness
   // (2026-12-06) a light unsharp mask on the brightness, so fine detail survives YouTube's compression (rules.post.sharpen, 0 = none)
   if (P.sharpen > 0) { const k = 5; yuv.push(`unsharp=lx=${k}:ly=${k}:la=${f3(cl(P.sharpen, 0, 1.5))}:cx=3:cy=3:ca=0`); }
@@ -95,4 +133,4 @@ function still(rules, file, o = {}) {
   } catch (e) { return false; }
 }
 
-module.exports = { vf, still, dials, LOOK, gameOf };
+module.exports = { vf, still, dials, LOOK, gameOf, shadePart };
