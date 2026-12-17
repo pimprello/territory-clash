@@ -28,6 +28,7 @@ const hexRgb = h => { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 25
 const rgba = (h, a) => { const [r, g, b] = hexRgb(h); return `rgba(${r},${g},${b},${a})`; };
 const mix = (a, b, t) => { const A = hexRgb(a), B = hexRgb(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
 const pal = key => E.PALETTES[D.KINGDOMS[key].colour];
+const EVOT = require('./tc-evo.js').EVO_TREES;
 const NEUTRAL = { c: '#9AA3B2', d: '#5A6276', l: '#D5DAE3' };
 
 function text(g, s, x, y, fill, stroke = INK, lw = 8, maxW) {
@@ -299,6 +300,8 @@ function drawWorld(g, s, theme, t, o = {}) {
   island(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
   // (rules.picks) plague clouds, healing rain and smoke lie on the land, under the roads and the troops
   if (s.pkS && !o.noStreams) drawPicksGround(g, s, t);
+  // (2026-12-12, EVOLUTION, tc-evo.js) plague and fire lying on the land
+  if (s.evo && !o.noStreams) drawEvoGround(g, s, t);
   // roads
   g.save(); g.setLineDash([6, 10]); g.lineWidth = 3; g.strokeStyle = 'rgba(255,248,230,0.22)';
   for (const c of C) for (const j of c.nb) if (j > c.id) { const dx = C[j].x - c.x, dy = C[j].y - c.y, L = Math.hypot(dx, dy) || 1, e = Math.min(56, L * 0.3) / L; g.beginPath(); g.moveTo(c.x + dx * e, c.y + dy * e); g.lineTo(C[j].x - dx * e, C[j].y - dy * e); g.stroke(); }
@@ -382,6 +385,8 @@ function drawWorld(g, s, theme, t, o = {}) {
   if (s.pkS && !o.noStreams) drawPicksTop(g, s, t);
   // (rules.warfare) champions, spies, rebels, the moments, the rain
   WD.top(g, s, t, WX);
+  // (2026-12-12, EVOLUTION) what flies and explodes: arrows, boulders, cannon balls, the missile and its mushroom cloud, the dragon
+  if (s.evo && !o.noStreams) drawEvoAir(g, s, t);
   // (rules.atmos, Rellz 2026-12-01: "make everything more realistic in every aspect") the light over the island: the shadows of
   // drifting clouds, warm sun on one side and cool shade on the other, dust in the light (atmos.js; looks only), over the holds,
   // the marchers and the moments, under the troop counts (the world's words); the whole screen in the map's units, never cut
@@ -550,6 +555,92 @@ function drawPicksGround(g, s, t) {
   }
 }
 // (rules.picks) over the holds: shields, the hill and its score, last stands, lightning and frost
+// ----- EVOLUTION (tc-evo.js, Rellz 2026-12-12): its weapons on the map. Looks only, from the war's own record and hashes. -----
+function drawEvoGround(g, s, t) {
+  const C = s.cells, T = s.t;
+  for (const c of C) {
+    const pl = (c.evoPlagueT || 0) - T, bu = (c.burnT || 0) - T;
+    if (pl > 0) { const a = Math.min(1, pl / 0.8, (6 - pl) / 0.5);
+      g.save(); cellPath(g, c); g.clip(); g.globalAlpha = 0.32 * a; g.fillStyle = '#7FAE3A'; g.fill();
+      for (let q = 0; q < 7; q++) { const ph = (T * 0.6 + h01(c.id, q + 900)) % 1, px = c.x + (h01(c.id, q + 910) - 0.5) * 150, py = c.y + 30 - ph * 90;
+        g.globalAlpha = 0.6 * a * Math.sin(ph * Math.PI); g.beginPath(); g.arc(px, py, 6 + 9 * ph, 0, TAU); g.fillStyle = '#B6E36A'; g.fill(); g.lineWidth = 2; g.strokeStyle = 'rgba(40,70,20,0.6)'; g.stroke(); }
+      g.restore(); }
+    if (bu > 0) { const a = Math.min(1, bu / 0.6, (4 - Math.min(4, bu)) / 0.3 + 0.2);
+      g.save(); cellPath(g, c); g.clip(); g.globalAlpha = 0.28 * a; g.fillStyle = '#FF6A1A'; g.fill(); g.restore();
+      for (let q = 0; q < 6; q++) { const px = c.x + (h01(c.id, q + 940) - 0.5) * 130, py = c.y + (h01(c.id, q + 950) - 0.5) * 110, fl = 0.75 + 0.25 * Math.sin(T * 17 + q * 2.1), hh = 26 * fl;
+        g.save(); g.globalAlpha = a; g.beginPath(); g.moveTo(px - 9, py); g.quadraticCurveTo(px - 10, py - hh * 0.6, px, py - hh); g.quadraticCurveTo(px + 10, py - hh * 0.6, px + 9, py); g.closePath();
+        g.fillStyle = '#FF8A1A'; g.fill(); g.lineWidth = 2; g.strokeStyle = 'rgba(80,20,0,0.7)'; g.stroke();
+        g.beginPath(); g.moveTo(px - 4, py); g.quadraticCurveTo(px - 4, py - hh * 0.4, px, py - hh * 0.6); g.quadraticCurveTo(px + 4, py - hh * 0.4, px + 4, py); g.closePath(); g.fillStyle = '#FFE066'; g.fill(); g.restore(); }
+    }
+  }
+}
+function evoArc(a, b, u, h) { return { x: a.x + (b.x - a.x) * u, y: a.y + (b.y - a.y) * u - Math.sin(Math.PI * u) * h }; }
+function drawEvoAir(g, s, t) {
+  const C = s.cells, T = s.t, E = s.evo;
+  for (const p of E.pending) {
+    const a = C[p.from], b = C[p.cell], fl = (T - p.t0) / (p.at - p.t0), age = T - p.at;
+    if (fl >= 0 && fl < 1) {
+      if (p.id === 'arrows') for (let q = 0; q < 6; q++) { const u = Math.min(1, fl * 1.05 - q * 0.03); if (u <= 0) continue; const sp = { x: b.x + (q - 2.5) * 9, y: b.y + (q % 2) * 8 }, P1 = evoArc(a, sp, u, 120), P0 = evoArc(a, sp, Math.max(0, u - 0.06), 120);
+        g.beginPath(); g.moveTo(P0.x, P0.y); g.lineTo(P1.x, P1.y); g.lineWidth = 3; g.strokeStyle = '#5A3A1A'; g.stroke(); g.beginPath(); g.arc(P1.x, P1.y, 3.5, 0, TAU); g.fillStyle = '#FFB13A'; g.fill(); }
+      else if (p.id === 'catapult' || p.id === 'cannons') { const P1 = evoArc(a, b, fl, p.id === 'cannons' ? 70 : 220), r = p.id === 'cannons' ? 9 : 14;
+        g.beginPath(); g.ellipse(a.x + (b.x - a.x) * fl, a.y + (b.y - a.y) * fl + 6, r, r * 0.4, 0, 0, TAU); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fill();
+        g.beginPath(); g.arc(P1.x, P1.y, r, 0, TAU); g.fillStyle = p.id === 'cannons' ? '#2A2E36' : '#7A6A58'; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke();
+        if (p.id === 'cannons' && fl < 0.35) { const k2 = fl / 0.35; g.globalAlpha = 1 - k2; g.beginPath(); g.arc(a.x, a.y - 20, 12 + 26 * k2, 0, TAU); g.fillStyle = '#C9CED8'; g.fill(); g.globalAlpha = 1; } }
+      else if (p.id === 'nuke') { const P1 = evoArc(a, b, fl, 420), P0 = evoArc(a, b, Math.max(0, fl - 0.03), 420), ang = Math.atan2(P1.y - P0.y, P1.x - P0.x);
+        for (let q = 1; q < 14; q++) { const Pq = evoArc(a, b, Math.max(0, fl - q * 0.02), 420); g.beginPath(); g.arc(Pq.x, Pq.y, 4 + q * 1.4, 0, TAU); g.fillStyle = `rgba(230,230,235,${0.45 * (1 - q / 14)})`; g.fill(); }
+        g.save(); g.translate(P1.x, P1.y); g.rotate(ang); g.beginPath(); g.moveTo(22, 0); g.lineTo(10, -7); g.lineTo(-16, -7); g.lineTo(-22, -13); g.lineTo(-20, 0); g.lineTo(-22, 13); g.lineTo(-16, 7); g.lineTo(10, 7); g.closePath();
+        g.fillStyle = '#E8ECF2'; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#E0263C'; g.fillRect(8, -7, 6, 14); g.restore();
+        // the target ring: a red crosshair blinking on the town about to be hit
+        const bl = 0.5 + 0.5 * Math.sin(T * 18); g.save(); g.globalAlpha = 0.5 + 0.5 * bl; g.lineWidth = 5; g.strokeStyle = '#FF3149'; g.beginPath(); g.arc(b.x, b.y - 6, 58 - 10 * fl, 0, TAU); g.stroke();
+        for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { g.beginPath(); g.moveTo(b.x + dx * 40, b.y - 6 + dy * 40); g.lineTo(b.x + dx * 76, b.y - 6 + dy * 76); g.stroke(); } g.restore(); }
+      else if (p.id === 'dragon') drawDragon(g, s, a, b, fl, T, p.k);
+    }
+    // landings
+    if (age >= 0) {
+      if ((p.id === 'catapult' || p.id === 'cannons' || p.id === 'arrows') && age < 0.7) { const k2 = age / 0.7; g.save(); g.globalAlpha = 1 - k2;
+        for (let q = 0; q < 8; q++) { const an = q / 8 * TAU + h01(p.cell, q), r = 10 + 46 * k2; g.beginPath(); g.arc(b.x + Math.cos(an) * r, b.y - 4 + Math.sin(an) * r * 0.6, 7 * (1 - k2) + 2, 0, TAU); g.fillStyle = p.id === 'arrows' ? '#FF8A1A' : '#B8A68C'; g.fill(); }
+        g.beginPath(); g.ellipse(b.x, b.y, 20 + 60 * k2, (20 + 60 * k2) * 0.55, 0, 0, TAU); g.lineWidth = 5 * (1 - k2) + 1; g.strokeStyle = '#FFF6D6'; g.stroke(); g.restore(); }
+      if (p.id === 'nuke' && age < 3.2) {
+        // the flash, the shockwave across the island, then the mushroom cloud rising and drifting apart
+        if (age < 0.5) { const fk = 1 - age / 0.5, gr = g.createRadialGradient(b.x, b.y, 10, b.x, b.y, 420); gr.addColorStop(0, `rgba(255,255,240,${0.95 * fk})`); gr.addColorStop(0.4, `rgba(255,220,120,${0.6 * fk})`); gr.addColorStop(1, 'rgba(255,200,100,0)'); g.fillStyle = gr; g.fillRect(b.x - 420, b.y - 420, 840, 840); }
+        if (age < 1.2) { const k2 = age / 1.2; g.beginPath(); g.ellipse(b.x, b.y, 30 + 330 * k2, (30 + 330 * k2) * 0.62, 0, 0, TAU); g.lineWidth = 18 * (1 - k2) + 2; g.strokeStyle = `rgba(255,245,220,${0.9 * (1 - k2)})`; g.stroke(); }
+        const up = Math.min(1, age / 1.1), fade = Math.min(1, (3.2 - age) / 0.9), top = b.y - 40 - 170 * up;
+        g.save(); g.globalAlpha = fade;
+        g.beginPath(); g.moveTo(b.x - 18, b.y); g.quadraticCurveTo(b.x - 10, (b.y + top) / 2, b.x - 22, top + 20); g.lineTo(b.x + 22, top + 20); g.quadraticCurveTo(b.x + 10, (b.y + top) / 2, b.x + 18, b.y); g.closePath();
+        const sg = g.createLinearGradient(0, top, 0, b.y); sg.addColorStop(0, '#FFB347'); sg.addColorStop(1, '#8A5A3A'); g.fillStyle = sg; g.fill();
+        for (let q = 0; q < 9; q++) { const an = q / 9 * TAU, rr2 = 34 + 40 * up, px = b.x + Math.cos(an) * rr2 * 0.9, py = top + Math.sin(an) * rr2 * 0.42, r = 26 + 22 * up;
+          const cg = g.createRadialGradient(px, py - r * 0.3, 4, px, py, r); cg.addColorStop(0, '#FFE6A8'); cg.addColorStop(0.5, '#FF9A3A'); cg.addColorStop(1, 'rgba(120,60,30,0.9)'); g.fillStyle = cg; g.beginPath(); g.arc(px, py, r, 0, TAU); g.fill(); }
+        g.beginPath(); g.ellipse(b.x, b.y, 70 + 50 * up, 22 + 14 * up, 0, 0, TAU); g.fillStyle = 'rgba(140,90,60,0.55)'; g.fill();
+        g.restore();
+      }
+      if (p.id === 'dragon' && age < 1.4) { const k2 = age / 1.4; g.save(); g.globalAlpha = 1 - k2; for (const id of p.cells || []) { const c = C[id]; for (let q = 0; q < 5; q++) { const an = q / 5 * TAU + h01(id, q), r = 14 + 40 * k2; g.beginPath(); g.arc(c.x + Math.cos(an) * r, c.y - 6 + Math.sin(an) * r * 0.6, 9 * (1 - k2) + 2, 0, TAU); g.fillStyle = '#FF7A1A'; g.fill(); } } g.restore(); }
+    }
+  }
+  // the bounty: a gold coin with +3 (+10 for a capital) rises off every hold the moment it is taken
+  for (const c of C) { const age = T - (c.flipT ?? -9); if (age < 0 || age > 1 || c.owner < 0 || c.prevOwner === undefined) continue;
+    const k2 = age / 1, y0 = c.y - 40 - 46 * (1 - Math.pow(1 - k2, 2)), a = Math.min(1, (1 - k2) * 3);
+    g.save(); g.globalAlpha = a; g.beginPath(); g.arc(c.x - 16, y0, 10, 0, TAU); g.fillStyle = '#F7C948'; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke();
+    g.font = font(26); g.textAlign = 'left'; g.textBaseline = 'middle'; text(g, c.type === 'capital' ? '+10' : '+3', c.x - 3, y0 + 1, GOLD, INK, 5); g.restore(); }
+  // a spoonful of the effects that need no flight: the flask of disease and the knights' and swordsmen's glint at the capital
+  for (const f of E.fx) { const age = T - f.t0; if (age < 0 || age > 1.1) continue;
+    if (f.id === 'disease' || f.id === 'blackdeath') { const c = C[f.cell]; if (!c) continue; const k2 = age / 1.1; g.save(); g.globalAlpha = 1 - k2; for (let q = 0; q < 10; q++) { const an = q / 10 * TAU, r = 10 + 70 * k2; g.beginPath(); g.arc(c.x + Math.cos(an) * r, c.y - 8 + Math.sin(an) * r * 0.6, 10 * (1 - k2) + 3, 0, TAU); g.fillStyle = '#9BD34A'; g.fill(); } g.restore(); }
+    if (f.id === 'swords' || f.id === 'knights') { const c = C[s.caps[f.k]]; if (!c || c.owner !== f.k) continue; const k2 = age / 1.1; g.save(); g.globalAlpha = 1 - k2; g.beginPath(); g.arc(c.x, c.y - 10, 30 + 80 * k2, 0, TAU); g.lineWidth = 8 * (1 - k2) + 1; g.strokeStyle = '#E8EEF8'; g.stroke(); g.restore(); }
+  }
+}
+// the dragon: wings beating, a long tail, its shadow on the land, breathing fire as it nears the town
+function drawDragon(g, s, a, b, u, T, k) {
+  const P = pal(s.K[k].key), x = a.x + (b.x - a.x) * u, y = a.y + (b.y - a.y) * u - 140 - Math.sin(u * Math.PI) * 40, ang = Math.atan2(b.y - a.y, b.x - a.x), fl = Math.sin(T * 14);
+  g.beginPath(); g.ellipse(a.x + (b.x - a.x) * u + 20, a.y + (b.y - a.y) * u + 10, 46, 14, ang, 0, TAU); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fill();
+  g.save(); g.translate(x, y); g.scale(Math.cos(ang) < 0 ? -1 : 1, 1); g.lineJoin = 'round'; g.lineWidth = 4; g.strokeStyle = INK;
+  for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(-6, 0); g.quadraticCurveTo(-20, sd * (34 + 18 * fl) - 10, -42, sd * (30 + 22 * fl)); g.lineTo(-24, sd * 8); g.closePath(); g.fillStyle = P.d; g.fill(); g.stroke(); }
+  g.beginPath(); g.moveTo(-40, 2); g.quadraticCurveTo(-62, 10 + 6 * fl, -78, 4); g.lineTo(-40, -4); g.closePath(); g.fillStyle = P.c; g.fill(); g.stroke();
+  g.beginPath(); g.ellipse(-8, 0, 34, 13, 0, 0, TAU); g.fillStyle = P.c; g.fill(); g.stroke();
+  g.beginPath(); g.ellipse(28, -6, 15, 10, -0.2, 0, TAU); g.fillStyle = P.c; g.fill(); g.stroke();
+  g.beginPath(); g.arc(32, -9, 2.8, 0, TAU); g.fillStyle = GOLD; g.fill();
+  if (u > 0.55) { const k2 = (u - 0.55) / 0.45; for (let q = 0; q < 7; q++) { const d = 40 + q * 14 * k2, r = 6 + q * 2.4; g.globalAlpha = 0.9 - q * 0.1; g.beginPath(); g.arc(d, -2 + q * 6 * k2, r, 0, TAU); g.fillStyle = q < 2 ? '#FFE066' : '#FF7A1A'; g.fill(); } }
+  g.restore();
+}
+
 function drawPicksTop(g, s, t) {
   const S = s.pkS, C = s.cells, T = s.t;
   for (const sh of S.shields) { const a = Math.min(1, (T - sh.t0) / 0.3, Math.max(0, (sh.end - T) / 0.5)); if (a <= 0) continue; const hit = sh.hitT != null ? Math.max(0, 1 - (T - sh.hitT) / 0.25) : 0; g.beginPath(); g.arc(sh.x, sh.y - 8, 66 + hit * 6, 0, TAU); g.fillStyle = `rgba(147,197,253,${(0.14 + 0.2 * hit) * a})`; g.fill(); g.lineWidth = 5; g.strokeStyle = `rgba(191,219,254,${0.85 * a})`; g.stroke(); }
@@ -726,6 +817,17 @@ function drawHUD(g, s, t, notice, smooth) {
         g.closePath(); g.fillStyle = rk.up[i] ? '#4ADE80' : '#F87171'; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); g.restore();
       }
     }
+    // (2026-12-12, EVOLUTION) the kingdom's purse and its generations: gold coins counting up at the column's right, four pips in
+    // its tree's colour below (lit when bought); a new generation flashes its pip and bounces the purse
+    if (s.evo && !out) { const S = s.evo.k[i], TR = EVOT[S.tree], rx = cx + colW / 2 - 14, nb = S.bought.length ? S.bought[S.bought.length - 1] : null, ba = nb ? s.t - nb.t : 9;
+      const coinT = S.lastCoin != null ? s.t - S.lastCoin : 9, pz = 1 + (ba < 0.4 ? 0.25 * Math.sin(Math.PI * ba / 0.4) : 0) + (coinT < 0.3 ? 0.12 * Math.sin(Math.PI * coinT / 0.3) : 0);
+      const str = String(Math.floor(S.coins)); g.save(); g.font = font(big ? 30 : 26); const cw2 = g.measureText(str).width;
+      g.translate(rx - cw2 / 2, 214); g.scale(pz, pz); g.textAlign = 'center'; g.textBaseline = 'middle'; text(g, str, 0, 1, GOLD, INK, 6);
+      const cx2 = -cw2 / 2 - 16; g.beginPath(); g.arc(cx2, 0, 11, 0, TAU); const cgd = g.createLinearGradient(0, -11, 0, 11); cgd.addColorStop(0, '#FFE58A'); cgd.addColorStop(1, '#D99A1E'); g.fillStyle = cgd; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke();
+      g.beginPath(); g.arc(cx2, 0, 6, 0, TAU); g.lineWidth = 2; g.strokeStyle = 'rgba(120,70,0,0.7)'; g.stroke(); g.restore();
+      for (let q = 0; q < 4; q++) { const px = rx - (3 - q) * 18 - 6, py = 245, on = q < S.gen, fresh = on && q === S.gen - 1 && ba < 0.8, zz = fresh ? 1 + 0.6 * Math.sin(Math.PI * Math.min(1, ba / 0.8)) : 1;
+        g.save(); g.translate(px, py); g.scale(zz, zz); g.beginPath(); g.moveTo(0, -8); g.lineTo(8, 0); g.lineTo(0, 8); g.lineTo(-8, 0); g.closePath();
+        g.fillStyle = on ? TR.col : 'rgba(255,255,255,0.12)'; g.fill(); g.lineWidth = 2.5; g.strokeStyle = on ? INK : 'rgba(255,255,255,0.25)'; g.stroke(); g.restore(); } }
     g.globalAlpha = 1;
   });
   // the land bar: every kingdom's share of the island, unclaimed land in grey in the middle
@@ -765,7 +867,7 @@ function drawHUD(g, s, t, notice, smooth) {
     const a = Math.min(1, (t - notice.at) / 0.18, (notice.at + 2.2 - t) / 0.3);
     if (a > 0) {
       g.globalAlpha = a; g.font = font(44); const w = Math.min(980, g.measureText(notice.text).width + 70), y = 350;
-      const hot = ['capital', 'betrayal', 'out', 'last'].includes(notice.kind);
+      const hot = ['capital', 'betrayal', 'out', 'last', 'evoWarn', 'evoHit'].includes(notice.kind);
       // a royal ribbon: folded tails behind each end, the band in front (red for the big moments, dark with gold otherwise)
       const bx0 = W / 2 - w / 2, bx1 = W / 2 + w / 2, col = hot ? '#C81E34' : '#1A1626', dark = hot ? '#7A0F1E' : '#0A0910';
       for (const sd of [-1, 1]) { const ex = sd < 0 ? bx0 : bx1; g.beginPath(); g.moveTo(ex, y - 20); g.lineTo(ex + sd * 46, y - 20); g.lineTo(ex + sd * 30, y + 4); g.lineTo(ex + sd * 46, y + 28); g.lineTo(ex, y + 28); g.closePath(); g.fillStyle = dark; g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); }

@@ -147,6 +147,9 @@ class TCSim {
     this.pk = opts.picks === false ? null : opts.picks || PICKS;
     if (this.pk) this.pkInit(S);
     if (this.W2) this.warSetup();
+    // (Rellz, 2026-12-12, rules.evo, tc-evo.js) EVOLUTION: coins buy each kingdom four generations of its weapon tree, up to a nuke
+    const EVR0 = opts.evo !== undefined ? opts.evo : (RULES.evo && RULES.evo.on !== false && process.env.EVO !== '0' ? RULES.evo : null);
+    if (EVR0) this.evoInit(EVR0);
   }
   setupHolds(M) {
     const C = this.cells, R = this.MR, nk = this.K.length;
@@ -320,6 +323,7 @@ class TCSim {
       if (this.opts.underdogPower && c.owner === 0 && D.MODES[this.mode].underdog) g *= this.opts.underdogPower;
       if (this.pk) g = this.pkGrow(c, g);
       if (this.W2) g *= this.warGrow(c);
+      if (this.evo) g = this.evoGrow(c, g);
       c.n = Math.min(this.capOf(c), c.n + g * dt);
     }
     // signature timers
@@ -331,7 +335,7 @@ class TCSim {
       if (s.left > 0) { s.timer += dt * s.rate; while (s.timer >= 1 && s.left > 0) { s.packets.push(0); s.left--; s.timer -= 1; } }
       // (Rellz, 2026-11-22: "they go too fast") rules.marchSpeed: armies march at this share of the old pace
       const v = 150 * (RULES.marchSpeed || 1) * this.K[s.k].speed * storm * (s.sea ? 0.9 : 1);
-      const pv = this.pk ? v * this.pkSpeed(s) : v;
+      const pv = (this.pk ? v * this.pkSpeed(s) : v) * (this.evo ? this.evoSpeed(s) : 1);
       for (let i = 0; i < s.packets.length; i++) s.packets[i] += pv * dt;
       if (this.W2) this.warMove(s, v * this.warV(s), dt);
       else for (let i = 0; i < s.packets.length; i++) s.packets[i] += v * dt;
@@ -350,6 +354,7 @@ class TCSim {
     }
     this.streams = this.streams.filter(s => s.left > 0 || s.packets.length);
     if (this.pk) this.pkTick();
+    if (this.evo) this.evoTick(dt);
     // minds
     this.K.forEach((K, k) => { if (this.out[k] != null) return; if (this.t >= this.nextThink[k]) { this.think(k); this.nextThink[k] = this.t + (K.cadence * (0.85 + this.AIR() * 0.3) * (this.t >= this.FIGHT - 10 ? 0.75 : 1)) / Math.sqrt(T); } });
     // eliminations, the lead, the end
@@ -366,6 +371,7 @@ class TCSim {
       const prev = c.owner;
       c.owner = k; c.n = 0.5; c.flipT = this.t; this.stat.captures++; c.prevOwner = prev;   // (prevOwner: for the drawing only)
       if (this.pk) this.pkCaptured(s, c, prev);
+      if (this.evo) { this.evoCoins(k, c.type === 'capital' ? 10 : 3); this.evoCoins(prev, 2); }
       // the stream that was leaving the fallen hold stops (its troops already on the road keep going)
       for (const o of this.streams) if (o.from === c.id && o.k === prev) o.left = 0;
       if (c.type === 'capital' && prev >= 0 && this.LG && this.LG.revenge) this.revenge[prev] = k;
@@ -464,4 +470,5 @@ class TCSim {
 Object.assign(TCSim.prototype, require('./tc-picks.js'));
 
 Object.assign(TCSim.prototype, WAR);
+Object.assign(TCSim.prototype, require('./tc-evo.js'));
 module.exports = { TCSim, makeMap, BOARD, FIGHT, DT, rng };

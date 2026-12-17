@@ -288,6 +288,14 @@ function sounds(synth, s, from, t0, SX) {
       case 'mercs': synth.play({ type: 'coin', pan }, at); tell('coin'); break;
       case 'dawn': SX.call(at, pan); tell('powerup'); break;
       case 'lastOrders': SX.roll(at); tell('drum'); break;
+      // (2026-12-12, EVOLUTION, tc-evo.js) a generation bought: coins and the evolve chime; the ultimates: a siren (nuke) or a roar
+      // (dragon) as they set off, then the blast
+      case 'evo': synth.play({ type: 'coin', pan }, at); synth.play({ type: 'evolve', pan, gain: e.gen >= 3 ? 1 : 0.7 }, at + 0.08); tell('powerup'); break;
+      case 'evoWarn': if (e.id === 'nuke') { for (let q = 0; q < 2; q++) synth.voice(at + q * 0.8, { dur: 0.8, gain: 0.07, partials: [{ f: 520, f2: 880, decay: 0.7 }, { f: 1040, f2: 1760, a: 0.3, decay: 0.7 }] }); synth.play({ type: 'whoosh', pan }, at + 1.2); }
+        else { synth.play({ type: 'roar', pan, gain: 0.9 }, at); synth.play({ type: 'whoosh', pan }, at + 0.9); } tell('roar'); break;
+      case 'evoLand': if (e.id === 'arrows') synth.play({ type: 'swish', pan }, at); else { synth.play({ type: 'boom', pan, gain: e.id === 'cannons' ? 0.55 : 0.45 }, at); synth.play({ type: 'crush', pan }, at + 0.03); } break;
+      case 'evoHit': if (e.id === 'nuke') { synth.play({ type: 'boom', pan, gain: 1.6 }, at); synth.play({ type: 'crush', pan }, at + 0.05); synth.play({ type: 'thunder', pan }, at + 0.15); }
+        else { synth.play({ type: 'boom', pan, gain: 0.9 }, at); synth.play({ type: 'roar', pan, gain: 0.7 }, at + 0.1); } tell('ko'); break;
       case 'lead': SX.herald(at, pan); tell('pop'); break;
       // (rules.warfare, tc-war.js)
       case 'ambush': synth.play({ type: 'swish', pan }, at); synth.play({ type: 'hit', pan }, at + 0.12); tell('stab'); break;
@@ -628,8 +636,9 @@ async function main() {
   { const PRI = { capital: 10, out: 9, betrayal: 9, dynasty: 8, traitor: 8, laststand: 7, walls: 6, split: 6, matchpoint: 6, duel: 5, bridge: 5, hostage: 5, ambush: 4 };
     const endT = Math.min(FIGHT, cliffAt), cand = [];
     HC_LOG.forEach((e, j) => {
-      const kind = e.kind === 'pk' ? e.what : e.kind, pr = PRI[kind];
-      if (!pr || e.t < 5 || e.t > endT - 6 || (kind === 'ambush' && (e.n || 0) < 4)) return;
+      // (2026-12-12, EVOLUTION) a nuke or the dragon landing is the biggest moment of all, and may come later (2.6 s before the end)
+      const kind = e.kind === 'pk' ? e.what : e.kind === 'evoHit' ? e.id : e.kind, pr = kind === 'nuke' ? 11 : kind === 'dragon' ? 10 : PRI[kind];
+      if (!pr || e.t < 5 || e.t > endT - (kind === 'nuke' || kind === 'dragon' ? 2.6 : 6) || (kind === 'ambush' && (e.n || 0) < 4)) return;
       let cell = e.cell, xy = e.x != null && e.y != null && cell == null ? { x: e.x, y: e.y } : null;
       if (kind === 'out') for (let q = j - 1; q >= 0; q--) { const f = HC_LOG[q]; if ((f.kind === 'capture' || f.kind === 'capital') && f.k2 === e.k) { cell = f.cell; break; } }
       if (cell == null && !xy) return;

@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-12 (evening): EVOLUTION and nine more updates
+
+Rellz: "add 10 different updates, i will tell you the first and you come up with 9 other yourself, the first update is add an evolution style mechanism ... upgrades that can be bought by coins ... a disease ... sending rats ... after a few generations and more money they end up sending nukes ... make the videos much better both long and short". The engineered prompt is in `EVOLUTION.md`.
+
+1. **EVOLUTION** (`tc-evo.js`, `rules.evo`; mixed into tc-sim.js; `EVO=0` or `on: false` = old seeds unchanged): every kingdom earns coins and buys four generations of its own tree the moment it can pay (18, 42, 76, 120 coins). PLAGUE: DISEASE → PLAGUE RATS → BLACK DEATH → NUKE. FIRE: FIRE ARROWS → CATAPULTS → WILDFIRE → DRAGON. IRON: SWORDSMEN (march 15% faster) → KNIGHTS (every soldier hits 40% harder) → CANNONS → IRON GIANTS (ten giants, each worth 2.5 men). The seed deals the trees so rivals differ. In 150 test wars: generation 1 at about 9 s, 2 at 19 s, 3 at 33 s, the ultimate at about 44 s in two wars out of three (just before the cliffhanger). Fair: the three trees win ×1.03, ×0.95, ×1.02 of a fair share; kingdoms ×0.75-×1.46 (`balance.js 40`).
+2. **The purse and the generations on the scoreboard:** each kingdom's coins count up beside its crest (bouncing when a bounty comes in), and four diamonds in its tree's colour light up as it buys each generation (the new one pops).
+3. **Bounties:** a gold coin with +3 (+10 for a capital) rises off every hold the moment it's taken; losing a hold pays a +2 war chest.
+4. **Every weapon drawn:** a volley of fire arrows, catapult boulders and cannon balls flying in arcs with their shadows and landing in dust, plague haze bubbling over a sick town, flames on burning ones, the rats marching in, the missile with its smoke trail diving onto a red blinking crosshair, then the flash, a shockwave across the island and a mushroom cloud, and the dragon flapping across the land breathing fire on every town under its path.
+5. **The ultimates are the big moment:** a nuke or a dragon landing gets the cinematic zoom first (priority 11 and 10, above a capital falling), and can come as late as 2.6 s before the end.
+6. **Sound:** coins and an evolve chime for every generation (louder for the 3rd and 4th), an air-raid siren as the nuke launches, the dragon's roar, the blast (boom, falling stone, thunder), boulders and cannon balls landing.
+7. **The story on the ribbon:** "EMBERHOLD EVOLVES: CATAPULTS (GEN 2)", "TIDECROWN LAUNCHES A NUKE AT FENBURY!", "NUKE! FENBURY IS WIPED OUT" (red, ahead of every other notice), "THE DRAGON BURNS ...".
+8. **Titles that sell it, truthfully:** "They Bought A NUKE?! ☢️", "From Plague Rats To A NUKE ☢️", "They Bought A DRAGON 🐉", "They Bought IRON GIANTS 🛡️" (only when it lands before the cliffhanger), else "Every Kingdom Evolves... Who Evolves Best? 🧬"; the description explains the upgrades; tags add evolution, upgrades, nuke.
+9. **Comebacks:** a kingdom with less land than average earns 35% more coins, so the one behind can buy the big weapon first.
+10. **The long war:** coins come at 28% of the Shorts' pace (`rules.evo.longSlow`), so its generations spread over the six minutes and its nukes come late; a nuke's "WIPED OUT" is a BIG MOMENT on the broadcast.
+
+Render time: about 15% more per video at 1080p (the weapons and the scoreboard's purse).
+
 ## 2026-12-17 (later): iPhone-style emojis and Instagram-Live hearts
 
 Rellz: "That's are android make the emojis hearts like instagram live and iPhone so basically many hearts burts and sometimes one or multiple and use realistic iPhone emojis". The 3D set from earlier tonight is gone (it read as Android). New shared `iemoji.js` draws the emojis in the glossy iPhone style (a warm sphere lit from above, a shine across the top, shading round the lower edge, glossy tears and hearts; Apple's own pictures are licensed only for Apple devices, so these are drawn here in that style): tears of joy, rolling laughing, screaming, mind-blown, heart eyes, skull, fire, 100, eyes and glossy hearts in seven colours. And Instagram-Live hearts rise up the right side (left of the like column) with every caption, sometimes one, sometimes a few, sometimes a burst of 9 to 15, plus the odd heart or little burst every few seconds between captions; each pops in, sways up and fades. The cliffhanger's reaction storm has hearts and heart eyes too. Looks only, their own dice.

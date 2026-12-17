@@ -6,6 +6,7 @@
 const D = require('./tc-data.js');
 const SEO = require('./seo.js');   // (2026-12-12: titles, descriptions, tags and hashtags to what gets videos found and clicked)
 const { TCSim, rng, FIGHT } = require('./tc-sim.js');
+const { EVO_NAME } = require('./tc-evo.js');
 
 const RU = require('./rules.json'), CO_R = RU.coldOpen || {};
 const PRE = (CO_R.on !== false ? (CO_R.seconds || 3.4) : 0) + 4.6;   // the cold open (3.4 s), the face-off (2.6 s) and the map waking / MARCH! (2.0 s), before battle time 0
@@ -112,6 +113,10 @@ function beats(s) {
       case 'dawn': if (e.t < 17) add(e.t, 2, `DAWN SURGE: SUNSPIRE +2 EVERYWHERE`, 'dawn'); break;
       case 'order': if (e.n >= 30 && e.target >= 0) add(e.t, 3, `${A} SENDS ${e.n} AT ${C[e.to].name}`, 'order'); else if (e.sea && e.n >= 16) add(e.t, 4, `${A} SAILS ON ${C[e.to].name}`, 'sea'); break;
       case 'lastOrders': add(e.t, 11, 'LAST ORDERS: 10 SECONDS, ALL IN!', 'last'); break;
+      // (2026-12-12) EVOLUTION (tc-evo.js): each generation bought, the ultimate weapons' warning and their landing
+      case 'evo': { const nm2 = EVO_NAME[e.id] || 'AN UPGRADE'; if (e.id !== 'nuke' && e.id !== 'dragon') add(e.t, e.gen >= 4 ? 9 : 4 + e.gen, e.gen >= 4 ? `${A} UNLEASHES ${nm2}!` : `${A} EVOLVES: ${nm2} (GEN ${e.gen})`, 'evo', { k: e.k }); break; }
+      case 'evoWarn': add(e.t, 12, e.id === 'nuke' ? `${A} LAUNCHES A NUKE AT ${C[e.cell].name}!` : `${A} UNLEASHES A DRAGON!`, 'evoWarn', { k: e.k }); break;
+      case 'evoHit': add(e.t, 11.5, e.id === 'nuke' ? `NUKE! ${C[e.cell].name} IS WIPED OUT` : `THE DRAGON BURNS ${C[e.cell].name}`, 'evoHit'); break;
       // Rellz's picks (tc-picks.js)
       case 'pk': {
         const cn = e.cell != null ? C[e.cell].name : e.to != null ? C[e.to].name : '';
@@ -217,6 +222,12 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   if (leads >= 6 && leads < 10) one('chaos', ['Nobody Can Keep The Lead 😂', 'The Lead Keeps Changing And I Can\'t Cope 😭']);
   one('duck', ['There\'s A Golden Duck Hiding On This Map 🦆', 'Find The Golden Duck Before The War Ends 🦆']);
   one('watch', ['Watch The Whole Map Change Colour 🗺️', 'Pick A Colour Before It Starts 🎨', 'Can YOU Predict This Map? 🤔', 'The Last 10 Seconds Are INSANE 🤯']);
+  // (2026-12-12, EVOLUTION) the ultimate weapons make the headline, but only one that lands before the Short's cliffhanger
+  { const seenBy = s.endT - 2.2, hit = id => s.log.some(e => e.kind === 'evoHit' && e.id === id && e.t < seenBy);
+    if (hit('nuke')) one('nuke', ['They Bought A NUKE?! ☢️', 'From Plague Rats To A NUKE ☢️', 'Saved Up Coins For A NUKE ☢️']);
+    if (hit('dragon')) one('dragon', ['They Bought A DRAGON 🐉', 'From Fire Arrows To A DRAGON 🐉', 'Saved Up Coins For A DRAGON 🐉']);
+    if (s.log.some(e => e.kind === 'evo' && e.id === 'giants' && e.t < seenBy)) one('giants', ['They Bought IRON GIANTS 🛡️', 'Swordsmen To IRON GIANTS In 50 Seconds 🛡️']);
+    if (s.evo) one('evolve', ['Every Kingdom Evolves... Who Evolves Best? 🧬', 'Coins, Upgrades, Total War 💰⚔️']); }
   // (2026-12-12, Rellz: "clickbait titles", seo.js) the questions people search and answer, each true and never the result
   one('wouldwin', [`${ks.length} Kingdoms, 1 Island: Who Would Win? 🤔`, `Who Would Win This Island? ${ks.length} Kingdoms Fight 🗺️`, `Which Kingdom Would YOU Pick? 👇`]);
   one('guess', ['Bet You Can\'t Guess Who Wins This Map 🤔', 'Only 1 Kingdom Survives... Guess Which 👑', 'Guess The Winner Before The Bell ⏳']);
@@ -228,7 +239,7 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   const pool = fresh.length ? fresh : base;
   // the strongest true hook first: a betrayal or fallen capitals beat the generic question
   // (2026-11-29: every war has a mimic chest and bomb rats, so their titles are fillers near the end, not headlines)
-  const prio = ['betrayal', 'elements', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'wouldwin', 'crown', 'leads', 'guess', 'chaos', 'ghost', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
+  const prio = ['nuke', 'dragon', 'betrayal', 'giants', 'elements', 'boss', 'firstout', 'siege', 'ember', 'capitals', 'landlord', 'hill', 'tug', 'captures', 'feud', 'pact', 'wouldwin', 'evolve', 'crown', 'leads', 'guess', 'chaos', 'ghost', 'war', 'three', 'duck', 'mimic', 'rats', 'bell', 'hollow', 'watch'];
   pool.sort((a, b) => prio.indexOf(a[0]) - prio.indexOf(b[0]));
   const [titleKind, title] = pool[0];
   const altTitles = cands.filter(c => c[1] !== title).map(c => c[1]);
@@ -255,12 +266,12 @@ function makeShort({ seed, mode, kingdoms, past = [], gap = () => 99, slot = 0, 
   const description = SEO.short({
     hook: `🗺️ ${ks.length} kingdoms, 1 island: who would win? A ${Math.round(s.FIGHT || FIGHT)}-second territory war simulation 👑`,
     ask: `💬 Who takes the island? Drop your pick in the comments BEFORE the bell rings!`,
-    lines: [`👑 ${lead.replace(/ Call it in the comments before the end!$/, '')}`, '', `Played out on ${tc(map.name)}. Every territory grows troops; kingdoms drag armies across borders to capture land, and armies that clash on a road cancel out. ${M.line} Outcomes from game rules and chance — no real footage, kingdoms are made up.`, '', `🗺️ Kingdoms: ${ks.map((k, i) => `${i ? kName(k).replace(/^The /, 'the ') : kName(k)} ${D.KINGDOMS[k].icon}`).join(' · ')}`],
+    lines: [`👑 ${lead.replace(/ Call it in the comments before the end!$/, '')}`, '', `Played out on ${tc(map.name)}. Every territory grows troops; kingdoms drag armies across borders to capture land, and armies that clash on a road cancel out. ${M.line}${s.evo ? ' 💰 EVOLUTION: every kingdom earns coins and buys four generations of upgrades — plague, fire or iron, from a disease or fire arrows up to a NUKE, a DRAGON or IRON GIANTS.' : ''} Outcomes from game rules and chance — no real footage, kingdoms are made up.`, '', `🗺️ Kingdoms: ${ks.map((k, i) => `${i ? kName(k).replace(/^The /, 'the ') : kName(k)} ${D.KINGDOMS[k].icon}`).join(' · ')}`],
     cta: SEO.CTA,
     tagsLine: SEO.hashtags(['shorts', 'territoryclash', 'mapgame', 'conquest', 'whowouldwin']),
   });
   const tags = SEO.tags([
-    SEO.SEARCH.territory, 'territory clash', 'kingdoms', 'strategy game', 'battle simulation', 'capture the map', 'territory battle', 'map war', 'land battle', 'epic conquest', 'clash universe',
+    SEO.SEARCH.territory, 'territory clash', ...(s.evo ? ['evolution', 'upgrades', 'nuke'] : []), 'kingdoms', 'strategy game', 'battle simulation', 'capture the map', 'territory battle', 'map war', 'land battle', 'epic conquest', 'clash universe',
     ...names.map(n => n.toLowerCase().replace(/^the /, '')),
     map.name.toLowerCase().replace(/^the /, ''), M.name.toLowerCase(),
     mode === 'feud' ? 'rivals' : mode === 'pact' ? 'alliance betrayal' : mode === 'ember' ? 'underdog battle' : mode === 'crown' ? 'crown battle' : 'kingdom conquest',
