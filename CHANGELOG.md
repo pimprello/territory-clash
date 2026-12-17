@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-17 (afternoon): Netflix captions, a cast that talks, no black bars (cinema.js)
+
+Rellz: "Make it like Netflix captions and make the storyline have more text and characters like a commentary make it interesting", then "Remove the black bars use a different cinematic effect".
+
+- **Netflix captions**: the film's words are now captions the way Netflix shows them: white, sentence case, a soft black edge and shadow, centred low in the frame, at most two lines (the lower one the longer), each on screen long enough to read (about 1.5 s plus a second per 15 letters) with a breath between them. The speaker is in brackets: `[NARRATOR]` in italics, as narration is, the characters upright; sounds are captioned too: `[swords clashing]`, `[war drums pounding]`, `[arrows whistling]`, `[waves crashing]`.
+- **A cast, like a commentary**: a narrator and one commander per side, named from the side's name (the same side, the same name): Army Clash a GENERAL for each army; Tower Clash the defenders' WARDEN and the attackers' WARLORD; Territory Clash each kingdom's QUEEN or KING. The narrator introduces them after the opening lines and they speak in their own words.
+- **They talk about what really happens**: the narrator reads out every event the battle reports, each new chapter and its real numbers, the halfway report, who takes the upper hand (and the commanders cheer or curse it), the evening and the night; a commander reacts to good and bad news for their side, to a heavy loss (Tower's Warden: the walls cracking), to fresh reinforcements; when the battle goes quiet the narrator gives the true count (troops left, the base's health and attackers still coming, the lands each kingdom holds) or a sound. At the ending: the result, the winner's commander and the loser's. Every line only says what has already happened: nothing gives the result away before the ending.
+- **No black bars** (`cinema.js` `lens`): the 2.39:1 letterbox is gone; the picture fills the whole 16:9 frame. Instead, the lens: a vignette that darkens the edges like a real lens and deepens in close for the big moments and at the ending, and warm light leaking in across the frame (and drifting off) at each new chapter and each big moment, like film catching the light; the opening still fades up from black. The war table sits in the top corner of the full frame.
+- My four more: sound captions in the quiet moments, the commanders' lines when the light goes (dusk, night), the halfway and prediction cards read out by the narrator, and the lead changes called (with both commanders reacting).
+- Looks only, the same file in all three games. First seen in today's long at 14:00 (London) if the run checks out this commit; otherwise the next one.
+
 ## 2026-12-17: the long as one film (cinema.js)
 
 Rellz: "Fix longs, change the whole structure of the video, it shouldn't be a compilation. It should be 1 very long landscape video with a storyline and cinematic throughout. Add 4 unique ideas to visually improve longs and make them unique from shorts and then execute all".

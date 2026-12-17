@@ -83,6 +83,168 @@ function dayAt(k) {
   return { rgb: c, ta: m('ta'), dark: m('dark'), haze: m('haze'), night: m('night') };
 }
 
+// ---------------------------------------------------------------- the commentary, as Netflix captions
+// (Rellz, 2026-12-17: "Make it like Netflix captions and make the storyline have more text and characters like a commentary make it
+// interesting") The story is told in captions the way Netflix shows them: white sentence-case words on a soft black edge, centred low
+// in the frame, at most two lines, the speaker in brackets ([NARRATOR] in italics, as narration is), and the sounds in brackets.
+// The cast: a NARRATOR and one commander for each side (Army: a general each; Tower: the defenders' Warden and the attackers'
+// Warlord; Territory: each kingdom's queen or king), named from the side's name (the same side, the same name). They talk about what
+// really happens: every event the battle reports, a new chapter, a callout's real numbers, who takes the lead, a heavy loss, the
+// evening and the night, and at the end the winner and the loser; when the battle goes quiet, the narrator gives the true count or
+// a sound. Nothing in them gives the result away before the ending: a line only ever says what has already happened.
+const NAMES = ['VORN', 'ASHA', 'KAEL', 'BRANNOCK', 'ILSA', 'DRAVEN', 'MOIRA', 'TOREK', 'SELKA', 'OSRIC', 'RHEA', 'GRASK', 'HALE', 'ISOLDE', 'MAREK', 'NYRA', 'BRAM', 'SOREN', 'TAMSIN', 'ULRIC', 'VESNA', 'CORVIN', 'EDDA', 'FENRIK'];
+const QUEENS = ['ASHA', 'ILSA', 'MOIRA', 'SELKA', 'RHEA', 'ISOLDE', 'NYRA', 'TAMSIN', 'VESNA', 'EDDA'], KINGS = ['VORN', 'KAEL', 'BRANNOCK', 'DRAVEN', 'TOREK', 'OSRIC', 'GRASK', 'HALE', 'MAREK', 'BRAM', 'SOREN', 'ULRIC', 'CORVIN', 'FENRIK'];
+const hashS = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const LINES = {
+  intro: ['Hold your ground. Wait for my signal.', 'Today we take this field.', 'Steady... let them come to us.', 'Nobody runs. Not today.', 'Shields up. Here they come.'],
+  taunt: ['They look nervous. Good.', 'Is that all they brought?', 'We have beaten worse than this.', 'Look at them. They have no idea.'],
+  good: ['That is how it is done!', 'Yes! Keep that up!', 'Push! Push now!', 'Did you see that? Again!', 'Ha! They felt that one.'],
+  bad: ['No! Close the gap!', 'Pull back and regroup!', 'We cannot keep losing them like this!', 'Hold the line, I said!', 'Get me some cover over there!'],
+  lead: ['They are breaking! Forward!', 'We have them now!', 'Do not let up!', 'This field is ours. Keep going!'],
+  lost: ['Hold the line!', 'Where are my reserves?!', 'Not like this... regroup!', 'Steady! It is not over yet!'],
+  fresh: ['Fresh troops! Send them in!', 'Here come the reserves. Make it count.', 'Second line, forward!', 'New blood. Get them to the front!'],
+  heavy: ['We are losing too many! Close ranks!', 'Fall back to the line! Now!', 'They are cutting us to pieces!'],
+  enemy: ['They are throwing everything at us.', 'More of them... always more of them.', 'Watch the flank!'],
+  dusk: ['The light is going. Finish this.', 'Light the torches!', 'We fight until it is done. Dark or not.'],
+  night: ['Keep fighting. They cannot see us either.', 'Torches! Now!', 'Nobody sleeps tonight.'],
+  win: ['It is over. We won.', 'Victory! Remember this day.', 'They are done. Stand down.'],
+  lose: ['...Fall back. It is lost.', 'We will be back.', 'Get them out of here. It is over.'],
+  sfx: ['[swords clashing]', '[war drums pounding]', '[soldiers shouting]', '[distant explosions]', '[tense music building]', '[battle cries]'],
+};
+const TOWER_LINES = { heavy0: ['The walls are cracking! Repair them, now!', 'They are through the outer wall!', 'Every tower, fire at will!'], introD: ['Man the towers! Nothing gets through.', 'Every wall, every tower. Hold them all.'], introA: ['Tear that base apart.', 'Wave after wave. They will crack.'], sfx: ['[arrows whistling]', '[cannon fire]', '[stone cracking]', '[tense music building]'] };
+const LAND_LINES = { sfx: ['[horns blowing]', '[marching feet]', '[distant battle cries]', '[tense music building]', '[waves crashing]'] };
+function commentary(o, game, sides, T) {
+  const tower = game === 'tower-clash', land = game === 'territory-clash';
+  const cap = s => String(s || '').toLowerCase().replace(/(^|[\s'-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(Of|The|And|A|In|On)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
+  const sname = i => cap(String((sides[i] && (sides[i].short || sides[i].name)) || `Side ${i + 1}`).replace(/^THE /i, ''));
+  const fullName = i => cap(String((sides[i] && (sides[i].name || sides[i].short)) || `Side ${i + 1}`));
+  const used = new Set();
+  const cast = sides.map((sd, i) => {
+    const title = tower ? (i === 0 ? 'WARDEN' : 'WARLORD') : land ? (i % 2 ? 'KING' : 'QUEEN') : 'GENERAL';
+    const pool = title === 'QUEEN' ? QUEENS : title === 'KING' ? KINGS : NAMES;
+    let k = hashS((sd.name || '') + '|' + (sd.short || '') + i) % pool.length; while (used.has(pool[k])) k = (k + 1) % pool.length; used.add(pool[k]);
+    return { title, name: pool[k], label: `${title} ${pool[k]}` };
+  });
+  // sentence case for the battle's own (upper-case) news, with the sides' names kept capitalised
+  const names = []; sides.forEach(sd => [sd.short, sd.name].forEach(n => { if (n && String(n).length >= 3) names.push(String(n).replace(/^THE /i, '')); }));
+  names.sort((a, b) => b.length - a.length);
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  function sentence(s) {
+    let x = String(s || '').replace(/\s*·\s*/g, ', ').replace(/\s+/g, ' ').trim().toLowerCase();
+    for (const n of names) x = x.replace(new RegExp(`\\b${esc(n.toLowerCase())}\\b`, 'g'), cap(n));
+    x = x.replace(/(^|[.!?:]\s+)([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\bvs\b/gi, 'vs').replace(/\bi\b/g, 'I');
+    if (!/[.!?]$/.test(x)) x += '.';
+    return x;
+  }
+  const q = []; let now = null, last = -99, idle = 0, said = new Map(), reactAt = -99, leadNow = -1, leadAt = -99, introAt = null;
+  const hist = sides.map(() => []);
+  const pick = (arr, key) => { const n = (said.get(key) || 0); said.set(key, n + 1); return arr[(hashS(key) + n) % arr.length]; };
+  const durOf = t => cl(1.5 + t.length / 15, 2.2, 5.6);
+  function add(who, text, at, pri = 1, keep = 6, kind) {
+    if (!text) return;
+    const e = { who, text, at, pri, keep, kind: kind || (who === 'NARRATOR' ? 'narr' : who ? 'char' : 'sfx'), dur: durOf(text) };
+    if (pri >= 3) { let i = 0; while (i < q.length && q[i].pri >= pri) i++; q.splice(i, 0, e); } else q.push(e);
+    if (q.length > 14) { const lo = q.reduce((b, x, i) => (x.pri < q[b].pri ? i : b), q.length - 1); q.splice(lo, 1); }
+  }
+  const say = (i, kind, at, pri = 1, keep = 6) => { if (i == null || !cast[i]) return; const L = (tower && kind === 'intro' ? (i === 0 ? TOWER_LINES.introD : TOWER_LINES.introA) : tower && kind === 'heavy' && i === 0 ? TOWER_LINES.heavy0 : LINES[kind]) || LINES.good; add(cast[i].label, pick(L, `${i}:${kind}`), at, pri, keep); };
+  const other = i => (sides.length === 2 ? 1 - i : null);
+  return {
+    cast,
+    // the opening: the story's own lines, then each side's commander, introduced and in their own words
+    opening(vt, open) {
+      if (introAt != null) return; introAt = vt;
+      (open || []).forEach(l => add('NARRATOR', sentence(l), vt, 4, 40));
+      const many = sides.length > 2;
+      sides.forEach((_, i) => {
+        add('NARRATOR', tower ? (i === 0 ? `Holding the base: ${cap(cast[i].title)} ${cap(cast[i].name)} and ${fullName(i)}.` : `Leading the attack: ${cap(cast[i].title)} ${cap(cast[i].name)} of ${fullName(i)}.`)
+          : land ? `${sname(i)} is ruled by ${cap(cast[i].title)} ${cap(cast[i].name)}.` : `Leading ${fullName(i)}: ${cap(cast[i].title)} ${cap(cast[i].name)}.`, vt, 3, 40);
+        if (i < 2) say(i, many || i === 0 ? 'intro' : 'taunt', vt, 3, 40);
+      });
+    },
+    // what the battle reports: told by the narrator; the side it names reacts, now and then the other side too
+    event(txt, vt, big, sideOf) {
+      const s = sentence(txt); add('NARRATOR', s, vt, big ? 2 : 1, big ? 7 : 4);
+      const u = String(txt).toUpperCase(), i = sideOf(txt);
+      if (i == null || vt - reactAt < (big ? 4 : 7.5)) return;
+      const bad = /\b(FALLS|FALLEN|IS DOWN|DOWN!|LOST|LOSES|WIPED|BREAKS|DESTROYED|DEFEATED|RETREAT|OUT\b|BETRAY|TRAITOR|HIT)\b/.test(u);
+      const good = /\b(TAKES|CAPTURES|CAPTURED|STRIKES|KILL|MULTI|STREAK|CHARGE|ARRIVES|JOINS|BUYS|UPGRADE|SURPRISE|BLOOD|WINS|HOLDS|BUILDS|SINGS|RISES)\b/.test(u);
+      if (!bad && !good) return;
+      reactAt = vt; say(i, bad ? 'bad' : 'good', vt, big ? 2 : 1, 5);
+      const j = other(i); if (j != null && big) say(j, bad ? 'good' : 'enemy', vt, 1, 6);
+    },
+    chapter(pi, P, vt) {
+      add('NARRATOR', `Chapter ${['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][pi] || pi + 1}. ${sentence(P.name || '')}`, vt, 4, 10);
+      if (P.sub) add('NARRATOR', sentence(P.sub), vt, 3, 12);
+      if (pi > 0) { if (/REINFORCE|WAVE/i.test(P.sub || '') && !tower) sides.forEach((_, i) => { if (i < 2) say(i, 'fresh', vt, 2, 10); }); else if (tower) say(1, 'enemy', vt, 2, 10); }
+    },
+    callout(c, vt) {
+      const ls = (c.lines || []).filter(l => l && !/COMMENT|PICK|PREDICT|LOCK IN/i.test(l));
+      if (/PREDICT|LOCK IN/i.test(c.title || '')) { add('NARRATOR', 'Who do you think takes it? Say it in the comments before the end.', vt, 2, 12); return; }
+      add('NARRATOR', sentence(c.title || ''), vt, 3, 12); ls.slice(0, 2).forEach(l => add('NARRATOR', sentence(l), vt, 3, 14));
+    },
+    // every frame: who leads, heavy losses, the light, and the quiet moments
+    tick(st, vt, dayK) {
+      const S = st.sides || [], t = st.t ?? 0;
+      S.forEach((q2, i) => { const h = hist[i]; if (!h || q2.num === undefined) return; if (!h.length || vt - h[h.length - 1][0] >= 0.5) { h.push([vt, q2.num]); if (h.length > 12) h.shift(); }
+        const old = h[0]; if (old && vt - old[0] >= 2.5 && old[1] - q2.num >= Math.max(6, old[1] * 0.15) && vt - (said.get('heavy@' + i) || -99) > 20 && vt - reactAt > 3) { said.set('heavy@' + i, vt); reactAt = vt; say(i, 'heavy', vt, 2, 5); } });
+      const sh = st.share || [];
+      if (sh.length && t > 8) {
+        const srt = sh.slice().sort((a, b) => b - a), lead = sides.length === 2 ? (sh[0] > 0.56 ? 0 : sh[0] < 0.44 ? 1 : -1) : (srt[0] - (srt[1] || 0) >= 0.04 ? sh.indexOf(srt[0]) : -1);
+        if (lead >= 0 && lead !== leadNow && vt - leadAt > 12) {
+          const was = leadNow; leadNow = lead; leadAt = vt;
+          add('NARRATOR', land ? `${sname(lead)} now holds the most land.` : tower ? (lead === 0 ? 'The defenders take control of the field.' : 'The attackers are gaining ground.') : `${fullName(lead)} take the upper hand.`, vt, 2, 6);
+          say(lead, 'lead', vt, 2, 6); if (was >= 0) say(was, 'lost', vt, 1, 6); else if (other(lead) != null) say(other(lead), 'lost', vt, 1, 6);
+        }
+      }
+      if (dayK >= 0.64 && !said.has('dusk')) { said.set('dusk', 1); add('NARRATOR', sentence((o.story || {}).dusk || 'The sun is setting on the battlefield'), vt, 3, 15); say(0, 'dusk', vt, 2, 15); }
+      if (dayK >= 0.86 && !said.has('night')) { said.set('night', 1); add('NARRATOR', sentence((o.story || {}).night || 'Night falls'), vt, 3, 15); say(sides.length > 1 ? 1 : 0, 'night', vt, 2, 15); }
+      // the quiet moments: the true count, or a sound
+      if (!now && !q.length && vt - last > 6.5 && vt - idle > 6.5 && introAt != null) {
+        idle = vt; const n = (said.get('idle') || 0); said.set('idle', n + 1);
+        if (n % 2 === 0 && S.length) {
+          let line = '';
+          if (tower && S[0] && S[1]) line = `The base holds at ${Math.round(S[0].num)}%. ${Math.round(S[1].num)} attackers are still coming.`;
+          else if (land) { const r = S.map((x, i) => [x.num, i]).filter(a => !(S[a[1]] || {}).down).sort((a, b) => b[0] - a[0]); if (r.length) line = `${sname(r[0][1])} holds ${r[0][0]} lands${r[1] ? `, ${sname(r[1][1])} ${r[1][0]}` : ''}.`; }
+          else if (S[0] && S[1]) line = `${fullName(0)}: ${Math.round(S[0].num)} troops left. ${fullName(1)}: ${Math.round(S[1].num)}.`;
+          if (line) add('NARRATOR', line, vt, 0, 3);
+        } else add('', pick(tower ? TOWER_LINES.sfx : land ? LAND_LINES.sfx : LINES.sfx, 'sfx'), vt, 0, 3, 'sfx');
+      }
+    },
+    ending(R, vt, winner) {
+      if (said.has('end')) return; said.set('end', 1); q.length = 0; now = null;
+      add('NARRATOR', sentence(`${R.kicker || 'And so it ends'}`), vt + 0.6, 5, 20);
+      if (R.sub) add('NARRATOR', sentence(R.sub), vt + 0.6, 5, 20);
+      if (winner != null && cast[winner]) { say(winner, 'win', vt + 0.6, 5, 20); sides.forEach((_, i) => { if (i !== winner && i < 3) say(i, 'lose', vt + 0.6, 4, 20); }); }
+    },
+    // the caption on screen: one at a time, each long enough to read, a breath between them
+    draw(g, vt, b) {
+      if (now && vt - now.at > now.dur) { now = null; last = vt; }
+      while (!now && q.length && vt - last > 0.25) { const e = q.shift(); if (vt - e.at <= e.keep && vt >= e.at) now = Object.assign({}, e, { at: vt }); else if (vt < e.at) { q.unshift(e); break; } }
+      if (!now) return;
+      const k = vt - now.at, a = Math.min(cl(k / 0.12), 1 - cl((k - (now.dur - 0.12)) / 0.12)); if (a <= 0.01) return;
+      const narr = now.kind === 'narr', lab = now.who ? `[${now.who}] ` : '', full = lab + now.text;
+      g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
+      const size = 46; g.font = font(size, narr ? 800 : 700, narr);
+      // two lines at most, the lower one the longer (a Netflix pyramid)
+      const max = 1480, words = full.split(' '); let lines = [full];
+      if (g.measureText(full).width > max) {
+        let best = null; for (let s = 1; s < words.length; s++) { const l1 = words.slice(0, s).join(' '), l2 = words.slice(s).join(' '), w1 = g.measureText(l1).width, w2 = g.measureText(l2).width; const sc = Math.max(w1, w2) + (w1 > w2 ? 40 : 0); if (!best || sc < best.sc) best = { sc, l: [l1, l2] }; }
+        lines = best ? best.l : [full];
+      }
+      let z = size; while (z > 30 && lines.some(l => g.measureText(l).width > max)) { z -= 2; g.font = font(z, narr ? 800 : 700, narr); }
+      const lh = z * 1.18, y1 = LH - 62;
+      lines.forEach((l, i) => {
+        const y = y1 - (lines.length - 1 - i) * lh;
+        g.fillStyle = 'rgba(0,0,0,0.55)'; g.fillText(l, LW / 2 + 2, y + 3);
+        g.lineWidth = 5; g.strokeStyle = 'rgba(0,0,0,0.9)'; g.strokeText(l, LW / 2, y);
+        g.fillStyle = '#FFFFFF'; g.fillText(l, LW / 2, y);
+      });
+      g.restore();
+    },
+    queue: q, current: () => now,
+  };
+}
+
 function create(o) {
   const game = o.game || 'army-clash', TH = (THEMES && THEMES[game]) || { name: game.replace('-', ' ').toUpperCase(), glow: '#7CC4FF', mid: '#2C84D6', deep: '#0D3B73' };
   const src = Object.assign({ W: 1080, H: 1920, RS: 1 }, o.src || {}), RS = src.RS;
@@ -96,7 +258,8 @@ function create(o) {
   let lastVt = null, frameNo = 0, full = true, clipped = null, cleanCv = null, cleanWant = false, begun = false;
   // what the film remembers
   let phaseShown = -1, phaseAt = -99, chapterNow = null, pushNow = null, pushLast = -99, resultAt = null;
-  const subQ = [], seen = new Set(); let subNow = null, subLast = -99;
+  const seen = new Set();
+  const CM = commentary(o, game, sides, T);
   const hist = [], log = [];
   const phaseOf = t => { let k = 0; for (let i = 0; i < phases.length; i++) if (t >= phases[i].t0 - 1e-6) k = i; return k; };
   const PRO = o.prologue ?? 10.5;                           // the establishing shot and the opening titles
@@ -111,6 +274,7 @@ function create(o) {
   const FIRE = createCanvas(1120, 1120); { const x = FIRE.getContext('2d'), r = x.createRadialGradient(560, 560, 20, 560, 560, 560); r.addColorStop(0, 'rgba(255,150,70,1)'); r.addColorStop(0.45, 'rgba(255,130,60,0.35)'); r.addColorStop(1, 'rgba(255,120,50,0)'); x.fillStyle = r; x.fillRect(0, 0, 1120, 1120); }
   const sideCol = i => (sides[i] && sides[i].col) || GOLD;
   const SIDEK = sides.map((sd, i) => ({ i, keys: [sd.short, sd.name].filter(x => x && String(x).length >= 3).map(x => String(x).toUpperCase().replace(/^THE /, '')) }));
+  const sideOf = txt => { const u = String(txt || '').toUpperCase(); let hit = null; for (const S of SIDEK) if (S.keys.some(k => u.includes(k))) { if (hit !== null && hit !== S.i) return null; hit = S.i; } return hit; };
   const colOf = txt => { const u = String(txt || '').toUpperCase(); let hit = null; for (const S of SIDEK) if (S.keys.some(k => u.includes(k))) { if (hit !== null && hit !== S.i) return null; hit = S.i; } return hit === null ? null : sideCol(hit); };
 
   // ----- the camera -----
@@ -199,7 +363,7 @@ function create(o) {
   // the war table: the whole field, the camera's view on it, the balance of power, the chapter and the clock
   function warTable(st, vt, a) {
     if (a <= 0.01 || mapHas === 0) return;
-    const x = LW - MW - 40, y = BAR + 26, b = st.share || [];
+    const x = LW - MW - 40, y = 40, b = st.share || [];
     g.save(); g.globalAlpha = a;
     rr(g, x - 10, y - 10, MW + 20, MH + 76, 16); g.fillStyle = 'rgba(6,8,16,0.72)'; g.fill(); g.lineWidth = 2; g.strokeStyle = 'rgba(255,255,255,0.55)'; g.stroke();
     g.save(); rr(g, x, y, MW, MH, 10); g.clip();
@@ -285,11 +449,11 @@ function create(o) {
     const ck = k - 5.4;
     if (ck > 0) {
       const lines = [['THE WAR', '', 'head'], ...(R.cast || []).map(c => [String(c[0]), String(c[1]), 'row']), ['', '', 'gap'], ['IN NUMBERS', '', 'head'], ...(R.stats || []).map(([l, v]) => [String(l), String(v), 'row']), ['', '', 'gap'], [TH.name, '', 'head']];
-      const sp = 58, y0 = LH - b + 30 - ck * 70;
-      g.save(); g.beginPath(); g.rect(0, b, LW, LH - 2 * b); g.clip();
+      const sp = 58, y0 = LH - 120 - ck * 70;
+      g.save();
       lines.forEach(([l, v, kind], i) => {
-        const y = y0 + i * sp; if (y < b - 40 || y > LH - b + 40) return;
-        g.globalAlpha = Math.max(0, Math.min(1, (y - b) / 120, (LH - b - y) / 120)) * Math.min(1, ck / 0.6);
+        const y = y0 + i * sp; if (y < 60 || y > LH - 150) return;
+        g.globalAlpha = Math.max(0, Math.min(1, (y - 60) / 140, (LH - 150 - y) / 140)) * Math.min(1, ck / 0.6);
         if (kind === 'head') { fitSpaced(g, l, 900, 32, 10, 700); spaced(g, l, LW / 2, y, 10, GOLD, INK, 0); }
         else if (kind === 'row') {
           g.font = font(34, 700); g.textAlign = 'right'; g.fillStyle = rgba(WHITE, 0.75); g.fillText(l, LW / 2 - 24, y);
@@ -298,6 +462,17 @@ function create(o) {
       });
       g.restore();
     }
+    g.restore();
+  }
+  const VIG = createCanvas(LW, LH); { const x = VIG.getContext('2d'), r = x.createRadialGradient(LW / 2, LH / 2, LH * 0.32, LW / 2, LH / 2, LW * 0.62); r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(0.55, 'rgba(0,0,0,0.18)'); r.addColorStop(1, 'rgba(0,0,0,0.78)'); x.fillStyle = r; x.fillRect(0, 0, LW, LH); }
+  const LEAK = createCanvas(LW, LH); { const x = LEAK.getContext('2d'); const r = x.createRadialGradient(-80, LH * 0.35, 20, -80, LH * 0.35, LW * 0.7); r.addColorStop(0, 'rgba(255,170,90,0.95)'); r.addColorStop(0.35, 'rgba(255,110,60,0.35)'); r.addColorStop(1, 'rgba(255,90,40,0)'); x.fillStyle = r; x.fillRect(0, 0, LW, LH);
+    const r2 = x.createRadialGradient(LW + 60, LH * 0.8, 10, LW + 60, LH * 0.8, LW * 0.45); r2.addColorStop(0, 'rgba(255,210,140,0.7)'); r2.addColorStop(1, 'rgba(255,190,120,0)'); x.fillStyle = r2; x.fillRect(0, 0, LW, LH); }
+  let leakAt = -99;
+  function lens(vt, push, end) {
+    // the vignette, a touch deeper in close and at the end
+    g.save(); g.globalAlpha = cl(0.62 + 0.28 * push + 0.3 * end); g.drawImage(VIG, 0, 0);
+    // a light leak sweeping in and out (0.2 s up, 1.6 s away), its warmth drifting across the frame
+    const lk = vt - leakAt; if (lk >= 0 && lk < 1.8) { const a = lk < 0.2 ? lk / 0.2 : 1 - ease((lk - 0.2) / 1.6); g.globalCompositeOperation = 'lighter'; g.globalAlpha = cl(0.42 * a); g.drawImage(LEAK, Math.round(lk * 140), 0); }
     g.restore();
   }
   function bars(b) { g.fillStyle = '#000'; g.fillRect(0, 0, LW, Math.ceil(b)); g.fillRect(0, Math.floor(LH - b), LW, Math.ceil(b)); }
@@ -321,46 +496,48 @@ function create(o) {
       const txt = String(e.text || ''), col = colOf(txt) || e.col || null; log.push({ t: e.t ?? t, text: txt, col, at: vt });
       if (!live || st.result) continue;
       const key = txt.replace(/[0-9]+/g, '#') + Math.floor(t / 20); if (seen.has(key)) continue; seen.add(key);
-      subQ.push({ text: txt, col, at: vt, dur: 3.4, keep: 4 });
-      if ((e.big || BIG.test(txt.toUpperCase())) && !pushNow && vt - pushLast > 14 && vt - phaseAt > 4 && vt > PRO + 2) { pushNow = { at: vt, dur: 6 }; pushLast = vt; if (st.onMoment) st.onMoment(vt); }
+      CM.event(txt, vt, !!(e.big || BIG.test(txt.toUpperCase())), sideOf);
+      if ((e.big || BIG.test(txt.toUpperCase())) && !pushNow && vt - pushLast > 14 && vt - phaseAt > 4 && vt > PRO + 2) { pushNow = { at: vt, dur: 6 }; pushLast = vt; leakAt = vt; if (st.onMoment) st.onMoment(vt); }
     }
     if (log.length > 60) log.splice(0, log.length - 60);
     for (const c of st.callouts || []) if (!seen.has('c:' + c.id)) {
       seen.add('c:' + c.id);
-      if (live && !st.result) { const ls = (c.lines || []).filter(Boolean); subQ.unshift({ text: [c.title, ls[0]].filter(Boolean).join(' · '), gold: true, at: vt, dur: 4.2, keep: 12 }); if (ls[1] && !/COMMENT|PICK|PREDICT/i.test(ls[1])) subQ.splice(1, 0, { text: ls[1], at: vt, dur: 3.6, keep: 14 }); }
+      if (live && !st.result) CM.callout(c, vt);
     }
     const pi = phases.length ? phaseOf(t) : -1;
     if (live && pi !== phaseShown && pi >= 0) {
-      phaseShown = pi; phaseAt = vt; if (st.onPhase) st.onPhase(pi, vt);
+      phaseShown = pi; phaseAt = vt; if (st.onPhase) st.onPhase(pi, vt); if (vt > PRO) leakAt = vt;
       const P = phases[pi] || {}, at = vt >= PRO - 0.5 ? vt : PRO + 0.4;
       chapterNow = { at, num: ROMAN[pi] || String(pi + 1), name: String(P.name || '').toUpperCase(), sub: String(P.sub || '').toUpperCase(), pending: at > vt };
+      if (pi > 0 || vt >= PRO - 0.5) CM.chapter(pi, P, Math.max(vt, at));
     }
-    if (st.result && resultAt == null) resultAt = vt;
+    if (st.result && resultAt == null) { resultAt = vt; let w = null; sides.forEach((sd, i) => { if (w == null && sd.col && st.result.col && String(sd.col).toLowerCase() === String(st.result.col).toLowerCase()) w = i; }); CM.ending(st.result, vt, w); }
     // the storyteller's own lines (o.story): the opening's after the titles, then the evening's and the night's as the light turns
     const SY = o.story || {};
     if (live && !st.result) {
-      if (!seen.has('s:open') && vt >= PRO - 0.3) { seen.add('s:open'); (SY.open || []).slice().reverse().forEach(l => subQ.unshift({ text: l, gold: true, at: vt, dur: 4, keep: 30 })); }
-      if (!seen.has('s:dusk') && t / T >= 0.64 && SY.dusk) { seen.add('s:dusk'); subQ.unshift({ text: SY.dusk, gold: true, at: vt, dur: 4, keep: 20 }); }
-      if (!seen.has('s:night') && t / T >= 0.86 && SY.night) { seen.add('s:night'); subQ.unshift({ text: SY.night, gold: true, at: vt, dur: 4, keep: 20 }); }
+      if (vt >= 2.2) CM.opening(vt, SY.open);
+      CM.tick(st, vt, t / T);
     }
     // the picture and its light
     picture(srcCv);
     light(st, vt);
     // (the long's thumbnail: render.js asks for a clean frame, the picture and its light without a word over it)
     if (cleanWant) { cleanWant = false; cleanCv = cleanCv || createCanvas(LW, LH); cleanCv.getContext('2d').drawImage(cv, 0, 0); }
-    // the bars: closed at the very start (a curtain opening), a little closer for the big moments and the ending
+    // (Rellz, 2026-12-17: "Remove the black bars use a different cinematic effect") no letterbox: the lens instead. A vignette that
+    // darkens the edges like a real lens, deeper for the big moments and the ending; warm light leaking in across the frame at each new
+    // chapter and big moment, like film catching the light; the opening fades up from black
     let pz = 0; try { pz = o.push ? cl(+o.push() || 0) : 0; } catch (e) { pz = 0; }
-    const open = easeOut((vt - 0.15) / 1.6), pk = pushNow ? Math.min(smoother((vt - pushNow.at) / 1.4), 1 - smoother((vt - pushNow.at - (pushNow.dur - 1.8)) / 1.8)) : 0;
-    const rk = resultAt != null ? smoother((vt - resultAt) / 2) : 0, b = (BAR + 22 * Math.max(pk, pz) + 46 * rk) + (LH / 2 - BAR) * (1 - open);
-    if (o.dof) depth(Math.min(b, LH / 2 - DOF));
+    const pk = pushNow ? Math.min(smoother((vt - pushNow.at) / 1.4), 1 - smoother((vt - pushNow.at - (pushNow.dur - 1.8)) / 1.8)) : 0;
+    const rk = resultAt != null ? smoother((vt - resultAt) / 2) : 0, b = 0;
+    if (o.dof) depth(LH / 2 - DOF);
+    lens(vt, Math.max(pk, pz), rk);
     // the words
     if (vt < PRO + 0.5) titles(vt);
     if (chapterNow && chapterNow.pending && vt >= chapterNow.at) chapterNow.pending = false;
     if (chapterNow && !chapterNow.pending) chapter(vt);
     warTable(st, vt, resultAt != null ? 1 - ease((vt - resultAt) / 0.8) : ease((vt - PRO) / 1.2));
     if (st.result) ending(st.result, vt, b);
-    bars(b);
-    if (!st.result) subtitle(vt, b);
+    CM.draw(g, vt, b);
     if (vt < 1.2) { g.fillStyle = `rgba(0,0,0,${(1 - ease(vt / 1.2)).toFixed(3)})`; g.fillRect(0, 0, LW, LH); }
     if (st.fadeOut) { g.fillStyle = `rgba(0,0,0,${cl(st.fadeOut)})`; g.fillRect(0, 0, LW, LH); }
     // (tests: CINE_STILLS=3,12.5,... saves those moments of the film as pictures in out/)
@@ -372,11 +549,11 @@ function create(o) {
   function frame(srcCv, st) {
     try { return frame0(srcCv, st); } catch (e) {
       if (!warned) { warned = true; console.log(`::warning title=Long-form::cinema frame failed (${e.message}); plain picture from here on when it fails`); }
-      try { if (clipped) { unwind(clipped); clipped = null; } g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; picture(srcCv); bars(BAR); } catch (e2) { /* nothing more to do */ }
+      try { if (clipped) { unwind(clipped); clipped = null; } g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; picture(srcCv); } catch (e2) { /* nothing more to do */ }
       return cv;
     }
   }
-  return { begin, frame, wantClean: () => { cleanWant = true; }, clean: () => cleanCv, canvas: cv, W: LW, H: LH, ARN: { x: 0, y: BAR, w: LW, h: LH - 2 * BAR }, hist, log, THEME: TH, phaseOf, cam, view, cinema: true };
+  return { begin, frame, wantClean: () => { cleanWant = true; }, clean: () => cleanCv, canvas: cv, W: LW, H: LH, ARN: { x: 0, y: 0, w: LW, h: LH }, commentary: CM, hist, log, THEME: TH, phaseOf, cam, view, cinema: true };
 }
 
 const WORDS = ['NO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE', 'TEN', 'ELEVEN', 'TWELVE'];
