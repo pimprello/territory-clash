@@ -383,7 +383,7 @@ async function main() {
   // ----- (long-form, LONG_ONE=1) the broadcast (broadcast.js): a headless copy of the war gives its length and the moments each
   // kingdom falls (each starts a phase); every frame the live state is read from the war (looks only: nothing here changes it) -----
   let BC = null, bcState = null, bcMode = LONG1 ? 'live' : 'window', bcHold = false, BC_T = FIGHT, bcResultAt = null, bcPeakVt = null, bcNote = 0, NRV = null;
-  const TSQ = 1.25;   // (the film: the champions' lines are captions in speech marks, so they get the sped-up voice too)
+  const TSQ = 1.6;   // (the film: the champions' lines are captions in speech marks, so they get the sped-up voice too)
   const bcPhases = [], bcChapters = [], bcStings = [];
   if (LONG1) {
     const hc = newSim().run(), nk = s.K.length, outs = hc.log.filter(e => e.kind === 'out').sort((a, b) => a.t - b.t);

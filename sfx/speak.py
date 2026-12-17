@@ -8,8 +8,8 @@
 # what you read is what you hear. Kokoro neural voices (the same family as the channels' narrators), each with its own chain:
 #   narrator   the channel's own narrator voice (Army the royal announcer, Tower the fortune-teller, Territory the royal herald),
 #              told like a film narrator: close and warm, clear in the middle, an even level, a small room around it, centred
-#   char       the commanders' lines (captions in speech marks): the squeaky sped-up voice (the voice sped up a third, so it is
-#              higher and quicker together), then put on the battlefield: a shouting edge, the slap of the field behind it,
+#   char       the commanders' lines (captions in speech marks): the squeaky sped-up voice (sped up 1.75 times, so it is much
+#              higher and quicker together, still clear), then put on the battlefield: a shouting edge, the slap of the field behind it,
 #              panned to their side; at dusk and night darker and carrying further
 # Every line is trimmed, faded and brought to the same loudness, so no line jumps out or gets lost.
 #
@@ -19,13 +19,13 @@
 import os, sys, json, hashlib, numpy as np, scipy.signal as ss, scipy.io.wavfile as wf
 
 SR = 48000
-VERSION = 3   # (in the file names: a change to the chains makes new files)
+VERSION = 5   # (in the file names: a change to the chains makes new files)
 NARR = {
     'army': dict(mix=[('bm_george', 0.7), ('bm_daniel', 0.3)], speed=1.04, semis=-0.7, tone='royal'),
     'tower': dict(mix=[('bf_isabella', 0.65), ('af_nicole', 0.35)], speed=1.02, semis=0.3, tone='witch'),
     'territory': dict(mix=[('bm_fable', 0.55), ('bm_lewis', 0.45)], speed=1.04, semis=-0.4, tone='herald'),
 }
-SQUEAK = 1.33   # the sped-up voice: a third faster, about five semitones higher
+SQUEAK = 1.75   # the squeaky sped-up voice: said a little slowly (0.8), then sped up 1.75 times: 1.4 times quicker, nearly 10 semitones higher
 
 def bq(x, kind, f, q=0.707):
     b, a = ss.butter(2, f / (SR / 2), kind) if kind in ('low', 'high') else ss.butter(2, [f[0] / (SR / 2), f[1] / (SR / 2)], 'band')
@@ -94,7 +94,7 @@ class Voice:
     def speak(self, text, role='narrator', voice=None, night=0.0, side_pan=0.0):
         if role == 'char':
             st = self.k.get_voice_style(voice) if voice else self.nstyle
-            a, sr = self.k.create(text, voice=st, speed=1.0, lang='en-us' if (voice or 'a')[0] == 'a' else 'en-gb')
+            a, sr = self.k.create(text, voice=st, speed=0.8, lang='en-us' if (voice or 'a')[0] == 'a' else 'en-gb')
             x = ss.resample_poly(np.asarray(a, np.float32), SR, sr).astype(np.float32)
             return char(x, float(night), float(side_pan))
         a, sr = self.k.create(text, voice=self.nstyle, speed=self.N['speed'], lang='en-gb')
