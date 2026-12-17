@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 (later): iPhone-style emojis and Instagram-Live hearts
+
+Rellz: "That's are android make the emojis hearts like instagram live and iPhone so basically many hearts burts and sometimes one or multiple and use realistic iPhone emojis". The 3D set from earlier tonight is gone (it read as Android). New shared `iemoji.js` draws the emojis in the glossy iPhone style (a warm sphere lit from above, a shine across the top, shading round the lower edge, glossy tears and hearts; Apple's own pictures are licensed only for Apple devices, so these are drawn here in that style): tears of joy, rolling laughing, screaming, mind-blown, heart eyes, skull, fire, 100, eyes and glossy hearts in seven colours. And Instagram-Live hearts rise up the right side (left of the like column) with every caption, sometimes one, sometimes a few, sometimes a burst of 9 to 15, plus the odd heart or little burst every few seconds between captions; each pops in, sways up and fades. The cliffhanger's reaction storm has hearts and heart eyes too. Looks only, their own dice.
+
 ## 2026-12-17: reaction emojis that look real
 
 Rellz: "Make emojis look realistic and like iPhone emojis". The reaction faces that float up during a Short and in the cliffhanger's reaction storm (fun.js `drawFace`, the same file in all three games) are now glossy 3D emoji pictures with a soft shadow down and right from the sun, instead of flat cartoon drawings: Microsoft's Fluent Emoji 3D (MIT licence, `emoji/`, licence in `emoji/LICENSE-fluentui-emoji.txt`), the open set closest to Apple's look (Apple's own emoji are licensed only for Apple devices). Laughing, rolling-on-the-floor, screaming, mind-blown, skull, fire and 100. A missing picture falls back to the old drawing. Looks only.

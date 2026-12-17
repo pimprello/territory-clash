@@ -62,7 +62,7 @@ class Cliff {
     // (fun.js's faces; positions from the seed; kept left of the like/comment column)
     if (!this._faces) {
       let h = (this.seed ^ 0xFACE5) >>> 0; const R = () => { h ^= h << 13; h >>>= 0; h ^= h >>> 17; h ^= h << 5; h >>>= 0; return h / 4294967296; };
-      const kinds = ['shock', 'laugh', 'skull', 'fire', 'shock', 'laugh'];
+      const kinds = ['shock', 'heart', 'laugh', 'love', 'skull', 'heart', 'fire', 'laugh'];   // (2026-12-17: hearts and heart-eyes too, iemoji.js)
       this._faces = Array.from({ length: 16 }, (_, i) => ({ at: 0.15 + i * 0.12 + R() * 0.1, x: 110 + R() * 730, r: 24 + R() * 18, k: kinds[i % kinds.length], sw: R() * 6.28 }));
     }
     try {

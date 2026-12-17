@@ -84,35 +84,15 @@ function drawEgg(g, x, y, t, s = 1) {
   g.restore();
 }
 
-// reaction faces. (2026-12-17, Rellz: "Make emojis look realistic and like iPhone emojis") drawn from emoji/*.png: Microsoft's
-// Fluent Emoji 3D (MIT licence, emoji/LICENSE-fluentui-emoji.txt), the glossy, lit, three-dimensional style closest to Apple's
-// (Apple's own set can't be used: it is Apple's and licensed only for its devices). A face whose picture is missing falls back to
-// the old cartoon drawing. Looks only, no dice: the laugh is sometimes the rolling-on-the-floor one, by where it floats
-const EMO = {}, EMO_FOR = { laugh: ['laugh', 'rofl'], shock: ['shock', 'mindblown'], shocked: ['shock', 'mindblown'], skull: ['skull'], fire: ['fire', 'hundred'], eyes: ['eyes'] };
-function emoImg(name) {
-  if (name in EMO) return EMO[name];
-  try { const { Image } = require('canvas'), im = new Image(); im.src = require('fs').readFileSync(require('path').join(__dirname, 'emoji', name + '.png')); EMO[name] = im.width ? im : null; } catch (e) { EMO[name] = null; }
-  return EMO[name];
-}
-// a dark copy of a picture, for its shadow (made once per picture)
-const EMO_SH = new Map();
-function emoShadow(im) {
-  let c = EMO_SH.get(im); if (c) return c;
-  const { createCanvas } = require('canvas'); c = createCanvas(im.width, im.height); const x = c.getContext('2d');
-  x.drawImage(im, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#0B0602'; x.fillRect(0, 0, im.width, im.height);
-  EMO_SH.set(im, c); return c;
-}
+// reaction faces. (2026-12-17, Rellz: "Make emojis look realistic and like iPhone emojis", then "That's are android make the
+// emojis hearts like instagram live and iPhone ... use realistic iPhone emojis") drawn by iemoji.js in the glossy iPhone style
+// (Apple's own pictures are licensed only for Apple's devices); a face it doesn't know falls back to the old cartoon drawing.
+// Looks only, no dice: a laugh is sometimes the rolling one, a shock sometimes mind-blown, a fire sometimes a 100, by where it floats
+const IE = (() => { try { return require('./iemoji.js'); } catch (e) { return null; } })();
+const EMO_FOR = { laugh: ['laugh', 'rofl', 'laugh'], shock: ['shock', 'mindblown'], shocked: ['shock', 'mindblown'], skull: ['skull'], fire: ['fire', 'hundred', 'fire'], eyes: ['eyes'], love: ['hearteyes'], heart: ['heart_red', 'heart_pink'] };
 function drawFace(g, kind, x, y, r) {
-  const vs = EMO_FOR[kind], im = vs && emoImg(vs[(Math.round(Math.abs(x) * 0.37) + Math.round(r)) % vs.length]);
-  if (im) {
-    const s = r * 2.35;
-    g.save();
-    g.globalAlpha *= 0.3; g.drawImage(emoShadow(im), x - s / 2 + r * 0.12, y - s / 2 + r * 0.2, s, s);   // its shadow, down and right from the sun
-    g.restore(); g.save();
-    g.drawImage(im, x - s / 2, y - s / 2, s, s);
-    g.restore();
-    return;
-  }
+  const vs = EMO_FOR[kind];
+  if (IE && vs && IE.draw(g, vs[(Math.round(Math.abs(x) * 0.37) + Math.round(r)) % vs.length], x, y, r)) return;
   g.save(); g.translate(x, y); g.lineWidth = 3; g.strokeStyle = '#1F1300'; g.lineJoin = 'round'; g.lineCap = 'round';
   if (kind === 'skull') {
     g.beginPath(); g.arc(0, -3, r * 0.85, Math.PI * 0.9, Math.PI * 2.1); g.lineTo(r * 0.5, r * 0.75); g.lineTo(-r * 0.5, r * 0.75); g.closePath();
@@ -144,7 +124,7 @@ function create(o = {}) {
   const on = o.on !== false && !o.extrasOnly, seed = o.seed >>> 0, R = rng(stir(seed ^ 0xF00D)), font = o.font || ((s, w = 800) => `${w} ${s}px sans-serif`);
   const box = Object.assign({ x0: 120, y0: 520, x1: 960, y1: 1320 }, o.box || {});
   const words = Object.assign({}, WORDS, o.words || {}), maxCaps = o.maxCaps ?? 4, capGap = o.capGap ?? 7, minRank = o.minRank ?? 2;
-  const cues = o.cues || [], caps = [], bubbles = [];
+  const cues = o.cues || [], caps = [], bubbles = [], hearts = [], ambient = new Map();
   let seen = 0, lastCap = -99, quiet = false;
   const used = {};
   // (the old on-screen duck: its dice still roll, so everything after them rolls as before; it is never drawn: eggs.js hides the
@@ -185,9 +165,12 @@ function create(o = {}) {
     const y = box.y0 + (box.y1 - box.y0) * (0.28 + R() * 0.3), rot = (R() < 0.5 ? -1 : 1) * (0.06 + R() * 0.07);
     const sl = STING[c.kind] || [], sting = sl.length ? sl[Math.floor(R() * sl.length)] : null;
     caps.push({ t: c.t, kind: c.kind, text, y, rot, col: BURST[c.kind] || '#FBBF24', sting });
-    const kinds = c.kind === 'titan' || c.kind === 'void' ? ['skull', 'shock', 'skull', 'laugh'] : c.kind === 'streak' || c.kind === 'spell' ? ['fire', 'shock', 'fire', 'laugh'] : ['laugh', 'skull', 'laugh', 'shock'];
+    const kinds = c.kind === 'titan' || c.kind === 'void' ? ['skull', 'shock', 'skull', 'laugh'] : c.kind === 'streak' || c.kind === 'spell' ? ['fire', 'shock', 'love', 'laugh'] : ['laugh', 'skull', 'love', 'shock'];
     const n = 3 + Math.floor(R() * 3);
     for (let i = 0; i < n; i++) bubbles.push({ t: c.t + 0.1 + i * 0.22 + R() * 0.1, kind: kinds[i % kinds.length], x: 118 + R() * 46, sway: R() * 6.28, r: 21 + R() * 7 });
+    // (2026-12-17) Instagram-Live hearts up the right side with it: sometimes one, sometimes a few, sometimes a whole burst (their own
+    // dice, from the caption's time: the fun layer's dice roll as before)
+    if (IE) { const hh = (Math.round(c.t * 1000) ^ seed ^ 0x4EA27) >>> 0, q = (hh % 100) / 100, hn = q < 0.3 ? 1 : q < 0.65 ? 3 + (hh >>> 8) % 3 : 9 + (hh >>> 9) % 7; hearts.push(...IE.burst(c.t + 0.05, hn, 740, 1470, hh)); }
   }
 
   function drawCaption(g, c, tv) {
@@ -270,6 +253,16 @@ function create(o = {}) {
         drawFace(g, b.kind, b.x + Math.sin(b.sway + k * 7) * 12, 1290 - 400 * ease(k), b.r * (0.7 + 0.3 * back(Math.min(1, k * 5))));
       }
       g.globalAlpha = 1;
+      if (IE) {
+        // between captions, the odd heart or a little burst every few seconds, like viewers tapping on a live stream
+        for (let i = Math.max(1, Math.floor(tv / 3.2) - 1); i <= Math.floor(tv / 3.2); i++) {
+          if (ambient.has(i)) continue;
+          const hh = (i * 2654435761 ^ seed ^ 0x11FE) >>> 0, q = (hh % 100) / 100;
+          ambient.set(i, q < 0.25 ? [] : IE.burst(i * 3.2 + ((hh >>> 7) % 100) / 50, q < 0.7 ? 1 : 2 + (hh >>> 11) % 3, 740, 1470, hh));
+        }
+        IE.drawHearts(g, hearts, tv); for (const [, hs] of ambient) IE.drawHearts(g, hs, tv);
+        g.globalAlpha = 1;
+      }
       for (const c of caps) drawCaption(g, c, tv);
       g.restore();
     },
