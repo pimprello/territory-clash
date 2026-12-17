@@ -79,3 +79,9 @@ The light over the battlefield (`atmos.js`, the same file in all three games; Re
 
 - **`intro.style`**: which intro opens every Short (`intros.js`, the same file in all three games): `banners` (Army Clash: war banners and crossed swords), `tarot` (Tower Clash: tarot cards and a crystal ball), `map` (Territory Clash: a war map and wax seals), or `lightning` (the old electric face-off in `faceoff.js`). `INTRO_STYLE=<name>` overrides it for a test.
 - **`post.shade`** `{ on, relief, ao, motion }` (defaults `true`, 0.5, 0.45, 0.5): the shader pass at the start of `post.js`: relief lighting from the sun on the upper left, ambient occlusion, and motion blur (0 = none, 1 = the last frame weighs as much as this one). `SHADE=0` turns it off for a test.
+
+## `long.one.style`, `long.one.scale` (2026-12-17)
+
+- **`long.one.style`**: `cinema` (default): the long as one film (`cinema.js`: its own camera over the 4K battle, letterbox, a day passing from dawn to night, film titles, chapter titles, story subtitles, a war table map in the corner, the ending and credits); `broadcast`: the old broadcast layout (`broadcast.js`) with COMING UP and the title card. `LONG_STYLE=` overrides it for a test.
+- **`long.one.scale`**: how big the battle is drawn for the film (2 = 4K, so the camera can crop a sharp 1080p view out of it). Only the camera's view is drawn each frame.
+- Tests: `CINE_STILLS=2,10.5,30` saves those moments of the film (video seconds) as pictures in `out/`.

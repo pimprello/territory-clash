@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-17: the long as one film (cinema.js)
+
+Rellz: "Fix longs, change the whole structure of the video, it shouldn't be a compilation. It should be 1 very long landscape video with a storyline and cinematic throughout. Add 4 unique ideas to visually improve longs and make them unique from shorts and then execute all".
+
+- **One film, start to finish** (new shared `cinema.js`, the same file in all three games; `rules.long.one.style` `cinema`, `broadcast` = the old layout): the long is no longer a broadcast with panels round a window, a COMING UP montage and a title card. It is one full-screen 16:9 film of the whole war: it opens on its own titles over the battlefield, tells the war in chapters, ends on its result and its credits, and the end screen sits over the battlefield after the war (`afterWar` in long.js). The chapters in the description still come from the film's chapters.
+- **4K, filmed by its own camera**: the battle is drawn at 4K (`rules.long.one.scale` 2) and the film's camera crops a landscape view out of it, so the picture is sharp at 1080p even in close. Only what the camera sees is drawn (each render.js calls `BC.begin` before a frame: the camera moves and the vertical canvas is clipped to its view; every 12th frame is drawn whole for the war table). Measured: a frame costs about what the broadcast's did at 1x. The games' own vertical cameras stay wide for the film (their state is put back after each frame, so the directors' slow motion and pacing are unchanged).
+- **The four ideas**:
+  1. **The camera crew (cinemascope)**: an establishing crane over the whole field under the opening titles; a steady tracking shot on the fiercest fighting (Army: the director's hotspot; Tower: the densest knot of attackers; Territory: its planned close shots, else the armies on the march), followed with weight and a dead zone; slow push-ins on the big moments; the wide shot under each chapter's title and for the ending; 2.39:1 letterbox bars that open like a curtain, close in a little for big moments and more for the ending.
+  2. **A day passes**: the war starts at dawn (rose light, haze from the upper left), runs through the day into a golden evening and dusk, and the last act is fought in a blue night with firelight round the fighting.
+  3. **The storyteller**: film titles instead of cards: CHANNEL PRESENTS, the war's title and its stakes over the opening crane; CHAPTER II with its name and real numbers at each phase; the story in subtitles in the lower bar (opening lines, what just happened, the halfway point, each chapter's recap, the sun setting, night falling); the ending as a last scene (the winner's title) and end credits rolling with the war's cast and true totals.
+  4. **The war table**: a small living map of the whole battlefield in the top corner (a real picture of it, refreshed five times a second) with the camera's view marked on it, the balance of power under it, the chapter and the clock.
+- The long's thumbnail uses a clean frame of the film (no titles, bars or map), kept by cinema.js at the moment render.js picks (`long-thumb.png`). New description text for the film (`ONE[...].story` in long.js).
+- Safety: a film frame that fails goes out as the plain picture (logged once), and if the film fails to render, long.js makes its second try the broadcast way, so a long still goes out.
+- Tests: `CINE_STILLS=2,10.5,30` saves those moments of the film as pictures in out/.
+
 ## 2026-12-17 (night): a different intro for each channel, and the shader pass
 
 Rellz: "Improve all intros they all like same make each channel have a different type and make it look better not just the boring lightning. Also make all games more realistic add a shader mod to make it a more realistic game like 3d hd graphics and smoother real life animations".

@@ -25,6 +25,11 @@ const GAME = process.env.LONG_GAME || ['army-clash', 'tower-clash', 'territory-c
 const readJsonl = f => { try { return fs.readFileSync(path.join(ROOT, f), 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l); } catch (e) { return null; } }).filter(Boolean); } catch (e) { return []; } };
 const LONGS = readJsonl('longs.jsonl'), NLONG = process.env.LONG_N ? Number(process.env.LONG_N) : LONGS.length, POSTED = readJsonl('videos.jsonl').length;
 const N = Number(process.env.BATTLES || L.battles || 7);
+// (2026-12-17, Rellz: "it shouldn't be a compilation. It should be 1 very long landscape video with a storyline and cinematic
+// throughout") the long as one film (cinema.js): drawn at 4K and filmed by its own camera, it opens on its own titles, so no COMING UP
+// montage and no title card before it; the end screen sits over the battlefield after the war. rules.long.one.style 'broadcast' =
+// the broadcast layout as before (and the second try of a film that failed to render is made the old way, so a long still goes out)
+let CINEMA = (process.env.LONG_STYLE || (L.one || {}).style || 'cinema') === 'cinema';
 const FONT = '"Barlow Condensed", "Arial Narrow", Arial, sans-serif';
 const font = (size, weight = 800, italic = true) => `${italic ? 'italic ' : ''}${weight} ${size}px ${FONT}`;
 const INK = '#05070D', WHITE = '#F4F6FB', GOLD = '#FFD23F';
@@ -331,7 +336,8 @@ function spacedText(g, text, x, y, fill) { g.textAlign = 'center'; if ('letterSp
 function drawOutro(g, t, metas, T = 12, o = {}) {
   const W = 1920, H = 1080, cl = x => Math.max(0, Math.min(1, x));
   g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.textBaseline = 'middle';
-  burst(g, W, H, W / 2, H / 2, t * 0.04, t * 2.2);
+  if (o.bg) { const z = 1.04 - 0.04 * Math.min(1, t / T); g.drawImage(o.bg, W / 2 - W * z / 2, H / 2 - H * z / 2, W * z, H * z); }
+  else burst(g, W, H, W / 2, H / 2, t * 0.04, t * 2.2);
   const head = o.head || 'HOW MANY DID YOU GET RIGHT?', hp = back((t - 0.05) / 0.35);
   if (hp > 0.01) {
     g.save(); g.globalAlpha = cl(t / 0.2); g.translate(W / 2, 140); g.scale(hp, hp); fit(g, head, 1500, 104); g.textAlign = 'center';
@@ -385,6 +391,14 @@ function drawOutro(g, t, metas, T = 12, o = {}) {
     spacedText(g, G.name, W / 2, 960, WHITE); g.restore();
   }
   if (t > T - 0.5) { g.fillStyle = `rgba(0,0,0,${cl((t - (T - 0.5)) / 0.5)})`; g.fillRect(0, 0, W, H); }
+}
+// (cinema) the battlefield after the war, for the end screen: the battle's last frame, out of focus, darkened and cooled to night
+async function afterWar(file) {
+  const f = path.join(WORK, 'last.png');
+  if (!sh('ffmpeg', ['-v', 'error', '-y', '-sseof', '-0.3', '-i', file, '-frames:v', '1', '-vf', 'scale=480:270,gblur=sigma=6,scale=1920:1080:flags=bicubic,eq=brightness=-0.16:saturation=0.8', f])) return null;
+  const img = await loadImage(f), c = createCanvas(1920, 1080), g = c.getContext('2d'); g.drawImage(img, 0, 0, 1920, 1080);
+  const v = g.createRadialGradient(960, 540, 200, 960, 540, 1150); v.addColorStop(0, 'rgba(8,12,30,0.25)'); v.addColorStop(1, 'rgba(0,0,0,0.75)'); g.fillStyle = v; g.fillRect(0, 0, 1920, 1080);
+  return c;
 }
 // a still of the settled outro (tests, previews)
 function outroCard(metas, o = {}) { const c = createCanvas(1920, 1080), g = c.getContext('2d'); drawOutro(g, 2, metas, 12, o); return c.toBuffer('image/png'); }
@@ -565,6 +579,7 @@ const ONE = {
     ask: m => { const [a, b] = ((m.long1 || {}).sides || ['RED', 'BLUE']).map(tcase); return `👇 Who wins: ${a} or ${b}? Pick a side before you watch and comment it!`; },
     first: m => { const l = m.long1 || {}, [a, b] = (l.sides || ['RED', 'BLUE']).map(tcase), mins = Math.max(1, Math.round((m.seconds || 300) / 60)); return `⚔️ ${a} vs ${b}: who would win? A full ${mins}-minute army battle simulation, ${l.waves || 5} waves of reinforcements each, no cuts.`; },
     hook: m => `One battle, start to finish, with no cuts: two armies throw wave after wave of reinforcements at each other until one of them has nothing left. Watch the strength graph and the phase timeline to see the war swing. Comment who you think wins BEFORE the end!`,
+    story: m => { const l = m.long1 || {}, [a, b] = (l.sides || ['RED', 'BLUE']).map(tcase); return `One war, filmed like a movie from dawn to night with no cuts: ${a} against ${b}, ${l.waves || 5} waves of reinforcements, a new chapter with every wave. The camera follows the fiercest fighting, the map in the corner shows the whole battlefield, and the light falls as the war goes on. Comment who you think wins BEFORE the end!`; },
     thumb: m => ({ big: 'THE FULL WAR', mid: `${(m.long1 || {}).waves || 10} WAVES EACH`, q: 'WHO WINS?' }),
     tags: ['army battle', 'battle simulation', 'army simulation', 'who wins', 'army clash', 'epic battle', 'full battle', 'long battle', 'war simulation', 'strategy game', 'clash game', 'clash universe', 'battle simulator', 'army vs army', 'who would win', 'war game', 'simulation battle'],
     hashtags: '#armyclash #battlesimulation #whowouldwin',
@@ -579,6 +594,7 @@ const ONE = {
     ask: m => `👇 Does the base survive all ${(m.long1 || {}).waves || 28} waves? Call it before you watch and comment it!`,
     first: m => { const l = m.long1 || {}; return `🏰 Will the base survive? A full tower defense battle: ${l.waves || 28} waves in ${(l.phases || []).length || 4} acts against ${tcase(l.boss || 'the boss')} and more, start to finish with no cuts.`; },
     hook: m => { const l = m.long1 || {}; return `One siege, start to finish, with no cuts: ${l.waves || 28} waves in ${(l.phases || []).length || 4} acts, a boss at the end of every act and the biggest one last. The defenders build, upgrade and rebuild between waves; the attackers keep coming. Watch the strength graph and the timeline to see it swing. Will the base survive? Comment BEFORE the end!`; },
+    story: m => { const l = m.long1 || {}; return `One siege, filmed like a movie from dawn to night with no cuts: ${l.waves || 28} waves in ${(l.phases || []).length || 4} chapters, a boss at the end of every one and the biggest last. The camera stays on the fighting, the map in the corner shows the whole base, and night falls on the last act. Comment if you think the base holds BEFORE the end!`; },
     thumb: m => ({ big: `${(m.long1 || {}).waves || 28} WAVES`, mid: 'ONE BASE', q: 'WILL IT SURVIVE?' }),
     tags: ['tower defense', 'tower defence', 'will the base survive', 'tower clash', 'battle simulation', 'strategy game', 'long siege', 'boss battle', 'full battle', 'tower defense full game', 'clash game', 'clash universe', 'tower defense game', 'base defense', 'wave defense', 'siege', 'td game'],
     hashtags: '#towerdefense #towerclash #willthebasesurvive',
@@ -593,6 +609,7 @@ const ONE = {
     ask: m => `👇 Which kingdom rules the island at the end? Pick one before you watch and comment it!`,
     first: m => { const l = m.long1 || {}, k = (l.sides || []).length || 4; return `👑 ${k} kingdoms, 1 island: who would win? A full map war simulation, start to finish with no cuts, until one kingdom rules the island.`; },
     hook: m => { const l = m.long1 || {}; return `One war, start to finish, with no cuts: ${(l.sides || []).length || 5} kingdoms fight over one island of ${l.cells || 36} holds until only one is left standing, or the war ends. Every time a kingdom falls, a new chapter starts. Watch the land graph and the rankings to see the borders swing. Who rules the island at the end? Comment BEFORE it's over!`; },
+    story: m => { const l = m.long1 || {}; return `One war for the island, filmed like a movie from dawn to night with no cuts: ${(l.sides || []).length || 4} kingdoms fight for ${l.cells || 36} holds, and every time a kingdom falls a new chapter begins. The camera follows the fighting, the map in the corner shows the whole island, and night falls on the last stand. Comment who you think rules at the end BEFORE you finish!`; },
     thumb: m => ({ big: `${((m.long1 || {}).sides || []).length || 5} KINGDOMS`, mid: 'ONE ISLAND', q: 'WHO RULES?' }),
     tags: ['territory war', 'territory clash', 'map game', 'kingdom war', 'conquest', 'who wins', 'strategy game', 'map conquest', 'full war', 'long battle', 'clash game', 'clash universe', 'map conquest game', 'kingdom simulator', 'territory war game', 'island war', 'empire simulator'],
     hashtags: '#territoryclash #mapgame #whowouldwin',
@@ -626,11 +643,12 @@ function renderOne() {
   const O = ONE[GAME];
   for (let attempt = 0; attempt < 2; attempt++) {
     const seed = hash(NLONG * 1000 + 4242 + attempt * 7919) % 2147483647;
-    const env = { ...process.env, ...O.env(), SEED: String(seed), LONG: '1', LONG_ONE: '1', SCALE: '1' };
+    if (attempt > 0 && CINEMA && !process.env.LONG_STYLE) { CINEMA = false; console.log('::warning title=Long-form::the film failed to render: the second try is made the broadcast way'); }
+    const env = { ...process.env, ...O.env(), SEED: String(seed), LONG: '1', LONG_ONE: '1', SCALE: String(CINEMA ? ((L.one || {}).scale ?? 2) : 1), LONG_STYLE: CINEMA ? 'cinema' : 'broadcast' };
     if (GAME === 'army-clash' && !process.env.SPECIAL) Object.assign(env, pickArmyLineUp(env, attempt));
     if (process.env.LONG_PICK_ONLY === '1') { console.log(`LONG_PICK ${env.SPECIAL || '-'} x${env.LONG_MUL || 1}`); process.exit(0); }
     console.log(`\n=== the long battle: seed ${seed}${attempt ? ' (retry)' : ''}${env.SPECIAL ? `, ${env.SPECIAL}` : ''}${env.LONG_MUL ? ` (bottom army x${env.LONG_MUL})` : ''} ===`);
-    for (const f of [G.file, 'meta.json', 'thumb.jpg']) fs.rmSync(path.join(OUT, f), { force: true });
+    for (const f of [G.file, 'meta.json', 'thumb.jpg', 'long-thumb.png']) fs.rmSync(path.join(OUT, f), { force: true });
     if (sh('node', ['render.js'], { cwd: ROOT, env }) && fs.existsSync(path.join(OUT, G.file)) && fs.existsSync(path.join(OUT, 'meta.json'))) {
       fs.renameSync(path.join(OUT, G.file), path.join(WORK, 'battle.mp4'));
       fs.renameSync(path.join(OUT, 'meta.json'), path.join(WORK, 'battle.json'));
@@ -716,8 +734,11 @@ async function thumbOne(m, info) {
   try {
     // (an even, busy moment from early in the battle, so the picture never hints at who wins; else the busiest moment)
     const at = L1.thumbAt != null ? L1.thumbAt : L1.peak != null ? L1.peak : (m.seconds || 60) * 0.3, f = path.join(WORK, 'peak.png');
+    // (cinema) the film keeps a clean frame of that moment (no titles, bars or map over it): render.js writes it as long-thumb.png
+    const clean = path.join(OUT, 'long-thumb.png');
+    if (CINEMA && fs.existsSync(clean)) { sh('ffmpeg', ['-v', 'error', '-y', '-i', clean, '-vf', 'eq=saturation=1.28:contrast=1.07', f]); img = await loadImage(fs.existsSync(f) ? f : clean); }
     // (2026-12-06) a touch more colour and contrast, so it pops in the feed
-    if (sh('ffmpeg', ['-v', 'error', '-y', '-ss', at.toFixed(2), '-i', path.join(WORK, 'battle.mp4'), '-frames:v', '1', '-vf', `${A ? `crop=${A.w}:${A.h}:${A.x}:${A.y},` : ''}eq=saturation=1.28:contrast=1.07`, f])) img = await loadImage(f);
+    else if (sh('ffmpeg', ['-v', 'error', '-y', '-ss', at.toFixed(2), '-i', path.join(WORK, 'battle.mp4'), '-frames:v', '1', '-vf', `${A ? `crop=${A.w}:${A.h}:${A.x}:${A.y},` : ''}eq=saturation=1.28:contrast=1.07`, f])) img = await loadImage(f);
   } catch (e) { img = null; }
   if (img) {
     const s = 600, cx = 930, cy = 372, r = 0.05, iw = s, ih = Math.round(s * img.height / img.width);
@@ -777,14 +798,14 @@ async function mainOne() {
   const m = process.env.LONG_REUSE && fs.existsSync(path.join(WORK, 'battle.json')) ? JSON.parse(fs.readFileSync(path.join(WORK, 'battle.json'), 'utf8')) : renderOne();
   const L1 = m.long1 || {}, segs = [];
   // 0. COMING UP: three of the war's own big moments, never the result (comingUp above)
-  try { const cu = comingUp(m, path.join(WORK, 'battle.mp4'), probe(path.join(WORK, 'battle.mp4'))); if (cu) { segs.push(cu); console.log(`Coming up: ${probe(cu).toFixed(1)} s`); } } catch (e) { console.log(`::warning title=Long-form::coming up skipped (${e.message})`); }
+  if (!CINEMA) try { const cu = comingUp(m, path.join(WORK, 'battle.mp4'), probe(path.join(WORK, 'battle.mp4'))); if (cu) { segs.push(cu); console.log(`Coming up: ${probe(cu).toFixed(1)} s`); } } catch (e) { console.log(`::warning title=Long-form::coming up skipped (${e.message})`); }
   // 1. the title card (nothing cut from the vertical Shorts frame)
   const big = (O.thumb(m) || {}).big || 'ONE BATTLE';
   const info = { kicker: 'ONE BATTLE · NO CUTS · THE FULL ENDING', big: GAME === 'tower-clash' ? `THE ${L1.waves || ''}-WAVE SIEGE`.replace('THE -WAVE', 'THE') : GAME === 'territory-clash' ? 'THE WAR FOR THE ISLAND' : 'THE FULL WAR',
     sides: (L1.sides || []).map(x => String(x).toUpperCase()), cols: L1.cols || m.colors || [], q: (O.thumb(m) || {}).q || 'WHO WINS?',
     chips: [GAME === 'tower-clash' ? `${L1.waves || 0} WAVES` : GAME === 'territory-clash' ? `${(L1.sides || []).length} KINGDOMS` : `${L1.waves || 0} WAVES EACH`, (np => `${np} PHASE${np === 1 ? '' : 'S'}`)((L1.phases || []).length || 1), (mn => `${mn} MINUTE${mn === 1 ? '' : 'S'}`)(Math.max(1, Math.round((L1.T || 60) / 60)))] };
   const tt = path.join(WORK, 'title.mp4'); let ttOk = false;
-  try { ttOk = await oneTitleCard(info, tt); } catch (e) { console.log(`::warning title=Long-form::title card failed (${e.message})`); }
+  if (!CINEMA) try { ttOk = await oneTitleCard(info, tt); } catch (e) { console.log(`::warning title=Long-form::title card failed (${e.message})`); }
   if (ttOk) segs.push(tt);
   const off = segs.reduce((a, f) => a + probe(f), 0);
   // 2. the battle
@@ -793,6 +814,7 @@ async function mainOne() {
   // 3. the outro (end-screen room)
   const outro = path.join(WORK, 'outro.mp4'), oWav = path.join(WORK, 'outro.wav'), oo = { head: 'DID YOU CALL IT?', sub: 'Comment who you picked ⬇', next: `NEXT ${GAME === 'tower-clash' ? 'SIEGE' : 'WAR'} IN ${L.everyDays || 3} DAYS` };
   writeMix(oWav, 12, [['impact', 0.05, 0.5], ['whoosh', 0.5, 0.3], ['pop', 0.82, 0.36], ['tada', 0.3, 0.32], ['sparkle', 0.7, 0.2]], 0.3, 1.5);
+  if (CINEMA) try { oo.bg = await afterWar(path.join(WORK, 'battle.mp4')); } catch (e) { oo.bg = null; }
   let oOk = false; try { oOk = await outroVideo([m], oWav, outro, 12, oo); } catch (e) { oOk = false; }
   if (oOk) segs.push(outro);
   // 4. one file, encoded once (the parts are decoded and joined, so they never need to match)
@@ -803,7 +825,7 @@ async function mainOne() {
   // outro mastered as one, at -14 LUFS with the peaks under -1.5 dBTP (the picture is copied, not re-encoded)
   { const mr = require('./master.js').mp4(final); console.log(mr.ok ? `Master: ${mr.before.I.toFixed(1)} LUFS, peak ${mr.before.TP.toFixed(1)} dBTP -> -14 LUFS` : 'Master: skipped (the joined sound is kept)'); }
   // chapters: YouTube wants 0:00 first, three or more, each at least 10 s
-  const ch = [{ at: 0, name: 'Intro: the stakes' }];
+  const ch = [{ at: 0, name: CINEMA ? 'The opening' : 'Intro: the stakes' }];
   const endAll = off + bDur + (oOk ? probe(outro) : 0);   // (the result's chapter runs on into the outro)
   for (const c of L1.chapters || []) {
     const at = off + c.at, name = c.name === 'The result' ? 'The result' : `${tcase(c.name)}`;
@@ -825,7 +847,7 @@ async function mainOne() {
   const description = [
     ...(O.first ? [O.first(m), ''] : []),
     ...(O.ask ? [O.ask(m), ''] : []),
-    `🏆 ${O.hook(m)}`,
+    `🏆 ${CINEMA && O.story ? O.story(m) : O.hook(m)}`,
     '',
     '⏱️ Chapters',
     ...chapters,
