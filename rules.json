@@ -202,7 +202,7 @@
     "hour": 14,
     "battles": 7,
     "format": "one",
-    "one": {
+    "one": { "style": "cinema", "scale": 2,
       "outroSeconds": 9,
       "calls": 7,
       "shots": 10,

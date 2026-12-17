@@ -54,6 +54,9 @@ const WAKE_S = (rules.wake || {}).on !== false && !LONG_ONE0 ? ((rules.wake || {
 // bigger island, about six minutes), drawn as a 1920x1080 broadcast (broadcast.js): the island in the middle, the kingdoms ranked
 // down the left, the land-share graph and the war's news on the right, a phase each time a kingdom falls, and the result
 const LONG1 = process.env.LONG === '1' && process.env.LONG_ONE === '1', LG1 = (rules.long || {}).one || {};
+// (2026-12-17, Rellz: "it shouldn't be a compilation ... 1 very long landscape video with a storyline and cinematic throughout")
+// the long as one film (cinema.js, rules.long.one.style 'cinema'; 'broadcast' = the old broadcast layout)
+const CINE1 = LONG1 && (process.env.LONG_STYLE || LG1.style || 'cinema') === 'cinema';
 const OUTRO_S = LONG1 ? (LG1.outroSeconds || 9) : VID.outroSeconds || 3;
 const OUT = path.join(__dirname, 'out');
 const { createCanvas } = require('canvas');
@@ -389,8 +392,24 @@ async function main() {
       bcPhases.push({ name: left === 2 ? 'THE FINAL TWO' : `${NUM[left] || left} KINGDOMS LEFT`, sub: `${hc.K[e.k].name.toUpperCase()} HAS FALLEN`, t0: e.t }); });
     bcPhases.forEach((ph, i) => { ph.t1 = i < bcPhases.length - 1 ? bcPhases[i + 1].t0 : BC_T; });
     const pal = i => E.PALETTES[s.K[i].colour] || {};
-    BC = require('./broadcast.js').create({ game: 'territory-clash', src: { W, H, RS }, arena: [60, 452, 960, 1048], phases: bcPhases, T: BC_T,
-      sides: s.K.map((k, i) => ({ name: (k.short || k.name).toUpperCase(), col: pal(i).c })), listTitle: 'THE KINGDOMS', graphTitle: 'WHO HOLDS THE LAND' });
+    const bcSides = s.K.map((k, i) => ({ name: (k.short || k.name).toUpperCase(), col: pal(i).c }));
+    if (CINE1) {
+      // (cinema.js) the film's camera is the only camera: the island is drawn whole and still (no close shots of its own), and the
+      // film's camera goes where the vertical one would have gone in close (the big moments: SHOTS, shotAt), else follows the
+      // armies on the march, weighted by their size
+      const focus = () => {
+        const sa = typeof shotAt === 'function' ? shotAt(s.t) : null;
+        if (sa) return sa.c.cell != null ? DR.mapPt(s.cells[sa.c.cell]) : DR.mapPt(sa.c.xy);
+        let x = 0, y = 0, w = 0;
+        for (const q of s.streams) { const n = q.packets.length + q.left; if (n <= 0 || !q.path || q.path.length < 2) continue; const a = q.path[0], b = q.path[q.path.length - 1]; x += (a.x + b.x) / 2 * n; y += (a.y + b.y) / 2 * n; w += n; }
+        return w > 0 ? DR.mapPt({ x: x / w, y: y / w }) : null;
+      };
+      BC = require('./cinema.js').create({ game: 'territory-clash', src: { W, H, RS }, arena: [60, 452, 960, 1048], phases: bcPhases, T: BC_T, sides: bcSides, focus,
+        push: () => { const sa = typeof shotAt === 'function' ? shotAt(s.t) : null; return sa ? sa.a : 0; },
+        title: { kicker: `A WAR IN ${require('./cinema.js').chapters(bcPhases.length)}`, big: 'THE WAR FOR THE ISLAND', sub: s.K.map(k => (k.short || k.name).toUpperCase()).join(' · ') },
+        story: { open: [`AT DAWN, ${s.K.length} KINGDOMS WAKE ON ONE ISLAND`, `${s.cells.length} HOLDS. ONLY ONE KINGDOM WILL RULE THEM`], dusk: 'THE SUN IS SETTING ON THE ISLAND', night: 'NIGHT FALLS. THE WAR GOES ON BY TORCHLIGHT' } });
+    } else BC = require('./broadcast.js').create({ game: 'territory-clash', src: { W, H, RS }, arena: [60, 452, 960, 1048], phases: bcPhases, T: BC_T,
+      sides: bcSides, listTitle: 'THE KINGDOMS', graphTitle: 'WHO HOLDS THE LAND' });
     const mm = require('./broadcast.js').mmss, GOLDC = '#FFD23F';
     bcState = (mode, vt, hold) => {
       const t = mode === 'window' ? 0 : Math.min(s.t, BC_T), st = { mode, vt, t, hold };
@@ -424,7 +443,8 @@ async function main() {
         const w = s.K[s.winner], left = s.cellsOf(s.winner).length;
         st.result = { at: bcResultAt, kicker: `AFTER ${mm(BC_T)} OF WAR`, text: `${(w.short || w.name).toUpperCase()} RULES!`, sub: s.how === 'conquest' ? 'THE LAST KINGDOM STANDING' : `THE MOST LAND WHEN THE WAR ENDED`, col: pal(s.winner).c,
           // (2026-12-07, UPGRADES R106) the totals as FINAL STATS tiles under the card
-          stats: [['HOLDS HELD', `${left}/${tot}`], ['LAND CHANGED HANDS', s.stat.captures], ['CAPITALS FELL', s.stat.capitals], ['KINGDOMS FELL', s.K.length - alive]] };
+          stats: [['HOLDS HELD', `${left}/${tot}`], ['LAND CHANGED HANDS', s.stat.captures], ['CAPITALS FELL', s.stat.capitals], ['KINGDOMS FELL', s.K.length - alive]],
+          cast: s.K.map((k, i) => [(k.name || k.short).toUpperCase(), i === s.winner ? 'RULES THE ISLAND' : s.out[i] != null ? `FELL AT ${mm(s.out[i])}` : 'STILL STANDING']) };
       }
       return st;
     };
@@ -688,7 +708,7 @@ async function main() {
     // (the long's thumbnail: an even, busy moment early on, so the picture never hints at who rules at the end)
     if (LONG1 && s.t > Math.max(14, BC_T * 0.12) && s.t < BC_T * 0.45 && frameNo % 15 === 0 && !sa && !bcPhases.some(ph => s.t > ph.t0 - 0.5 && s.t < ph.t0 + 3.6)) {
       const live = s.K.map((_, i) => i).filter(i => s.out[i] == null), n = live.map(i => s.cellsOf(i).length), sc = (live.length >= 3 ? 1 : 0.5) * (Math.min(...n) / Math.max(1, ...n)) * (s.streams.length + 2);
-      if (sc > bcThumbSc) { bcThumbSc = sc; bcThumbVt = tv; } }
+      if (sc > bcThumbSc) { bcThumbSc = sc; bcThumbVt = tv; if (BC && BC.wantClean) BC.wantClean(); } }
     if (PK) for (let i = logAt; i < s.log.length; i++) {
       const e = s.log[i];
       if (e.kind === 'capture' || e.kind === 'capital') { pkCrowd.push({ t: tv, k: e.kind === 'capital' ? 2 : 1 }); if (!pkFirst && e.k2 != null) { pkFirst = true; pkCalls.push({ t: tv, kind: 'first' }); } }
@@ -708,13 +728,14 @@ async function main() {
     // the camera: the whole island, still, except in a shot (above), where it glides in on the moment and back out again
     const fp = sa ? (sa.c.cell != null ? DR.mapPt(s.cells[sa.c.cell]) : DR.mapPt(sa.c.xy)) : null;
     if (fp) cineFocus = fp;
-    const za = sa ? sa.a : 0, zc = sa ? (sa.c.pr >= 9 ? (CC.zoom ?? 1.6) : (CC.zoomSmall ?? 1.45)) : 1;
+    const za = sa && !CINE1 ? sa.a : 0, zc = sa ? (sa.c.pr >= 9 ? (CC.zoom ?? 1.6) : (CC.zoomSmall ?? 1.45)) : 1;   // (the film: its own camera goes in)
     camZ = Math.exp(Math.log(zc) * za); camX = W / 2 + ((fp ? fp.x : W / 2) - W / 2) * za; camY = H / 2 + ((fp ? fp.y : H / 2) - H / 2) * za;
     cineA = cn ? za : 0; const vigA = sa && !cn ? za * 0.55 : 0;
     // the island is shorter than the picture, so a close camera only pans sideways; up and down it keeps the island's middle a
     // little below the screen's middle, clear of the scoreboard at the top
     const isY = islandMid(), AY = 1075, lockY = isY - (AY - H / 2) / camZ, mixY = sa ? 0.35 : 0;
     const vx = Math.max(W / (2 * camZ), Math.min(W - W / (2 * camZ), camX)), vy0 = camZ > 1.01 ? lockY * (1 - mixY) + camY * mixY : camY, vy = Math.max(H / (2 * camZ), Math.min(H - H / (2 * camZ), vy0));
+    if (CINE1 && BC && BC.begin) BC.begin(ctx, frameNo / FPS);
     ctx.setTransform(RS * camZ, 0, 0, RS * camZ, RS * (W / 2 - vx * camZ), RS * (H / 2 - vy * camZ));
     DR.drawWorld(ctx, s, plan.theme, s.t, eggsAt(frameNo / FPS));
     // (the champions' speech bubbles: the world's own words, over the map, under the scoreboard and the screen's UI)
@@ -855,6 +876,8 @@ async function main() {
   { const more = [LONG1 ? '' : eggLine, FUN && FUN.on && FUN.guest ? FUN.guestLine() : ''].filter(Boolean).join('\n'); if (more) { const CTA = require('./seo.js').CTA; meta.description = (meta.description.includes(CTA) ? meta.description.replace(CTA, `${more}\n\n${CTA}`) : `${meta.description}\n\n${more}`).slice(0, 4900); } }
   if (FUN && FUN.on) meta.fun = FUN.meta();
   if (EGG) { meta.eggs = EGG.meta(); if (eggLine) meta.eggLine = eggLine; }
+  // (cinema.js) the long's thumbnail picture: a clean frame of the film at the moment picked above (long.js thumbOne)
+  if (LONG1 && BC && BC.clean && BC.clean()) { try { fs.writeFileSync(path.join(OUT, 'long-thumb.png'), BC.clean().toBuffer('image/png')); } catch (e) { /* the frame from the video instead */ } }
   fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));
   console.log(`Done in ${((Date.now() - t0) / 1000).toFixed(0)} s: "${meta.title}"`);
 }
