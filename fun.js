@@ -84,8 +84,35 @@ function drawEgg(g, x, y, t, s = 1) {
   g.restore();
 }
 
-// cartoon reaction faces (no emoji fonts needed)
+// reaction faces. (2026-12-17, Rellz: "Make emojis look realistic and like iPhone emojis") drawn from emoji/*.png: Microsoft's
+// Fluent Emoji 3D (MIT licence, emoji/LICENSE-fluentui-emoji.txt), the glossy, lit, three-dimensional style closest to Apple's
+// (Apple's own set can't be used: it is Apple's and licensed only for its devices). A face whose picture is missing falls back to
+// the old cartoon drawing. Looks only, no dice: the laugh is sometimes the rolling-on-the-floor one, by where it floats
+const EMO = {}, EMO_FOR = { laugh: ['laugh', 'rofl'], shock: ['shock', 'mindblown'], shocked: ['shock', 'mindblown'], skull: ['skull'], fire: ['fire', 'hundred'], eyes: ['eyes'] };
+function emoImg(name) {
+  if (name in EMO) return EMO[name];
+  try { const { Image } = require('canvas'), im = new Image(); im.src = require('fs').readFileSync(require('path').join(__dirname, 'emoji', name + '.png')); EMO[name] = im.width ? im : null; } catch (e) { EMO[name] = null; }
+  return EMO[name];
+}
+// a dark copy of a picture, for its shadow (made once per picture)
+const EMO_SH = new Map();
+function emoShadow(im) {
+  let c = EMO_SH.get(im); if (c) return c;
+  const { createCanvas } = require('canvas'); c = createCanvas(im.width, im.height); const x = c.getContext('2d');
+  x.drawImage(im, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#0B0602'; x.fillRect(0, 0, im.width, im.height);
+  EMO_SH.set(im, c); return c;
+}
 function drawFace(g, kind, x, y, r) {
+  const vs = EMO_FOR[kind], im = vs && emoImg(vs[(Math.round(Math.abs(x) * 0.37) + Math.round(r)) % vs.length]);
+  if (im) {
+    const s = r * 2.35;
+    g.save();
+    g.globalAlpha *= 0.3; g.drawImage(emoShadow(im), x - s / 2 + r * 0.12, y - s / 2 + r * 0.2, s, s);   // its shadow, down and right from the sun
+    g.restore(); g.save();
+    g.drawImage(im, x - s / 2, y - s / 2, s, s);
+    g.restore();
+    return;
+  }
   g.save(); g.translate(x, y); g.lineWidth = 3; g.strokeStyle = '#1F1300'; g.lineJoin = 'round'; g.lineCap = 'round';
   if (kind === 'skull') {
     g.beginPath(); g.arc(0, -3, r * 0.85, Math.PI * 0.9, Math.PI * 2.1); g.lineTo(r * 0.5, r * 0.75); g.lineTo(-r * 0.5, r * 0.75); g.closePath();

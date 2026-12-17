@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17: reaction emojis that look real
+
+Rellz: "Make emojis look realistic and like iPhone emojis". The reaction faces that float up during a Short and in the cliffhanger's reaction storm (fun.js `drawFace`, the same file in all three games) are now glossy 3D emoji pictures with a soft shadow down and right from the sun, instead of flat cartoon drawings: Microsoft's Fluent Emoji 3D (MIT licence, `emoji/`, licence in `emoji/LICENSE-fluentui-emoji.txt`), the open set closest to Apple's look (Apple's own emoji are licensed only for Apple devices). Laughing, rolling-on-the-floor, screaming, mind-blown, skull, fire and 100. A missing picture falls back to the old drawing. Looks only.
+
 ## 2026-12-12: titles, descriptions, tags and hashtags (seo.js, SEO.md)
 
 Rellz: "increase views and subs and impressions ... make descriptions better and especially titles for both longs and shorts ... tags ... clickbait titles do your research first". Researched first (SEO.md), then: new shared `seo.js`; Shorts descriptions start with a hook line holding the search words ("who would win", "battle simulation", "tower defense", "map war"), then the question, the details, a subscribe line, and 5 hashtags (was 9 to 10); tags cleaned of filler and capped; Army titles picked by kind weighted by views, the clickbait slot names who fights, "Went DOWN" retired, "Who Would Win?" titles added; Tower: six new hooks in the shape of its best titles, no title from the last 60 videos again; Territory: "who would win" and "guess" hooks, titles give the war's real length (50 s, not 60), no repeats; longs: new titles (search words early, under 70 characters, never one an earlier long used), a keyword first line, 3 hashtags, cleaned tags; upload.js sets the language; holiday titles say "🎄 Christmas: " so the hook still fits the feed.
