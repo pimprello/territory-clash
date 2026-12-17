@@ -638,13 +638,15 @@ function pickArmyLineUp(env, attempt) {
   }
   return best ? { SPECIAL: best.id, LONG_MUL: String(best.fit.m) } : {};
 }
+let VOICE_DIR;   // (2026-12-17 evening) the film's voice (narrate.js): set up once, before the first try
 function renderOne() {
   fs.mkdirSync(WORK, { recursive: true });
   const O = ONE[GAME];
+  if (VOICE_DIR === undefined) VOICE_DIR = CINEMA && ((L.one || {}).voice || {}).on !== false && process.env.LONG_PICK_ONLY !== '1' ? require('./narrate.js').setup() : null;
   for (let attempt = 0; attempt < 2; attempt++) {
     const seed = hash(NLONG * 1000 + 4242 + attempt * 7919) % 2147483647;
     if (attempt > 0 && CINEMA && !process.env.LONG_STYLE) { CINEMA = false; console.log('::warning title=Long-form::the film failed to render: the second try is made the broadcast way'); }
-    const env = { ...process.env, ...O.env(), SEED: String(seed), LONG: '1', LONG_ONE: '1', SCALE: String(CINEMA ? ((L.one || {}).scale ?? 2) : 1), LONG_STYLE: CINEMA ? 'cinema' : 'broadcast' };
+    const env = { ...process.env, ...O.env(), SEED: String(seed), LONG: '1', LONG_ONE: '1', SCALE: String(CINEMA ? ((L.one || {}).scale ?? 2) : 1), LONG_STYLE: CINEMA ? 'cinema' : 'broadcast', ...(VOICE_DIR ? { KOKORO_DIR: VOICE_DIR } : {}) };
     if (GAME === 'army-clash' && !process.env.SPECIAL) Object.assign(env, pickArmyLineUp(env, attempt));
     if (process.env.LONG_PICK_ONLY === '1') { console.log(`LONG_PICK ${env.SPECIAL || '-'} x${env.LONG_MUL || 1}`); process.exit(0); }
     console.log(`\n=== the long battle: seed ${seed}${attempt ? ' (retry)' : ''}${env.SPECIAL ? `, ${env.SPECIAL}` : ''}${env.LONG_MUL ? ` (bottom army x${env.LONG_MUL})` : ''} ===`);

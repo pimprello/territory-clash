@@ -82,6 +82,6 @@ The light over the battlefield (`atmos.js`, the same file in all three games; Re
 
 ## `long.one.style`, `long.one.scale` (2026-12-17)
 
-- **`long.one.style`**: `cinema` (default): the long as one film (`cinema.js`: its own camera over the 4K battle, no black bars but a lens vignette and light leaks, a day passing from dawn to night, film titles, chapter titles, Netflix-style captions with a narrator and a commander per side, a war table map in the corner, the ending and credits); `broadcast`: the old broadcast layout (`broadcast.js`) with COMING UP and the title card. `LONG_STYLE=` overrides it for a test.
+- **`long.one.style`**: `cinema` (default): the long as one film (`cinema.js`: its own camera over the 4K battle, no black bars but a lens vignette and light leaks, a day passing from dawn to night, film titles, chapter titles, Netflix-style captions with a narrator and a commander per side, every caption spoken (`voice`: `on`, `duck` dB: narrate.js + sfx/speak.py; the commanders in speech marks in a squeaky sped-up voice), a war table map in the corner, the ending and credits); `broadcast`: the old broadcast layout (`broadcast.js`) with COMING UP and the title card. `LONG_STYLE=` overrides it for a test.
 - **`long.one.scale`**: how big the battle is drawn for the film (2 = 4K, so the camera can crop a sharp 1080p view out of it). Only the camera's view is drawn each frame.
 - Tests: `CINE_STILLS=2,10.5,30` saves those moments of the film (video seconds) as pictures in `out/`.

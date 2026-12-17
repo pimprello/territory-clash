@@ -28,6 +28,7 @@ const Fun = require('./fun.js');   // (2026-11-28) the fun layer: captions, reac
 const { daySlots, readJsonl } = require('./plan-day.js');
 const Music = require('./music.js');
 const Commentary = require('./commentary.js');
+const Narrate = require('./narrate.js');
 const Titans = require('./titans.js');
 const Holiday = require('./holiday.js'), HOL = Holiday.of();
 // Rellz's picks (rules.picks, 2026-11-16, tc-picks.js): the battle reads them itself; here the looks, the replay, the MVP and the sound
@@ -381,7 +382,8 @@ async function main() {
   let frameNo = 0, firstCv = null;
   // ----- (long-form, LONG_ONE=1) the broadcast (broadcast.js): a headless copy of the war gives its length and the moments each
   // kingdom falls (each starts a phase); every frame the live state is read from the war (looks only: nothing here changes it) -----
-  let BC = null, bcState = null, bcMode = LONG1 ? 'live' : 'window', bcHold = false, BC_T = FIGHT, bcResultAt = null, bcPeakVt = null, bcNote = 0;
+  let BC = null, bcState = null, bcMode = LONG1 ? 'live' : 'window', bcHold = false, BC_T = FIGHT, bcResultAt = null, bcPeakVt = null, bcNote = 0, NRV = null;
+  const TSQ = 1.6;   // (the film: the champions' lines are captions in speech marks, so they get the sped-up voice too)
   const bcPhases = [], bcChapters = [], bcStings = [];
   if (LONG1) {
     const hc = newSim().run(), nk = s.K.length, outs = hc.log.filter(e => e.kind === 'out').sort((a, b) => a.t - b.t);
@@ -404,7 +406,9 @@ async function main() {
         for (const q of s.streams) { const n = q.packets.length + q.left; if (n <= 0 || !q.path || q.path.length < 2) continue; const a = q.path[0], b = q.path[q.path.length - 1]; x += (a.x + b.x) / 2 * n; y += (a.y + b.y) / 2 * n; w += n; }
         return w > 0 ? DR.mapPt({ x: x / w, y: y / w }) : null;
       };
-      BC = require('./cinema.js').create({ game: 'territory-clash', src: { W, H, RS }, arena: [60, 452, 960, 1048], phases: bcPhases, T: BC_T, sides: bcSides, focus,
+      // (narrate.js, 2026-12-17 evening) the captions spoken: sfx/speak.py makes each caption's own words as it comes up
+      NRV = (LG1.voice || {}).on === false ? null : await Narrate.start({ game: 'territory', out: OUT });
+      BC = require('./cinema.js').create({ game: 'territory-clash', src: { W, H, RS }, arena: [60, 452, 960, 1048], phases: bcPhases, T: BC_T, sides: bcSides, focus, voice: NRV ? q => NRV.say(q) : null,
         push: () => { const sa = typeof shotAt === 'function' ? shotAt(s.t) : null; return sa ? sa.a : 0; },
         title: { kicker: `A WAR IN ${require('./cinema.js').chapters(bcPhases.length)}`, big: 'THE WAR FOR THE ISLAND', sub: s.K.map(k => (k.short || k.name).toUpperCase()).join(' · ') },
         story: { open: [`AT DAWN, ${s.K.length} KINGDOMS WAKE ON ONE ISLAND`, `${s.cells.length} HOLDS. ONLY ONE KINGDOM WILL RULE THEM`], dusk: 'THE SUN IS SETTING ON THE ISLAND', night: 'NIGHT FALLS. THE WAR GOES ON BY TORCHLIGHT' } });
@@ -611,8 +615,8 @@ async function main() {
   const champTalk = (e, tv) => {
     if (!TT) return;
     const champOf = k => k != null && k >= 0 && s.K[k] ? D.KINGDOMS[s.K[k].key].champion : null, at = c => c != null && s.cells[c] ? DR.mapPt(s.cells[c]) : null;
-    const say = (k, m, p, once = true) => { const who = champOf(k); if (!who || !p || (once && tcSaid.has(m))) return; const r = TT.say({ x: p.x, y: p.y, r: 24 }, who, m, s.t, k * 31 + plan.seed % 89, LONG1 ? null : cliffAt);
-      if (r) { tcSaid.add(m); console.log(`Champion: ${who} ${m} at ${s.t.toFixed(1)} s: ${r.text}`); talkList.push({ t: tv, file: r.file, len: r.len, pan: (p.x - W / 2) / 700 }); } };
+    const say = (k, m, p, once = true) => { const who = champOf(k); if (!who || !p || (once && tcSaid.has(m))) return; if (CINE1 && BC && BC.quiet && !BC.quiet()) return; const r = TT.say({ x: p.x, y: p.y, r: 24 }, who, m, s.t, k * 31 + plan.seed % 89, LONG1 ? null : cliffAt);
+      if (r) { tcSaid.add(m); console.log(`Champion: ${who} ${m} at ${s.t.toFixed(1)} s: ${r.text}`); talkList.push({ t: tv, file: r.file, len: r.len, pan: (p.x - W / 2) / 700 }); if (CINE1 && BC && BC.heard) BC.heard(who, r.plain || r.text, r.len / TSQ, tv); } };
     if (e.kind === 'capture' && e.k2 != null && e.k2 >= 0) {
       say(e.k, 'duel', at(e.cell));
       const R = rollT[e.k] = (rollT[e.k] || []).filter(x => e.t - x < 6).concat(e.t); if (R.length >= 3) say(e.k, 'roll', at(e.cell), false);
@@ -822,8 +826,11 @@ async function main() {
     const BL = PK && PK.blend && PK.blend.on !== false ? PK.blend : null, vBus = BL ? { L: new Float32Array(synth.L.length), R: new Float32Array(synth.R.length) } : null, vDips = BL ? [] : null;
     if (FUN) for (const [st0, nm, gn] of bcStings) FUN.sting(st0, nm, gn);   // (the long war's chapter and result stings)
     if (PK && (PK.commentator !== false || PK.crowd !== false)) {
-      const said = Commentary.mix(synth.L, synth.R, { sr: SR, cues: PK.commentator !== false ? pkCalls : [], crowd: pkCrowd, seed: plan.seed, startAt: fight0 + 1, endAt: Math.min(DUR, out0 + 2.5),
-        bed: PK.crowd !== false ? (PK.crowdBed ?? 0.075) / gain : 0, voice: (PK.voice ?? 0.62) / gain, max: LONG1 ? (LG1.calls ?? 7) : PK.maxCalls ?? 8, min: PK.minPrio ?? 0, hook: PK.hookAt ?? null, stings: (FUN ? FUN.stings() : []).concat(EGG ? EGG.stings() : []), avoid: FUN && FUN.duck.rainbow ? ['hook-duck'] : [], guest: FUN ? FUN.guest : null, gap: PK.callGap ?? 6, talk: talkList, talkGain: TVR.gain ?? 1,
+      // (the film, 2026-12-17 evening: its narrator speaks every caption, so the old commentator's lines stay out; the champions' lines
+      // are mixed with the captions (narrate.js) and the stings and quacks that would land on a spoken line are dropped)
+      const stingList = (FUN ? FUN.stings() : []).concat(EGG ? EGG.stings() : []), filmLines = CINE1 && BC && BC.spoken ? BC.spoken().concat(talkList.map(x => ({ t: x.t, len: x.len / TSQ, file: x.file }))) : null;
+      const said = Commentary.mix(synth.L, synth.R, { sr: SR, cues: CINE1 ? [] : PK.commentator !== false ? pkCalls : [], crowd: pkCrowd, seed: plan.seed, startAt: fight0 + 1, endAt: Math.min(DUR, out0 + 2.5),
+        bed: PK.crowd !== false ? (PK.crowdBed ?? 0.075) / gain : 0, voice: (PK.voice ?? 0.62) / gain, max: LONG1 ? (LG1.calls ?? 7) : PK.maxCalls ?? 8, min: PK.minPrio ?? 0, hook: CINE1 ? null : PK.hookAt ?? null, stings: filmLines ? Narrate.clear(stingList, filmLines) : stingList, avoid: FUN && FUN.duck.rainbow ? ['hook-duck'] : [], guest: FUN && !CINE1 ? FUN.guest : null, gap: PK.callGap ?? 6, talk: CINE1 ? [] : talkList, talkGain: TVR.gain ?? 1,
         ...(BL ? { bus: vBus, fade: BL.fade || [0.06, 0.35], wet: BL.wet ?? 0.4, soft: BL.soft !== false, beat: mp && BL.onBeat !== false ? mp.beat : 0, dips: vDips } : {}) });
       if (FUN && FUN.guest && !said.some(x => / guest$/.test(x))) FUN.dropGuest();   // (2026-11-29: no line, no claim of a guest)
       console.log(`Commentator: ${said.length ? said.join(', ') : 'quiet'}; crowd ${PK.crowd !== false ? `on, ${pkCrowd.length} swells` : 'off'}`);
@@ -851,6 +858,12 @@ async function main() {
       if (sp) { Ambience.heartbeat(mixed, SR, sp.from, sp.to, TN.db ?? -24); console.log(`Heartbeat: ${sp.from.toFixed(1)}-${sp.to.toFixed(1)} s`); }
     } catch (e) { console.log('Heartbeat skipped:', e.message); } } }
     { const AMB = rules.ambience || {}; if (AMB.on !== false) { try { const sky = (typeof s !== 'undefined' && s && s._sky) || {}, b = Ambience.bed({ map: AMB.map || 'sea', seconds: frames / SR, sr: SR, seed: plan.seed, level: AMB.level ?? -35, rain: sky.wx === 'rain', storm: sky.wx === 'rain' || plan.theme === 'ashen', night: !!sky.dusk || plan.theme === 'duskfen', nightFrom: plan.theme === 'duskfen' ? 0 : frames / SR * 0.6, extras: [...(plan.theme === 'saltreach' || plan.theme === 'duskfen' ? ['frogs'] : []), ...(BC_MOMENTS.length ? ['crowd', 'murmur'] : [])], crowd: BC_MOMENTS.map(x => Math.max(0, x - 0.2)) }); Ambience.addTo(mixed, b); console.log(`Ambience: ${b.kind}${b.extras && b.extras.length ? ' + ' + b.extras.join(', ') : ''}`); } catch (e) { console.log('Ambience skipped:', e.message); } } }
+    // (narrate.js) the film's spoken captions, last: everything under each line dips, then the line; the sound captions' sounds
+    if (CINE1 && BC && BC.spoken) { try {
+      const film = BC.spoken().concat(talkList.map(x => ({ t: x.t, file: path.join(__dirname, 'sfx', x.file), len: x.len / TSQ, role: 'char', pan: x.pan, speed: TSQ, gain: (TVR.gain ?? 1) * 0.62 })));
+      const said = Narrate.mix(mixed, SR, film, { seed: plan.seed, duck: (LG1.voice || {}).duck ?? -8 }); console.log(`Spoken captions: ${said.length} (${said.join(', ')})`);
+    } catch (e) { console.log('Spoken captions skipped:', e.message); } }
+    if (NRV) NRV.stop();
     writeWav(wav, mixed.L, mixed.R, frames);
     // (2026-12-02, Rellz: "better audio quality and more professional") the finishing pass for the sound (master.js, the same in
     // all three games): a steady gain to -14 LUFS, peaks under -1.5 dBTP, AAC at 384 kb/s; the plain mix if it fails

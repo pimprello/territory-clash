@@ -94,6 +94,7 @@ function dayAt(k) {
 // a sound. Nothing in them gives the result away before the ending: a line only ever says what has already happened.
 const NAMES = ['VORN', 'ASHA', 'KAEL', 'BRANNOCK', 'ILSA', 'DRAVEN', 'MOIRA', 'TOREK', 'SELKA', 'OSRIC', 'RHEA', 'GRASK', 'HALE', 'ISOLDE', 'MAREK', 'NYRA', 'BRAM', 'SOREN', 'TAMSIN', 'ULRIC', 'VESNA', 'CORVIN', 'EDDA', 'FENRIK'];
 const QUEENS = ['ASHA', 'ILSA', 'MOIRA', 'SELKA', 'RHEA', 'ISOLDE', 'NYRA', 'TAMSIN', 'VESNA', 'EDDA'], KINGS = ['VORN', 'KAEL', 'BRANNOCK', 'DRAVEN', 'TOREK', 'OSRIC', 'GRASK', 'HALE', 'MAREK', 'BRAM', 'SOREN', 'ULRIC', 'CORVIN', 'FENRIK'];
+const VMALE = ['am_adam', 'am_michael', 'am_eric', 'am_liam', 'am_onyx', 'am_fenrir', 'am_puck', 'am_echo', 'bm_lewis', 'bm_daniel'], VFEMALE = ['af_bella', 'af_heart', 'af_nicole', 'af_sarah', 'af_sky', 'af_nova', 'af_kore', 'af_river', 'bf_emma', 'bf_alice', 'bf_lily'];
 const hashS = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const LINES = {
   intro: ['Hold your ground. Wait for my signal.', 'Today we take this field.', 'Steady... let them come to us.', 'Nobody runs. Not today.', 'Shields up. Here they come.'],
@@ -109,10 +110,13 @@ const LINES = {
   night: ['Keep fighting. They cannot see us either.', 'Torches! Now!', 'Nobody sleeps tonight.'],
   win: ['It is over. We won.', 'Victory! Remember this day.', 'They are done. Stand down.'],
   lose: ['...Fall back. It is lost.', 'We will be back.', 'Get them out of here. It is over.'],
-  sfx: ['[swords clashing]', '[war drums pounding]', '[soldiers shouting]', '[distant explosions]', '[tense music building]', '[battle cries]'],
+  sfx: ['[swords clashing]', '[war drums pounding]', '[soldiers shouting]', '[distant explosions]', '[battle cries]'],
 };
-const TOWER_LINES = { heavy0: ['The walls are cracking! Repair them, now!', 'They are through the outer wall!', 'Every tower, fire at will!'], introD: ['Man the towers! Nothing gets through.', 'Every wall, every tower. Hold them all.'], introA: ['Tear that base apart.', 'Wave after wave. They will crack.'], sfx: ['[arrows whistling]', '[cannon fire]', '[stone cracking]', '[tense music building]'] };
-const LAND_LINES = { sfx: ['[horns blowing]', '[marching feet]', '[distant battle cries]', '[tense music building]', '[waves crashing]'] };
+const TOWER_LINES = { heavy0: ['The walls are cracking! Repair them, now!', 'They are through the outer wall!', 'Every tower, fire at will!'], introD: ['Man the towers! Nothing gets through.', 'Every wall, every tower. Hold them all.'], introA: ['Tear that base apart.', 'Wave after wave. They will crack.'], sfx: ['[arrows whistling]', '[cannon fire]', '[stone cracking]', '[war drums pounding]'] };
+const LAND_LINES = { sfx: ['[horns blowing]', '[marching feet]', '[distant battle cries]', '[waves crashing]', '[war drums pounding]'] };
+// (a sound caption is only ever shown with its sound: narrate.js sound() makes each of these, played as the caption comes up)
+const SOUNDS = { '[swords clashing]': 'swords', '[war drums pounding]': 'drums', '[soldiers shouting]': 'shout', '[distant explosions]': 'boom', '[battle cries]': 'cries', '[distant battle cries]': 'cries',
+  '[arrows whistling]': 'arrows', '[cannon fire]': 'cannon', '[stone cracking]': 'stone', '[horns blowing]': 'horn', '[marching feet]': 'march', '[waves crashing]': 'waves' };
 function commentary(o, game, sides, T) {
   const tower = game === 'tower-clash', land = game === 'territory-clash';
   const cap = s => String(s || '').toLowerCase().replace(/(^|[\s'-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(Of|The|And|A|In|On)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
@@ -125,18 +129,22 @@ function commentary(o, game, sides, T) {
     let k = hashS((sd.name || '') + '|' + (sd.short || '') + i) % pool.length; while (used.has(pool[k])) k = (k + 1) % pool.length; used.add(pool[k]);
     return { title, name: pool[k], label: `${title} ${pool[k]}` };
   });
+  { const vu = new Set(); cast.forEach((c, i) => { const P = QUEENS.includes(c.name) ? VFEMALE : VMALE; let k = hashS(c.name + i) % P.length; while (vu.has(P[k])) k = (k + 1) % P.length; vu.add(P[k]); c.voice = P[k];
+    c.pan = sides.length === 2 ? (i ? 0.4 : -0.4) : [-0.45, 0.45, -0.2, 0.2, 0][i % 5]; }); }
   // sentence case for the battle's own (upper-case) news, with the sides' names kept capitalised
   const names = []; sides.forEach(sd => [sd.short, sd.name].forEach(n => { if (n && String(n).length >= 3) names.push(String(n).replace(/^THE /i, '')); }));
   names.sort((a, b) => b.length - a.length);
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   function sentence(s) {
-    let x = String(s || '').replace(/\s*·\s*/g, ', ').replace(/\s+/g, ' ').trim().toLowerCase();
+    let x = String(s || '').replace(/\p{Extended_Pictographic}\uFE0F?/gu, '').replace(/\s*·\s*/g, ', ').replace(/\s+/g, ' ').trim().toLowerCase();
     for (const n of names) x = x.replace(new RegExp(`\\b${esc(n.toLowerCase())}\\b`, 'g'), cap(n));
-    x = x.replace(/(^|[.!?:]\s+)([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\bvs\b/gi, 'vs').replace(/\bi\b/g, 'I');
+    x = x.replace(/\b(\d+):(\d\d)\b/g, (m, a, b) => `${+a} minute${+a === 1 ? '' : 's'}${+b ? ` ${+b} second${+b === 1 ? '' : 's'}` : ''}`)
+      .replace(/\bx(\d+)\b/g, 'times $1').replace(/\bvs\.?(?=\s)/g, 'versus').replace(/&/g, 'and').replace(/[#*_~^|<>{}\[\]]/g, '').replace(/\s+/g, ' ');
+    x = x.replace(/(^|[.!?:]\s+)([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\bi\b/g, 'I');
     if (!/[.!?]$/.test(x)) x += '.';
     return x;
   }
-  const q = []; let now = null, last = -99, idle = 0, said = new Map(), reactAt = -99, leadNow = -1, leadAt = -99, introAt = null;
+  const q = [], spoken = []; let nightK = 0, now = null, last = -99, idle = 0, said = new Map(), reactAt = -99, leadNow = -1, leadAt = -99, introAt = null;
   const hist = sides.map(() => []);
   const pick = (arr, key) => { const n = (said.get(key) || 0); said.set(key, n + 1); return arr[(hashS(key) + n) % arr.length]; };
   const durOf = t => cl(1.5 + t.length / 15, 2.2, 5.6);
@@ -145,6 +153,13 @@ function commentary(o, game, sides, T) {
     const e = { who, text, at, pri, keep, kind: kind || (who === 'NARRATOR' ? 'narr' : who ? 'char' : 'sfx'), dur: durOf(text) };
     if (pri >= 3) { let i = 0; while (i < q.length && q[i].pri >= pri) i++; q.splice(i, 0, e); } else q.push(e);
     if (q.length > 14) { const lo = q.reduce((b, x, i) => (x.pri < q[b].pri ? i : b), q.length - 1); q.splice(lo, 1); }
+  }
+  function voiceOf(c, vt) {
+    if (c.kind === 'sfx') { const snd = SOUNDS[c.text]; if (snd) { c.dur = 2.4; spoken.push({ t: vt, sound: snd, len: 2.4 }); } return; }
+    if (c.kind === 'titan' || !o.voice) return;
+    const ch = c.kind === 'char', cm = ch ? cast.find(x => x.label === c.who) : null;
+    let r = null; try { r = o.voice({ text: c.text, role: ch ? 'char' : 'narrator', voice: cm ? cm.voice : undefined, night: ch ? nightK : 0, pan: cm ? cm.pan : 0 }); } catch (e) { r = null; }
+    if (r && r.len > 0) { c.dur = Math.max(1.0, r.len + 0.3); spoken.push({ t: vt, file: r.file, len: r.len, role: ch ? 'char' : 'narrator', who: c.who, text: c.text }); }
   }
   const say = (i, kind, at, pri = 1, keep = 6) => { if (i == null || !cast[i]) return; const L = (tower && kind === 'intro' ? (i === 0 ? TOWER_LINES.introD : TOWER_LINES.introA) : tower && kind === 'heavy' && i === 0 ? TOWER_LINES.heavy0 : LINES[kind]) || LINES.good; add(cast[i].label, pick(L, `${i}:${kind}`), at, pri, keep); };
   const other = i => (sides.length === 2 ? 1 - i : null);
@@ -184,7 +199,7 @@ function commentary(o, game, sides, T) {
     },
     // every frame: who leads, heavy losses, the light, and the quiet moments
     tick(st, vt, dayK) {
-      const S = st.sides || [], t = st.t ?? 0;
+      const S = st.sides || [], t = st.t ?? 0; nightK = dayK >= 0.86 ? 1 : dayK >= 0.64 ? 0.5 : 0;
       S.forEach((q2, i) => { const h = hist[i]; if (!h || q2.num === undefined) return; if (!h.length || vt - h[h.length - 1][0] >= 0.5) { h.push([vt, q2.num]); if (h.length > 12) h.shift(); }
         const old = h[0]; if (old && vt - old[0] >= 2.5 && old[1] - q2.num >= Math.max(6, old[1] * 0.15) && vt - (said.get('heavy@' + i) || -99) > 20 && vt - reactAt > 3) { said.set('heavy@' + i, vt); reactAt = vt; say(i, 'heavy', vt, 2, 5); } });
       const sh = st.share || [];
@@ -216,13 +231,23 @@ function commentary(o, game, sides, T) {
       if (R.sub) add('NARRATOR', sentence(R.sub), vt + 0.6, 5, 20);
       if (winner != null && cast[winner]) { say(winner, 'win', vt + 0.6, 5, 20); sides.forEach((_, i) => { if (i !== winner && i < 3) say(i, 'lose', vt + 0.6, 4, 20); }); }
     },
-    // the caption on screen: one at a time, each long enough to read, a breath between them
+    // (2026-12-17 evening) spoken: as a caption comes up, its words are said (o.voice: render.js asks sfx/speak.py for exactly
+    // these words) and it stays up exactly as long as the voice, so what you read is what you hear; the narrator in the channel's
+    // narrator voice, the commanders (in speech marks) in the squeaky sped-up voice, from their side, darker at night; a sound
+    // caption plays its sound. One at a time: no voice ever starts over another (the titans wait for a gap: quiet()).
+    spoken,
+    quiet(vt) { return !now || vt > now.at + now.dur; },
+    heard(who, text, len, vt) {
+      if (now && vt <= now.at + now.dur && now.kind !== 'sfx') q.unshift(now);
+      now = { who: String(who || '').replace(/[_-]+/g, ' ').toUpperCase(), text: sentence(text).replace(/\.$/, /[!?]$/.test(String(text).trim()) ? '' : '.'), kind: 'titan', at: vt, dur: Math.max(1.2, len + 0.3), pri: 9, keep: 9 };
+    },
+    // the caption on screen: one at a time, each long enough to read (and hear), a breath between them
     draw(g, vt, b) {
       if (now && vt - now.at > now.dur) { now = null; last = vt; }
-      while (!now && q.length && vt - last > 0.25) { const e = q.shift(); if (vt - e.at <= e.keep && vt >= e.at) now = Object.assign({}, e, { at: vt }); else if (vt < e.at) { q.unshift(e); break; } }
+      while (!now && q.length && vt - last > 0.25) { const e = q.shift(); if (vt - e.at <= e.keep && vt >= e.at) { now = Object.assign({}, e, { at: vt }); voiceOf(now, vt); } else if (vt < e.at) { q.unshift(e); break; } }
       if (!now) return;
       const k = vt - now.at, a = Math.min(cl(k / 0.12), 1 - cl((k - (now.dur - 0.12)) / 0.12)); if (a <= 0.01) return;
-      const narr = now.kind === 'narr', lab = now.who ? `[${now.who}] ` : '', full = lab + now.text;
+      const narr = now.kind === 'narr', lab = now.who ? `[${now.who}] ` : '', full = lab + (now.kind === 'char' || now.kind === 'titan' ? `\u201C${now.text}\u201D` : now.text);
       g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
       const size = 46; g.font = font(size, narr ? 800 : 700, narr);
       // two lines at most, the lower one the longer (a Netflix pyramid)
@@ -477,8 +502,9 @@ function create(o) {
   }
   function bars(b) { g.fillStyle = '#000'; g.fillRect(0, 0, LW, Math.ceil(b)); g.fillRect(0, Math.floor(LH - b), LW, Math.ceil(b)); }
 
+  let capVt = 0;
   function frame0(srcCv, st) {
-    const vt = st.vt ?? 0, t = st.t ?? 0;
+    const vt = st.vt ?? 0, t = st.t ?? 0; capVt = vt;
     if (!begun) { aim(vt); full = true; }   // (a frame that came without begin(): drawn whole, the camera still moves)
     begun = false;
     if (clipped) { unwind(clipped); clipped = null; }
@@ -553,7 +579,7 @@ function create(o) {
       return cv;
     }
   }
-  return { begin, frame, wantClean: () => { cleanWant = true; }, clean: () => cleanCv, canvas: cv, W: LW, H: LH, ARN: { x: 0, y: 0, w: LW, h: LH }, commentary: CM, hist, log, THEME: TH, phaseOf, cam, view, cinema: true };
+  return { begin, frame, wantClean: () => { cleanWant = true; }, clean: () => cleanCv, canvas: cv, W: LW, H: LH, ARN: { x: 0, y: 0, w: LW, h: LH }, commentary: CM, quiet: t => CM.quiet(t ?? capVt), heard: (who, text, len, t) => CM.heard(who, text, len, t ?? capVt), spoken: () => CM.spoken, hist, log, THEME: TH, phaseOf, cam, view, cinema: true };
 }
 
 const WORDS = ['NO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE', 'TEN', 'ELEVEN', 'TWELVE'];
