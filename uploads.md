@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-18 13:26 | Swordsmen To IRON GIANTS In 50 Seconds 🛡️ | Emberhold | https://youtube.com/shorts/8MoIgB9t67c |
 | 2026-12-17 21:43 | From Fire Arrows To A DRAGON 🐉 | Tidecrown | https://youtube.com/shorts/Yl03pL-qABc |
 | 2026-12-17 17:27 | They Bought A NUKE?! ☢️ | Rosegarde | https://youtube.com/shorts/ND2LNpFIngI |
 | 2026-12-17 13:38 | Every Kingdom Evolves... Who Evolves Best? 🧬 | Verdance | https://youtube.com/shorts/gwA8yeAGDxU |
