@@ -94,7 +94,8 @@ function dayAt(k) {
 // a sound. Nothing in them gives the result away before the ending: a line only ever says what has already happened.
 const NAMES = ['VORN', 'ASHA', 'KAEL', 'BRANNOCK', 'ILSA', 'DRAVEN', 'MOIRA', 'TOREK', 'SELKA', 'OSRIC', 'RHEA', 'GRASK', 'HALE', 'ISOLDE', 'MAREK', 'NYRA', 'BRAM', 'SOREN', 'TAMSIN', 'ULRIC', 'VESNA', 'CORVIN', 'EDDA', 'FENRIK'];
 const QUEENS = ['ASHA', 'ILSA', 'MOIRA', 'SELKA', 'RHEA', 'ISOLDE', 'NYRA', 'TAMSIN', 'VESNA', 'EDDA'], KINGS = ['VORN', 'KAEL', 'BRANNOCK', 'DRAVEN', 'TOREK', 'OSRIC', 'GRASK', 'HALE', 'MAREK', 'BRAM', 'SOREN', 'ULRIC', 'CORVIN', 'FENRIK'];
-const VMALE = ['am_adam', 'am_michael', 'am_eric', 'am_liam', 'am_onyx', 'am_fenrir', 'am_puck', 'am_echo', 'bm_lewis', 'bm_daniel'], VFEMALE = ['af_bella', 'af_heart', 'af_nicole', 'af_sarah', 'af_sky', 'af_nova', 'af_kore', 'af_river', 'bf_emma', 'bf_alice', 'bf_lily'];
+// (2026-12-18, "less roboty": only Kokoro's best-rated voices for the cast)
+const VMALE = ['am_michael', 'am_fenrir', 'am_puck', 'bm_george', 'bm_fable'], VFEMALE = ['af_heart', 'af_bella', 'bf_emma', 'af_nicole', 'af_kore', 'af_sarah', 'af_aoede'];
 const hashS = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const LINES = {
   intro: ['Hold your ground. Wait for my signal.', 'Today we take this field.', 'Steady... let them come to us.', 'Nobody runs. Not today.', 'Shields up. Here they come.'],
@@ -226,10 +227,12 @@ function commentary(o, game, sides, T) {
       }
     },
     ending(R, vt, winner) {
-      if (said.has('end')) return; said.set('end', 1); q.length = 0; now = null;
-      add('NARRATOR', sentence(`${R.kicker || 'And so it ends'}`), vt + 0.6, 5, 20);
-      if (R.sub) add('NARRATOR', sentence(R.sub), vt + 0.6, 5, 20);
-      if (winner != null && cast[winner]) { say(winner, 'win', vt + 0.6, 5, 20); sides.forEach((_, i) => { if (i !== winner && i < 3) say(i, 'lose', vt + 0.6, 4, 20); }); }
+      if (said.has('end')) return; said.set('end', 1); q.length = 0;
+      // (2026-12-18) a line still being said is finished first: the ending never talks over it
+      const at = Math.max(vt + 0.6, now ? now.at + now.dur + 0.3 : 0);
+      add('NARRATOR', sentence(`${R.kicker || 'And so it ends'}`), at, 5, 20);
+      if (R.sub) add('NARRATOR', sentence(R.sub), at, 5, 20);
+      if (winner != null && cast[winner]) { say(winner, 'win', at, 5, 20); sides.forEach((_, i) => { if (i !== winner && i < 3) say(i, 'lose', at, 4, 20); }); }
     },
     // (2026-12-17 evening) spoken: as a caption comes up, its words are said (o.voice: render.js asks sfx/speak.py for exactly
     // these words) and it stays up exactly as long as the voice, so what you read is what you hear; the narrator in the channel's

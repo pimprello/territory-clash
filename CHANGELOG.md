@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-18: the film's voices less robotic (sfx/speak.py, narrate.js, cinema.js)
+
+Rellz: "i love i but you can make the voices sound less roboty i know it!, do it please".
+
+- **Pronounced like a person**: the words are now turned into speech sounds by misaki, the pronunciation dictionary Kokoro was trained with (natural stress and intonation; espeak only for invented names it doesn't know), instead of espeak alone. long.js installs it with the voice (`misaki`, `spacy` and its small English model); without it the voice still works the old way.
+- **Only the best voices**: the narrators and every commander now use only Kokoro's best-rated voices (Heart, Bella, Emma, Nicole, Kore, Sarah, Aoede; Michael, Fenrir, Puck, George, Fable). The thin, buzzy ones (Adam, Liam, Eric, Onyx, Echo, Daniel, Lewis, Alice, Lily, River, Sky, Nova) are out. Army's announcer: George with a touch of Fable; Territory's herald: Fable with a touch of George; Tower's fortune-teller: Emma and Isabella.
+- **No more metallic effects**: the fixed echoes, the delayed copy for width and the double behind the witch (they made the voice phasey, like a robot) are gone; every voice now sits in a smooth natural space (a soft decaying room for the narrator, the open field with its ground reflections for the commanders, wider and darker at night), wide from left and right tails that differ, never from copies of the voice.
+- **Squeaky, but clean**: the sped-up voice is read at a natural pace and sped up 1.6 times in one high-quality resample (still about 8 semitones higher and 1.45 times quicker); no distortion and gentler compression. The titans', bosses' and champions' sped-up lines and every rate change in the mix now use a proper windowed-sinc resampler (narrate.js `resample`) instead of straight-line interpolation, which left a digital fizz.
+- **A person's pace**: the narrator is no longer pitch-shifted, and each line is read at its own slightly different speed (within 3%), as a person would.
+- **Fixed**: when the battle ended in the middle of a spoken line, the ending's lines started over it; now the line being said is finished first (cinema.js `ending`), and the log names any overlap it finds.
+- My four more: the best-voices-only cast, the natural field around the commanders (darker and further at night), the clean resampler for every voice in the film, and each line's own pace.
+
 ## 2026-12-17 (night): flat land, a real nuke, smoother emoji
 
 Rellz: "everything should have the 3d effect except the land it looks too beveled and embossed also the nuke and emoji animations are horrible, fix it and make it better".

@@ -18,17 +18,24 @@ const fs = require('fs'), path = require('path'), os = require('os'), cp = requi
 
 const MODEL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/';
 const FILES = { 'kokoro-v1.0.onnx': 300e6, 'voices-v1.0.bin': 25e6 };
+const SPACY_SM = 'https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl';
 const run = (cmd, args, ms = 600000) => { const r = cp.spawnSync(cmd, args, { stdio: ['ignore', 'pipe', 'pipe'], timeout: ms, encoding: 'utf8' }); return r.status === 0 ? (r.stdout || '') : null; };
 
 function setup({ dir = process.env.KOKORO_DIR || path.join(os.homedir(), '.cache', 'kokoro') } = {}) {
   const t0 = Date.now();
   try {
     if (run('python3', ['--version'], 20000) == null) { console.log('Voice: no Python, the captions stay silent'); return null; }
-    const has = () => run('python3', ['-c', 'import kokoro_onnx, scipy'], 60000) != null;
+    const has = (m = 'kokoro_onnx, scipy') => run('python3', ['-c', `import ${m}`], 120000) != null;
+    const pip = pk => { for (const extra of [[], ['--break-system-packages']]) if (run('python3', ['-m', 'pip', 'install', '--quiet', '--user', ...extra, ...pk], 900000) != null) return true; return false; };
     if (!has()) {
-      console.log('Voice: installing kokoro-onnx...');
-      for (const extra of [[], ['--break-system-packages']]) { if (run('python3', ['-m', 'pip', 'install', '--quiet', '--user', ...extra, 'kokoro-onnx', 'scipy'], 600000) != null && has()) break; }
+      console.log('Voice: installing kokoro-onnx...'); pip(['kokoro-onnx', 'scipy']);
       if (!has()) { console.log('Voice: kokoro-onnx would not install, the captions stay silent'); return null; }
+    }
+    // (2026-12-18, "less roboty") misaki, the pronunciation Kokoro was trained on, and the small English model it reads with;
+    // without them the voice still works, with espeak's pronunciation
+    if (!has('misaki.en, num2words, en_core_web_sm')) {
+      console.log('Voice: installing misaki...'); pip(['misaki', 'num2words', 'spacy']); pip([SPACY_SM]);
+      console.log(has('misaki.en, num2words, en_core_web_sm') ? 'Voice: misaki ready' : 'Voice: misaki would not install, espeak pronunciation');
     }
     fs.mkdirSync(dir, { recursive: true });
     for (const [f, min] of Object.entries(FILES)) {
@@ -49,7 +56,7 @@ async function start({ game, out, model = process.env.KOKORO_DIR, timeout = 90 }
   const p = cp.spawn('python3', [path.join(__dirname, 'sfx', 'speak.py'), 'serve', String(port), model, game, dir], { stdio: ['ignore', 'pipe', 'inherit'] });
   const ok = await new Promise(res => {
     const tm = setTimeout(() => res(false), timeout * 1000);
-    p.stdout.on('data', d => { if (/READY/.test(String(d))) { clearTimeout(tm); res(true); } });
+    p.stdout.on('data', d => { String(d).split('\n').filter(l => l && !/READY/.test(l)).forEach(l => console.log(l)); if (/READY/.test(String(d))) { clearTimeout(tm); res(true); } });
     p.on('exit', () => { clearTimeout(tm); res(false); });
   });
   if (!ok) { try { p.kill(); } catch (e) { /* gone */ } console.log('Voice: the voice server did not start, the captions stay silent'); return null; }
@@ -71,6 +78,20 @@ async function start({ game, out, model = process.env.KOKORO_DIR, timeout = 90 }
   };
 }
 
+// a clean resample (a windowed-sinc filter, cut below the new Nyquist, so there is no fizz or aliasing): k input samples per
+// output sample (k > 1: quicker and higher, as the sped-up voice; k < 1: to a higher rate) (2026-12-18, "less roboty")
+function resample(X, k, taps = 12) {
+  const fc = Math.min(1, 1 / k) * 0.94, half = Math.ceil(taps / fc), m = Math.floor(X.length / k), Y = new Float32Array(m);
+  for (let i = 0; i < m; i++) {
+    const x = i * k, c = Math.floor(x); let s = 0, ws = 0;
+    for (let j = Math.max(0, c - half + 1); j <= Math.min(X.length - 1, c + half); j++) {
+      const d = x - j, u = d / half; if (u >= 1 || u <= -1) continue;
+      const v = (d === 0 ? 1 : Math.sin(Math.PI * fc * d) / (Math.PI * fc * d)) * (0.5 + 0.5 * Math.cos(Math.PI * u)); s += X[j] * v; ws += v;
+    }
+    Y[i] = ws > 1e-6 ? s / ws : 0;
+  }
+  return Y;
+}
 // a WAV file (16-bit PCM, any rate, mono or stereo) as [L, R] at the mix's rate
 function readWav(file, sr) {
   const b = fs.readFileSync(file); let p = 12, fmt = null, data = null;
@@ -79,9 +100,7 @@ function readWav(file, sr) {
   const n = Math.floor(data.length / 2 / fmt.ch), L = new Float32Array(n), R = new Float32Array(n);
   for (let i = 0; i < n; i++) { L[i] = data.readInt16LE((i * fmt.ch) * 2) / 32768; R[i] = fmt.ch > 1 ? data.readInt16LE((i * fmt.ch + 1) * 2) / 32768 : L[i]; }
   if (fmt.sr === sr) return [L, R];
-  const k = fmt.sr / sr, m = Math.floor(n / k), oL = new Float32Array(m), oR = new Float32Array(m);
-  for (let i = 0; i < m; i++) { const x = i * k, j = Math.floor(x), f = x - j, j2 = Math.min(n - 1, j + 1); oL[i] = L[j] * (1 - f) + L[j2] * f; oR[i] = R[j] * (1 - f) + R[j2] * f; }
-  return [oL, oR];
+  const k = fmt.sr / sr; return fmt.ch > 1 ? [resample(L, k), resample(R, k)] : (o => [o, o])(resample(L, k));
 }
 
 // the sound captions' own sounds, made here (so [war drums pounding] is always heard when it is read): short, outdoors, with the
@@ -129,7 +148,7 @@ function mix(buf, sr, lines, { duck = -8, charDuck = -6, gain = 1, sfxGain = 0.3
   let g = 1; for (let i = 0; i < n; i++) { const w = want[i]; g += (w - g) * (w < g ? dn : up); buf.L[i] *= g; buf.R[i] *= g; }
   for (const l of voiced) {
     let w; try { w = readWav(l.file, sr); } catch (e) { continue; }
-    if (l.speed && l.speed !== 1) { const k = l.speed, m = Math.floor(w[0].length / k); w = w.map(X => { const Y = new Float32Array(m); for (let i = 0; i < m; i++) { const x = i * k, j = Math.floor(x), f = x - j; Y[i] = X[j] * (1 - f) + (X[j + 1] ?? X[j]) * f; } return Y; }); }
+    if (l.speed && l.speed !== 1) w = w[0] === w[1] ? (o => [o, o])(resample(w[0], l.speed)) : w.map(X => resample(X, l.speed));
     const s0 = Math.round(l.t * sr), gg = gain * (l.gain ?? 1), pn = Math.max(-0.8, Math.min(0.8, l.pan || 0)), gl = Math.cos((pn + 1) * Math.PI / 4) * Math.SQRT2, gr = Math.sin((pn + 1) * Math.PI / 4) * Math.SQRT2;
     for (let i = 0; i < w[0].length && s0 + i < n; i++) { if (s0 + i < 0) continue; const f = Math.min(1, i / (0.006 * sr), (w[0].length - i) / (0.03 * sr)); buf.L[s0 + i] += w[0][i] * gg * gl * f; buf.R[s0 + i] += w[1][i] * gg * gr * f; }
     said.push(`${l.t.toFixed(1)}s ${l.role}`);
@@ -149,4 +168,4 @@ function mix(buf, sr, lines, { duck = -8, charDuck = -6, gain = 1, sfxGain = 0.3
 // the cartoon stings and quacks that would land on a spoken line, or ring into its first word (they wait for no one: dropped)
 function clear(list, lines, pad = 0.35, pre = 1.0) { const v = (lines || []).filter(l => l.file || l.sound); return (list || []).filter(s => !v.some(l => s.t > l.t - pre && s.t < l.t + (l.len || 2.2) + pad)); }
 
-module.exports = { setup, start, mix, clear, sound, readWav };
+module.exports = { setup, start, mix, clear, sound, readWav, resample };
