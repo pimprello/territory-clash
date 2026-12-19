@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-19 13:33 | FIRE vs ICE: Who Rules The Island? 🔥❄️ | Emberhold | https://youtube.com/shorts/zkzhOLZAXkc |
 | 2026-12-18 21:28 | 2 Capitals Fell In 50 Seconds 😱 | Ironreach | https://youtube.com/shorts/ldFjvKhRfC0 |
 | 2026-12-18 17:42 | 10 Lead Changes In 50 Seconds 🤯 | Verdance | https://youtube.com/shorts/fz-vzDBTldE |
 | 2026-12-18 13:26 | Swordsmen To IRON GIANTS In 50 Seconds 🛡️ | Emberhold | https://youtube.com/shorts/8MoIgB9t67c |
