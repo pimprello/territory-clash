@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-19 17:45 | 4 Kingdoms, 1 Island: Who Would Win? 🤔 | The hollow crown | https://youtube.com/shorts/ToFbRotTcbU |
 | 2026-12-19 13:33 | FIRE vs ICE: Who Rules The Island? 🔥❄️ | Emberhold | https://youtube.com/shorts/zkzhOLZAXkc |
 | 2026-12-18 21:28 | 2 Capitals Fell In 50 Seconds 😱 | Ironreach | https://youtube.com/shorts/ldFjvKhRfC0 |
 | 2026-12-18 17:42 | 10 Lead Changes In 50 Seconds 🤯 | Verdance | https://youtube.com/shorts/fz-vzDBTldE |
