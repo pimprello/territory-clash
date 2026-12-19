@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-19 21:42 | This Map Changed Hands 64 Times 🤯 | Rosegarde | https://youtube.com/shorts/YsfgglZhbVs |
 | 2026-12-19 17:45 | 4 Kingdoms, 1 Island: Who Would Win? 🤔 | The hollow crown | https://youtube.com/shorts/ToFbRotTcbU |
 | 2026-12-19 13:33 | FIRE vs ICE: Who Rules The Island? 🔥❄️ | Emberhold | https://youtube.com/shorts/zkzhOLZAXkc |
 | 2026-12-18 21:28 | 2 Capitals Fell In 50 Seconds 😱 | Ironreach | https://youtube.com/shorts/ldFjvKhRfC0 |
