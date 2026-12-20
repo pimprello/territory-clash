@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-20 17:47 | Decided By ONE Territory ⏳ | Ironreach | https://youtube.com/shorts/sGNjviWyolc |
 | 2026-12-20 13:35 | Bet You Can't Guess Who Wins This Map 🤔 | Verdance | https://youtube.com/shorts/RfFCrykqKTI |
 | 2026-12-19 21:42 | This Map Changed Hands 64 Times 🤯 | Rosegarde | https://youtube.com/shorts/YsfgglZhbVs |
 | 2026-12-19 17:45 | 4 Kingdoms, 1 Island: Who Would Win? 🤔 | The hollow crown | https://youtube.com/shorts/ToFbRotTcbU |
