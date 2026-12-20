@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-20 21:32 | 3 Kingdoms. 50 Seconds. Only 1 Rules 👑 | Bramblemoor | https://youtube.com/shorts/nDW5oTTHT8k |
 | 2026-12-20 17:47 | Decided By ONE Territory ⏳ | Ironreach | https://youtube.com/shorts/sGNjviWyolc |
 | 2026-12-20 13:35 | Bet You Can't Guess Who Wins This Map 🤔 | Verdance | https://youtube.com/shorts/RfFCrykqKTI |
 | 2026-12-19 21:42 | This Map Changed Hands 64 Times 🤯 | Rosegarde | https://youtube.com/shorts/YsfgglZhbVs |
