@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-21 17:28 | Saved Up Coins For A DRAGON 🐉 | Emberhold | https://youtube.com/shorts/wv4GU3Fwk2I |
 | 2026-12-21 13:43 | The Skull Kingdom Is Back... 💀 | Frostmere | https://youtube.com/shorts/D8IRUgdB72o |
 | 2026-12-20 21:32 | 3 Kingdoms. 50 Seconds. Only 1 Rules 👑 | Bramblemoor | https://youtube.com/shorts/nDW5oTTHT8k |
 | 2026-12-20 17:47 | Decided By ONE Territory ⏳ | Ironreach | https://youtube.com/shorts/sGNjviWyolc |
