@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-22 21:49 | From Plague Rats To A NUKE ☢️ | The hollow crown | https://youtube.com/shorts/O5npGoEYoCg |
 | 2026-12-22 17:36 | This Map Changed Hands 107 Times 🤯 | Duskveil | https://youtube.com/shorts/4EGz8_Cjs8Q |
 | 2026-12-22 13:34 | They Built The Strongest Castle... Is It Enough? 🏰 | Bramblemoor | https://youtube.com/shorts/UFIqu91G3ls |
 | 2026-12-21 21:34 | Nobody Invited The Rats 🐀😂 | Ironreach | https://youtube.com/shorts/ripfiRYpqR0 |
