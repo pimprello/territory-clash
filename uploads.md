@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-23 17:25 | Coins, Upgrades, Total War 💰⚔️ | Emberhold | https://youtube.com/shorts/W-ZESj-0tns |
 | 2026-12-23 13:36 | The Treasure Chest Was A MIMIC 😂 | Tidecrown | https://youtube.com/shorts/612rnjepEPU |
 | 2026-12-22 21:49 | From Plague Rats To A NUKE ☢️ | The hollow crown | https://youtube.com/shorts/O5npGoEYoCg |
 | 2026-12-22 17:36 | This Map Changed Hands 107 Times 🤯 | Duskveil | https://youtube.com/shorts/4EGz8_Cjs8Q |
