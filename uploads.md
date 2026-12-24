@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-24 17:42 | 🎄 Christmas: They Bought IRON GIANTS 🛡️ | Verdance | https://youtube.com/shorts/Wy8HhFLgj_E |
 | 2026-12-24 13:44 | 🎄 Christmas: Pick A Colour Before It Starts 🎨 | Stormhowl | https://youtube.com/shorts/eukhp_L-wp4 |
 | 2026-12-23 21:44 | 4 Castles Fell... Who's Left Standing? 🏰 | Rosegarde | https://youtube.com/shorts/JEaDjVq8ZtY |
 | 2026-12-23 17:25 | Coins, Upgrades, Total War 💰⚔️ | Emberhold | https://youtube.com/shorts/W-ZESj-0tns |
