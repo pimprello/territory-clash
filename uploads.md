@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-24 13:44 | 🎄 Christmas: Pick A Colour Before It Starts 🎨 | Stormhowl | https://youtube.com/shorts/eukhp_L-wp4 |
 | 2026-12-23 21:44 | 4 Castles Fell... Who's Left Standing? 🏰 | Rosegarde | https://youtube.com/shorts/JEaDjVq8ZtY |
 | 2026-12-23 17:25 | Coins, Upgrades, Total War 💰⚔️ | Emberhold | https://youtube.com/shorts/W-ZESj-0tns |
 | 2026-12-23 13:36 | The Treasure Chest Was A MIMIC 😂 | Tidecrown | https://youtube.com/shorts/612rnjepEPU |
