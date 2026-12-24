@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-24 21:42 | 🎄 Christmas: Who Would Win This Island? 2 Kingdoms Fight 🗺️ | Bramblemoor | https://youtube.com/shorts/KWM6n-6C_JM |
 | 2026-12-24 17:42 | 🎄 Christmas: They Bought IRON GIANTS 🛡️ | Verdance | https://youtube.com/shorts/Wy8HhFLgj_E |
 | 2026-12-24 13:44 | 🎄 Christmas: Pick A Colour Before It Starts 🎨 | Stormhowl | https://youtube.com/shorts/eukhp_L-wp4 |
 | 2026-12-23 21:44 | 4 Castles Fell... Who's Left Standing? 🏰 | Rosegarde | https://youtube.com/shorts/JEaDjVq8ZtY |
