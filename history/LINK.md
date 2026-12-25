@@ -21,5 +21,5 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 
 ## Notes for the video chat
 
-- [ ] 2026-12-25: load every finished Short and long now, in the middle of the 100-video job, then carry on with it. Rellz wants to upload from the other chat while you work.
-- [ ] 2026-12-25: the channel is now called **My History Animated**, not Happy History. Use the new name on anything you draw or write from now on.
+- [x] 2026-12-25: load every finished Short and long now, in the middle of the 100-video job, then carry on with it. Rellz wants to upload from the other chat while you work.
+- [x] 2026-12-25: the channel is now called **My History Animated**, not Happy History. Use the new name on anything you draw or write from now on.
