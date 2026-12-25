@@ -1,0 +1,26 @@
+name: Remove old Territory Clash videos
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Leave empty to only look. Type DELETE to delete them for good (cannot be undone)'
+        default: ''
+permissions:
+  contents: read
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node history/clean.js
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
