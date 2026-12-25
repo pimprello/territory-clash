@@ -31,8 +31,8 @@ jobs:
       - name: Wake the posting job at every slot for the next 5 1/2 hours
         env:
           GH_TOKEN: ${{ github.token }}
-          POST_WORKFLOW: post-territory-clash.yml
-          LONG_WORKFLOW: long-territory-clash.yml
+          POST_WORKFLOW: post-history.yml
+          LONG_WORKFLOW: post-history.yml
         run: node clock.js
       - name: Hand over to the next clock
         if: always()

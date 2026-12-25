@@ -1,32 +1,27 @@
 # Channel text and art
 
-Same layout as Army Clash's and Tower Clash's About pages: what the channel is, what happens in each Short, that it's a simulation, when new ones come out, the call to comment, the sister channels. (YouTube allows 1,000 characters; this is about 760.)
+## My History Animated (@MyHistoryAnimated)
 
-## Territory Clash (@TerritoryClashShorts, suggested handle)
-
-Channel name: **Territory Clash**
+Channel name: **My History Animated** (was Territory Clash until 25 December 2026)
 
 Description:
 
 ```
-Territory Clash: kingdom wars for the whole map, simulated and filmed in 4K.
+My History Animated: true stories from history, told with paper.
 
-Every Short is a brand-new 60-second war on the island of Vael. Two, three or four kingdoms start from their capitals; every territory grows troops, every order is a drag across the map, and armies that meet on the road cancel out. Capitals fall, pacts break, and whoever holds the most land at the bell rules the island.
+Kings, con men, queens, pirates and one very unlucky army that lost to emus. Every video is a real story, brought to life as a cut-out paper world with puppets, pop-up scenes and original music.
 
-Every battle is played out by the game's own rules and dice, with an original soundtrack made for every video. The kingdoms and their feuds are made up.
+What you'll find here:
+• A new Short every day, in under a minute
+• Longer stories for the big moments
+• Sources in every description, so you can check the facts yourself
+• A little paper fox hiding in most videos. Can you spot him?
 
-New wars every day at 18:00 (UK time).
-Pick your kingdom in the comments before the bell.
+Funny when history was funny. Respectful when it wasn't.
 
-Sister channels: Army Clash and Tower Clash.
+Whose story should we tell next? Tell us in the comments, and subscribe so you don't miss it.
+
+Voiceover: Laila Coughman
 ```
 
-Add "Sister channel: Territory Clash." to the other two About texts when this channel goes live (their `CHANNEL.md` says how each is set).
-
-## Art (`node brand.js` → `out/profile.png`, `out/banner.png`)
-
-Made by the same rules as the other two channels' `brand.js`: a ray burst in the channel's colour, one shiny character in the middle of the profile picture, and six characters faded behind the channel name on the banner (same font, size and spacing).
-
-- **Theme colour: emerald**, next to Army Clash's sky blue and Tower Clash's violet.
-- **Profile picture (1024×1024):** a crowned king in amber, standing upright: the crown everyone is fighting for.
-- **Banner (2560×1440):** six champions (Emberhold's pyro, Frostmere's frost witch, Verdance's druid, Duskveil's assassin, Ironreach's knight, Sunspire's paladin), faded behind TERRITORY CLASH; the name sits inside YouTube's safe area for every device.
+The art is made from the paper cut-out characters (profile picture and banner in the canvas "My History Animated logo and banner").

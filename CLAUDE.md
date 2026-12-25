@@ -1,6 +1,6 @@
 # Notes for Claude
 
-**UPLOADS PAUSED** (Rellz, 2026-12-25, from the Tower Clash chat: "pause the other two, territory clash is going to be rebranded to My History Animated"): the `Post Territory Clash` and `Long Territory Clash` workflows are disabled in GitHub, so nothing posts (the clock's starts fail harmlessly). Don't turn them back on until Rellz says so; to resume, enable `post-territory-clash.yml` and `long-territory-clash.yml` and remove this note.
+**THIS CHANNEL IS NOW MY HISTORY ANIMATED** (@MyHistoryAnimated; Rellz, 2026-12-25: "I'm replacing territory clash with My History Animated ... instead of territory clash auto upload ... it auto uploads our shorts we generate and longs"). The posting is `history/` and `post-history.yml`: read `history/README.md`. Territory Clash's own two posting workflows stay disabled in GitHub and `rules.launched` stays `false`: never turn them on, battles would go out on the history channel. The Clash rules below are about the old game: the family schedule (3 a day at the same times), "no links in descriptions" and the Clash branding do not apply to the history videos. An update for "all three games" no longer posts anything from here.
 
 This repo is Territory Clash for Rellz: drag-to-capture kingdom wars, the third Clash channel. See README.md for how it works and LORE.md for the world.
 

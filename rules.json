@@ -7,13 +7,14 @@
     "longMax": 10,
     "longGap": 18
   },
-  "launched": true,
+  "launched": false,
+  "history": {
+    "on": true
+  },
   "schedule": {
     "timeZone": "Europe/London",
     "hours": [
-      13,
-      17,
-      21
+      17
     ],
     "windowMinutes": 110
   },
@@ -197,8 +198,8 @@
   },
   "long": {
     "on": true,
-    "from": "2026-11-29",
-    "everyDays": 3,
+    "from": "2026-12-27",
+    "everyDays": 7,
     "hour": 14,
     "battles": 7,
     "format": "one",

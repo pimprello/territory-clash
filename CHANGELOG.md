@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25: Territory Clash becomes My History Animated
+
+- (Rellz: "I'm replacing territory clash with My History Animated ... it auto uploads our shorts we generate and longs") new `history/` and `post-history.yml`: one Short a day at 17:00 and a long on Sundays at 14:00 London time, from `history/queue.json` and the `stock` branch. Saved as "posting" before each upload, so nothing goes out twice.
+- `rules.launched` false, `rules.history.on` true, `rules.schedule.hours` 17, `rules.long` weekly from 27 December. The clock wakes the new job. `upload.js` takes its file and category from `out/meta.json`, unchanged for the game.
+- The game's posting workflows stay in the repo, disabled. Nothing is deleted.
+
 ## 2026-12-25: Uploads paused
 
 - (Rellz, Tower Clash chat: "pause the other two, territory clash is going to be rebranded to My History Animated") the Shorts and long-form posting workflows are disabled in GitHub; nothing is deleted and every setting is kept.
