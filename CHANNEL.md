@@ -4,24 +4,19 @@
 
 Channel name: **My History Animated** (was Territory Clash until 25 December 2026)
 
-Description:
+Description (Rellz's own final wording, 2026-12-25; don't rewrite it):
 
 ```
-My History Animated: true stories from history, told with paper.
+Real stories from history, made out of paper presented by the one and only, Laila Coughman 👩‍🔬
 
-Kings, con men, queens, pirates and one very unlucky army that lost to emus. Every video is a real story, brought to life as a cut-out paper world with puppets, pop-up scenes and original music.
+We cover kings, con men and very bad decisions. We once did a whole video about an army losing to emus!
 
-What you'll find here:
-• A new Short every day, in under a minute
-• Longer stories for the big moments
-• Sources in every description, so you can check the facts yourself
-• A little paper fox hiding in most videos. Can you spot him?
+New Shorts every day. There's usually a little fox hiding somewhere, so shout if you find him.
 
-Funny when history was funny. Respectful when it wasn't.
-
-Whose story should we tell next? Tell us in the comments, and subscribe so you don't miss it.
+Got a story we should do? Leave it in the comments!
 
 Voiceover: Laila Coughman
+Animation: Rellard Bernstein
 ```
 
-The art is made from the paper cut-out characters (profile picture and banner in the canvas "My History Animated logo and banner").
+Art Rellz picked: the Storybook set, a pop-up book at night (`history/art/banner.jpg`, `history/art/logo.png`).
