@@ -1,5 +1,7 @@
 # Notes for Claude
 
+**UPLOADS PAUSED** (Rellz, 2026-12-25, from the Tower Clash chat: "pause the other two, territory clash is going to be rebranded to My History Animated"): the `Post Territory Clash` and `Long Territory Clash` workflows are disabled in GitHub, so nothing posts (the clock's starts fail harmlessly). Don't turn them back on until Rellz says so; to resume, enable `post-territory-clash.yml` and `long-territory-clash.yml` and remove this note.
+
 This repo is Territory Clash for Rellz: drag-to-capture kingdom wars, the third Clash channel. See README.md for how it works and LORE.md for the world.
 
 - **Which game an update is for** (Rellz, 2026-11-15, extended to three games): an update asked for in the Territory Clash chat is for Territory Clash only; in the Army Clash chat, Army Clash only; in the Tower Clash chat, Tower Clash only; in the Clash Auto Pilot chat, all three. `engine.js`, `music.js` and `faceoff.js` are copies of the shared files (engine.js is Army Clash's plus the `api._` export line); bring them back in step only for an update meant for every game.

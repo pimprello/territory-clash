@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25: Uploads paused
+
+- (Rellz, Tower Clash chat: "pause the other two, territory clash is going to be rebranded to My History Animated") the Shorts and long-form posting workflows are disabled in GitHub; nothing is deleted and every setting is kept.
+
 ## 2026-12-18: the film's voices less robotic (sfx/speak.py, narrate.js, cinema.js)
 
 Rellz: "i love i but you can make the voices sound less roboty i know it!, do it please".
