@@ -2,6 +2,7 @@
 
 | Date (UTC) | Title | Result | Link |
 | --- | --- | --- | --- |
+| 2026-12-25 13:39 | 🎄 Christmas: The Lead Changed 12 Times 🤯 | Tidecrown | https://youtube.com/shorts/5fJ_HZbkgIk |
 | 2026-12-24 21:42 | 🎄 Christmas: Who Would Win This Island? 2 Kingdoms Fight 🗺️ | Bramblemoor | https://youtube.com/shorts/KWM6n-6C_JM |
 | 2026-12-24 17:42 | 🎄 Christmas: They Bought IRON GIANTS 🛡️ | Verdance | https://youtube.com/shorts/Wy8HhFLgj_E |
 | 2026-12-24 13:44 | 🎄 Christmas: Pick A Colour Before It Starts 🎨 | Stormhowl | https://youtube.com/shorts/eukhp_L-wp4 |
