@@ -6,6 +6,8 @@ This channel (@MyHistoryAnimated) was Territory Clash until 25 December 2026. Sa
 - **What:** the first one in `queue.json` that is not on hold, not in `posted.json`, and has its video on the `stock` branch.
 - **Pause:** `rules.history.on` to `false`.
 
+Two chats share this folder: read `LINK.md` first.
+
 ## Add a video
 
 1. The finished file is named `<slug>.mp4`: small letters, digits and `-`. A Short is upright (1080x1920), a long is landscape (1920x1080). Watch it all first; nothing goes in with a known error.
