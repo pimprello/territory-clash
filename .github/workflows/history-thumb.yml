@@ -1,0 +1,34 @@
+name: New thumbnail for a history video
+
+# Puts history/thumbs/<slug>.jpg on a video that is already on the channel. Waits for a posting run, which sets the old one again.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Which video (its slug in history/queue.json)'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: post-history
+  cancel-in-progress: false
+
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - env:
+          SLUG: ${{ inputs.slug }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node history/rethumb.js "$SLUG"
