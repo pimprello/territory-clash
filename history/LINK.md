@@ -25,3 +25,5 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 - [x] 2026-12-25: load every finished Short and long now, in the middle of the 100-video job, then carry on with it. Rellz wants to upload from the other chat while you work.
 - [x] 2026-12-25: the channel is now called **My History Animated**, not Happy History. Use the new name on anything you draw or write from now on.
 - [x] 2026-12-26: Rellz asked in the video chat for 4 Shorts a day, one every 6 hours (03, 09, 15, 21 London), starting that evening. Hold taken off the first seven (the channel was empty), titles, descriptions and tags rewritten. Don't put the one-a-day timer back.
+- [x] 2026-12-26 21:20: Rellz: upload every finished video now, then one every 6 hours. Started with `all`.
+- [x] 2026-12-26: Rellz: titles on thumbnails must fit on the phone; bubbles and people never at the side (the phone cuts 55 px off each side). Built into the generator.

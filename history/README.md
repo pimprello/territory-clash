@@ -20,7 +20,7 @@ Two chats share this folder: read `LINK.md` first.
 
 **`hold: true`** keeps a video back. (The first seven came off hold on 2026-12-26: the channel was empty.)
 
-**The words:** the hook in the first 40 characters of the title, about 60 at most, one emoji. The description's first line holds the phrase people search for. Tags: exact search phrases first, 450 characters at most, no filler. Five hashtags, nothing else after `Voiceover: Laila Coughman`.
+**The words:** the hook in the first 40 characters of the title, about 60 at most, one emoji. The description's first line holds the phrase people search for. Tags: exact search phrases first, 450 characters at most, no filler. No hashtag in the title: it takes room from the hook and brings no views (17,280 Shorts compared, checked 26 Dec 2026). Five hashtags at the end of the description, the video's own ones first (YouTube shows up to three), no #shorts or #viral. Nothing else after `Voiceover: Laila Coughman`.
 
 ## If something goes wrong
 
@@ -29,3 +29,5 @@ Two chats share this folder: read `LINK.md` first.
 YouTube only. Instagram and TikTok are uploaded by hand.
 
 Territory Clash's own posting (`post-territory-clash.yml`, `long-territory-clash.yml`) is disabled in GitHub and `rules.launched` is `false`: never turn it back on, it would post battles on the history channel. The game's code stays here untouched.
+
+**Empty the library at once** (only when Rellz asks): run `post-history.yml` with kind=short, force and all. It posts one after the other until none is left; the 6-hour slots go on by themselves afterwards. **New thumbnail on a video that is up:** `history-thumb.yml` with its slug.

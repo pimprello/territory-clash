@@ -16,6 +16,10 @@ on:
         description: 'Post the next one now, whatever the time'
         type: boolean
         default: false
+      all:
+        description: 'Empty the library: keep going until no Short is left (with force)'
+        type: boolean
+        default: false
       privacy:
         type: choice
         options: [public, unlisted, private]
@@ -24,6 +28,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: post-history
@@ -95,3 +100,6 @@ jobs:
         run: |
           t="Shorts running low"
           [ -n "$(gh issue list --search "$t in:title" --state open --json number -q '.[].number')" ] || gh issue create --title "$t" --body "${{ steps.next.outputs.left }} My History Animated Shorts left."
+      - name: Carry on with the next one (all)
+        if: success() && inputs.all && matrix.kind == 'short' && steps.next.outputs.go == 'yes' && steps.next.outputs.left != '0'
+        run: gh workflow run post-history.yml --ref main -f kind=short -f force=true -f all=true
