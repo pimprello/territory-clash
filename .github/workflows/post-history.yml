@@ -1,10 +1,10 @@
 name: Post My History Animated
 
-# One Short a day (rules.schedule) and a long every rules.long.everyDays days, taken from history/queue.json and the "stock" branch.
+# Four Shorts a day, one every 6 hours (rules.schedule: 03, 09, 15, 21 London) and a long every rules.long.everyDays days, taken from history/queue.json and the "stock" branch.
 # clock.yml wakes it on the minute; the timer below is the backup. history/next.js decides, so nothing goes out twice.
 on:
   schedule:
-    - cron: '20,50 14-22 * * *'
+    - cron: '20,50 * * * *'
   workflow_dispatch:
     inputs:
       kind:
@@ -90,7 +90,7 @@ jobs:
             exit 1
           fi
       - name: Warn when few are left
-        if: steps.next.outputs.go == 'yes' && matrix.kind == 'short' && steps.next.outputs.left < 3
+        if: steps.next.outputs.go == 'yes' && matrix.kind == 'short' && steps.next.outputs.left < 8
         continue-on-error: true
         run: |
           t="Shorts running low"

@@ -2,7 +2,7 @@
 
 This channel (@MyHistoryAnimated) was Territory Clash until 25 December 2026. Same YouTube channel, same GitHub secrets, new videos: the paper cut-out history Shorts and longs.
 
-- **When:** one Short a day at 17:00 London time (`rules.schedule.hours`), one long every Sunday at 14:00 when one is waiting (`rules.long`: `from`, `everyDays`, `hour`). At most one of each a day.
+- **When:** four Shorts a day, one every 6 hours: 03:00, 09:00, 15:00 and 21:00 London time (`rules.schedule.hours`; Rellz, 2026-12-26), one long every Sunday at 14:00 when one is waiting (`rules.long`: `from`, `everyDays`, `hour`). One Short per slot, one long a day at most.
 - **What:** the first one in `queue.json` that is not on hold, not in `posted.json`, and has its video on the `stock` branch.
 - **Pause:** `rules.history.on` to `false`.
 
@@ -18,7 +18,9 @@ Two chats share this folder: read `LINK.md` first.
    - Sad or solemn subjects: sober words, no emoji.
 4. Push `main`, then `bash history/stock.sh add <slug>.mp4`.
 
-**`hold: true`** keeps a video back. Caesar, Anne Frank and the Eiffel Tower are on hold because Rellz may have uploaded them by hand: ask him, delete the ones that are up, and take the hold off the rest.
+**`hold: true`** keeps a video back. (The first seven came off hold on 2026-12-26: the channel was empty.)
+
+**The words:** the hook in the first 40 characters of the title, about 60 at most, one emoji. The description's first line holds the phrase people search for. Tags: exact search phrases first, 450 characters at most, no filler. Five hashtags, nothing else after `Voiceover: Laila Coughman`.
 
 ## If something goes wrong
 

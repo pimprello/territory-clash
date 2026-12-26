@@ -13,9 +13,7 @@
   },
   "schedule": {
     "timeZone": "Europe/London",
-    "hours": [
-      17
-    ],
+    "hours": [3, 9, 15, 21],
     "windowMinutes": 110
   },
   "atmos": {

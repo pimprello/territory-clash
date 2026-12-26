@@ -3,6 +3,7 @@
 // minute at every slot in rules.schedule (London time), for about five and a half hours, then the workflow hands over to the
 // next clock (.github/workflows/clock.yml). The posting run still decides for itself (slot.js), so a wake-up can never post
 // twice, and a late or missed one is filled within the slot's window. With rules.long, it wakes the long-form workflow too.
+// (2026-12-26: four history Shorts a day, every 6 hours.)
 'use strict';
 const { execFileSync } = require('child_process');
 const path = require('path');
