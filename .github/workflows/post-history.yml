@@ -48,6 +48,9 @@ jobs:
         run: |
           STOCK_FILES="$(bash history/stock.sh list)"; export STOCK_FILES
           node history/next.js ${{ inputs.kind || 'auto' }} ${{ inputs.force && '--force' || '' }}
+      - name: Install ffmpeg
+        if: steps.next.outputs.go == 'yes'
+        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Thumbnails first
         id: thumbs
         env:
@@ -58,15 +61,12 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           node history/thumbs.js before
-          if ! git diff --quiet history/posted.json; then
+          if ! [ -z "$(git status --porcelain history/posted.json history/thumblog.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -q -m "Thumbnails put right" history/posted.json
+            git add history/posted.json history/thumblog.json; git commit -q -m "Thumbnails checked"
             for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
           fi
-      - name: Install ffmpeg
-        if: steps.next.outputs.go == 'yes' && steps.thumbs.outputs.ok == 'yes'
-        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Fetch and check the video
         if: steps.next.outputs.go == 'yes' && steps.thumbs.outputs.ok == 'yes'
         run: |
@@ -86,7 +86,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mark() {
             for i in 1 2 3 4 5; do
-              git fetch -q origin main && git checkout -q -B main origin/main && node history/mark.js "$SLUG" "$1" && git add history/posted.json && git commit -q -m "$2" && git push -q origin main && return 0
+              git fetch -q origin main && git checkout -q -B main origin/main && node history/mark.js "$SLUG" "$1" && git add history/posted.json history/thumblog.json && git commit -q -m "$2" && git push -q origin main && return 0
               sleep 5
             done
             return 1

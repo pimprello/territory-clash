@@ -24,7 +24,7 @@ Two chats share this folder: read `LINK.md` first.
 
 ## Thumbnails (Rellz, 2026-12-27: "don't ever let a video upload without a thumbnail")
 
-A video goes up private, gets its thumbnail once YouTube has processed it (12 minutes) and goes public by itself 25 minutes after the upload. Before every upload `thumbs.js` puts right any missing thumbnail, or tests that YouTube still takes them; if not, nothing goes up and the video waits. A video without `history/thumbs/<slug>.jpg` is never chosen. YouTube has a daily limit on thumbnails for the whole channel: never send one more often than needed. `history-thumbcheck.yml` shows which picture YouTube really has for every video.
+A video goes up private, gets its thumbnail once YouTube has processed it (12 minutes) and goes public by itself 25 minutes after the upload. Before every upload `thumbs.js` compares the pictures YouTube shows for the last videos with ours and puts right any missing one; while one is missing, or 80 thumbnails went out in the last 24 hours (`thumblog.json`; YouTube stopped at about 100), nothing goes up and the video waits. A video without `history/thumbs/<slug>.jpg` is never chosen. YouTube has a daily limit on thumbnails for the whole channel: never send one more often than needed. `history-thumbcheck.yml` shows which picture YouTube really has for every video.
 
 ## If something goes wrong
 

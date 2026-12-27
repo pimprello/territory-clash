@@ -2,8 +2,10 @@
 // What went wrong: every video sent its thumbnail 4 times, YouTube has a limit on that per channel ("uploaded too many thumbnails recently", 429),
 // and a thumbnail sent before YouTube has finished processing a Short is replaced by a frame of the video.
 // So now: a video goes up private with a time to go public (history/prepare.js PUBLIC_IN), its thumbnail is sent once, after processing (upload.js), and only then do people see it.
-//   node history/thumbs.js before    before every upload: puts right any thumbnail that is missing (posted.json thumb "missing"), or, when none is, sends the last video's again as a test.
-//                                    Writes ok=yes|no to GITHUB_OUTPUT: "no" = YouTube refuses thumbnails now, so nothing is uploaded and the video waits.
+// YouTube took about 100 thumbnails in a day (26-27 Dec 2026), then only one now and then. thumblog.json keeps the times of the ones it took; no upload starts
+// when 80 went out in the last 24 hours, or when YouTube's last answer was no.
+//   node history/thumbs.js before    before every upload: checks the pictures YouTube shows for the last videos, puts right the ones that are missing (posted.json thumb "missing").
+//                                    Writes ok=yes|no to GITHUB_OUTPUT: "no" = nothing is uploaded now, the video waits.
 //   GO=yes|no: is a video about to go up?  FORCE=true: started by hand
 'use strict';
 const fs = require('fs'), path = require('path'), { accessToken } = require('../upload.js');
@@ -12,27 +14,43 @@ async function send(id, slug, token) {
   const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${encodeURIComponent(id)}&uploadType=media`, { method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'image/jpeg' }, body: fs.readFileSync(pic(slug)) });
   return r.ok ? '' : `${r.status}: ${(await r.text()).replace(/\s+/g, ' ').slice(0, 250)}`;
 }
-// what to do now: { send: [slugs], wait } (wait: don't even ask YouTube on this look, so a refusal is only tried every half hour)
-function plan(P, { go, force, now = new Date() }) {
-  const up = Object.keys(P).filter(s => P[s].id && P[s].status === 'posted'), missing = up.filter(s => P[s].thumb === 'missing').reverse();   // newest first
-  if (missing.length) return !force && now.getUTCMinutes() % 30 >= 15 ? { send: [], wait: true } : { send: missing, wait: false };
-  const last = up.sort((a, b) => Date.parse(P[b].at) - Date.parse(P[a].at))[0];
-  return { send: go && last ? [last] : [], wait: false };
+const LOG = path.join(__dirname, 'thumblog.json'), MAX_A_DAY = 80, DAY = 864e5;
+const readLog = () => { try { return JSON.parse(fs.readFileSync(LOG, 'utf8')); } catch (e) { return { sent: [], refused: '' }; } };
+function note(L, ok, now = new Date()) {   // one answer from YouTube
+  if (ok) L.sent.push(now.toISOString()); else L.refused = now.toISOString();
+  L.sent = L.sent.filter(t => now - Date.parse(t) < 2 * DAY);
+  fs.writeFileSync(LOG, JSON.stringify(L, null, 1) + '\n');
 }
+// is there room for one more video? '' = yes, else why not
+function room(L, now = new Date()) {
+  const n = L.sent.filter(t => now - Date.parse(t) < DAY).length, last = Math.max(0, ...L.sent.map(Date.parse));
+  if (n >= MAX_A_DAY) return `${n} thumbnails in the last 24 hours, YouTube stops at about 100`;
+  if (L.refused && Date.parse(L.refused) > last && now - Date.parse(L.refused) < DAY) return 'the last thumbnail was refused';
+  return '';
+}
+const missingOf = P => Object.keys(P).filter(s => P[s].id && P[s].status === 'posted' && P[s].thumb === 'missing').reverse();   // newest first
 async function before() {
-  const P = JSON.parse(fs.readFileSync(F, 'utf8')), p = plan(P, { go: process.env.GO === 'yes', force: process.env.FORCE === 'true' });
-  let ok = !p.wait, changed = false;
-  if (p.send.length) {
-    const token = await accessToken();
-    for (const s of p.send) {
-      const no = await send(P[s].id, s, token).catch(e => e.message);
-      if (no) { ok = false; console.log(`::warning title=Thumbnail refused::${s}: ${no}. No video goes up until YouTube takes thumbnails again.`); break; }
-      if (P[s].thumb !== 'ok') { P[s].thumb = 'ok'; changed = true; }
-      console.log(`Thumbnail on ${s} (${P[s].id})`);
+  const P = JSON.parse(fs.readFileSync(F, 'utf8')), L = readLog(), go = process.env.GO === 'yes', force = process.env.FORCE === 'true', save = () => fs.writeFileSync(F, JSON.stringify(P, null, 1) + '\n');
+  if (go) {   // what does YouTube really show?
+    const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'thumbs-')), recent = Object.keys(P).filter(s => P[s].id && P[s].thumb === 'ok' && Date.now() - Date.parse(P[s].at) > 40 * 6e4).slice(-4);
+    for (const s of recent) {
+      const o = await require('./thumbcheck.js').look(s, P[s].id, dir).catch(() => ({})), v = ['maxresdefault', 'hq720', 'hqdefault'].filter(n => o[n]).map(n => o[n].alike);
+      if (v.length && Math.max(...v) < 0.7) { P[s].thumb = 'missing'; save(); console.log(`::warning title=Thumbnail not shown::${s}: YouTube shows another picture`); }
     }
-  } else console.log(p.wait ? 'a thumbnail is missing; YouTube is asked again on the next half hour' : 'no thumbnail to send');
-  if (changed) fs.writeFileSync(F, JSON.stringify(P, null, 1) + '\n');
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `ok=${ok ? 'yes' : 'no'}\nchanged=${changed ? 'yes' : 'no'}\n`);
+  }
+  const missing = missingOf(P);
+  if (missing.length && (force || new Date().getUTCMinutes() < 15)) {   // asked once an hour
+    const token = await accessToken();
+    for (const s of missing) {
+      const no = await send(P[s].id, s, token).catch(e => e.message);
+      if (!no || no.startsWith('429')) note(L, !no);
+      if (no) { console.log(`::warning title=Thumbnail refused::${s}: ${no}`); break; }
+      P[s].thumb = 'ok'; save(); console.log(`Thumbnail on ${s} (${P[s].id})`);
+    }
+  }
+  const left = missingOf(P), why = left.length ? `still without its thumbnail: ${left.join(', ')}` : room(L);
+  console.log(why ? `no uploads now: ${why}` : 'thumbnails are fine, uploads may go');
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `ok=${why ? 'no' : 'yes'}\n`);
 }
-module.exports = { plan };
+module.exports = { room, readLog, note };
 if (require.main === module) before().catch(e => { console.log(`::error title=Thumbnails::${e.message}`); process.exit(1); });
