@@ -10,7 +10,7 @@ const R = require('../rules.json'), TZ = 'Europe/London';
 const J = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return d; throw e; } };
 const local = d => { const p = {}; for (const x of new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit' }).formatToParts(d)) p[x.type] = x.value; return { day: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) }; };
 
-const MIN_GAP = 165 * 6e4, SHORTS_PER_LONG = 3;
+const MIN_GAP = 140 * 6e4, SHORTS_PER_LONG = 3;
 // the start (ms) of the slot we are in: the last full hour, London time, that is in rules.schedule.hours
 function slotStart(now) {
   let t = Math.floor(now / 36e5) * 36e5;
@@ -30,7 +30,7 @@ function decide({ kind = 'auto', now = new Date(), force = false, queue = J('que
   if (!force) {
     const last = Math.max(0, ...P.map(p => Date.parse(p.at || p.day + 'T23:59:59Z'))), slot = slotStart(+now);
     if (last >= slot) return no(`the ${local(new Date(slot)).hour}:00 slot already has its video`);
-    if (now - last < MIN_GAP) return no('the last video went out less than 165 minutes ago');
+    if (now - last < MIN_GAP) return no('the last video went out less than 140 minutes ago');
     if (now - slot > 45 * 6e4 && now - last < 4 * 36e5) return no('waiting for the next slot, so the videos stay on the full hour');   // a slot missed for hours is filled at once
   }
   if (!R_.length) return no(`no ${k} is ready (in queue.json, not on hold, and its video on the stock branch)`);
