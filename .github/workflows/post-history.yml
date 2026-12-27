@@ -1,6 +1,6 @@
 name: Post My History Animated
 
-# Four Shorts a day, one every 6 hours (rules.schedule: 03, 09, 15, 21 London) and a long every rules.long.everyDays days, taken from history/queue.json and the "stock" branch.
+# One video every 2 hours (rules.schedule.hours, London time): a long, three Shorts, a long, three Shorts ... taken from history/queue.json and the "stock" branch.
 # clock.yml wakes it on the minute; the timer below is the backup. history/next.js decides, so nothing goes out twice.
 on:
   schedule:
@@ -14,10 +14,6 @@ on:
         default: auto
       force:
         description: 'Post the next one now, whatever the time'
-        type: boolean
-        default: false
-      all:
-        description: 'Empty the library: keep going until no Short is left (with force)'
         type: boolean
         default: false
       privacy:
@@ -38,11 +34,6 @@ jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy:
-      max-parallel: 1
-      fail-fast: false
-      matrix:
-        kind: ${{ fromJSON((inputs.kind || 'auto') == 'auto' && '["short","long"]' || format('["{0}"]', inputs.kind)) }}
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -56,7 +47,7 @@ jobs:
         id: next
         run: |
           STOCK_FILES="$(bash history/stock.sh list)"; export STOCK_FILES
-          node history/next.js ${{ matrix.kind }} ${{ inputs.force && '--force' || '' }}
+          node history/next.js ${{ inputs.kind || 'auto' }} ${{ inputs.force && '--force' || '' }}
       - name: Install ffmpeg
         if: steps.next.outputs.go == 'yes'
         run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
@@ -95,11 +86,8 @@ jobs:
             exit 1
           fi
       - name: Warn when few are left
-        if: steps.next.outputs.go == 'yes' && matrix.kind == 'short' && steps.next.outputs.left < 8
+        if: steps.next.outputs.go == 'yes' && steps.next.outputs.kind == 'short' && steps.next.outputs.left < 8
         continue-on-error: true
         run: |
           t="Shorts running low"
           [ -n "$(gh issue list --search "$t in:title" --state open --json number -q '.[].number')" ] || gh issue create --title "$t" --body "${{ steps.next.outputs.left }} My History Animated Shorts left."
-      - name: Carry on with the next one (all)
-        if: success() && inputs.all && matrix.kind == 'short' && steps.next.outputs.go == 'yes' && steps.next.outputs.left != '0'
-        run: gh workflow run post-history.yml --ref main -f kind=short -f force=true -f all=true

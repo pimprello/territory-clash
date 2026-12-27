@@ -3,7 +3,7 @@
 // minute at every slot in rules.schedule (London time), for about five and a half hours, then the workflow hands over to the
 // next clock (.github/workflows/clock.yml). The posting run still decides for itself (slot.js), so a wake-up can never post
 // twice, and a late or missed one is filled within the slot's window. With rules.long, it wakes the long-form workflow too.
-// (2026-12-26: four history Shorts a day, every 6 hours.)
+// (2026-12-27: one history video every 2 hours, history/next.js picks a long or a Short.)
 'use strict';
 const { execFileSync } = require('child_process');
 const path = require('path');
@@ -23,7 +23,7 @@ function slots(from, to) {
   for (let t = Math.ceil(from / 60e3) * 60e3; t <= to; t += 60e3) {
     const p = local(t); if (p.minute !== '00') continue;
     const h = Number(p.hour);
-    if (HOURS.includes(h)) out.push({ t, wf: POST, what: `${p.hour}:00 Short` });
+    if (HOURS.includes(h)) out.push({ t, wf: POST, what: `${p.hour}:00 video` });
     if (L && LONG && h === (L.hour ?? 15)) {
       // a long-form video every L.everyDays days, counted from L.from (a London date)
       const day = Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day)), d0 = Date.parse((L.from || '2026-11-29') + 'T00:00:00Z');

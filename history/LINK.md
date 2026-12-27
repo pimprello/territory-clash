@@ -3,8 +3,8 @@
 Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be linked so I can work whilst it's doing a task"). They can't message each other, so this folder is where they meet.
 
 - **The video chat** ("Amazigh culture YouTube short") only makes videos and puts them in the library (`queue.json` + the `stock` branch). It wakes itself up again after each round of work, so it carries on.
-- **A finished video goes up at once** (Rellz, 2026-12-27: "The second you make a video, you upload it new rule"): after loading it, the video chat starts `post-history.yml` with `kind=short force=true all=true` (a long: `kind=long force=true`). It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
-- **The safety net:** whatever is still in the library goes out by itself: GitHub posts the next video at 03:00, 09:00, 15:00 and 21:00 London time (`post-history.yml`, woken by `clock.yml`). Every slot checks the library first: nothing there = skipped, tried again at the next one. Order = the order of `queue.json`.
+- **When videos go up** (Rellz, 2026-12-27, replaces "upload it the second you make it" and the 6-hour slots): GitHub posts one video every 2 hours, on the even hours, London time: a long, three Shorts, a long, three Shorts ... (`post-history.yml`, woken by `clock.yml`; `next.js` decides). Loading a video only puts it in the library. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
+- **An empty slot** means the library had nothing ready; it is filled at the next one. So keep the library ahead: 9 Shorts and 3 longs a day.
 - **The upload chat** (the daily scheduled task "My History Animated uploads"; and the older channel chat) only looks after the uploads: were all slots filled, is anything stuck, how many are left. It never makes or edits videos.
 
 ## The video chat, after EVERY finished video, before starting the next one
@@ -30,3 +30,5 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 - [x] 2026-12-26: Rellz: titles on thumbnails must fit on the phone; bubbles and people never at the side (the phone cuts 55 px off each side). Built into the generator.
 - [x] 2026-12-27: Rellz: upload every video the moment it is finished (no more waiting for a 6-hour slot), and every future video opens with a sentence that grabs attention.
 - [x] 2026-12-27: Rellz: for every 3 Shorts make a long; the piano softer, rarer and beautiful (built in).
+- [x] 2026-12-27 05:00: Rellz: all 14 Shorts deleted, up again with a soft harp, 2 hours apart, a long first and after every 3 Shorts, forever. Longs on any really interesting subject.
+- [x] 2026-12-27: Rellz: the rider's stirrup strap lay over his robe and he had no leg. Redrawn; films with riders filmed again before they go up.
