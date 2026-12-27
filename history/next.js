@@ -1,7 +1,7 @@
 // Decides whether a My History Animated video goes out now, and which one.
 //   node history/next.js auto|short|long [--force]   prints go/skip and writes go=, slug=, kind=, left= to GITHUB_OUTPUT
 // Rellz, 27 Dec 2026: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... 3 shorts and repeat":
-// one video 3 hours after the last one, whatever the clock says (Rellz, 05:31: "you can generate videos in the 3 hour cooldown then upload"; an "upload now" starts the 3 hours again), in the order long, Short, Short, Short, long ... forever, each kind in the order of queue.json.
+// one video 30 minutes after the last one, whatever the clock says (Rellz, 27 Dec, 08:48: "Keep uploading the rest but this time 30 minutes apart"; before that 3 hours, 05:31: "you can generate videos in the 3 hour cooldown then upload"; an "upload now" starts the wait again), in the order long, Short, Short, Short, long ... forever, each kind in the order of queue.json.
 // The very first video is a long. Later, when a long is due but not finished yet, the next Short takes its turn and the long goes out as soon as it is ready.
 // Anything already in posted.json, whatever its status, is never sent again.
 'use strict';
@@ -10,7 +10,7 @@ const R = require('../rules.json'), TZ = 'Europe/London';
 const J = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return d; throw e; } };
 const local = d => { const p = {}; for (const x of new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit' }).formatToParts(d)) p[x.type] = x.value; return { day: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) }; };
 
-const COOLDOWN = 178 * 6e4, SHORTS_PER_LONG = 3;
+const COOLDOWN = 28 * 6e4, SHORTS_PER_LONG = 3;
 // have: the file names on the stock branch. Returns { go, why, slug, kind, left }.
 function decide({ kind = 'auto', now = new Date(), force = false, queue = J('queue.json', []), posted = J('posted.json', {}), have = [] }) {
   const P = Object.values(posted), count = k => P.filter(p => (p.kind || 'short') === k).length;

@@ -6,6 +6,8 @@ const slug = process.argv[2], q = require('./queue.json').find(x => x.slug === s
 if (!q) throw new Error(`${slug} is not in history/queue.json`);
 const out = path.join(__dirname, '..', 'out'), file = path.join(out, 'history.mp4');
 const bad = [];
+// Rellz, 27 Dec 2026: every Short's title ends with #animation #history (added here, so queue.json holds the plain title)
+if (q.title && q.kind !== 'long') for (const h of ['#animation', '#history']) if (!q.title.toLowerCase().split(/\s+/).includes(h) && `${q.title} ${h}`.length <= 100) q.title += ` ${h}`;
 if (!q.title || q.title.length > 100) bad.push('title missing or over 100 characters');
 if (!q.description || q.description.length > 4900) bad.push('description missing or over 4,900 characters');
 if (q.bytes && fs.statSync(file).size !== q.bytes) bad.push(`the video is ${fs.statSync(file).size} bytes, queue.json says ${q.bytes}`);

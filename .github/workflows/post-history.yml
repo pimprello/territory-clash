@@ -1,6 +1,6 @@
 name: Post My History Animated
 
-# One video every 3 hours (rules.schedule.hours, London time): a long, three Shorts, a long, three Shorts ... taken from history/queue.json and the "stock" branch.
+# One video 30 minutes after the last one (COOLDOWN in history/next.js): a long, three Shorts, a long, three Shorts ... taken from history/queue.json and the "stock" branch.
 # clock.yml wakes it on the minute; the timer below is the backup. history/next.js decides, so nothing goes out twice.
 on:
   schedule:

@@ -2,7 +2,7 @@
 
 This channel (@MyHistoryAnimated) was Territory Clash until 25 December 2026. Same YouTube channel, same GitHub secrets, new videos: the paper cut-out history Shorts and longs.
 
-- **When:** one video 3 hours after the last one (`COOLDOWN` in `next.js`; `clock.js` looks every 15 minutes), in the order **long, Short, Short, Short, long, Short, Short, Short ...** forever (Rellz, 2026-12-27: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... another random long, then the next 3 shorts and repeat"). `next.js` counts `posted.json` to know which kind is due. The first video is always a long; later, when a long is due but not finished, the next Short takes the slot and the long goes out as soon as it is ready. A long does not have to be about the same thing as the Shorts.
+- **When:** one video 30 minutes after the last one (Rellz, 2026-12-27, 08:48; was 3 hours) (`COOLDOWN` in `next.js`; `clock.js` looks every 15 minutes), in the order **long, Short, Short, Short, long, Short, Short, Short ...** forever (Rellz, 2026-12-27: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... another random long, then the next 3 shorts and repeat"). `next.js` counts `posted.json` to know which kind is due. The first video is always a long; later, when a long is due but not finished, the next Short takes the slot and the long goes out as soon as it is ready. A long does not have to be about the same thing as the Shorts.
 - **What:** the first one of that kind in `queue.json` that is not on hold, not in `posted.json`, and has its video on the `stock` branch.
 - **Pause:** `rules.history.on` to `false`.
 
@@ -20,7 +20,7 @@ Two chats share this folder: read `LINK.md` first.
 
 **`hold: true`** keeps a video back. (The first seven came off hold on 2026-12-26: the channel was empty.)
 
-**The words:** the hook in the first 40 characters of the title, about 60 at most, one emoji. The description's first line holds the phrase people search for. Tags: exact search phrases first, 450 characters at most, no filler. No hashtag in the title: it takes room from the hook and brings no views (17,280 Shorts compared, checked 26 Dec 2026). Five hashtags at the end of the description, the video's own ones first (YouTube shows up to three), no #shorts or #viral. Nothing else after `Voiceover: Laila Coughman`.
+**The words:** the hook in the first 40 characters of the title, about 60 at most, one emoji. The description's first line holds the phrase people search for. Tags: exact search phrases first, 450 characters at most, no filler. **Rellz, 2026-12-27: every Short's title ends with `#animation #history`; `prepare.js` adds them at the upload, so write the title in `queue.json` without them, 78 characters at most.** Longs get none. The older rule, now only for longs: no hashtag in the title: it takes room from the hook and brings no views (17,280 Shorts compared, checked 26 Dec 2026). Five hashtags at the end of the description, the video's own ones first (YouTube shows up to three), no #shorts or #viral. Nothing else after `Voiceover: Laila Coughman`.
 
 ## If something goes wrong
 
