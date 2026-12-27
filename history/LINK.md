@@ -32,3 +32,4 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 - [x] 2026-12-27: Rellz: for every 3 Shorts make a long; the piano softer, rarer and beautiful (built in).
 - [x] 2026-12-27 05:00: Rellz: all 14 Shorts deleted, up again with a soft harp, 2 hours apart, a long first and after every 3 Shorts, forever. Longs on any really interesting subject.
 - [x] 2026-12-27: Rellz: the rider's stirrup strap lay over his robe and he had no leg. Redrawn; films with riders filmed again before they go up.
+- [x] 2026-12-27 05:31: Rellz: "Start with long then short short short then long then short short short etc". The channel waits for the first long, nothing goes out before it. One every 3 hours; the next one is made in between.
