@@ -21,10 +21,10 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 function slots(from, to) {
   const out = [], L = R.long && R.long.on !== false ? R.long : null;
   for (let t = Math.ceil(from / 60e3) * 60e3; t <= to; t += 60e3) {
-    const p = local(t); if (p.minute !== '00') continue;
+    const p = local(t); if (Number(p.minute) % 15) continue;   // every quarter of an hour: history/next.js says no until the 3 hours since the last video are over
     const h = Number(p.hour);
-    if (HOURS.includes(h)) out.push({ t, wf: POST, what: `${p.hour}:00 video` });
-    if (L && LONG && h === (L.hour ?? 15)) {
+    if (HOURS.length) out.push({ t, wf: POST, what: `${p.hour}:${p.minute} look` });
+    if (p.minute === '00' && L && LONG && h === (L.hour ?? 15)) {
       // a long-form video every L.everyDays days, counted from L.from (a London date)
       const day = Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day)), d0 = Date.parse((L.from || '2026-11-29') + 'T00:00:00Z');
       const n = Math.round((day - d0) / 864e5);

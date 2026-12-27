@@ -2,7 +2,7 @@
 
 This channel (@MyHistoryAnimated) was Territory Clash until 25 December 2026. Same YouTube channel, same GitHub secrets, new videos: the paper cut-out history Shorts and longs.
 
-- **When:** one video every 3 hours (00, 03, 06 ... 21), London time (`rules.schedule.hours`), in the order **long, Short, Short, Short, long, Short, Short, Short ...** forever (Rellz, 2026-12-27: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... another random long, then the next 3 shorts and repeat"). `next.js` counts `posted.json` to know which kind is due. The first video is always a long; later, when a long is due but not finished, the next Short takes the slot and the long goes out as soon as it is ready. A long does not have to be about the same thing as the Shorts.
+- **When:** one video 3 hours after the last one (`COOLDOWN` in `next.js`; `clock.js` looks every 15 minutes), in the order **long, Short, Short, Short, long, Short, Short, Short ...** forever (Rellz, 2026-12-27: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... another random long, then the next 3 shorts and repeat"). `next.js` counts `posted.json` to know which kind is due. The first video is always a long; later, when a long is due but not finished, the next Short takes the slot and the long goes out as soon as it is ready. A long does not have to be about the same thing as the Shorts.
 - **What:** the first one of that kind in `queue.json` that is not on hold, not in `posted.json`, and has its video on the `stock` branch.
 - **Pause:** `rules.history.on` to `false`.
 
