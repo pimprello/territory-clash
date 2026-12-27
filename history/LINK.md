@@ -29,3 +29,4 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 - [x] 2026-12-26 21:20: Rellz: upload every finished video now, then one every 6 hours. Started with `all`.
 - [x] 2026-12-26: Rellz: titles on thumbnails must fit on the phone; bubbles and people never at the side (the phone cuts 55 px off each side). Built into the generator.
 - [x] 2026-12-27: Rellz: upload every video the moment it is finished (no more waiting for a 6-hour slot), and every future video opens with a sentence that grabs attention.
+- [x] 2026-12-27: Rellz: for every 3 Shorts make a long; the piano softer, rarer and beautiful (built in).
