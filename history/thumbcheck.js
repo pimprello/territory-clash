@@ -28,7 +28,8 @@ if (require.main === module) (async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'thumbs-')), all = [];
   for (const slug of process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(P)) {
     if (!P[slug] || !P[slug].id) continue;
-    const o = await look(slug, P[slug].id, dir); console.log(slug, Object.entries(o).map(([n, x]) => `${n}=${x.alike}`).join(' ') || 'no picture found');
+    const pub = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${P[slug].id}`).then(r => r.ok ? 'public' : `NOT public (${r.status})`, () => '?');
+    const o = await look(slug, P[slug].id, dir); console.log(slug, pub, Object.entries(o).map(([n, x]) => `${n}=${x.alike}`).join(' ') || 'no picture found');
     for (const x of Object.values(o)) all.push(x.file);
   }
   if (process.env.SHEET && all.length) {
