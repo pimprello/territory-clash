@@ -1,7 +1,7 @@
 // Decides whether a My History Animated video goes out now, and which one.
 //   node history/next.js auto|short|long [--force]   prints go/skip and writes go=, slug=, kind=, left= to GITHUB_OUTPUT
 // Rellz, 27 Dec 2026: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... 3 shorts and repeat":
-// one video per slot in rules.schedule.hours (every 2 hours), in the order long, Short, Short, Short, long ... forever, each kind in the order of queue.json.
+// one video per slot in rules.schedule.hours (every 3 hours; Rellz, 05:31: "you can generate videos in the 3 hour cooldown then upload"), in the order long, Short, Short, Short, long ... forever, each kind in the order of queue.json.
 // The very first video is a long. Later, when a long is due but not finished yet, the next Short takes the slot and the long goes out as soon as it is ready.
 // Anything already in posted.json, whatever its status, is never sent again.
 'use strict';
@@ -10,7 +10,7 @@ const R = require('../rules.json'), TZ = 'Europe/London';
 const J = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return d; throw e; } };
 const local = d => { const p = {}; for (const x of new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit' }).formatToParts(d)) p[x.type] = x.value; return { day: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) }; };
 
-const MIN_GAP = 110 * 6e4, SHORTS_PER_LONG = 3;
+const MIN_GAP = 165 * 6e4, SHORTS_PER_LONG = 3;
 // the start (ms) of the slot we are in: the last full hour, London time, that is in rules.schedule.hours
 function slotStart(now) {
   let t = Math.floor(now / 36e5) * 36e5;
@@ -30,7 +30,7 @@ function decide({ kind = 'auto', now = new Date(), force = false, queue = J('que
   if (!force) {
     const last = Math.max(0, ...P.map(p => Date.parse(p.at || p.day + 'T23:59:59Z'))), slot = slotStart(+now);
     if (last >= slot) return no(`the ${local(new Date(slot)).hour}:00 slot already has its video`);
-    if (now - last < MIN_GAP) return no('the last video went out less than 110 minutes ago');
+    if (now - last < MIN_GAP) return no('the last video went out less than 165 minutes ago');
     if (now - slot > 45 * 6e4 && now - last < 4 * 36e5) return no('waiting for the next slot, so the videos stay on the full hour');   // a slot missed for hours is filled at once
   }
   if (!R_.length) return no(`no ${k} is ready (in queue.json, not on hold, and its video on the stock branch)`);

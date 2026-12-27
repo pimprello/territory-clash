@@ -3,8 +3,8 @@
 Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be linked so I can work whilst it's doing a task"). They can't message each other, so this folder is where they meet.
 
 - **The video chat** ("Amazigh culture YouTube short") only makes videos and puts them in the library (`queue.json` + the `stock` branch). It wakes itself up again after each round of work, so it carries on.
-- **When videos go up** (Rellz, 2026-12-27, replaces "upload it the second you make it" and the 6-hour slots): GitHub posts one video every 2 hours, on the even hours, London time: a long, three Shorts, a long, three Shorts ... (`post-history.yml`, woken by `clock.yml`; `next.js` decides). Loading a video only puts it in the library. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
-- **An empty slot** means the library had nothing ready; it is filled at the next one. So keep the library ahead: 9 Shorts and 3 longs a day.
+- **When videos go up** (Rellz, 2026-12-27, replaces "upload it the second you make it" and the 6-hour slots): GitHub posts one video every 3 hours (00, 03, 06 ... 21), London time: a long, three Shorts, a long, three Shorts ... (`post-history.yml`, woken by `clock.yml`; `next.js` decides). Loading a video only puts it in the library. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
+- **Upload, create, upload, create** (Rellz, 2026-12-27, 05:31: "You're meant to upload then create upload then create don't make 6 in a row then put in a library"): one video goes up, the next one is made in the 3-hour cooldown, then that one goes up. Never build a pile first and never let the channel wait while a finished video is there.
 - **The upload chat** (the daily scheduled task "My History Animated uploads"; and the older channel chat) only looks after the uploads: were all slots filled, is anything stuck, how many are left. It never makes or edits videos.
 
 ## The video chat, after EVERY finished video, before starting the next one
