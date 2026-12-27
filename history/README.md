@@ -31,3 +31,7 @@ YouTube only. Instagram and TikTok are uploaded by hand.
 Territory Clash's own posting (`post-territory-clash.yml`, `long-territory-clash.yml`) is disabled in GitHub and `rules.launched` is `false`: never turn it back on, it would post battles on the history channel. The game's code stays here untouched.
 
 **Empty the library at once** (only when Rellz asks): run `post-history.yml` with kind=short, force and all. It posts one after the other until none is left; the 6-hour slots go on by themselves afterwards. **New thumbnail on a video that is up:** `history-thumb.yml` with its slug.
+
+## Upload at once (Rellz, 2026-12-27)
+
+"The second you make a video, you upload it." After loading a finished, checked video, start `post-history.yml` with `kind=short`, `force=true`, `all=true` (a long: `kind=long`, `force=true`). An empty library is therefore normal. The 03/09/15/21 slots stay as the safety net for anything left over. `next.js` still never sends a video twice.
