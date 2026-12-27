@@ -5,7 +5,10 @@ Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be
 - **The video chat** ("Amazigh culture YouTube short") only makes videos and puts them in the library (`queue.json` + the `stock` branch). It wakes itself up again after each round of work, so it carries on.
 - **When videos go up** (Rellz, 2026-12-27, replaces "upload it the second you make it" and the 6-hour slots): GitHub posts one video every 3 hours (00, 03, 06 ... 21), London time: a long, three Shorts, a long, three Shorts ... (`post-history.yml`, woken by `clock.yml`; `next.js` decides). Loading a video only puts it in the library. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
 - **Upload, create, upload, create** (Rellz, 2026-12-27, 05:31: "You're meant to upload then create upload then create don't make 6 in a row then put in a library"): one video goes up, the next one is made in the 3-hour cooldown, then that one goes up. Never build a pile first and never let the channel wait while a finished video is there.
-- **The upload chat** (the daily scheduled task "My History Animated uploads"; and the older channel chat) only looks after the uploads: were all slots filled, is anything stuck, how many are left. It never makes or edits videos.
+- **The control chat** ("My History Animated: control", Rellz, 2026-12-27, 07:04: "split this into two chats, one where the video generator and the other where i can ask for updates or tell you when to upload, that way I don't stop you everytime I ask for an update"): he asks there how it is going and says there what goes up and when. It reads the live status, starts and pauses uploads, and passes on his wishes. It never makes videos.
+- **Live status:** the generator writes what it is doing every 3 minutes to the branch `live` (`git fetch origin live && git show FETCH_HEAD:live.json`).
+- **Notes to the generator:** the control chat puts his wishes in `notes.md` on the branch `notes` (his words, date and time, one line each, newest last). The generator reads them between two steps and answers in `history/status.json` (`"answers"`).
+- **The daily check** (scheduled task "My History Animated uploads") looks every morning whether the slots were filled.
 
 ## The video chat, after EVERY finished video, before starting the next one
 
