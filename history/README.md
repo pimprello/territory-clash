@@ -22,6 +22,10 @@ Two chats share this folder: read `LINK.md` first.
 
 **The words:** the hook in the first 40 characters of the title, about 60 at most, one emoji. The description's first line holds the phrase people search for. Tags: exact search phrases first, 450 characters at most, no filler. **Rellz, 2026-12-27: every Short's title ends with `#animation #history`; `prepare.js` adds them at the upload, so write the title in `queue.json` without them, 78 characters at most.** Longs get none. The older rule, now only for longs: no hashtag in the title: it takes room from the hook and brings no views (17,280 Shorts compared, checked 26 Dec 2026). Five hashtags at the end of the description, the video's own ones first (YouTube shows up to three), no #shorts or #viral. Nothing else after `Voiceover: Laila Coughman`.
 
+## Thumbnails (Rellz, 2026-12-27: "don't ever let a video upload without a thumbnail")
+
+A video goes up private, gets its thumbnail once YouTube has processed it (12 minutes) and goes public by itself 25 minutes after the upload. Before every upload `thumbs.js` puts right any missing thumbnail, or tests that YouTube still takes them; if not, nothing goes up and the video waits. A video without `history/thumbs/<slug>.jpg` is never chosen. YouTube has a daily limit on thumbnails for the whole channel: never send one more often than needed. `history-thumbcheck.yml` shows which picture YouTube really has for every video.
+
 ## If something goes wrong
 
 `posted.json` says `posting` before an upload starts, so nothing is ever sent twice. `check` (or `posting` left behind) means YouTube gave no clear yes: look on the channel. Only if the video isn't there, delete that one entry to try it again.

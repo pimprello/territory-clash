@@ -9,7 +9,7 @@
   },
   "launched": false,
   "history": {
-    "on": false
+    "on": true
   },
   "schedule": {
     "timeZone": "Europe/London",

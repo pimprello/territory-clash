@@ -135,6 +135,18 @@ async function thumbAfterProcessing(id, token) {
   console.log(r === 'set' ? `Thumbnail set again ${n} times over the ${Math.round((Date.now() - t0) / 60000)} minutes after the upload.` : `Thumbnail after the upload: ${r}.`);
 }
 
+// (2026-12-27, My History Animated: "don't ever let a video upload without a thumbnail") meta.publicIn: the video goes up private and turns public
+// by itself that many minutes later. The thumbnail is sent once YouTube has had 12 minutes to process it, and tried again until shortly before it goes public.
+async function thumbBeforePublic(id, token, at) {
+  await sleep(12 * 60000);
+  for (;;) {
+    const r = await setThumb(id, token);
+    if (r === 'set') return 'ok';
+    if (r === 'none' || at - Date.now() < 4 * 60000) return 'missing';
+    await sleep(3 * 60000);
+  }
+}
+
 async function main() {
   if (process.env.DRY_RUN) {
     const pic = path.join(OUT, 'thumb.jpg');
@@ -143,10 +155,18 @@ async function main() {
   }
   for (let attempt = 1; ; attempt++) {
     try {
+      const later = meta.publicIn > 0 && privacy === 'public' ? Math.ceil(Date.now() / 60000 + meta.publicIn) * 60000 : 0;
+      if (later) body.status = { ...body.status, privacyStatus: 'private', publishAt: new Date(later).toISOString() };
       const { id, token } = await upload();
       const url = `https://youtube.com/shorts/${id}`;
       fs.writeFileSync(path.join(OUT, 'uploaded.json'), JSON.stringify({ id, url, title: body.snippet.title, winner: meta.winner, privacy, date: new Date().toISOString().slice(0, 16).replace('T', ' ') }, null, 2));
       console.log(`Uploaded "${body.snippet.title}" as ${privacy}: ${url}`);
+      if (later) {
+        console.log(`Goes public at ${new Date(later).toISOString()}.`);
+        const thumb = await thumbBeforePublic(id, token, later).catch(() => 'missing');
+        const f = path.join(OUT, 'uploaded.json'); fs.writeFileSync(f, JSON.stringify({ ...JSON.parse(fs.readFileSync(f, 'utf8')), thumb, public: new Date(later).toISOString() }, null, 2));
+        return;
+      }
       const first = await setThumb(id, token).catch(() => 'error');
       // (recorded, so videos posted before the channel could take custom thumbnails get theirs later: fix-thumbs.js)
       const rec = path.join(OUT, 'uploaded.json'); fs.writeFileSync(rec, JSON.stringify({ ...JSON.parse(fs.readFileSync(rec, 'utf8')), thumb: first }, null, 2));

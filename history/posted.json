@@ -4,97 +4,111 @@
   "day": "2026-12-27",
   "at": "2026-12-27T06:27:26.417Z",
   "status": "posted",
-  "id": "-tUF9NJC4Zw"
+  "id": "-tUF9NJC4Zw",
+  "thumb": "ok"
  },
  "eiffel": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T07:18:36.789Z",
   "status": "posted",
-  "id": "PfX1NV1DrBQ"
+  "id": "PfX1NV1DrBQ",
+  "thumb": "ok"
  },
  "emus": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T08:16:39.917Z",
   "status": "posted",
-  "id": "uMP6jrZpn64"
+  "id": "uMP6jrZpn64",
+  "thumb": "ok"
  },
  "caesar": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T08:49:44.425Z",
   "status": "posted",
-  "id": "kIhGrZgqJ3c"
+  "id": "kIhGrZgqJ3c",
+  "thumb": "ok"
  },
  "country-that-did-not-exist": {
   "kind": "long",
   "day": "2026-12-27",
   "at": "2026-12-27T09:31:21.562Z",
   "status": "posted",
-  "id": "POX5R1Bsu0k"
+  "id": "POX5R1Bsu0k",
+  "thumb": "ok"
  },
  "samurai": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T10:01:12.945Z",
   "status": "posted",
-  "id": "4O9gYoe9CIw"
+  "id": "4O9gYoe9CIw",
+  "thumb": "ok"
  },
  "moonpen": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T10:31:20.013Z",
   "status": "posted",
-  "id": "O99hmYg9IXs"
+  "id": "O99hmYg9IXs",
+  "thumb": "ok"
  },
  "beer": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T11:01:18.494Z",
   "status": "posted",
-  "id": "Xo5SkqjStA4"
+  "id": "Xo5SkqjStA4",
+  "thumb": "ok"
  },
  "dead-pope-on-trial": {
   "kind": "long",
   "day": "2026-12-27",
   "at": "2026-12-27T11:31:20.007Z",
   "status": "posted",
-  "id": "PBGYm9JBeV8"
+  "id": "PBGYm9JBeV8",
+  "thumb": "ok"
  },
  "anne-frank": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T12:01:27.042Z",
   "status": "posted",
-  "id": "GYCq_tkqR08"
+  "id": "GYCq_tkqR08",
+  "thumb": "ok"
  },
  "napoleon-short": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T12:31:16.943Z",
   "status": "posted",
-  "id": "dMweFH7BfVw"
+  "id": "dMweFH7BfVw",
+  "thumb": "ok"
  },
  "napoleon-elba": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T13:01:14.810Z",
   "status": "posted",
-  "id": "DhsR7iOzpUw"
+  "id": "DhsR7iOzpUw",
+  "thumb": "missing"
  },
  "dead-princess-anastasia": {
   "kind": "long",
   "day": "2026-12-27",
   "at": "2026-12-27T13:31:17.439Z",
   "status": "posted",
-  "id": "KgjTk0PkRTg"
+  "id": "KgjTk0PkRTg",
+  "thumb": "ok"
  },
  "napoleon-rabbits": {
   "kind": "short",
   "day": "2026-12-27",
   "at": "2026-12-27T14:01:30.432Z",
   "status": "posted",
-  "id": "Gd2UoLBns9A"
+  "id": "Gd2UoLBns9A",
+  "thumb": "missing"
  }
 }

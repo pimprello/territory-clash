@@ -14,10 +14,12 @@ const local = d => { const p = {}; for (const x of new Intl.DateTimeFormat('en-G
 // (He also wants 2 hours apart later: then SLOW becomes 118 minutes.)
 const BATCH = ['caesar', 'samurai', 'moonpen', 'beer', 'anne-frank', 'napoleon-short', 'napoleon-elba', 'napoleon-rabbits', 'genghis-khan-tomb', 'genghis-khan-jebe', 'mansa-musa-gold', 'mongol-post', 'cleopatra-moon'];
 const FAST = 28 * 6e4, SLOW = 178 * 6e4, SHORTS_PER_LONG = 3;
+// a video without a thumbnail in history/thumbs never goes up
+const thumb = s => { try { const n = fs.statSync(path.join(__dirname, 'thumbs', `${s}.jpg`)).size; return n > 5000 && n <= 2e6; } catch (e) { return false; } };
 // have: the file names on the stock branch. Returns { go, why, slug, kind, left }.
 function decide({ kind = 'auto', now = new Date(), force = false, queue = J('queue.json', []), posted = J('posted.json', {}), have = [] }) {
   const P = Object.values(posted), count = k => P.filter(p => (p.kind || 'short') === k).length;
-  const ready = k => queue.filter(q => (q.kind || 'short') === k && !posted[q.slug] && !q.hold && have.some(f => f === `${q.slug}.mp4` || f.startsWith(`${q.slug}.mp4.`)));
+  const ready = k => queue.filter(q => (q.kind || 'short') === k && !posted[q.slug] && !q.hold && thumb(q.slug) && have.some(f => f === `${q.slug}.mp4` || f.startsWith(`${q.slug}.mp4.`)));
   const due = Math.floor(count('short') / SHORTS_PER_LONG) + 1 > count('long') ? 'long' : 'short';   // L S S S L S S S ...
   let k = kind === 'auto' ? due : kind;
   if (kind === 'auto' && k === 'long' && !ready('long').length && P.length && now - Math.max(...P.map(p => Date.parse(p.at || p.day + 'T23:59:59Z'))) > 12 * 36e5) k = 'short';
