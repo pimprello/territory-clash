@@ -1,0 +1,16 @@
+name: Check the thumbnails
+
+# Compares the picture YouTube shows for every video that is up with its own thumbnail (history/thumbcheck.js). Changes nothing.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: SHEET=/tmp/sheet.jpg node history/thumbcheck.js && echo "SHEET64 $(base64 -w0 /tmp/sheet.jpg)"
