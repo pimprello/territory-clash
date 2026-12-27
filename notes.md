@@ -10,3 +10,4 @@
   6. Try "What if ...?" and "Why did ...?" stories next to the true ones, clearly told as what-ifs, never as fact.
   7. A long: the same acting, a mystery in the first 15 seconds, and a new open question at every chapter.
   The finished samurai, moonpen and beer still go up as they are. Don't make those again or post them twice.
+- 2026-12-27 10:31 London, Rellz: "3 shorts were posted now it's time for a long, then 3 more shirts and so on for ever I now should never have to ask keep doing it". For the generator: the Shorts now wait whenever a long is due and not finished, so the next long always comes first. 9 Shorts are still waiting after beer, enough for 3 more rounds: make longs until at least one finished long is waiting, then 3 Shorts and a long in turn, for ever. They Put a Dead Pope on Trial is due after beer (11:00).
