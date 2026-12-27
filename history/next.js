@@ -2,7 +2,7 @@
 //   node history/next.js auto|short|long [--force]   prints go/skip and writes go=, slug=, kind=, left= to GITHUB_OUTPUT
 // Rellz, 27 Dec 2026: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... 3 shorts and repeat":
 // one video 30 minutes after the last one (3 hours once the updated batch is out), whatever the clock says (Rellz, 27 Dec, 08:48: "Keep uploading the rest but this time 30 minutes apart"; before that 3 hours, 05:31: "you can generate videos in the 3 hour cooldown then upload"; an "upload now" starts the wait again), in the order long, Short, Short, Short, long ... forever, each kind in the order of queue.json.
-// The very first video is a long. Later, when a long is due but not finished yet, the next Short takes its turn and the long goes out as soon as it is ready.
+// The very first video is a long. Rellz, 27 Dec, 10:31: "3 shorts were posted now it's time for a long, then 3 more ... for ever": when a long is due but not finished, the Shorts wait for it. Only after 12 hours with nothing posted (the generator is stuck) does a Short go out instead.
 // Anything already in posted.json, whatever its status, is never sent again.
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -20,7 +20,7 @@ function decide({ kind = 'auto', now = new Date(), force = false, queue = J('que
   const ready = k => queue.filter(q => (q.kind || 'short') === k && !posted[q.slug] && !q.hold && have.some(f => f === `${q.slug}.mp4` || f.startsWith(`${q.slug}.mp4.`)));
   const due = Math.floor(count('short') / SHORTS_PER_LONG) + 1 > count('long') ? 'long' : 'short';   // L S S S L S S S ...
   let k = kind === 'auto' ? due : kind;
-  if (kind === 'auto' && k === 'long' && !ready('long').length && P.length) k = 'short';
+  if (kind === 'auto' && k === 'long' && !ready('long').length && P.length && now - Math.max(...P.map(p => Date.parse(p.at || p.day + 'T23:59:59Z'))) > 12 * 36e5) k = 'short';
   const R_ = ready(k), no = why => ({ go: false, why, kind: k, left: R_.length });
   if (!R.history || !R.history.on) return no('paused (rules.history.on is false)');
   if (!force) {
