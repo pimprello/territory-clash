@@ -53,11 +53,11 @@
    ]
   },
   {
-   "say": "Then one morning he brings friends, and a hammer. They tie the old man up.",
+   "say": "Then one morning he brings friends, and a hammer. They knock the old man down, and tie him up.",
    "act": "dread",
    "hit": [
     "hammer",
-    "tie"
+    "down"
    ]
   },
   {
@@ -74,7 +74,8 @@
    "hit": [
     "orb",
     "trousers"
-   ]
+   ],
+   "pause": 0.4
   },
   {
    "say": "But that very morning, the old man's son comes home. After ten years!",
@@ -101,7 +102,7 @@
    ]
   },
   {
-   "say": "Nobody knows why. But Blood knew the king's enemies. And soon, he was a spy for the king!",
+   "say": "Nobody knows why. But soon, he was a spy for the king!",
    "act": "whisper",
    "hit": [
     "Nobody",
@@ -116,5 +117,6 @@
     "crown"
    ]
   }
- ]
+ ],
+ "sources": []
 }

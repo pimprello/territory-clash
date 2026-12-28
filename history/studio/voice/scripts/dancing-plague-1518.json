@@ -42,7 +42,8 @@
    "hit": [
     "help",
     "join"
-   ]
+   ],
+   "pause": 0.4
   },
   {
    "say": "Then the doctors come. And their cure for all this dancing? More dancing!",
@@ -50,7 +51,8 @@
    "hit": [
     "cure",
     "More"
-   ]
+   ],
+   "pause": 0.4
   },
   {
    "say": "You would call an ambulance. They called a band!",
@@ -58,7 +60,8 @@
    "hit": [
     "ambulance",
     "band"
-   ]
+   ],
+   "pause": 0.4
   },
   {
    "say": "Now there is a stage, and there are drums. And some of them, the chronicles say, dance to death.",
@@ -110,5 +113,9 @@
     "answer"
    ]
   }
+ ],
+ "sources": [
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
  ]
 }

@@ -106,7 +106,7 @@ def hear(a):
     s = _W.create_stream(); s.accept_waveform(16000, resample_poly(np.r_[np.zeros(4800), a, np.zeros(7200)], 2, 3).astype('float32')); _W.decode_stream(s); return s.result.text
 def misheard(text, heard):
     """how many sounds of the line were not understood, 0 to 1: compared as sounds, so numbers, spelling and "their / they're" don't count"""
-    p = lambda s: re.sub(r'[^\w]', '', ''.join(t.phonemes or '' for t in say_it(re.sub(r'[-–—"“”]', ' ', s))).replace('ˈ', '').replace('ˌ', '').replace('ː', '')); a, b = p(text), p(heard); d = np.arange(len(b) + 1)
+    p = lambda s: re.sub(r'[^\w]', '', ''.join(t.phonemes or '' for t in say_it(re.sub(r'[-–—"“”]', ' ', re.sub(r'\$(\d+)', r'\1 dollars', s)))).replace('ˈ', '').replace('ˌ', '').replace('ː', '')); a, b = p(text), p(heard); d = np.arange(len(b) + 1)
     for i in range(1, len(a) + 1):
         q = d.copy(); d[0] = i
         for j in range(1, len(b) + 1): d[j] = min(q[j] + 1, d[j - 1] + 1, q[j - 1] + (a[i - 1] != b[j - 1]))

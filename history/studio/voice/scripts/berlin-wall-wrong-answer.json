@@ -13,27 +13,19 @@
    ]
   },
   {
-   "say": "For twenty-eight years, that wall cut a city in two. Nobody could just walk through.",
-   "act": "whisper",
-   "hit": [
-    "two",
-    "Nobody"
-   ]
-  },
-  {
-   "say": "Then, in nineteen eighty-nine, the East made a new rule. You may leave, if you ask first. Starting tomorrow!",
-   "act": "warm",
-   "hit": [
-    "leave",
-    "tomorrow"
-   ]
-  },
-  {
-   "say": "But nobody explained it to the man who had to read it out on TV. They just gave him a note.",
+   "say": "He was on TV, reading out a note that nobody had explained to him.",
    "act": "disbelief",
    "hit": [
-    "nobody",
-    "note"
+    "TV",
+    "nobody"
+   ]
+  },
+  {
+   "say": "For twenty-eight years, that wall cut a city in two. Now there was a new rule: you may leave, if you ask first. Starting tomorrow!",
+   "act": "warm",
+   "hit": [
+    "two",
+    "tomorrow"
    ]
   },
   {
@@ -65,7 +57,8 @@
    "hit": [
     "dinner",
     "choked"
-   ]
+   ],
+   "pause": 0.35
   },
   {
    "say": "He called his bosses. He called about thirty times! But nobody wanted to decide.",
@@ -93,11 +86,11 @@
    "pause": 0.5
   },
   {
-   "say": "That night, people danced on the wall that nobody could cross.",
+   "say": "That night, people danced on top of the wall.",
    "act": "warm",
    "hit": [
     "danced",
-    "nobody"
+    "top"
    ]
   },
   {
@@ -107,5 +100,9 @@
     "Immediately"
    ]
   }
+ ],
+ "sources": [
+  "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/ausschnitt-aus-der-pressekonferenz-von-sed-politbuero-mitglied-guenter-schabowski-am-9-november-1989-in-berlin-403860",
+  "https://www.bundestag.de/parlament/geschichte/19900111-kalenderblatt-reisegesetz-675336"
  ]
 }

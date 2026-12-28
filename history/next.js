@@ -6,8 +6,9 @@
 // Why: 16 went out on 27 Dec and got 3 views each (median) while 269 other history Shorts from the same hours got 1,097; small history channels that took off post 0.7 a day.
 // The order stays long, Short, Short, Short, long ... for ever (Rellz, 27 Dec, 10:31). A long that is not finished never stops the daily Short.
 // Within a kind: the lowest "rank" in queue.json first (no rank = 100), then the order of the file. Anything in posted.json, whatever its status, is never sent again.
-// Shorts in the old look (28 Dec 2026, "old" in queue.json): "remake" = a better film with the same name is coming, so this one never goes up; "reserve" = only when no new
-// Short is ready and none has gone up for 40 hours. A day without a Short costs nothing; an old one in place of its own remake would waste the story. As soon as a video has a "voice" it counts as new.
+// Videos in the old look or with the old voice (28 Dec 2026, "old" in queue.json): "remake" = a better film with the same name is coming, so this one never goes up; "reserve" = a Short that
+// goes up only when no new one is ready and none has gone up for 40 hours. A day without a video costs nothing; an old one in place of its own remake would waste the story.
+// As soon as a video has a "voice" it counts as new.
 'use strict';
 const fs = require('fs'), path = require('path');
 const R = require('../rules.json'), TZ = 'Europe/London';

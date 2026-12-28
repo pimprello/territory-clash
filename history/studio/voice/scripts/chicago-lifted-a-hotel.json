@@ -73,7 +73,8 @@
    "hit": [
     "open",
     "higher"
-   ]
+   ],
+   "pause": 0.35
   },
   {
    "say": "Some houses just rolled down the street, with people inside!",
@@ -84,11 +85,11 @@
    ]
   },
   {
-   "say": "And on top of all that mud, Chicago built the first skyscraper.",
+   "say": "And on top of all that mud, Chicago built one of the first skyscrapers.",
    "act": "warm",
    "hit": [
-    "first",
-    "skyscraper"
+    "mud",
+    "skyscrapers"
    ]
   },
   {
@@ -99,5 +100,6 @@
     "run"
    ]
   }
- ]
+ ],
+ "sources": []
 }

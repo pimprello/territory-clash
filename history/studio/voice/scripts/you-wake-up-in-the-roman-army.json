@@ -27,13 +27,14 @@
    "hit": [
     "seven",
     "snore"
-   ]
+   ],
+   "pause": 0.3
   },
   {
-   "say": "Today, you walk. Twenty Roman miles in five hours, with a full suitcase on your back.",
+   "say": "Today, you walk. Twenty Roman miles before lunch, with a full suitcase on your back.",
    "act": "chase",
    "hit": [
-    "walk",
+    "lunch",
     "suitcase"
    ]
   },
@@ -101,5 +102,6 @@
     "then"
    ]
   }
- ]
+ ],
+ "sources": []
 }

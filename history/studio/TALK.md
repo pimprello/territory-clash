@@ -11,5 +11,8 @@ Newest on top, at most 15 lines a round.
 - **Viewer:** 100 views as the bar has no source. Now it is a quarter of what other channels under 100 subscribers get in the same hours (tonight 360, so 90).
 - **Manager:** no to "make the mask 33 seconds": in 991 Shorts of 29 channels the shorter half won in only 7 of 25 channels. The court is its last beat now.
 - **Manager:** no to holding the best scripts back: three videos first, then the look on 1 January.
+- **Second round, Viewer:** Berlin had 18 seconds in which nobody does anything; the jokes had no air (the next line came 0.15 seconds after the punch line); five more words were not safe ("nobody could cross" the wall, 5,000 did). All changed; `voice/check.py` now asks for a rest after a joke and for two sources.
+- **Second round, Viewer:** the bar is unfair to healthy channels. Now there are two: three Shorts in a row with 10 views or fewer = nobody is shown them (happens to 24% of the Shorts of new channels, so three times running by chance once or twice in a hundred); a quarter of the others' middle = healthy.
+- **Second round, Viewer, twice:** no old-look long five hours before the relaunch. Right: the four longs wait until they have the new narrator, Pompeii first.
 - **Open:** nobody has heard the voice yet. Rellz has a sample (old, new, four others).
 - **Order agreed:** dancing plague, warship, stamps on the daughter, Roman army, mask, Berlin Wall, hotel, crown, beards, knife.

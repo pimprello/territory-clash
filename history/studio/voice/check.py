@@ -35,6 +35,8 @@ def look(S, before=()):
         miss = [h for h in l.get('hit', []) if not all(re.sub(r"[^a-z0-9']", '', w.lower()) in {re.sub(r"[^a-z0-9']", '', q.lower()) for q in re.split(r'[\s-]+', l['say'])} | {re.sub(r"[^a-z0-9']", '', q.lower()) for q in l['say'].split()} for w in h.split())]
         if miss: o.append(f'line {i + 1}: the word to hit is not in it: {", ".join(miss)}')
         if re.search(r'\b(historians (think|say)|chroniclers?|scholars|it is said that|according to)\b', l['say'], re.I): o.append(f'line {i + 1} sounds like school: "{l["say"][:50]}"')
+    if g and not any(L[i - 1].get('pause') for i in g if i < n) and g[0] < n: o.append(f'no rest after the joke in line {g[0]}: give it "pause": 0.35, people laugh or they don\'t')
+    if len(S.get('sources') or []) < 2: o.append('no two sources in it ("sources": [...])')
     if '—' in ' '.join(say): o.append('a long dash: she reads it as a stumble')
     if S.get('ending') == 'comments' and 'comments' not in say[-1].lower(): o.append('the ending is "comments", but the last line does not ask')
     if S.get('ending') == 'loop' and 'comments' in say[-1].lower(): o.append('the ending is "loop", but the last line asks for comments')

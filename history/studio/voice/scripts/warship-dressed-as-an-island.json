@@ -21,11 +21,11 @@
    ]
   },
   {
-   "say": "In nineteen forty-two, the Dutch were losing Java, and their last ships had to get out.",
+   "say": "It was war, and the Dutch were losing. Their last ships had to get out, fast!",
    "act": "dread",
    "hit": [
-    "last",
-    "out"
+    "losing",
+    "fast"
    ]
   },
   {
@@ -50,7 +50,8 @@
    "hit": [
     "half",
     "Me"
-   ]
+   ],
+   "pause": 0.35
   },
   {
    "say": "The others cut down trees, tied them all over the ship, and painted the rest like rocks.",
@@ -110,5 +111,9 @@
     "islands"
    ]
   }
+ ],
+ "sources": [
+  "https://tracesofwar.com/articles/2728/Escape-of-Hr-Ms-Abraham-Crijnssen.htm",
+  "https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen"
  ]
 }

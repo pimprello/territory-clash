@@ -71,11 +71,12 @@ One line per change, so that we learn from every video. `check` is the day the m
 
 | # | What changed | From video | Expected | Check | Result |
 | --- | --- | --- | --- | --- | --- |
-| T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | 24 hours after it goes up a Short has at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar) | first look 1 Jan, decision 4 Jan 2027 | |
+| T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | the middle of the first five, 24 hours after each went up, is at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar; 28 Dec: a quarter of 360) | first look 1 Jan, decision 4 Jan 2027 | |
 
 It is one test, because it all starts with the same video. What the decision means:
 - **Bar reached:** the videos were the problem. Carry on, and from then on change one thing at a time (next: two different openings for two similar stories; then the hour).
-- **Far under the bar (under a tenth) for the first three, and YouTube Studio says "shown in feed" is tiny:** the channel is the problem, not the videos. Stop spending the best scripts on it, tell Rellz so in plain words, and let him decide about a fresh channel. Nothing that was public here goes up there again.
+- **The first three all have 10 views or fewer after a day:** the channel is not being shown, whatever is in the videos. That happens to about a quarter of the Shorts of new channels (23 of 94, 28 Dec), so three times in a row by chance about once or twice in a hundred. "Shown in feed" in YouTube Studio settles it for certain: ask Rellz for that number first. Stop spending the best scripts on it, tell Rellz so in plain words, and let him decide about a fresh channel. Nothing that was public here goes up there again.
+- **In between:** carry on and look again on 11 January.
 - **"Shown in feed" is large but few stay:** the first second is the problem. Work on nothing else.
 
 **Decided without a test of our own**

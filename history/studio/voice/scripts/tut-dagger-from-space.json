@@ -26,7 +26,8 @@
    "hit": [
     "everything",
     "underwear"
-   ]
+   ],
+   "pause": 0.4
   },
   {
    "say": "But this knife was different. The blade is iron. And back then, nobody in Egypt could make iron!",
@@ -85,5 +86,9 @@
     "mummy"
    ]
   }
+ ],
+ "sources": [
+  "https://eos.org/articles/pharaohs-iron-dagger-made-from-a-meteorite-study-confirms",
+  "https://www.cbc.ca/news/science/king-tut-dagger-1.3610539"
  ]
 }

@@ -35,7 +35,8 @@
    "hit": [
     "glue",
     "never"
-   ]
+   ],
+   "pause": 0.35
   },
   {
    "say": "Now there is glue all over his chin. They scrape it off, and scratch the gold!",
@@ -54,7 +55,7 @@
    ]
   },
   {
-   "say": "Somebody noticed. And the new experts found out that it was not even the first time!",
+   "say": "Somebody noticed. And it was not even the first time the beard came off!",
    "act": "disbelief",
    "hit": [
     "noticed",
@@ -62,7 +63,7 @@
    ]
   },
   {
-   "say": "When the mask was found, the beard was already off. The Egyptians had stuck it on with beeswax. So the experts did, too.",
+   "say": "When the mask was found, the beard was already off. The Egyptians had stuck it on with beeswax. So in the end, the experts did, too.",
    "act": "reveal",
    "hit": [
     "already",
@@ -85,5 +86,9 @@
     "glue"
    ]
   }
+ ],
+ "sources": [
+  "https://www.nationalgeographic.com/news/2016/01/160125-tut-mask-repair-egypt-trial/",
+  "https://www.smithsonianmag.com/smart-news/egyptian-museum-employees-face-fines-botched-repair-king-tuts-mask-180957928/"
  ]
 }

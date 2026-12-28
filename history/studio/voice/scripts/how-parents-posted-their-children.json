@@ -58,7 +58,8 @@
    "hit": [
     "Fifty",
     "insulted"
-   ]
+   ],
+   "pause": 0.35
   },
   {
    "say": "And the girl with the stamps? Her grandma lives far away. A train ticket costs more than stamps.",
@@ -100,5 +101,6 @@
     "teacher"
    ]
   }
- ]
+ ],
+ "sources": []
 }
