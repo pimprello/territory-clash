@@ -1,0 +1,111 @@
+{
+ "slug": "warship-dressed-as-an-island",
+ "title": "This Island Is Moving Because It Is a Warship",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "This island is moving. Because it is not an island!",
+   "act": "shock",
+   "hit": [
+    "moving",
+    "not"
+   ]
+  },
+  {
+   "say": "It is a warship, covered in trees. And it has to sneak past a whole enemy navy. Can that work?",
+   "act": "whisper",
+   "hit": [
+    "trees",
+    "whole"
+   ]
+  },
+  {
+   "say": "In nineteen forty-two, the Dutch were losing Java, and their last ships had to get out.",
+   "act": "dread",
+   "hit": [
+    "losing",
+    "out"
+   ]
+  },
+  {
+   "say": "But this one was slow. It had one big gun, and no chance in a fight.",
+   "act": "sad",
+   "hit": [
+    "slow",
+    "no"
+   ]
+  },
+  {
+   "say": "So the captain had an idea. Become an island!",
+   "act": "laugh",
+   "hit": [
+    "idea",
+    "island"
+   ]
+  },
+  {
+   "say": "About half of the crew got off. Honestly? Me too!",
+   "act": "laugh",
+   "hit": [
+    "half",
+    "Me"
+   ]
+  },
+  {
+   "say": "The others cut down trees, tied them all over the ship, and painted the rest like rocks.",
+   "act": "chase",
+   "hit": [
+    "trees",
+    "rocks"
+   ]
+  },
+  {
+   "say": "But there was one problem. Islands do not move.",
+   "act": "disbelief",
+   "hit": [
+    "not"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "So all day long, they stood still by the shore. And only at night, they sailed.",
+   "act": "whisper",
+   "hit": [
+    "still",
+    "night"
+   ]
+  },
+  {
+   "say": "But leaves go brown. So every day, they cut fresh ones. The right kind for every island!",
+   "act": "laugh",
+   "hit": [
+    "brown",
+    "right"
+   ]
+  },
+  {
+   "say": "Its sister ships had no trees. Not one of them made it.",
+   "act": "sad",
+   "hit": [
+    "no",
+    "Not"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "But nobody ever stopped this little island. Nine days later, it reached Australia!",
+   "act": "warm",
+   "hit": [
+    "nobody",
+    "Australia"
+   ]
+  },
+  {
+   "say": "So if you are ever at sea, look closely at the islands.",
+   "act": "whisper",
+   "hit": [
+    "closely"
+   ]
+  }
+ ]
+}

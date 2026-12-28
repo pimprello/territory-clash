@@ -1,0 +1,107 @@
+{
+ "slug": "chicago-lifted-a-hotel",
+ "title": "They Lifted a Whole Hotel With the Guests Inside",
+ "ending": "comments",
+ "lines": [
+  {
+   "say": "Somebody is lifting this hotel. And the guests are still inside!",
+   "act": "shock",
+   "hit": [
+    "lifting",
+    "inside"
+   ]
+  },
+  {
+   "say": "Why would anybody do that? And how?",
+   "act": "disbelief",
+   "hit": [
+    "Why",
+    "how"
+   ]
+  },
+  {
+   "say": "This is Chicago, a city made of mud.",
+   "act": "whisper",
+   "hit": [
+    "mud"
+   ]
+  },
+  {
+   "say": "People joked about it. A man is stuck up to his neck. Need help? No thanks. I have a good horse under me!",
+   "act": "laugh",
+   "hit": [
+    "neck",
+    "horse"
+   ]
+  },
+  {
+   "say": "But the dirty water was killing people. They needed pipes, and the ground was too low.",
+   "act": "sad",
+   "hit": [
+    "killing",
+    "low"
+   ]
+  },
+  {
+   "say": "So an engineer had a crazy plan. Pipes on top of the street, and lift the whole city!",
+   "act": "laugh",
+   "hit": [
+    "crazy",
+    "whole"
+   ]
+  },
+  {
+   "say": "With screws. Six thousand screws, under one row of shops.",
+   "act": "reveal",
+   "hit": [
+    "thousand"
+   ]
+  },
+  {
+   "say": "One whistle, and six hundred men turn. And up it goes, by less than an inch.",
+   "act": "chase",
+   "hit": [
+    "turn",
+    "inch"
+   ]
+  },
+  {
+   "say": "And the shops stayed open! You walked in, bought a hat, and walked out higher.",
+   "act": "laugh",
+   "hit": [
+    "open",
+    "higher"
+   ]
+  },
+  {
+   "say": "One hotel guest only wondered why the front steps got steeper every day.",
+   "act": "laugh",
+   "hit": [
+    "steeper"
+   ]
+  },
+  {
+   "say": "And some houses just rolled down the street, with people inside!",
+   "act": "disbelief",
+   "hit": [
+    "rolled",
+    "people"
+   ]
+  },
+  {
+   "say": "And on top of all that mud, Chicago built the first skyscraper.",
+   "act": "warm",
+   "hit": [
+    "first"
+   ]
+  },
+  {
+   "say": "Would you stay in your room, or run? Type your answer in the comments!",
+   "act": "laugh",
+   "hit": [
+    "stay",
+    "run"
+   ]
+  }
+ ]
+}
