@@ -1,0 +1,37 @@
+{
+ "persona": "A woman of about fifty with a warm, husky, musical voice and a light North African accent, a master storyteller in a crowded market square. Theatrical, teasing, fast when it gets exciting, hushed when it gets dangerous, laughing at the foolish kings.",
+ "takes": [
+  {
+   "file": "souk_11_hook.wav",
+   "who": "souk",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 16.72,
+   "took": 107.9723539352417
+  },
+  {
+   "file": "souk_11_story.wav",
+   "who": "souk",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 20.24,
+   "took": 133.39707446098328
+  },
+  {
+   "file": "souk_29_hook.wav",
+   "who": "souk",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 15.44,
+   "took": 102.17510652542114
+  },
+  {
+   "file": "souk_29_story.wav",
+   "who": "souk",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 17.92,
+   "took": 114.47240686416626
+  }
+ ]
+}

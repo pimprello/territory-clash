@@ -1,0 +1,37 @@
+{
+ "persona": "A very old storyteller woman with a crackly, creaky, theatrical voice, like a delighted fairy-tale witch reading a bedtime story. Sing-song, playful, thrilled by terrible things, with a creaky laugh. British accent.",
+ "takes": [
+  {
+   "file": "witch_11_hook.wav",
+   "who": "witch",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 17.04,
+   "took": 156.22075605392456
+  },
+  {
+   "file": "witch_11_story.wav",
+   "who": "witch",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 21.28,
+   "took": 189.24023342132568
+  },
+  {
+   "file": "witch_29_hook.wav",
+   "who": "witch",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 17.04,
+   "took": 155.16473698616028
+  },
+  {
+   "file": "witch_29_story.wav",
+   "who": "witch",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 19.68,
+   "took": 175.84522128105164
+  }
+ ]
+}

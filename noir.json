@@ -1,0 +1,37 @@
+{
+ "persona": "A woman with a low, husky, dangerous voice, like a detective in an old black-and-white film. Slow-burning suspense, half whispered, dark humour, sudden hard punches on the important words.",
+ "takes": [
+  {
+   "file": "noir_11_hook.wav",
+   "who": "noir",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 18.24,
+   "took": 112.77850770950317
+  },
+  {
+   "file": "noir_11_story.wav",
+   "who": "noir",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 21.76,
+   "took": 135.38177275657654
+  },
+  {
+   "file": "noir_29_hook.wav",
+   "who": "noir",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 17.6,
+   "took": 108.54575872421265
+  },
+  {
+   "file": "noir_29_story.wav",
+   "who": "noir",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 18.32,
+   "took": 113.76102828979492
+  }
+ ]
+}

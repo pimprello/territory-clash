@@ -1,0 +1,37 @@
+{
+ "persona": "A woman of about sixty with a low, smoky, raspy voice like an old jazz singer. British accent. Wry, mischievous and conspiratorial, as if she is sharing outrageous gossip about dead kings beside a fire. Lively rhythm, sudden whispers, amused little chuckles, sharp bursts of disbelief.",
+ "takes": [
+  {
+   "file": "smoky_11_hook.wav",
+   "who": "smoky",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 18.4,
+   "took": 183.04780387878418
+  },
+  {
+   "file": "smoky_11_story.wav",
+   "who": "smoky",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 16.8,
+   "took": 166.80348920822144
+  },
+  {
+   "file": "smoky_29_hook.wav",
+   "who": "smoky",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 16.96,
+   "took": 167.90916323661804
+  },
+  {
+   "file": "smoky_29_story.wav",
+   "who": "smoky",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 18.56,
+   "took": 187.07664942741394
+  }
+ ]
+}

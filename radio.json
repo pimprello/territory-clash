@@ -1,0 +1,37 @@
+{
+ "persona": "A wildly over-excited woman announcer from a 1930s radio adventure show. Rapid, bright, mid-Atlantic accent, every sentence a cliffhanger, dramatic gasps, theatrical disbelief.",
+ "takes": [
+  {
+   "file": "radio_11_hook.wav",
+   "who": "radio",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 14.48,
+   "took": 131.829003572464
+  },
+  {
+   "file": "radio_11_story.wav",
+   "who": "radio",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 15.6,
+   "took": 149.14078617095947
+  },
+  {
+   "file": "radio_29_hook.wav",
+   "who": "radio",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 12.4,
+   "took": 117.31136918067932
+  },
+  {
+   "file": "radio_29_story.wav",
+   "who": "radio",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 15.36,
+   "took": 145.34795594215393
+  }
+ ]
+}

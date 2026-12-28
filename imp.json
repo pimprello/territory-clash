@@ -1,0 +1,37 @@
+{
+ "persona": "A tiny mischievous storybook creature with a raspy, squeaky, cartoonish voice. Quick, cheeky, giggling, constantly surprised, extremely expressive, like a paper goblin who saw all of history happen.",
+ "takes": [
+  {
+   "file": "imp_11_hook.wav",
+   "who": "imp",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 15.84,
+   "took": 139.7636685371399
+  },
+  {
+   "file": "imp_11_story.wav",
+   "who": "imp",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 15.04,
+   "took": 131.92232513427734
+  },
+  {
+   "file": "imp_29_hook.wav",
+   "who": "imp",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 16.32,
+   "took": 144.3847188949585
+  },
+  {
+   "file": "imp_29_story.wav",
+   "who": "imp",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 16.16,
+   "took": 145.4194827079773
+  }
+ ]
+}

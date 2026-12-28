@@ -1,0 +1,37 @@
+{
+ "persona": "A man in his seventies with a warm, gravelly, crackling voice, a grandfather telling the best true story he knows, as excited as a child. Whispers the secrets, booms the surprises, chuckles at the stupid parts. British accent.",
+ "takes": [
+  {
+   "file": "grandad_11_hook.wav",
+   "who": "grandad",
+   "seed": 11,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 15.12,
+   "took": 129.5922920703888
+  },
+  {
+   "file": "grandad_11_story.wav",
+   "who": "grandad",
+   "seed": 11,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 23.76,
+   "took": 202.710928440094
+  },
+  {
+   "file": "grandad_29_hook.wav",
+   "who": "grandad",
+   "seed": 29,
+   "text": "King Tut had a dagger... that came from outer space. No, really! Back then, nobody in Egypt knew how to make iron. So where on earth did he get it? Well. That's the thing. He didn't get it from Earth.",
+   "secs": 16.56,
+   "took": 140.2293028831482
+  },
+  {
+   "file": "grandad_29_story.wav",
+   "who": "grandad",
+   "seed": 29,
+   "text": "Somebody snapped the beard off King Tut's mask. Three thousand years old, solid gold... and it just came off in their hands! So what did they do? They panicked. They grabbed a tube of glue. And they hoped that nobody would ever notice.",
+   "secs": 10.08,
+   "took": 87.1528697013855
+  }
+ ]
+}
