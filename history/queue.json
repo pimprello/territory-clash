@@ -688,35 +688,6 @@
   "old": "remake"
  },
  {
-  "slug": "dancing-plague-1518",
-  "kind": "short",
-  "title": "She Started Dancing in 1518 and Nobody Could Stop 💃",
-  "description": "The dancing plague of 1518: a woman started dancing in a street in Strasbourg, and she could not stop. Within a month there were about 400 dancers. So what was going on?\n\nSources:\nhttps://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania\nhttps://en.wikipedia.org/wiki/Dancing_plague_of_1518\nhttps://www.historicmysteries.com/dancing-plague-of-1518/\nhttps://bigthink.com/culture-religion/dancing-plague-middle-ages\nhttps://publicdomainreview.org/essay/the-dancing-plague-of-1518/\nhttps://publish.illinois.edu/mpalnotes/?p=310\nhttps://www.popsci.com/science/dancing-plague-medieval-strasbourg/\nhttps://www.history.com/articles/what-was-the-dancing-plague-of-1518\nhttps://www.mentalfloss.com/article/58895/16th-century-dance-plague\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#dancingplague #weirdhistory #mystery #historyshorts #strasbourg",
-  "tags": [
-   "dancing plague",
-   "dancing plague of 1518",
-   "strasbourg",
-   "frau troffea",
-   "dance plague",
-   "weird history",
-   "medieval history",
-   "mystery",
-   "mass hysteria",
-   "history shorts",
-   "history facts",
-   "strange history",
-   "animated history",
-   "my history animated",
-   "history",
-   "history shorts",
-   "animated history",
-   "my history animated"
-  ],
-  "bytes": 67107948,
-  "rank": 40,
-  "old": "remake"
- },
- {
   "slug": "pompeii-18-hours",
   "kind": "long",
   "title": "They Had 18 Hours to Leave Pompeii. Why Did They Stay?",
@@ -1077,5 +1048,31 @@
   "bytes": 71420746,
   "rank": 51,
   "old": "reserve"
+ },
+ {
+  "slug": "dancing-plague-1518",
+  "kind": "short",
+  "title": "400 People Danced for Weeks. None of Them Wanted To 💃",
+  "description": "Strasbourg, 1518. One woman starts to dance in the street, and she cannot stop. Soon there are 400 of them. No music, no party, and nobody is having fun. So why can't they stop?\n\nSources:\nhttps://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania\nhttps://www.history.com/articles/what-was-the-dancing-plague-of-1518\nhttps://publicdomainreview.org/essay/the-dancing-plague-of-1518/\nhttps://sarabethbuckley.wordpress.com/wp-content/uploads/2014/11/in-a-spin-the-mysterious-dancing-epidemic-of-1518.pdf\nhttps://www.goodreads.com/book/show/4903669\nhttps://en.wikipedia.org/wiki/Dancing_plague_of_1518\nhttps://www.discovermagazine.com/dancing-till-death-the-mystery-behind-dancing-manias-42954\nhttps://www.popsci.com/science/dancing-plague-medieval-strasbourg/\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#dancingplague #weirdhistory #mystery #strasbourg #historyshorts",
+  "tags": [
+   "dancing plague",
+   "dancing plague of 1518",
+   "strasbourg",
+   "frau troffea",
+   "dance plague",
+   "weird history",
+   "medieval history",
+   "mass hysteria",
+   "mystery",
+   "strange history",
+   "history facts",
+   "history",
+   "animated history",
+   "my history animated",
+   "history shorts"
+  ],
+  "bytes": 64724598,
+  "rank": 10,
+  "voice": "laila2"
  }
 ]
