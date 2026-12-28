@@ -52,19 +52,19 @@
    ]
   },
   {
-   "say": "One whistle, and six hundred men turn. And up it goes, by less than an inch.",
+   "say": "One signal, and six hundred men turn. And up it goes, by less than an inch.",
    "act": "chase",
    "hit": [
-    "whistle",
-    "inch"
+    "signal",
+    "up"
    ]
   },
   {
-   "say": "One hotel guest only wondered why the front steps got steeper every day.",
+   "say": "One hotel guest wondered why the front steps got steeper every day. When he left, the windows were above his head!",
    "act": "warm",
    "hit": [
-    "guest",
-    "steeper"
+    "steeper",
+    "above"
    ]
   },
   {
@@ -77,19 +77,11 @@
    "pause": 0.35
   },
   {
-   "say": "Some houses just rolled down the street, with people inside!",
+   "say": "Other shops just rolled down the street. Customers climbed in through a moving door!",
    "act": "disbelief",
    "hit": [
     "rolled",
-    "inside"
-   ]
-  },
-  {
-   "say": "And on top of all that mud, Chicago built one of the first skyscrapers.",
-   "act": "warm",
-   "hit": [
-    "mud",
-    "skyscrapers"
+    "moving"
    ]
   },
   {
@@ -101,5 +93,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [
+  "https://www.wbez.org/shows/wbez-news/raising-chicago/aae67013-459b-424d-850e-8d9cb6dcadbf",
+  "https://en.wikipedia.org/wiki/Raising_of_Chicago"
+ ]
 }

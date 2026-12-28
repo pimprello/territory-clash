@@ -38,6 +38,7 @@ Status: **new** = in force, not proven on our channel yet. **works** / **dropped
 - **C0 (new).** The strongest consequence comes last, right before the last question. (The glue on King Tut's beard: the court comes at the end, not in the middle. After it nobody stays.)
 - **C1 (new).** The answer lands in the last 5 seconds and the film stops within half a second of the last word.
 - **C2.** Loop: the last sentence opens the story again (rule from Rellz, 23 Dec). Comments ending: a choice with two sides people argue about ("genius or thief?"), never "what do you think?".
+- **C3 (new).** Read only the first line and the last two. If the end does not answer the beginning, rewrite before anything is drawn. And what the title promises has to carry the middle: a title about a hotel can't have a middle about shops (`manage.py state` prints these lines side by side).
 
 ## D. Never a template
 

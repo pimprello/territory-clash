@@ -39,10 +39,10 @@
    ]
   },
   {
-   "say": "So now you can rest? No! Now you fight a wooden post. And your sword weighs twice as much as a real one.",
+   "say": "Now you fight a wooden post. And your sword weighs twice as much as a real one.",
    "act": "disbelief",
    "hit": [
-    "No",
+    "post",
     "twice"
    ]
   },
@@ -63,7 +63,15 @@
    ]
   },
   {
-   "say": "So you stand very straight. And then you dig. Every evening, a whole new camp!",
+   "say": "One day, his own soldiers kill him.",
+   "act": "whisper",
+   "hit": [
+    "own"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Until then, you stand very straight. And you dig. Every evening, a whole new camp!",
    "act": "chase",
    "hit": [
     "straight",
@@ -103,5 +111,9 @@
    ]
   }
  ],
- "sources": []
+ "sources": [
+  "https://sacred-texts.com/cla/tac/a01020.htm",
+  "https://sourcebooks.web.fordham.edu/ancient/polybius6.asp",
+  "https://www.worldatlas.com/ancient-world/how-romans-trained-their-legions.html"
+ ]
 }

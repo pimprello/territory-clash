@@ -21,11 +21,11 @@
    "pause": 0.3
   },
   {
-   "say": "His name is Peter, and he rules Russia. He has been away for more than a year. In disguise!",
+   "say": "This is Peter, ruler of Russia. He just saw Europe, in disguise. And there, modern men shave!",
    "act": "whisper",
    "hit": [
-    "Peter",
-    "disguise"
+    "disguise",
+    "shave"
    ]
   },
   {
@@ -78,14 +78,6 @@
    ]
   },
   {
-   "say": "Why all this? On his secret trip, Peter saw a Europe without beards. And he wanted Russia to look just as modern.",
-   "act": "warm",
-   "hit": [
-    "without",
-    "modern"
-   ]
-  },
-  {
    "say": "Would you pay, or shave? Type your answer in the comments!",
    "act": "plain",
    "hit": [
@@ -94,5 +86,9 @@
    ]
   }
  ],
- "sources": []
+ "sources": [
+  "https://daily.jstor.org/peter-the-greats-beard-tax",
+  "https://www.mentalfloss.com/history/time-peter-great-declared-war-facial-hair",
+  "https://en.wikipedia.org/wiki/Beard_tax"
+ ]
 }

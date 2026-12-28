@@ -2,6 +2,16 @@
 
 Newest on top, at most 15 lines a round.
 
+## 28 December 2026, 22:00: the scripts without sources (ten scripts, no new film to look at yet)
+
+- **Manager:** five scripts had no sources. All five now have two or more. Two claims had none and are changed: the whistle in Chicago, and Colonel Blood as a spy "for the king" (he spied for one of the king's ministers).
+- **Viewer:** stayed for dancing, warship, mask, Berlin and knife. Left the hotel at 12 s (pipes and mud), the crown at 7 s ("London, 1671"), the beards at 9 s (the "why" was a school answer at the end), and felt cheated by the Roman army.
+- **Viewer:** "wait for numbers" is right for style, wrong for weak words in films nobody has made yet. **Manager:** agreed; six scripts changed and read again (stamps, Roman army, hotel, crown, beards, knife).
+- **Viewer's best find:** Bring Me Another was killed by his own soldiers (Tacitus). It is in the script now.
+- **Manager:** no to "may have" in the dancing plague: the line before already says "the best answer", and the film is up tomorrow. Viewer agreed.
+- **Second round, Viewer:** his own new line broke the next one ("So you stand very straight"). Now "Until then, you stand very straight."
+- **Agreed:** style stays as it is until five videos have a day of views. Tomorrow's one result changes nothing.
+
 ## 28 December 2026, evening: the first talk (ten scripts, titles, order, the plan)
 
 - **Viewer:** stayed to the end of three of ten (Berlin Wall, warship, Roman army). Left where it got like school (historians think, a letter from a king without a name, a photo he doesn't know) and in the mask at the court, "because that was the end".

@@ -22,9 +22,10 @@
    "pause": 0.3
   },
   {
-   "say": "America, 1913. The post office starts to carry big parcels.",
+   "say": "Her grandma lives far away. And in 1913, the American post office starts to carry big parcels.",
    "act": "warm",
    "hit": [
+    "far",
     "big"
    ]
   },
@@ -62,10 +63,10 @@
    "pause": 0.35
   },
   {
-   "say": "And the girl with the stamps? Her grandma lives far away. A train ticket costs more than stamps.",
+   "say": "And the girl with the stamps? A train ticket costs more than stamps.",
    "act": "warm",
    "hit": [
-    "far",
+    "girl",
     "more"
    ]
   },
@@ -102,5 +103,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [
+  "https://www.history.com/news/mailing-children-post-office",
+  "https://postalmuseum.si.edu/exhibition/reaching-rural-america-past-exhibits/precious-packages-americas-parcel-post-service"
+ ]
 }

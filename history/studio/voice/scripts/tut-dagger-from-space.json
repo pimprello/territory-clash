@@ -54,7 +54,7 @@
    ]
   },
   {
-   "say": "The metal was wrong! It was full of nickel. Iron out of the ground is never like that.",
+   "say": "The metal was wrong! It was full of nickel. Iron out of the ground is almost never like that.",
    "act": "shock",
    "hit": [
     "wrong",

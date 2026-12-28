@@ -13,10 +13,10 @@
    ]
   },
   {
-   "say": "He will be caught. And then the king does something nobody can explain.",
+   "say": "And what the king does to him, nobody can explain.",
    "act": "whisper",
    "hit": [
-    "caught",
+    "king",
     "nobody"
    ],
    "pause": 0.3
@@ -102,10 +102,10 @@
    ]
   },
   {
-   "say": "Nobody knows why. But soon, he was a spy for the king!",
+   "say": "Nobody knows why. But later, he worked as a spy!",
    "act": "whisper",
    "hit": [
-    "Nobody",
+    "why",
     "spy"
    ]
   },
@@ -118,5 +118,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [
+  "https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
+  "https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/"
+ ]
 }

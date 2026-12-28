@@ -88,10 +88,19 @@ def cards(a):
         f = os.path.join(d, x['slug'] + '.mp4')
         if not os.path.exists(f): subprocess.check_call(['bash', 'history/stock.sh', 'get', x['slug'], f], cwd=ROOT)
         print(f"\n## {x['slug']}: {x['title']}  (pictures: {d}/{x['slug']}/open.jpg and all.jpg)", flush=True); subprocess.call([sys.executable, H + '/studio/watch.py', f, os.path.join(d, x['slug']), '--title', x['title'], '--compare', d])
+def recordings():   # does every waiting script have a recording of exactly these words, two sources, and an ending that answers its opening? The last one is for a person to say
+    P = J(H + '/posted.json', {}); have = {x['slug'] for x in J(H + '/queue.json', []) if x.get('voice')}; print('scripts and their recordings (does the end answer the beginning?):')
+    try: subprocess.check_call('git fetch -q --depth 1 origin +refs/heads/voice:refs/remotes/origin/voice', shell=True, cwd=ROOT)
+    except Exception as x: print('  the branch voice could not be fetched:', x); return
+    for s in sorted((J(f) for f in glob.glob(H + '/studio/voice/scripts/*.json')), key=lambda s: s.get('rank', 100)):
+        if P.get(s['slug'], {}).get('id'): continue
+        r = subprocess.run(['git', 'show', f"origin/voice:{s['slug']}.json"], cwd=ROOT, capture_output=True, text=True).stdout; w = ' '.join(x[0] for x in json.loads(r)['words']).split() if r else None; say = [l['say'] for l in s['lines']]
+        print(f"  {s.get('rank')} {s['slug']}: {'NOT RECORDED' if w is None else 'recording fits' if w == ' '.join(say).split() else 'OLD RECORDING, other words: read it again'}{', film is loaded' if s['slug'] in have else ''}\n      {say[0]}  ...  {' / '.join(say[-2:])}")
 def state():
     P = J(H + '/posted.json', {}); print('last uploads:'); [print(' ', p.get('at', '')[:16], p.get('kind'), s, p['status'], 'thumbnail', p.get('thumb')) for s, p in sorted(P.items(), key=lambda x: x[1].get('at', ''))[-6:]]
     bad = [s for s, p in P.items() if p['status'] != 'posted' and (now() - when(p['at'])).total_seconds() > 5400]; print('stuck:', bad or 'none'); print('waiting, in this order:'); [print(' ', x.get('rank', 100), x.get('kind') or 'short', x['slug'], 'voice', x.get('voice', 'old'), 'ON HOLD' if x.get('hold') else '', {'remake': '(old look: never goes up, its remake does)', 'reserve': '(old look: only after 40 hours without a new Short)'}.get('' if x.get('voice') else x.get('old'), ''), '|', x['title']) for x in waiting()]
     e = {**os.environ, 'STOCK_FILES': ' '.join(stock())}; print('now:', subprocess.run(['node', 'history/next.js', 'auto'], cwd=ROOT, env=e, capture_output=True, text=True).stdout.strip())
+    recordings()
     for w in ('clock.yml', 'post-history.yml', 'history-stats.yml'): r = api(f'actions/workflows/{w}/runs?per_page=5')['workflow_runs']; print(w, [(x['created_at'][5:16], x['status'], x['conclusion']) for x in r[:4]])
     for b, f in (('live', 'live.json'), ('main', 'history/status.json')):
         try: subprocess.check_call(f'git fetch -q --depth 1 origin {b}' if b != 'main' else 'true', shell=True, cwd=ROOT); print(f, subprocess.run(['git', 'show', ('FETCH_HEAD:' if b != 'main' else 'HEAD:') + f], cwd=ROOT, capture_output=True, text=True).stdout[:1800])
