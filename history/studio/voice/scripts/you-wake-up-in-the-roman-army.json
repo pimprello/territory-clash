@@ -1,0 +1,105 @@
+{
+ "slug": "you-wake-up-in-the-roman-army",
+ "title": "You Wake Up in the Roman Army",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "Somebody is blowing a trumpet in your face!",
+   "act": "shock",
+   "hit": [
+    "trumpet",
+    "face"
+   ]
+  },
+  {
+   "say": "You are a Roman soldier now. How long will you last?",
+   "act": "whisper",
+   "hit": [
+    "Roman",
+    "last"
+   ],
+   "pause": 0.25
+  },
+  {
+   "say": "You share this tiny tent with seven men. And all seven of them snore!",
+   "act": "laugh",
+   "hit": [
+    "tiny",
+    "snore"
+   ]
+  },
+  {
+   "say": "But today, you walk. Twenty Roman miles in five hours, with a full suitcase on your back.",
+   "act": "chase",
+   "hit": [
+    "walk",
+    "suitcase"
+   ]
+  },
+  {
+   "say": "So now you can rest? No! Now you fight a wooden post. And your sword weighs twice as much as a real one.",
+   "act": "disbelief",
+   "hit": [
+    "No",
+    "twice"
+   ]
+  },
+  {
+   "say": "And see that officer with the stick? His soldiers call him Bring Me Another.",
+   "act": "whisper",
+   "hit": [
+    "stick",
+    "another"
+   ]
+  },
+  {
+   "say": "Because he breaks it on their backs. And then he shouts: bring me another!",
+   "act": "dread",
+   "hit": [
+    "breaks",
+    "another"
+   ]
+  },
+  {
+   "say": "So you stand very straight. And then you dig. Every evening, a whole new camp!",
+   "act": "chase",
+   "hit": [
+    "straight",
+    "whole"
+   ]
+  },
+  {
+   "say": "But tonight, you are on guard. And if you fall asleep? The old rule says, your own friends must beat you to death.",
+   "act": "dread",
+   "hit": [
+    "asleep",
+    "friends",
+    "death"
+   ]
+  },
+  {
+   "say": "So do not close your eyes. Do not close your eyes!",
+   "act": "whisper",
+   "hit": [
+    "not",
+    "close"
+   ]
+  },
+  {
+   "say": "And the sun comes up. You did it! One day is over. Only twenty-five years to go.",
+   "act": "reveal",
+   "hit": [
+    "did",
+    "twenty-five"
+   ]
+  },
+  {
+   "say": "So you lie down. You close your eyes. And then?",
+   "act": "hush",
+   "hit": [
+    "down",
+    "then"
+   ]
+  }
+ ]
+}
