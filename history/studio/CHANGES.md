@@ -2,4 +2,7 @@
 
 Newest on top: date, what was in the way, what is different now.
 
+- 2026-12-28, 21:30: the bar was a number out of the air (100 views). The report now looks up how big the other channels are and prints a fair bar: a quarter of what channels under 100 subscribers get in the same hours (`ask.js`, `manage.py`).
+- 2026-12-28, 21:30: facts were wrong in 4 of 10 scripts that looked finished. Reading the scripts and checking the odd claims is now part of step 4, before anything is filmed.
+- 2026-12-28, 21:30: "it reads like a machine" could not be seen in one script, only in ten. `voice/check.py` compares each one with the three before it.
 - 2026-12-28: first version, made with Rellz's wishes of that afternoon (`MANAGER.md`). Tools: `manage.py` (numbers, cards, state), `watch.py` (report card of a finished video), `../stats.js` (every hour).
