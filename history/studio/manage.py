@@ -95,7 +95,7 @@ def cards(a):
         print(f"\n## {x['slug']}: {x['title']}  (pictures: {d}/{x['slug']}/open.jpg and all.jpg)", flush=True); subprocess.call([sys.executable, H + '/studio/watch.py', f, os.path.join(d, x['slug']), '--title', x['title'], '--compare', d])
         s = J(H + '/studio/voice/scripts/' + x['slug'] + '.json'); w = (J(os.path.join(d, x['slug'], 'card.json'), {}) or {}).get('words')
         if s and w:   # is the film made with the newest words and the agreed title?
-            k = lambda q: re.findall(r"[a-z']+", q.lower()); h = ' ' + ' '.join(k(w)) + ' '; miss = [l['say'] for l in s['lines'] if len(k(l['say'])) > 3 and sum(f' {y} ' in h for y in k(l['say'])) < .8 * len(k(l['say']))]
+            k = lambda q: re.findall(r"[a-z']+", q.lower()); h = ' ' + ' '.join(k(w)) + ' '; miss = [l['say'] for l in s['lines'] if len(z := list(zip(k(l['say']), k(l['say'])[1:]))) > 3 and sum(f' {y} {v} ' in h for y, v in z) < .72 * len(z)]
             print('lines of the script that are not in the film (an older recording?):', miss or 'none'); print('title:', 'as in the script' if re.sub(r'[^A-Za-z0-9]', '', x['title']) == re.sub(r'[^A-Za-z0-9]', '', s['title']) else f"NOT the agreed one: {s['title']}")
 def recordings():   # does every waiting script have a recording of exactly these words, two sources, and an ending that answers its opening? The last one is for a person to say
     P = J(H + '/posted.json', {}); have = {x['slug'] for x in J(H + '/queue.json', []) if x.get('voice')}; print('scripts and their recordings (does the end answer the beginning?):')
