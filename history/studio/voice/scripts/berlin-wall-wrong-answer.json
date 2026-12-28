@@ -1,0 +1,109 @@
+{
+ "slug": "berlin-wall-wrong-answer",
+ "title": "One Wrong Word Broke the Berlin Wall",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "One word broke the Berlin Wall. And this man said it by mistake. What was it?",
+   "act": "shock",
+   "hit": [
+    "broke",
+    "mistake"
+   ]
+  },
+  {
+   "say": "For twenty-eight years, that wall cut a city in two. Nobody could just walk through.",
+   "act": "whisper",
+   "hit": [
+    "cut",
+    "Nobody"
+   ]
+  },
+  {
+   "say": "Then, in nineteen eighty-nine, the East made a new rule. You may leave, if you ask first. Starting tomorrow!",
+   "act": "warm",
+   "hit": [
+    "leave",
+    "tomorrow"
+   ]
+  },
+  {
+   "say": "But nobody explained it to the man who had to read it out on TV. They just gave him a note.",
+   "act": "disbelief",
+   "hit": [
+    "nobody",
+    "note"
+   ]
+  },
+  {
+   "say": "So a reporter asked him: when does it start?",
+   "act": "dread",
+   "hit": [
+    "when"
+   ]
+  },
+  {
+   "say": "He looked at his papers. He looked again. Nothing. So he guessed, and said one word!",
+   "act": "laugh",
+   "hit": [
+    "Nothing",
+    "one"
+   ]
+  },
+  {
+   "say": "And thousands of people ran to the wall!",
+   "act": "chase",
+   "hit": [
+    "thousands"
+   ]
+  },
+  {
+   "say": "But the guard at the gate was eating his dinner. He nearly choked!",
+   "act": "laugh",
+   "hit": [
+    "dinner",
+    "choked"
+   ]
+  },
+  {
+   "say": "So he called his bosses. He called about thirty times! But nobody wanted to decide.",
+   "act": "disbelief",
+   "hit": [
+    "thirty",
+    "nobody"
+   ]
+  },
+  {
+   "say": "And the crowd got bigger, and bigger. So at half past eleven, all alone, he decided.",
+   "act": "dread",
+   "hit": [
+    "bigger",
+    "alone"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "He opened the gate.",
+   "act": "whisper",
+   "hit": [
+    "opened"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "That night, people danced on the wall that nobody could cross.",
+   "act": "warm",
+   "hit": [
+    "danced",
+    "nobody"
+   ]
+  },
+  {
+   "say": "And the word? Immediately!",
+   "act": "reveal",
+   "hit": [
+    "Immediately"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "tut-dagger-from-space",
+ "title": "The Knife in King Tuts Tomb That Should Not Exist",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "This knife should not exist. So where did it come from?",
+   "act": "shock",
+   "hit": [
+    "not",
+    "where"
+   ]
+  },
+  {
+   "say": "It was hidden in King Tut's bandages, right against his leg.",
+   "act": "whisper",
+   "hit": [
+    "hidden",
+    "leg"
+   ]
+  },
+  {
+   "say": "Now, this boy took everything with him. Golden sandals. And a hundred and forty-five pairs of underwear!",
+   "act": "laugh",
+   "hit": [
+    "everything",
+    "underwear"
+   ]
+  },
+  {
+   "say": "But this knife was different. The blade is iron. And back then, nobody in Egypt could make iron!",
+   "act": "reveal",
+   "hit": [
+    "iron",
+    "nobody"
+   ]
+  },
+  {
+   "say": "To them, it was worth more than gold.",
+   "act": "disbelief",
+   "hit": [
+    "more"
+   ]
+  },
+  {
+   "say": "So who made it? An old letter says a foreign king once sent a knife like this, as a wedding present.",
+   "act": "whisper",
+   "hit": [
+    "who",
+    "wedding"
+   ]
+  },
+  {
+   "say": "But where did he get the iron?",
+   "act": "disbelief",
+   "hit": [
+    "he"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "So for ninety years, nobody could prove anything. Until they shot X-rays at the blade.",
+   "act": "dread",
+   "hit": [
+    "ninety",
+    "X-rays"
+   ]
+  },
+  {
+   "say": "And the metal was wrong! It was full of nickel. Iron out of the ground is never like that.",
+   "act": "shock",
+   "hit": [
+    "wrong",
+    "never"
+   ]
+  },
+  {
+   "say": "So everybody had looked in the wrong place. They looked down. They should have looked up.",
+   "act": "reveal",
+   "hit": [
+    "down",
+    "up"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "That iron fell out of the sky. King Tut's knife was made from a meteorite!",
+   "act": "shock",
+   "hit": [
+    "sky",
+    "meteorite"
+   ]
+  },
+  {
+   "say": "So what would you say, if you pulled it out of a mummy?",
+   "act": "laugh",
+   "hit": [
+    "you",
+    "mummy"
+   ]
+  }
+ ]
+}

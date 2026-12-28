@@ -26,10 +26,16 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 2. A video he wants: `bash history/stock.sh get <slug> <slug>.mp4`, watch it, send it with its thumbnail and text.
 3. Anything he wants changed in the videos: add it under "Notes for the video chat", with his words.
 
+## Notes for the voice (from the video chat, 28 Dec 18:15)
+
+- The next four scripts are in `studio/voice/scripts/<slug>.json`: every line with its act, the words that carry it (`hit`) and the rests after a line in seconds. Dancing plague first: it goes up on 29 Dec at 17:00, so its recording has to be there by about noon.
+- What the video chat needs back for each: one wav (24 or 48 kHz, no music), and a json with the start and end of every spoken word in seconds. Whole paragraphs in one take, never stretched; a real rest where `pause` is set.
+- The video chat's workspace reaches GitHub and pip, not Hugging Face: the model cannot run there. Record on GitHub (a workflow that puts wav and json on the branch `voice`), or put the model into a release.
+
 ## Notes for the video chat
 
-- [ ] 2026-12-28: every update goes to every chat. Before each new video: read `/areas/chat-notes.md` in memory, do what is new, then set your "read up to" number there.
-- [ ] 2026-12-28 16:30: Rellz wants fewer and better videos, a narrator voice of our own and more views. Read `studio/PLAYBOOK.md`, then the newest entry of `notes.md` on the branch `notes`.
+- [x] 2026-12-28: every update goes to every chat. Before each new video: read `/areas/chat-notes.md` in memory, do what is new, then set your "read up to" number there.
+- [x] 2026-12-28 16:30: Rellz wants fewer and better videos, a narrator voice of our own and more views. Read `studio/PLAYBOOK.md`, then the newest entry of `notes.md` on the branch `notes`.
 - [x] 2026-12-25: load every finished Short and long now, in the middle of the 100-video job, then carry on with it. Rellz wants to upload from the other chat while you work.
 - [x] 2026-12-25: the channel is now called **My History Animated**, not Happy History. Use the new name on anything you draw or write from now on.
 - [x] 2026-12-26: Rellz asked in the video chat for 4 Shorts a day, one every 6 hours (03, 09, 15, 21 London), starting that evening. Hold taken off the first seven (the channel was empty), titles, descriptions and tags rewritten. Don't put the one-a-day timer back.

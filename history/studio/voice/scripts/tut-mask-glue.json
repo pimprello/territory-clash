@@ -1,0 +1,88 @@
+{
+ "slug": "tut-mask-glue",
+ "title": "They Broke King Tuts Mask and Used Glue",
+ "ending": "comments",
+ "lines": [
+  {
+   "say": "You just broke the most famous face in the world. So what do you do?",
+   "act": "shock",
+   "hit": [
+    "broke",
+    "face"
+   ]
+  },
+  {
+   "say": "This is King Tut's golden mask. And that is his beard, in somebody's hand!",
+   "act": "whisper",
+   "hit": [
+    "golden",
+    "beard"
+   ]
+  },
+  {
+   "say": "It is more than three thousand years old. And it just came off.",
+   "act": "dread",
+   "hit": [
+    "thousand",
+    "off"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "So do they call an expert? No. They grab the glue. The kind that never comes off!",
+   "act": "laugh",
+   "hit": [
+    "No",
+    "never"
+   ]
+  },
+  {
+   "say": "But now there is glue all over his chin. So they scrape it off, and scratch the gold!",
+   "act": "chase",
+   "hit": [
+    "chin",
+    "scratch"
+   ]
+  },
+  {
+   "say": "So they just hope that nobody notices. On the most famous face in the world.",
+   "act": "laugh",
+   "hit": [
+    "nobody",
+    "famous"
+   ]
+  },
+  {
+   "say": "Somebody noticed. Eight people had to go to court.",
+   "act": "dread",
+   "hit": [
+    "Somebody",
+    "Eight"
+   ]
+  },
+  {
+   "say": "Then the real experts came. And they found out that it was not even the first time!",
+   "act": "warm",
+   "hit": [
+    "experts",
+    "first"
+   ]
+  },
+  {
+   "say": "When the mask was found, the beard was already off. The Egyptians had stuck it on with beeswax. So the experts did, too.",
+   "act": "reveal",
+   "hit": [
+    "already",
+    "beeswax"
+   ]
+  },
+  {
+   "say": "Would you own up, or grab the glue? Type your answer in the comments!",
+   "act": "laugh",
+   "hit": [
+    "own",
+    "glue"
+   ]
+  }
+ ]
+}

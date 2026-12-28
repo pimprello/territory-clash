@@ -1,0 +1,114 @@
+{
+ "slug": "dancing-plague-1518",
+ "title": "Four Hundred People Could Not Stop Dancing",
+ "ending": "comments",
+ "lines": [
+  {
+   "say": "Four hundred people are dancing. And not one of them wants to.",
+   "act": "shock",
+   "hit": [
+    "dancing",
+    "not"
+   ]
+  },
+  {
+   "say": "So why can't they stop?",
+   "act": "whisper",
+   "hit": [
+    "why"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "It starts with one woman. No music, no party. She just dances.",
+   "act": "whisper",
+   "hit": [
+    "one",
+    "just"
+   ]
+  },
+  {
+   "say": "She dances until she drops. And the next morning, on bleeding feet, she starts again.",
+   "act": "dread",
+   "hit": [
+    "drops",
+    "bleeding",
+    "again"
+   ]
+  },
+  {
+   "say": "So the neighbours get help, right? No. They join in!",
+   "act": "laugh",
+   "hit": [
+    "No",
+    "join"
+   ]
+  },
+  {
+   "say": "Then the doctors come. And their cure for all this dancing? More dancing!",
+   "act": "disbelief",
+   "hit": [
+    "cure",
+    "More"
+   ]
+  },
+  {
+   "say": "You would call an ambulance. They called a band!",
+   "act": "laugh",
+   "hit": [
+    "ambulance",
+    "band"
+   ]
+  },
+  {
+   "say": "So now there is a stage, and there are drums. And some of them, the chronicles say, dance to death.",
+   "act": "dread",
+   "hit": [
+    "drums",
+    "death"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "Was it poison? No. Poison can't make you dance for days.",
+   "act": "warm",
+   "hit": [
+    "poison",
+    "days"
+   ]
+  },
+  {
+   "say": "Historians think that it was something much stranger. A story.",
+   "act": "whisper",
+   "hit": [
+    "stranger",
+    "story"
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "People here believed that an angry saint could curse you to dance.",
+   "act": "dread",
+   "hit": [
+    "angry",
+    "curse"
+   ]
+  },
+  {
+   "say": "So when they saw her, they were terrified. And their own fear made their feet move.",
+   "act": "reveal",
+   "hit": [
+    "terrified",
+    "fear",
+    "feet"
+   ]
+  },
+  {
+   "say": "So could it happen to you? Type your answer in the comments!",
+   "act": "laugh",
+   "hit": [
+    "you"
+   ]
+  }
+ ]
+}
