@@ -11,6 +11,7 @@ Newest on top, at most 15 lines a round.
 - **Manager:** no to "may have" in the dancing plague: the line before already says "the best answer", and the film is up tomorrow. Viewer agreed.
 - **Second round, Viewer:** his own new line broke the next one ("So you stand very straight"). Now "Until then, you stand very straight."
 - **Agreed:** style stays as it is until five videos have a day of views. Tomorrow's one result changes nothing.
+- **Third round, the first film in the new look (dancing plague, 22:10):** the Viewer stayed to the end. It moves from the first tenth of a second and has 36 pictures of 1.6 s; the old version had one picture for 9 s. To fix: the first recording was used, the professor is school (39 s), she is tiny on empty cobbles (6 s), three caps look like modern police (17, 28, 48 s). It may go up as it is if the better one is not ready.
 
 ## 28 December 2026, evening: the first talk (ten scripts, titles, order, the plan)
 

@@ -86,8 +86,17 @@ def cards(a):
     q = waiting(); pick = [x for x in q if x['slug'] in a] if a and not a[0].isdigit() else [x for x in q if (x.get('kind') or 'short') == 'short' and (x.get('voice') or not x.get('old'))][:int(a[0]) if a else 3]; d = os.path.join(TMP, 'cards'); os.makedirs(d, exist_ok=True)
     for x in pick:
         f = os.path.join(d, x['slug'] + '.mp4')
-        if not os.path.exists(f): subprocess.check_call(['bash', 'history/stock.sh', 'get', x['slug'], f], cwd=ROOT)
+        right = lambda: os.path.exists(f) and (not x.get('bytes') or os.path.getsize(f) == x['bytes'])   # the queue is pushed a little before the film: never judge the film of before
+        for k in range(4):
+            if right(): break
+            if k: time.sleep(20)
+            subprocess.check_call(['bash', 'history/stock.sh', 'get', x['slug'], f], cwd=ROOT)
+        if not right(): print(f"\n!! {x['slug']}: the film in the library is not the one the queue describes ({os.path.getsize(f)} bytes, not {x['bytes']}): it is an older one, or still on its way. NOT judged"); continue
         print(f"\n## {x['slug']}: {x['title']}  (pictures: {d}/{x['slug']}/open.jpg and all.jpg)", flush=True); subprocess.call([sys.executable, H + '/studio/watch.py', f, os.path.join(d, x['slug']), '--title', x['title'], '--compare', d])
+        s = J(H + '/studio/voice/scripts/' + x['slug'] + '.json'); w = (J(os.path.join(d, x['slug'], 'card.json'), {}) or {}).get('words')
+        if s and w:   # is the film made with the newest words and the agreed title?
+            k = lambda q: re.findall(r"[a-z']+", q.lower()); h = ' ' + ' '.join(k(w)) + ' '; miss = [l['say'] for l in s['lines'] if len(k(l['say'])) > 3 and sum(f' {y} ' in h for y in k(l['say'])) < .8 * len(k(l['say']))]
+            print('lines of the script that are not in the film (an older recording?):', miss or 'none'); print('title:', 'as in the script' if re.sub(r'[^A-Za-z0-9]', '', x['title']) == re.sub(r'[^A-Za-z0-9]', '', s['title']) else f"NOT the agreed one: {s['title']}")
 def recordings():   # does every waiting script have a recording of exactly these words, two sources, and an ending that answers its opening? The last one is for a person to say
     P = J(H + '/posted.json', {}); have = {x['slug'] for x in J(H + '/queue.json', []) if x.get('voice')}; print('scripts and their recordings (does the end answer the beginning?):')
     try: subprocess.check_call('git fetch -q --depth 1 origin +refs/heads/voice:refs/remotes/origin/voice', shell=True, cwd=ROOT)

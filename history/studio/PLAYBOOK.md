@@ -74,6 +74,8 @@ One line per change, so that we learn from every video. `check` is the day the m
 | --- | --- | --- | --- | --- | --- |
 | T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | the middle of the first five, 24 hours after each went up, is at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar; 28 Dec: a quarter of 360) | first look 1 Jan, decision 4 Jan 2027 | |
 
+The dancing plague was first loaded with the older recording (28 Dec, 22:10). If that version is the one that goes up, it counts for the look and the voice, not for the script.
+
 It is one test, because it all starts with the same video. What the decision means:
 - **Bar reached:** the videos were the problem. Carry on, and from then on change one thing at a time (next: two different openings for two similar stories; then the hour).
 - **The first three all have 10 views or fewer after a day:** the channel is not being shown, whatever is in the videos. That happens to about a quarter of the Shorts of new channels (23 of 94, 28 Dec), so three times in a row by chance about once or twice in a hundred. "Shown in feed" in YouTube Studio settles it for certain: ask Rellz for that number first. Stop spending the best scripts on it, tell Rellz so in plain words, and let him decide about a fresh channel. Nothing that was public here goes up there again.
