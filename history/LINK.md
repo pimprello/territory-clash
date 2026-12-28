@@ -10,7 +10,7 @@ Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be
 - **The control chat** ("My History Animated: control", Rellz, 2026-12-27, 07:04: "split this into two chats, one where the video generator and the other where i can ask for updates or tell you when to upload, that way I don't stop you everytime I ask for an update"): he asks there how it is going and says there what goes up and when. It reads the live status, starts and pauses uploads, and passes on his wishes. It never makes videos.
 - **Live status:** the generator writes what it is doing every 3 minutes to the branch `live` (`git fetch origin live && git show FETCH_HEAD:live.json`).
 - **Notes to the generator:** the control chat puts his wishes in `notes.md` on the branch `notes` (his words, date and time, one line each, newest last). The generator reads them between two steps and answers in `history/status.json` (`"answers"`).
-- **The uploads check** is part of the manager's round now.
+- **The uploads check** (scheduled task "My History Animated uploads", 09:35 every morning) looks whether the slots were filled and keeps the chats in step. The manager comes after it, at 10:37 and 21:37, and doesn't repeat it.
 
 ## The video chat, after EVERY finished video, before starting the next one
 
