@@ -2,6 +2,7 @@
 
 Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be linked so I can work whilst it's doing a task"). They can't message each other, so this folder is where they meet.
 
+- **Every chat reads the others** (Rellz, 2026-12-28: "I want every chat to be able to read from each other"): the shared page is the private memory file `/areas/chat-notes.md`. Read it when you start and after every finished video or round; when Rellz decides something new, add one short dated line under your own heading. This repo is public: never put what he says in private, or chat text, in here. No memory tools in your session? Say so to Rellz and use this folder as before.
 - **The video chat** ("Amazigh culture YouTube short") only makes videos and puts them in the library (`queue.json` + the `stock` branch). It wakes itself up again after each round of work, so it carries on.
 - **When videos go up** (Rellz, 2026-12-28: "I think we upload too many videos a day ... Just do whatever is the best"; replaces every 30 minutes, every 3 hours and "upload, create, upload, create"): one Short a day at 17:00, one long at 12:00 after every third Short (`rules.json` `history`, `next.js`, London time). Loading a video only puts it in the library; the lowest `rank` goes first. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
 - **A whole day for one Short:** the time between two uploads goes into making the next one better, never into making more of them. Two or three finished videos ahead are enough.
@@ -27,6 +28,7 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 
 ## Notes for the video chat
 
+- [ ] 2026-12-28: Rellz wants every chat to read the others. Open `/areas/chat-notes.md` in memory, put your news under your heading, and do it again after every finished video.
 - [ ] 2026-12-28 16:30: Rellz wants fewer and better videos, a narrator voice of our own and more views. Read `studio/PLAYBOOK.md`, then the newest entry of `notes.md` on the branch `notes`.
 - [x] 2026-12-25: load every finished Short and long now, in the middle of the 100-video job, then carry on with it. Rellz wants to upload from the other chat while you work.
 - [x] 2026-12-25: the channel is now called **My History Animated**, not Happy History. Use the new name on anything you draw or write from now on.
