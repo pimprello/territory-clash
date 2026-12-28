@@ -1,11 +1,172 @@
 {
  "channels": [
-  { "handle": "@jacobclips9", "why": "Rellz's own pick (27 Dec): a narrator with real emotion, one question followed to the end" },
-  { "handle": "@zackdfilms", "why": "animated facts in Shorts: one visual idea per second, no intro" },
-  { "handle": "@Thoughty2", "why": "Rellz's inspiration for narration and delivery" },
-  { "handle": "@Vox", "why": "Rellz's inspiration for graphic style" },
-  { "handle": "@simplehistory", "why": "animated history, long and short" },
-  { "handle": "@HistoryMatters", "why": "animated history with one question per video" },
-  { "handle": "@OverSimplified", "why": "the most watched funny animated history" }
+  {
+   "handle": "@jacobclips9",
+   "why": "Rellz's own pick (27 Dec): a narrator with real emotion, one question followed to the end"
+  },
+  {
+   "handle": "@zackdfilms",
+   "why": "animated facts in Shorts: one visual idea per second, no intro"
+  },
+  {
+   "handle": "@Thoughty2",
+   "why": "Rellz's inspiration for narration and delivery"
+  },
+  {
+   "handle": "@Vox",
+   "why": "Rellz's inspiration for graphic style"
+  },
+  {
+   "handle": "@simplehistory",
+   "why": "animated history, long and short"
+  },
+  {
+   "handle": "@HistoryMatters",
+   "why": "animated history with one question per video"
+  },
+  {
+   "handle": "@OverSimplified",
+   "why": "the most watched funny animated history"
+  },
+  {
+   "handle": "@wobbleworks55",
+   "id": "UCa-V3T9L69eqphz8AIQ8mFw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@ryukitytales",
+   "id": "UCBGiLyeDJBZRrJIBjR-FeTA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@lorekonnect",
+   "id": "UCsfwxuNsQfMqZbnNzh5Ub4A",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@war-from-above",
+   "id": "UC8fHc_-udAcgXP03OaWmxAw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@hatchedschemes",
+   "id": "UCxnzOqUm4PrkoQNwKOKIfEg",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@bureauofoddthings",
+   "id": "UCfxkpHuEBXX9MoEarlrvK_Q",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@youchangehistory",
+   "id": "UConDtgKPK9-TpLUxJ4iSiGA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@iffyatlas",
+   "id": "UCiDWKiz9ZGB0YHgd09RwTWA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@technicallyitstrue",
+   "id": "UC9hvPPxAHJo2F7xUOwEjV4Q",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@fashion_autopsy",
+   "id": "UCJQ3yLJy8P2AGN4RwNIlZKg",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@empiresnacks",
+   "id": "UCZESpAgoy-aXb_9abtM_GhA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@brainintera",
+   "id": "UCzbmAB6rfg4CuAqFjwg7oeQ",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@quietwolfz",
+   "id": "UC6xGqFWil2qps3aZPj5zasA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@maplore568",
+   "id": "UC6SMANr0NH7I8wsHGkF-oKw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@heyhistorically",
+   "id": "UCoZd78hRUdxxsuGiABuHF_A",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@blipstory",
+   "id": "UCB4Ax6_lLQJyC5djKk-xNaA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@hoodieguystories",
+   "id": "UCL3rV5PZK_5UYAwmwvyuSqw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@mr.smirk_real",
+   "id": "UC-zCk8OdhjbeyS1DWdvqplQ",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@zipstories1",
+   "id": "UCZ0lJf82Vtr8B4ZUSl0LCtQ",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@animabob",
+   "id": "UCs70a0x-YWQIgI1XtO_MIZw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@vtbstudios",
+   "id": "UCepeBym-XehcZiFgbIOUGUQ",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@wisestoriesfromtheworld",
+   "id": "UC7bc56Bo1Z6FjICBCnDfEsw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@vexorianball",
+   "id": "UC8A5Lj_HMspOWxWYjzmEBqA",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@imperialanimationz",
+   "id": "UCQ-YFkoL4FiiRKKq_KDzjDg",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@howdotheydoittt",
+   "id": "UCKkIN7M-IicwNFWycnA6oGQ",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@podpiwascraft",
+   "id": "UCQOxG4XOF0eMmVGHMuJMFuw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@wildclippings",
+   "id": "UCMJxU8iICBiXHdtbAA7YOMg",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  },
+  {
+   "handle": "@brieflybuiltfilm",
+   "id": "UCVOE0rQixrIS-SLd5_VCCjw",
+   "why": "new or small history channel that took off (found 28 Dec 2026)"
+  }
  ]
 }
