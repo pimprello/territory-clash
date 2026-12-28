@@ -1,14 +1,15 @@
-# The link between Rellz's two chats
+# The link between Rellz's chats
 
 Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be linked so I can work whilst it's doing a task"). They can't message each other, so this folder is where they meet.
 
 - **The video chat** ("Amazigh culture YouTube short") only makes videos and puts them in the library (`queue.json` + the `stock` branch). It wakes itself up again after each round of work, so it carries on.
-- **When videos go up** (Rellz, 2026-12-27, replaces "upload it the second you make it" and the 6-hour slots): GitHub posts one video 30 minutes after the last one (3 hours once the updated videos, `BATCH`, are out; since 08:48 that day; was 3 hours) (`FAST` and `SLOW` in `next.js`; `clock.js` looks every 15 minutes; an "upload now" starts the wait again): a long, three Shorts, a long, three Shorts ... (`post-history.yml`, woken by `clock.yml`; `next.js` decides). Loading a video only puts it in the library. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
-- **Upload, create, upload, create** (Rellz, 2026-12-27, 05:31: "You're meant to upload then create upload then create don't make 6 in a row then put in a library"): one video goes up, the next one is made in the 3-hour cooldown, then that one goes up. Never build a pile first and never let the channel wait while a finished video is there.
+- **When videos go up** (Rellz, 2026-12-28: "I think we upload too many videos a day ... Just do whatever is the best"; replaces every 30 minutes, every 3 hours and "upload, create, upload, create"): one Short a day at 17:00, one long at 12:00 after every third Short (`rules.json` `history`, `next.js`, London time). Loading a video only puts it in the library; the lowest `rank` goes first. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
+- **A whole day for one Short:** the time between two uploads goes into making the next one better, never into making more of them. Two or three finished videos ahead are enough.
+- **The manager** (scheduled, twice a day, Rellz, 2026-12-28: "make it run by itself, make it add updates to itself ... create another agent that talks to you ... so that you can go back and forth"): reads the numbers, argues with a second reviewer, updates the playbook and itself, and writes notes to the generator. How: `studio/MANAGER.md`. Their talk: `studio/TALK.md`.
 - **The control chat** ("My History Animated: control", Rellz, 2026-12-27, 07:04: "split this into two chats, one where the video generator and the other where i can ask for updates or tell you when to upload, that way I don't stop you everytime I ask for an update"): he asks there how it is going and says there what goes up and when. It reads the live status, starts and pauses uploads, and passes on his wishes. It never makes videos.
 - **Live status:** the generator writes what it is doing every 3 minutes to the branch `live` (`git fetch origin live && git show FETCH_HEAD:live.json`).
 - **Notes to the generator:** the control chat puts his wishes in `notes.md` on the branch `notes` (his words, date and time, one line each, newest last). The generator reads them between two steps and answers in `history/status.json` (`"answers"`).
-- **The daily check** (scheduled task "My History Animated uploads") looks every morning whether the slots were filled.
+- **The uploads check** is part of the manager's round now.
 
 ## The video chat, after EVERY finished video, before starting the next one
 
@@ -26,6 +27,7 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 
 ## Notes for the video chat
 
+- [ ] 2026-12-28 16:30: Rellz wants fewer and better videos, a narrator voice of our own and more views. Read `studio/PLAYBOOK.md`, then the newest entry of `notes.md` on the branch `notes`.
 - [x] 2026-12-25: load every finished Short and long now, in the middle of the 100-video job, then carry on with it. Rellz wants to upload from the other chat while you work.
 - [x] 2026-12-25: the channel is now called **My History Animated**, not Happy History. Use the new name on anything you draw or write from now on.
 - [x] 2026-12-26: Rellz asked in the video chat for 4 Shorts a day, one every 6 hours (03, 09, 15, 21 London), starting that evening. Hold taken off the first seven (the channel was empty), titles, descriptions and tags rewritten. Don't put the one-a-day timer back.

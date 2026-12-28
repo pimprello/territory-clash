@@ -1,0 +1,79 @@
+# Playbook: what makes people stop, stay and come back
+
+Read this before every script and every board. The manager (`MANAGER.md`) keeps it up to date twice a day: a rule stays only while the numbers agree with it.
+Where a rule here and an older rule disagree, Rellz's own words win, then this file, then the rest.
+
+Status: **new** = in force, not proven on our channel yet. **works** / **dropped** = decided with our own numbers (see Tests at the bottom).
+
+## What the numbers say (28 Dec 2026)
+
+- Ours: 17 Shorts, 166 views, middle one 3 views, 1 like, 0 comments. 6 longs, 16 views. 2 subscribers.
+- The same hours, other people: 269 history Shorts published 27 Dec between 06:00 and 15:00 had a middle of 1,097 views a day later. Brand-new channels with under 10 subscribers: 460. So YouTube is hardly showing ours to anyone yet. Too few people have seen them to judge any single video.
+- YouTube still files the channel under "strategy video game" and "puzzle video game", left over from the game that was here before.
+- 26 small history channels that took off, 883 Shorts: they post 0.7 a day (the busiest 3), a Short is about 60 seconds, and one Short in seven gets 5 times the channel's usual views.
+
+## A. The first second
+
+- **A1 (new).** Open on the strangest picture in the story, already moving, filling the frame: the meteor hitting, the hand holding the dagger, the nose with no beard. Never a person standing still and looking at us. A stranger with the sound off can say what is going on.
+- **A2 (new).** The first sentence is the odd thing itself, 10 words at most, finished by 3.0 seconds. No date, no name nobody knows, no "In 1925".
+- **A3 (new).** Never give the answer away in the title, the thumbnail or the first sentence. "King Tut had a dagger that came from outer space" kills "So where did they get it?" twenty seconds later. Say: "The most valuable thing in King Tut's tomb was not gold."
+- **A4 (new).** By second 5 the viewer knows which question gets answered, and it is answered only in the last 5 seconds.
+
+## B. The middle
+
+- **B1 (new).** A new picture every 2 seconds, never the same layout twice in a row, none longer than 4 seconds (the one big pause may be). Moving an arm in the same scene is not a new picture.
+- **B2 (new).** People are big: 45% of the height of the frame or more, cut off at the knees by the caption if needed. Feelings get a face that fills the frame. In the Shorts so far people are 27% tall and the top half is empty sky.
+- **B3 (new).** The planet with the bunting stays for travelling between places, not parked under every scene. The bottom fifth is hidden by YouTube's own buttons and title anyway: let the scene itself run down there.
+- **B4 (new).** Every line follows from the last one with "but" or "so". No list of facts. One year at most is said out loud, the rest are small signs.
+- **B5 (new).** At two thirds something turns round: what you believed until now was wrong.
+- **B6 (new).** Talk to "you". The narrator has opinions and says them ("Idiots."). One comparison with today, one real joke. Sad subjects: no jokes, but still "you".
+- **B7 (new).** Show how it works: cutaways, hands at work, things coming apart. "How ..." is the strongest title in our field.
+
+**Shots to choose from, so that no two in a row are alike:** a huge thing (70% of the width, falling, turning, breaking) · a face · hands doing something · a cutaway of a building, ship or body · from above, a table or a map with things sliding over it · a giant and a tiny one · from behind, over a shoulder or a crowd · two halves, then and now · through your own eyes (a helmet, a keyhole, your own hands) · a chase with the ground flying past · black paper shapes in front of a light · one huge number with the thing it counts.
+
+## C. The end
+
+- **C1 (new).** The answer lands in the last 5 seconds and the film stops within half a second of the last word.
+- **C2.** Loop: the last sentence opens the story again (rule from Rellz, 23 Dec). Comments ending: a choice with two sides people argue about ("genius or thief?"), never "what do you think?".
+
+## D. Never a template
+
+YouTube's spam rules name channels that use AI tools for large numbers of similar videos with the same music and repeated pictures, each reading out a script. They can close a channel for it. So:
+
+- **D1 (new).** No two videos in a row share the kind of story, the first shot, the main colours or the kind of scene changes. What stays the same is the paper, the voice and the fox.
+- **D2.** A video that was deleted is never uploaded again, on any channel.
+
+## E. Stories and titles
+
+- **E1 (new).** Take turns: **How did they really ...** (how Romans washed their clothes, how a castle trapped you at its own door) · **one person's strange true story** (he walked 1,600 miles for a haircut) · **Why ...** (why nobody ever took India) · **What if you ...** (you wake up in the Roman army) · **the thing everybody gets wrong**. Famous names alone do not carry a Short.
+- **E2 (new).** A good subject is strange, physical, and clear to someone who knows no history.
+- **E3 (new).** Titles of 36 to 60 letters, plain words, one emoji is fine. **No words in capitals**: in our field 7% of those titles did 5 times the usual, against 15% without. Titles that start with "How" 21%, with "The" 8%, under 36 letters 9%. The two hashtags at the end make no difference, so they stay (Rellz, 27 Dec).
+
+## F. The voice
+
+- **F1 (new).** The narrator is a character of our own, not the stock voice that thousands of channels use (Rellz, 28 Dec: "make the voice ... different and unique. Because right now it's just a generic female voice"). How to get it: `voice/README.md`.
+- **F2.** She acts every line (`act` in script.json). Clear words come first.
+
+## G. Pace
+
+- **G1 (new).** One Short a day at 17:00 and a long after every third Short at 12:00, London time (Rellz, 28 Dec: "I think we upload too many videos a day"). The time this frees goes into each video: write three openings, board them all, film the best one.
+- **G2.** The strongest finished video goes first (`rank` in `history/queue.json`, the lowest number goes first).
+
+## Tests
+
+One line per change, so that we learn from every video. `check` is the day the manager decides.
+
+| # | What changed | From video | Expected | Check | Result |
+| --- | --- | --- | --- | --- | --- |
+| T1 | One Short a day instead of eight | tut-dagger-from-space | middle of the last 5 Shorts above 100 views after 48 hours | 4 Jan 2027 | |
+| T2 | The new voice | the first one that has it | more views and likes than the old voice, side by side in the same fortnight | 11 Jan 2027 | |
+| T3 | Openings by A1 to A4 | the first one that has them | the same | 11 Jan 2027 | |
+| T4 | Titles without capitals | dancing-plague-1518 | the same | 11 Jan 2027 | |
+
+## Sources
+
+- YouTube, spam rules (mass production with AI): https://support.google.com/youtube/answer/2801973
+- YouTube, performance questions (growth does not depend on the time between uploads): https://support.google.com/youtube/answer/141805
+- 18,148 Shorts, time between uploads (less than 1 hour apart did worst, 12 to 48 hours better on most channels): https://www.overseeros.com/blog/how-long-to-wait-between-youtube-shorts
+- What YouTube's own people said about Shorts (fewer and better, do not delete and post again): https://fliki.ai/blog/youtube-shorts-algorithm
+- Our own counts: branch `stats` (`latest.json`, `log.jsonl`, `rivals.json`), read with the YouTube Data API.

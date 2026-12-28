@@ -2,11 +2,13 @@
 
 This channel (@MyHistoryAnimated) was Territory Clash until 25 December 2026. Same YouTube channel, same GitHub secrets, new videos: the paper cut-out history Shorts and longs.
 
-- **When:** one video 30 minutes after the last one (3 hours once the updated videos, `BATCH`, are out; Rellz, 2026-12-27, 08:48; was 3 hours) (`FAST` and `SLOW` in `next.js`; `clock.js` looks every 15 minutes), in the order **long, Short, Short, Short, long, Short, Short, Short ...** forever (Rellz, 2026-12-27: "Make sure they're uploaded 2 hours apart but right before that, post a long, then ... another random long, then the next 3 shorts and repeat"). `next.js` counts `posted.json` to know which kind is due. The first video is always a long; later, when a long is due but not finished, the Shorts wait for it and it goes out as soon as it is ready (Rellz, 2026-12-27, 10:31: never more than 3 Shorts without a long; only after 12 hours with nothing posted does a Short go instead). A long does not have to be about the same thing as the Shorts.
-- **What:** the first one of that kind in `queue.json` that is not on hold, not in `posted.json`, and has its video on the `stock` branch.
+- **When (since 28 December 2026, 17:00):** one Short a day at 17:00 and one long at 12:00 after every third Short, London time, so the order stays **long, Short, Short, Short, long ...** for ever. The times are in `rules.json` (`history.shortAt`, `longAt`, `shortsPerLong`), `next.js` decides, `clock.js` asks it every 15 minutes. A missed time can still be filled the same day (a Short for 6 hours, a long for 4), never two videos within 4 hours. A long that is not finished never stops the daily Short. (Rellz, 28 Dec: "I think we upload too many videos a day. That could be what's going on ... Just do whatever is the best." This replaces every 30 minutes and every 3 hours. The numbers behind it: `studio/PLAYBOOK.md`.) A long does not have to be about the same thing as the Shorts.
+- **What:** the one of that kind with the lowest `rank` in `queue.json` (no rank = 100, then the order of the file) that is not on hold, not in `posted.json`, and has its video on the `stock` branch.
+- **Who looks after it:** the channel manager, twice a day (`studio/MANAGER.md`). What we learn is in `studio/PLAYBOOK.md`: read it before making a video.
+- **The numbers:** `history-stats.yml` reads views, likes and comments every hour into the branch `stats` (`stats.js`); `ask.js` looks things up on YouTube. Both only read.
 - **Pause:** `rules.history.on` to `false`.
 
-Two chats share this folder: read `LINK.md` first.
+Several chats share this folder: read `LINK.md` first.
 
 ## Add a video
 
@@ -39,4 +41,4 @@ Territory Clash's own posting (`post-territory-clash.yml`, `long-territory-clash
 ## The restart (Rellz, 2026-12-27)
 
 He had all 14 Shorts deleted (done in YouTube Studio, both tabs checked empty) and wants them up again with a soft harp instead of the piano. The old list is `posted_round1.json`; the ids in it no longer exist. `posted.json` started again empty.
-"The second you make a video, you upload it" (03:32 that night) is replaced by the 3-hour order above: loading a video does not start an upload, except when the channel is empty.
+"The second you make a video, you upload it" (03:32 that night) is replaced by the pace above: loading a video does not start an upload.

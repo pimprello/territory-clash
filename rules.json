@@ -9,7 +9,14 @@
   },
   "launched": false,
   "history": {
-    "on": true
+    "on": true,
+    "shortAt": [
+      17
+    ],
+    "longAt": [
+      12
+    ],
+    "shortsPerLong": 3
   },
   "schedule": {
     "timeZone": "Europe/London",

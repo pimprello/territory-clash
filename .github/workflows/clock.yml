@@ -32,6 +32,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           POST_WORKFLOW: post-history.yml
+          STATS_WORKFLOW: history-stats.yml
         run: node clock.js
       - name: Hand over to the next clock
         if: always()

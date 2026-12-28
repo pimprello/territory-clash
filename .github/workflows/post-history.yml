@@ -1,6 +1,6 @@
 name: Post My History Animated
 
-# One video 30 minutes after the last one (3 hours once the updated videos are out; see history/next.js): a long, three Shorts, a long, three Shorts ... taken from history/queue.json and the "stock" branch.
+# One Short a day and a long after every third Short (history/next.js, times in rules.json "history"), taken from history/queue.json and the "stock" branch.
 # clock.yml wakes it on the minute; the timer below is the backup. history/next.js decides, so nothing goes out twice.
 on:
   schedule:
@@ -102,7 +102,7 @@ jobs:
             exit 1
           fi
       - name: Warn when few are left
-        if: steps.next.outputs.go == 'yes' && steps.thumbs.outputs.ok == 'yes' && steps.next.outputs.kind == 'short' && steps.next.outputs.left < 8
+        if: steps.next.outputs.go == 'yes' && steps.thumbs.outputs.ok == 'yes' && steps.next.outputs.kind == 'short' && steps.next.outputs.left < 3
         continue-on-error: true
         run: |
           t="Shorts running low"
