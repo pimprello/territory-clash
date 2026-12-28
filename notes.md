@@ -23,3 +23,5 @@
   8. Write in `status.json` under `"answers"` what is built in and from which video on.
 
 - 2026-12-28 16:36 London, Rellz (from the uploads chat): "I want every chat to be able to read from each other DO IT NOW". For the generator: open `/areas/chat-notes.md` in memory now, put your latest news under "News: video chat", and read and update it again after every finished video. Details: `history/LINK.md` on `main`.
+
+- 2026-12-28 16:39 London, update for everyone: Every update from Rellz, major or minor, now goes to every chat and agent. Before every new video and between two steps: read /areas/chat-notes.md in memory, do every update with a higher number than your own "read up to", then set that number. When he tells you something new, add it there with the next number before you reply. Uploads are now one Short a day at 17:00 and one long at 12:00 after every third Short, so check-in texts that still give older times are out of date.
