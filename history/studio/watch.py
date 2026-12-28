@@ -18,7 +18,8 @@ def fields(f, ny=8, nx=6): h, w = f.shape[:2]; return f[:h // ny * ny, :w // nx 
 F = np.array([fields(f) for f in pic]); shots = [0]; ref = F[0]; hold = 0
 for i in range(1, len(F)):
     d = np.abs(F[i] - ref).mean(); still = i + 2 < len(F) and np.abs(F[i + 2] - F[i]).mean() < .02
-    if d > .075 and still: shots.append(i); ref = F[i]
+    jump = np.abs(F[i] - F[i - 1]).mean(); cut = i + 1 < len(F) and jump > .06 and jump > 2.5 * np.abs(F[i + 1] - F[i]).mean()   # a hard cut into a picture that moves a lot (drums, a chase) counts too
+    if d > .075 and (still or cut) and i - shots[-1] > 3: shots.append(i); ref = F[i]
     elif still and d < .03: ref = .9 * ref + .1 * F[i]
 L = np.diff(shots + [len(F)]) / FPS; C['pictures'] = dict(count=len(L), seconds_each=round(D / len(L), 1), longest=round(float(L.max()), 1), longest_at=round(shots[int(L.argmax())] / FPS, 1), starts=[round(s / FPS, 1) for s in shots])
 if tall and D / len(L) > 2.6: bad.append(f'B1: a new picture only every {D / len(L):.1f} s (2 is the aim)')
