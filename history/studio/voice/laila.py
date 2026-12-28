@@ -17,7 +17,7 @@ ACT = {'plain': (1.00, 0.0, 1.05, 1.00, 'plain'), 'shock': (1.03, 1.5, 1.30, 1.0
        'disbelief': (1.01, 1.1, 1.40, 1.02, 'plain'), 'dread': (.92, -2.0, .92, .95, 'dark'), 'laugh': (1.07, 1.6, 1.35, 1.04, 'plain'), 'chase': (1.15, 1.5, 1.18, 1.05, 'plain'),
        'reveal': (.92, -.3, 1.32, 1.04, 'plain'), 'sad': (.93, -1.5, .88, .93, 'dark'), 'build': (1.03, .8, 1.22, 1.02, 'plain')}
 SMALL = set("a an the of to in on at and or but so is was were are be been it its his her he she they them their you your i we us our that this with for from by as if then than into out up down over just not no".split())
-clean = lambda t: re.sub(r"[^a-z0-9']", '', t.lower()); PUNCT = '.,!?;:—…"“”()'
+clean = lambda t: re.sub(r"[^a-z0-9']", '', t.lower()); PUNCT = '.,!?;:—…"“”()'; VOWEL = set('əɐɑɒæɛɜeɪiʊuɔʌɚɝAIOWYQ')
 _S = _G = _V = _W = None
 def model():
     """Kokoro with two extra inputs, dur_in (how long each sound lasts) and f0_in (its height); left empty, the model decides itself. It also gives back what it decided."""
@@ -81,7 +81,7 @@ def line(L, strength=1.0, V=None):
         T.append((p, s, m))
     _, d, _ = run(ids, st); nd = d.copy(); carry = 0.0
     for k, (i, ch) in enumerate(own):
-        if i is not None and ch not in PUNCT: v = d[k + 1] / T[i][0] + carry; nd[k + 1] = max(1, round(v)); carry = float(np.clip(v - nd[k + 1], -.6, .6))
+        if i is not None and ch not in PUNCT: v = d[k + 1] / T[i][0] + carry; nd[k + 1] = max(2 if ch in VOWEL and d[k + 1] >= 2 else 1, round(v)); carry = float(np.clip(v - nd[k + 1], -.6, .6))
         elif ch in '.!?…': nd[k + 1] = np.clip(d[k + 1], 5, 14)
     _, _, f = run(ids, st, nd[None]); c = np.r_[0, np.cumsum(nd)].astype(int) * 2; S = np.full(len(f), up); R = np.full(len(f), mel); now = (pace, up, mel)
     for k, (i, ch) in enumerate(own):
