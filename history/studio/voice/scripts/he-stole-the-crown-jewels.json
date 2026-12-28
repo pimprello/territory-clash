@@ -1,0 +1,123 @@
+{
+ "slug": "he-stole-the-crown-jewels",
+ "title": "He Stole the Crown Jewels and the King Paid Him",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "This priest is hitting the king's crown with a hammer. And the king will pay him for it!",
+   "act": "shock",
+   "hit": [
+    "crown",
+    "hammer",
+    "pay"
+   ]
+  },
+  {
+   "say": "Why would a king do that?",
+   "act": "disbelief",
+   "hit": [
+    "Why"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "London, 1671. One old man looks after the Crown Jewels. He is seventy-seven.",
+   "act": "warm",
+   "hit": [
+    "One",
+    "seventy-seven"
+   ]
+  },
+  {
+   "say": "And for a little money, he shows them to anybody.",
+   "act": "laugh",
+   "hit": [
+    "money",
+    "anybody"
+   ]
+  },
+  {
+   "say": "So in comes a nice priest with his wife. And he keeps coming back!",
+   "act": "whisper",
+   "hit": [
+    "nice",
+    "back"
+   ]
+  },
+  {
+   "say": "But he is no priest. His name is Blood. And the wife is an actress!",
+   "act": "reveal",
+   "hit": [
+    "no",
+    "Blood",
+    "actress"
+   ]
+  },
+  {
+   "say": "Then one morning he brings friends, and a hammer. They tie the old man up.",
+   "act": "dread",
+   "hit": [
+    "friends",
+    "hammer"
+   ]
+  },
+  {
+   "say": "But the crown does not fit under his coat. So he flattens it!",
+   "act": "chase",
+   "hit": [
+    "fit",
+    "flattens"
+   ]
+  },
+  {
+   "say": "And a friend puts the golden orb down his trousers. Yes, his trousers!",
+   "act": "laugh",
+   "hit": [
+    "orb",
+    "trousers"
+   ]
+  },
+  {
+   "say": "But that very morning, the old man's son comes home. After ten years!",
+   "act": "shock",
+   "hit": [
+    "son",
+    "ten"
+   ]
+  },
+  {
+   "say": "They run. They shoot. And they get caught.",
+   "act": "chase",
+   "hit": [
+    "run",
+    "shoot",
+    "caught"
+   ]
+  },
+  {
+   "say": "So that is the end of him, right? No. He gets land, worth five hundred pounds a year!",
+   "act": "disbelief",
+   "hit": [
+    "end",
+    "No",
+    "land"
+   ]
+  },
+  {
+   "say": "Nobody knows why. But Blood knew the king's enemies. And soon, he was a spy for the king!",
+   "act": "whisper",
+   "hit": [
+    "Nobody",
+    "enemies",
+    "spy"
+   ]
+  },
+  {
+   "say": "So who would you never suspect?",
+   "act": "whisper",
+   "hit": [
+    "never"
+   ]
+  }
+ ]
+}
