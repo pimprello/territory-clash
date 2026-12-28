@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "But this one was slow. It had one big gun, and no chance in a fight.",
+   "say": "But this one was slow. It had one real gun, and no chance in a fight.",
    "act": "sad",
    "hit": [
     "slow",
@@ -84,11 +84,11 @@
    ]
   },
   {
-   "say": "Its sister ships had no trees. Not one of them made it.",
+   "say": "Two sister ships tried to get out, too. Neither of them made it.",
    "act": "sad",
    "hit": [
-    "no",
-    "Not"
+    "too",
+    "Neither"
    ],
    "pause": 0.3
   },

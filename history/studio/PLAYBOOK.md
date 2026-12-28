@@ -49,6 +49,8 @@ YouTube's spam rules name channels that use AI tools for large numbers of simila
 - **E2 (new).** A good subject is strange, physical, and clear to someone who knows no history.
 - **E3 (new).** Titles of 36 to 60 letters, plain words, one emoji is fine. **No words in capitals**: in our field 7% of those titles did 5 times the usual, against 15% without. Titles that start with "How" 21%, with "The" 8%, under 36 letters 9%. The two hashtags at the end make no difference, so they stay (Rellz, 27 Dec).
 
+- **E4 (new).** Every script names its sources, and the claim people will not believe has two that don't copy each other. One wrong detail in the comments costs more than a dull line.
+
 ## F. The voice
 
 - **F1 (new).** The narrator is a character of our own, not the stock voice that thousands of channels use (Rellz, 28 Dec: "make the voice ... different and unique. Because right now it's just a generic female voice"). How to get it: `voice/README.md`.

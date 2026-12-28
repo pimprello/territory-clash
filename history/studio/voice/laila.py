@@ -7,14 +7,15 @@ She is made up, not copied: laila2.npz holds a mix of Kokoro voices (Apache-2.0)
 because it is clearly a woman, lower and huskier than any stock voice, has a wide melody, and is far from af_heart, which thousands of channels use.
 The acting happens inside the model: how long every sound lasts and how high it is get changed before the sound is made, so nothing is stretched, bent or cut afterwards.
 Every line is listened to by a speech recogniser (when $WHISPER points at a sherpa-onnx whisper folder); a line it can't follow is read again more plainly.
+A line that was read before is kept in $KOKORO_DIR/lines: change one line of a script and only that one is read again.
 Needs: pip install onnx onnxruntime kokoro-onnx misaki spacy num2words phonemizer espeakng-loader numpy scipy soundfile, and spaCy's en_core_web_sm (from its GitHub release). The two model files are fetched from GitHub."""
-import sys, os, re, json, urllib.request, numpy as np, onnxruntime as ort
+import sys, os, re, json, hashlib, urllib.request, numpy as np, onnxruntime as ort
 HERE = os.path.dirname(os.path.abspath(__file__)); MODELS = os.environ.get('KOKORO_DIR', '/tmp/kokoro'); SR, HOP = 24000, 600
 URL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx'
 #            pace  higher  melody  louder  which of her three voices     (pace over 1 = quicker, higher in semitones, melody 1 = as the model reads it)
-ACT = {'plain': (1.05, 0.0, 1.05, 1.00, 'plain'), 'shock': (1.08, 1.5, 1.30, 1.08, 'plain'), 'whisper': (1.00, -1.1, .95, .82, 'whisper'), 'warm': (1.04, .2, 1.10, 1.00, 'plain'),
-       'disbelief': (1.06, 1.1, 1.40, 1.02, 'plain'), 'dread': (.96, -2.0, .92, .95, 'dark'), 'laugh': (1.12, 1.6, 1.35, 1.04, 'plain'), 'chase': (1.20, 1.5, 1.18, 1.05, 'plain'),
-       'reveal': (.96, -.3, 1.32, 1.04, 'plain'), 'sad': (.97, -1.5, .88, .93, 'dark'), 'build': (1.08, .8, 1.22, 1.02, 'plain')}
+ACT = {'plain': (1.00, 0.0, 1.05, 1.00, 'plain'), 'shock': (1.03, 1.5, 1.30, 1.08, 'plain'), 'whisper': (.95, -1.1, .95, .82, 'whisper'), 'warm': (.99, .2, 1.10, 1.00, 'plain'),
+       'disbelief': (1.01, 1.1, 1.40, 1.02, 'plain'), 'dread': (.92, -2.0, .92, .95, 'dark'), 'laugh': (1.07, 1.6, 1.35, 1.04, 'plain'), 'chase': (1.15, 1.5, 1.18, 1.05, 'plain'),
+       'reveal': (.92, -.3, 1.32, 1.04, 'plain'), 'sad': (.93, -1.5, .88, .93, 'dark'), 'build': (1.03, .8, 1.22, 1.02, 'plain')}
 SMALL = set("a an the of to in on at and or but so is was were are be been it its his her he she they them their you your i we us our that this with for from by as if then than into out up down over just not no".split())
 clean = lambda t: re.sub(r"[^a-z0-9']", '', t.lower()); PUNCT = '.,!?;:—…"“”()'
 _S = _G = _V = _W = None
@@ -114,12 +115,15 @@ def read(lines, gap=.10, lead=.06, V=None, log=print):
     """a whole script -> audio, words, [[start, end] of every line]. gap = the rest after a line in seconds, plus its own "pause"."""
     out, W, spans, at = [np.zeros(int(lead * SR))], [], [], int(lead * SR) / SR
     for k, L in enumerate(lines):
-        best = None
-        for s in (1.0, .7, .4, 0.0):
+        best = None; kept = os.path.join(MODELS, 'lines', hashlib.sha1(json.dumps([L['say'], L.get('act'), L.get('hit'), L.get('pron'), ACT.get(L.get('act', 'plain')), os.path.getsize(os.path.join(HERE, 'laila2.npz')), bool(os.environ.get('WHISPER'))]).encode()).hexdigest()[:20] + '.npz') if V is None else ''
+        if kept and os.path.exists(kept): z = np.load(kept); q = json.loads(str(z['q'])); best = (q['e'], q['s'], z['a'], q['w'], q['h'])
+        for s in () if best else (1.0, .7, .4, 0.0):
             a, w = line(L, s, V); h = hear(a); e = 0.0 if h is None else misheard(L['say'], h)
             if best is None or e < best[0] - .02: best = (e, s, a, w, h)
             if e <= .10: break
-        e, s, a, w, h = best; on = np.where(np.abs(a) > .012)[0]; i0, i1 = max(0, on[0] - int(.02 * SR)), min(len(a), on[-1] + int(.06 * SR)); a = a[i0:i1].copy(); n = int(.006 * SR); a[:n] *= np.linspace(0, 1, n); n = int(.03 * SR); a[-n:] *= np.linspace(1, 0, n)
+        e, s, a, w, h = best
+        if kept and not os.path.exists(kept): os.makedirs(os.path.dirname(kept), exist_ok=True); np.savez(kept, a=a, q=json.dumps(dict(e=e, s=s, w=w, h=h)))
+        on = np.where(np.abs(a) > .012)[0]; i0, i1 = max(0, on[0] - int(.02 * SR)), min(len(a), on[-1] + int(.06 * SR)); a = a[i0:i1].copy(); n = int(.006 * SR); a[:n] *= np.linspace(0, 1, n); n = int(.03 * SR); a[-n:] *= np.linspace(1, 0, n)
         if log: log(f"{k + 1:2} {L.get('act', 'plain'):9} {len(a) / SR:4.1f} s  acting {s:.1f}  not understood {100 * e:.0f}%" + (f'   heard: {h}' if e > .10 else ''))
         spans.append([round(at, 3), round(at + len(a) / SR, 3)]); W += [[x, round(max(at, at + b - i0 / SR), 3), round(min(at + len(a) / SR, at + c - i0 / SR), 3)] for x, b, c in w]; r = gap + float(L.get('pause') or 0) if k < len(lines) - 1 else .08; out += [a, np.zeros(int(r * SR))]; at += len(a) / SR + int(r * SR) / SR
     x = np.concatenate(out); v = np.abs(x) > .02 * np.abs(x).max(); x = x * (.1 / np.sqrt(np.mean(x[v] ** 2))); p = np.abs(x).max(); return (x * min(1, .92 / p)).astype('float32'), W, spans
