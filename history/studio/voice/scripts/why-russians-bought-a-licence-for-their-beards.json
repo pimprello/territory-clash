@@ -1,0 +1,104 @@
+{
+ "slug": "why-russians-bought-a-licence-for-their-beards",
+ "title": "Why Russians Had to Buy a Licence for Their Beards",
+ "ending": "comments",
+ "lines": [
+  {
+   "say": "This king is shaving his own guests. With a giant razor!",
+   "act": "shock",
+   "hit": [
+    "shaving",
+    "giant"
+   ]
+  },
+  {
+   "say": "What has he got against beards?",
+   "act": "disbelief",
+   "hit": [
+    "against"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "His name is Peter, and he rules Russia. He has been away for more than a year. In disguise!",
+   "act": "whisper",
+   "hit": [
+    "Russia",
+    "disguise"
+   ]
+  },
+  {
+   "say": "So his friends welcome him back. He hugs them. And he takes out the razor!",
+   "act": "dread",
+   "hit": [
+    "hugs",
+    "razor"
+   ]
+  },
+  {
+   "say": "But in Russia, a beard is a gift from God. Without it, people say, you may never get into heaven.",
+   "act": "whisper",
+   "hit": [
+    "gift",
+    "heaven"
+   ]
+  },
+  {
+   "say": "So one old carpenter keeps his cut beard inside his coat. He wants it in his coffin!",
+   "act": "disbelief",
+   "hit": [
+    "coat",
+    "coffin"
+   ]
+  },
+  {
+   "say": "Then Peter has a better idea. Keep your beard. But pay for it!",
+   "act": "reveal",
+   "hit": [
+    "better",
+    "pay"
+   ]
+  },
+  {
+   "say": "Rich men pay a hundred roubles a year. Farmers pay a coin at the city gate.",
+   "act": "chase",
+   "hit": [
+    "hundred",
+    "gate"
+   ]
+  },
+  {
+   "say": "And you get this. A coin with a nose, a moustache and a beard. A licence for your face!",
+   "act": "laugh",
+   "hit": [
+    "this",
+    "licence"
+   ]
+  },
+  {
+   "say": "And if you cannot show it? The police have a razor, too.",
+   "act": "dread",
+   "hit": [
+    "police",
+    "razor"
+   ]
+  },
+  {
+   "say": "Why all this? On his secret trip, Peter saw a Europe without beards. And he wanted Russia to look just as modern.",
+   "act": "warm",
+   "hit": [
+    "why",
+    "without",
+    "modern"
+   ]
+  },
+  {
+   "say": "So would you pay, or shave? Type your answer in the comments!",
+   "act": "laugh",
+   "hit": [
+    "pay",
+    "shave"
+   ]
+  }
+ ]
+}
