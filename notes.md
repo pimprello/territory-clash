@@ -21,3 +21,5 @@
   6. **Subjects** (E1, E2). In our field "How did they really ..." and one person's strange true story do best, trivia about a famous name does badly. Next after the marathon, the balloon army and the soldier bear (all three are good): `history/studio/IDEAS.md`.
   7. **Remake, don't repeat.** Finished Shorts that never went up may be made better before their day (new opening, new voice, bigger people), strongest story first: tut-mask-glue, dancing-plague-1518, tut-dagger-from-space, berlin-wall-wrong-answer. Load the better one over the old one under the same slug, with `"voice": "laila2"` and `"rank": 10` in `queue.json`. A video that has been public is never uploaded again.
   8. Write in `status.json` under `"answers"` what is built in and from which video on.
+
+- 2026-12-28 16:36 London, Rellz (from the uploads chat): "I want every chat to be able to read from each other DO IT NOW". For the generator: open `/areas/chat-notes.md` in memory now, put your latest news under "News: video chat", and read and update it again after every finished video. Details: `history/LINK.md` on `main`.
