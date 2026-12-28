@@ -115,7 +115,7 @@ def read(lines, gap=.10, lead=.06, V=None, log=print):
     """a whole script -> audio, words, [[start, end] of every line]. gap = the rest after a line in seconds, plus its own "pause"."""
     out, W, spans, at = [np.zeros(int(lead * SR))], [], [], int(lead * SR) / SR
     for k, L in enumerate(lines):
-        best = None; kept = os.path.join(MODELS, 'lines', hashlib.sha1(json.dumps([L['say'], L.get('act'), L.get('hit'), L.get('pron'), ACT.get(L.get('act', 'plain')), os.path.getsize(os.path.join(HERE, 'laila2.npz')), bool(os.environ.get('WHISPER'))]).encode()).hexdigest()[:20] + '.npz') if V is None else ''
+        best = None; kept = os.path.join(MODELS, 'lines', hashlib.sha1(json.dumps([L['say'], L.get('act'), L.get('hit'), L.get('pron'), ACT.get(L.get('act', 'plain')), os.path.getsize(os.path.join(HERE, 'laila2.npz')), bool(os.environ.get('WHISPER')), hashlib.sha1(open(os.path.abspath(__file__), 'rb').read()).hexdigest()]).encode()).hexdigest()[:20] + '.npz') if V is None else ''
         if kept and os.path.exists(kept): z = np.load(kept); q = json.loads(str(z['q'])); best = (q['e'], q['s'], z['a'], q['w'], q['h'])
         for s in () if best else (1.0, .7, .4, 0.0):
             a, w = line(L, s, V); h = hear(a); e = 0.0 if h is None else misheard(L['say'], h)
