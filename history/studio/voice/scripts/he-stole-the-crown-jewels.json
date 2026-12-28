@@ -1,22 +1,23 @@
 {
  "slug": "he-stole-the-crown-jewels",
- "title": "He Stole the Crown Jewels and the King Paid Him",
+ "title": "What the King Did to the Man Who Flattened His Crown",
  "ending": "loop",
+ "rank": 17,
  "lines": [
   {
-   "say": "This priest is hitting the king's crown with a hammer. And the king will pay him for it!",
+   "say": "A priest is hitting the king's crown with a hammer!",
    "act": "shock",
    "hit": [
-    "crown",
-    "hammer",
-    "pay"
+    "priest",
+    "hammer"
    ]
   },
   {
-   "say": "Why would a king do that?",
-   "act": "disbelief",
+   "say": "He will be caught. And then the king does something nobody can explain.",
+   "act": "whisper",
    "hit": [
-    "Why"
+    "caught",
+    "nobody"
    ],
    "pause": 0.3
   },
@@ -29,15 +30,14 @@
    ]
   },
   {
-   "say": "And for a little money, he shows them to anybody.",
-   "act": "laugh",
+   "say": "For a little money, he shows them to anybody.",
+   "act": "plain",
    "hit": [
-    "money",
     "anybody"
    ]
   },
   {
-   "say": "So in comes a nice priest with his wife. And he keeps coming back!",
+   "say": "In comes a nice priest with his wife. And he keeps coming back!",
    "act": "whisper",
    "hit": [
     "nice",
@@ -48,7 +48,6 @@
    "say": "But he is no priest. His name is Blood. And the wife is an actress!",
    "act": "reveal",
    "hit": [
-    "no",
     "Blood",
     "actress"
    ]
@@ -57,12 +56,12 @@
    "say": "Then one morning he brings friends, and a hammer. They tie the old man up.",
    "act": "dread",
    "hit": [
-    "friends",
-    "hammer"
+    "hammer",
+    "tie"
    ]
   },
   {
-   "say": "But the crown does not fit under his coat. So he flattens it!",
+   "say": "The crown does not fit under his coat. So he flattens it!",
    "act": "chase",
    "hit": [
     "fit",
@@ -70,7 +69,7 @@
    ]
   },
   {
-   "say": "And a friend puts the golden orb down his trousers. Yes, his trousers!",
+   "say": "A friend puts the golden orb down his trousers. Yes, his trousers!",
    "act": "laugh",
    "hit": [
     "orb",
@@ -90,16 +89,14 @@
    "act": "chase",
    "hit": [
     "run",
-    "shoot",
     "caught"
    ]
   },
   {
-   "say": "So that is the end of him, right? No. He gets land, worth five hundred pounds a year!",
+   "say": "You expect the axe. The king gives him land, worth five hundred pounds a year!",
    "act": "disbelief",
    "hit": [
-    "end",
-    "No",
+    "axe",
     "land"
    ]
   },
@@ -108,15 +105,15 @@
    "act": "whisper",
    "hit": [
     "Nobody",
-    "enemies",
     "spy"
    ]
   },
   {
-   "say": "So who would you never suspect?",
-   "act": "whisper",
+   "say": "So what does a nice priest want with a crown?",
+   "act": "dread",
    "hit": [
-    "never"
+    "nice",
+    "crown"
    ]
   }
  ]

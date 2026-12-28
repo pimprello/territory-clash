@@ -1,6 +1,6 @@
 // Looks something up on YouTube with the official Data API (GET only, with the API key, so it can never change anything).
 //   ASKS='[{"name":"history-shorts","what":"search","params":{"part":"snippet","q":"history animation","type":"video","videoDuration":"short","order":"viewCount","maxResults":50},"details":true}]' node history/ask.js <folder>
-// what: search (100 units), videos, channels, playlistItems, commentThreads, videoCategories (1 unit). details: also fetch the numbers of every video found.
+// what: search (100 units), videos, channels, playlistItems, commentThreads, videoCategories (1 unit). details: also fetch the numbers of every video found, and how big (subs) and how old (made) its channel is.
 // Writes <folder>/ask/<name>.json; answers older than 28 days are removed.
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -29,6 +29,9 @@ const secs = d => { const m = /P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.
       if (a.details) {
         const ids = [...new Set(items.map(x => (x.id && x.id.videoId) || (x.contentDetails && x.contentDetails.videoId) || (typeof x.id === 'string' ? x.id : '')).filter(Boolean))], out = [];
         for (let i = 0; i < ids.length; i += 50) for (const v of (await get('videos', { part: 'snippet,statistics,contentDetails', id: ids.slice(i, i + 50).join(',') })).items || []) out.push({ id: v.id, title: v.snippet.title, channel: v.snippet.channelTitle, channelId: v.snippet.channelId, published: v.snippet.publishedAt, secs: secs(v.contentDetails.duration), views: +(v.statistics.viewCount || 0), likes: +(v.statistics.likeCount || 0), comments: +(v.statistics.commentCount || 0), lang: v.snippet.defaultAudioLanguage, desc: (v.snippet.description || '').slice(0, 300) });
+        const ch = {}, cs = [...new Set(out.map(v => v.channelId))];   // how big and how old each channel is
+        for (let i = 0; i < cs.length; i += 50) for (const c of (await get('channels', { part: 'snippet,statistics', id: cs.slice(i, i + 50).join(',') })).items || []) ch[c.id] = { subs: +(c.statistics.subscriberCount || 0), made: c.snippet.publishedAt };
+        for (const v of out) Object.assign(v, ch[v.channelId] || {});
         o.videos = out; delete o.items;
       }
       fs.writeFileSync(path.join(DIR, `${name}.json`), JSON.stringify(o, null, 1) + '\n');

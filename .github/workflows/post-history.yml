@@ -101,9 +101,9 @@ jobs:
             echo "::error title=$SLUG::YouTube gave no clear yes. Look on the channel before trying it again (history/README.md)."
             exit 1
           fi
-      - name: Warn when few are left
-        if: steps.next.outputs.go == 'yes' && steps.thumbs.outputs.ok == 'yes' && steps.next.outputs.kind == 'short' && steps.next.outputs.left < 3
+      - name: Say when an old Short had to help out
+        if: steps.next.outputs.go == 'yes' && steps.thumbs.outputs.ok == 'yes' && steps.next.outputs.reserve == 'yes'
         continue-on-error: true
         run: |
-          t="Shorts running low"
-          [ -n "$(gh issue list --search "$t in:title" --state open --json number -q '.[].number')" ] || gh issue create --title "$t" --body "${{ steps.next.outputs.left }} My History Animated Shorts left."
+          t="No new Short for 40 hours"
+          [ -n "$(gh issue list --search "$t in:title" --state open --json number -q '.[].number')" ] || gh issue create --title "$t" --body "A Short in the old look went up because the video chat had no new one ready."

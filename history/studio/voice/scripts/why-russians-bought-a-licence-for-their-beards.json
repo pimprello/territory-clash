@@ -1,21 +1,22 @@
 {
  "slug": "why-russians-bought-a-licence-for-their-beards",
- "title": "Why Russians Had to Buy a Licence for Their Beards",
+ "title": "Why Peter the Great Shaved His Own Guests",
  "ending": "comments",
+ "rank": 18,
  "lines": [
   {
-   "say": "This king is shaving his own guests. With a giant razor!",
+   "say": "The king hugs you. Then he takes out a giant razor!",
    "act": "shock",
    "hit": [
-    "shaving",
-    "giant"
+    "hugs",
+    "razor"
    ]
   },
   {
    "say": "What has he got against beards?",
    "act": "disbelief",
    "hit": [
-    "against"
+    "beards"
    ],
    "pause": 0.3
   },
@@ -23,31 +24,23 @@
    "say": "His name is Peter, and he rules Russia. He has been away for more than a year. In disguise!",
    "act": "whisper",
    "hit": [
-    "Russia",
+    "Peter",
     "disguise"
    ]
   },
   {
-   "say": "So his friends welcome him back. He hugs them. And he takes out the razor!",
-   "act": "dread",
-   "hit": [
-    "hugs",
-    "razor"
-   ]
-  },
-  {
-   "say": "But in Russia, a beard is a gift from God. Without it, people say, you may never get into heaven.",
-   "act": "whisper",
+   "say": "In Russia, a beard is a gift from God. No beard, people say, no heaven!",
+   "act": "warm",
    "hit": [
     "gift",
     "heaven"
    ]
   },
   {
-   "say": "So one old carpenter keeps his cut beard inside his coat. He wants it in his coffin!",
-   "act": "disbelief",
+   "say": "One old carpenter keeps his cut beard inside his coat. He wants it in his coffin!",
+   "act": "sad",
    "hit": [
-    "coat",
+    "inside",
     "coffin"
    ]
   },
@@ -55,7 +48,7 @@
    "say": "Then Peter has a better idea. Keep your beard. But pay for it!",
    "act": "reveal",
    "hit": [
-    "better",
+    "Keep",
     "pay"
    ]
   },
@@ -64,7 +57,7 @@
    "act": "chase",
    "hit": [
     "hundred",
-    "gate"
+    "coin"
    ]
   },
   {
@@ -72,7 +65,7 @@
    "act": "laugh",
    "hit": [
     "this",
-    "licence"
+    "face"
    ]
   },
   {
@@ -80,21 +73,20 @@
    "act": "dread",
    "hit": [
     "police",
-    "razor"
+    "too"
    ]
   },
   {
    "say": "Why all this? On his secret trip, Peter saw a Europe without beards. And he wanted Russia to look just as modern.",
    "act": "warm",
    "hit": [
-    "why",
     "without",
     "modern"
    ]
   },
   {
-   "say": "So would you pay, or shave? Type your answer in the comments!",
-   "act": "laugh",
+   "say": "Would you pay, or shave? Type your answer in the comments!",
+   "act": "plain",
    "hit": [
     "pay",
     "shave"

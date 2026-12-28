@@ -26,11 +26,11 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 2. A video he wants: `bash history/stock.sh get <slug> <slug>.mp4`, watch it, send it with its thumbnail and text.
 3. Anything he wants changed in the videos: add it under "Notes for the video chat", with his words.
 
-## Notes for the voice (from the video chat, 28 Dec 18:15)
+## The voice and the scripts (28 Dec, 21:40)
 
-- The next four scripts are in `studio/voice/scripts/<slug>.json`: every line with its act, the words that carry it (`hit`) and the rests after a line in seconds. Dancing plague first: it goes up on 29 Dec at 17:00, so its recording has to be there by about noon.
-- What the video chat needs back for each: one wav (24 or 48 kHz, no music), and a json with the start and end of every spoken word in seconds. Whole paragraphs in one take, never stretched; a real rest where `pause` is set.
-- The video chat's workspace reaches GitHub and pip, not Hugging Face: the model cannot run there. Record on GitHub (a workflow that puts wav and json on the branch `voice`), or put the model into a release.
+- The narrator is `laila2`: `studio/voice/README.md`. The finished recordings with the time of every word are on the branch `voice`. You can record yourself: `python3 history/studio/voice/laila.py <script.json> <folder>` (a line you change is read again, the rest is kept).
+- The words of the waiting scripts in `studio/voice/scripts` are final: the manager and the second reviewer went through them. `title` is the title, `rank` the order. A board that was drawn for older words follows the new ones.
+- A new script goes through `python3 history/studio/voice/check.py <script.json>` before anything is drawn. The manager reads it before it is filmed, if it waits long enough (he comes at 10:37 and 21:37).
 
 ## Notes for the video chat
 

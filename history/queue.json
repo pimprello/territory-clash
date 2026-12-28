@@ -603,7 +603,8 @@
    "animated history",
    "my history animated"
   ],
-  "bytes": 223469724
+  "bytes": 223469724,
+  "rank": 4
  },
  {
   "slug": "what-if-ancient-rome",
@@ -682,7 +683,8 @@
    "my history animated"
   ],
   "bytes": 53530507,
-  "rank": 44
+  "rank": 44,
+  "old": "remake"
  },
  {
   "slug": "dancing-plague-1518",
@@ -710,7 +712,8 @@
    "my history animated"
   ],
   "bytes": 67107948,
-  "rank": 40
+  "rank": 40,
+  "old": "remake"
  },
  {
   "slug": "pompeii-18-hours",
@@ -738,7 +741,8 @@
    "animated history",
    "my history animated"
   ],
-  "bytes": 234960002
+  "bytes": 234960002,
+  "rank": 1
  },
  {
   "slug": "cleopatra-not-egyptian",
@@ -766,7 +770,8 @@
    "my history animated"
   ],
   "bytes": 66404775,
-  "rank": 47
+  "rank": 47,
+  "old": "reserve"
  },
  {
   "slug": "cleopatra-languages",
@@ -794,7 +799,8 @@
    "my history animated"
   ],
   "bytes": 59962531,
-  "rank": 48
+  "rank": 48,
+  "old": "reserve"
  },
  {
   "slug": "vikings-no-horns",
@@ -822,7 +828,8 @@
    "my history animated"
   ],
   "bytes": 48907957,
-  "rank": 43
+  "rank": 43,
+  "old": "reserve"
  },
  {
   "slug": "tut-mask-glue",
@@ -850,7 +857,8 @@
    "my history animated"
   ],
   "bytes": 51955502,
-  "rank": 41
+  "rank": 41,
+  "old": "remake"
  },
  {
   "slug": "viking-before-columbus",
@@ -878,7 +886,8 @@
    "my history animated"
   ],
   "bytes": 68876531,
-  "rank": 46
+  "rank": 46,
+  "old": "reserve"
  },
  {
   "slug": "balloon-escape-1979",
@@ -904,7 +913,8 @@
    "animated history",
    "my history animated"
   ],
-  "bytes": 258886563
+  "bytes": 258886563,
+  "rank": 3
  },
  {
   "slug": "berlin-wall-wrong-answer",
@@ -929,7 +939,8 @@
    "history shorts"
   ],
   "bytes": 60299297,
-  "rank": 42
+  "rank": 42,
+  "old": "remake"
  },
  {
   "slug": "year-with-445-days",
@@ -954,7 +965,8 @@
    "history shorts"
   ],
   "bytes": 69832193,
-  "rank": 45
+  "rank": 45,
+  "old": "reserve"
  },
  {
   "slug": "shackleton-28-men-on-the-ice",
@@ -978,7 +990,8 @@
    "animated history",
    "my history animated"
   ],
-  "bytes": 275595917
+  "bytes": 275595917,
+  "rank": 2
  },
  {
   "slug": "balloon-army-1944",
@@ -1004,7 +1017,8 @@
    "history shorts"
   ],
   "bytes": 69028943,
-  "rank": 49
+  "rank": 49,
+  "old": "reserve"
  },
  {
   "slug": "soldier-bear-wojtek",
@@ -1030,7 +1044,8 @@
    "history shorts"
   ],
   "bytes": 63771839,
-  "rank": 50
+  "rank": 50,
+  "old": "reserve"
  },
  {
   "slug": "marathon-1904-by-car",
@@ -1056,6 +1071,7 @@
    "history shorts"
   ],
   "bytes": 71420746,
-  "rank": 51
+  "rank": 51,
+  "old": "reserve"
  }
 ]

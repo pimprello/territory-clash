@@ -1,7 +1,8 @@
 {
  "slug": "how-parents-posted-their-children",
- "title": "How Parents Posted Their Children by Mail",
+ "title": "Why These Parents Put Stamps on Their Daughter",
  "ending": "comments",
+ "rank": 12,
  "lines": [
   {
    "say": "This little girl is a parcel. Look! Those are stamps, on her coat.",
@@ -12,7 +13,7 @@
    ]
   },
   {
-   "say": "So who posts their own child? And why?",
+   "say": "Who posts their own child? And why?",
    "act": "disbelief",
    "hit": [
     "child",
@@ -28,8 +29,8 @@
    ]
   },
   {
-   "say": "So people post everything. Eggs. Laundry. Even bees!",
-   "act": "laugh",
+   "say": "People post everything. Eggs. Laundry. Even bees!",
+   "act": "build",
    "hit": [
     "everything",
     "bees"
@@ -44,49 +45,40 @@
    ]
   },
   {
-   "say": "So a couple in Ohio hands the postman a baby. Fifteen cents! Today, that does not even post a letter.",
-   "act": "laugh",
+   "say": "A couple in Ohio hands the postman a baby. Fifteen cents! Today, that does not even post a letter.",
+   "act": "disbelief",
    "hit": [
     "baby",
-    "Fifteen",
-    "even"
+    "letter"
    ]
   },
   {
-   "say": "And they insure him, for fifty dollars. Fifty! I would be insulted.",
-   "act": "disbelief",
+   "say": "They insure him, for fifty dollars. Fifty! I would be insulted.",
+   "act": "laugh",
    "hit": [
-    "insure",
+    "Fifty",
     "insulted"
    ]
   },
   {
-   "say": "But May lives far from her grandma. And a train ticket costs more than stamps.",
-   "act": "build",
+   "say": "And the girl with the stamps? Her grandma lives far away. A train ticket costs more than stamps.",
+   "act": "warm",
    "hit": [
     "far",
     "more"
    ]
   },
   {
-   "say": "So they stick fifty-three cents on her, and put her on the mail train!",
+   "say": "They stick fifty-three cents on her, and put her on the mail train!",
    "act": "shock",
    "hit": [
-    "fifty-three",
-    "mail"
+    "cents",
+    "train"
    ]
   },
   {
-   "say": "Now, you may know this photo. A baby in a mailbag. It is a joke. They posed for it!",
-   "act": "reveal",
-   "hit": [
-    "joke",
-    "posed"
-   ]
-  },
-  {
-   "say": "Because nobody gave a child to a stranger. The man on May's train was family.",
-   "act": "warm",
+   "say": "But they did not give her to a stranger. The man on that train was family.",
+   "act": "whisper",
    "hit": [
     "stranger",
     "family"
@@ -97,15 +89,15 @@
    "act": "dread",
    "hit": [
     "boss",
-    "more"
+    "No"
    ]
   },
   {
-   "say": "So who would you post first: your brother, or your boss? Type your answer in the comments!",
-   "act": "laugh",
+   "say": "Who would you post first: your brother, or your teacher? Type your answer in the comments!",
+   "act": "warm",
    "hit": [
-    "brother",
-    "boss"
+    "first",
+    "teacher"
    ]
   }
  ]

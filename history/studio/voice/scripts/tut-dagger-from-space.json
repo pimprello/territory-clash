@@ -1,26 +1,27 @@
 {
  "slug": "tut-dagger-from-space",
- "title": "The Knife in King Tuts Tomb That Should Not Exist",
+ "title": "King Tut Had a Knife That Egypt Could Not Make",
  "ending": "loop",
+ "rank": 19,
  "lines": [
   {
-   "say": "This knife should not exist. So where did it come from?",
+   "say": "There is a knife in this mummy. And it should not exist!",
    "act": "shock",
    "hit": [
-    "not",
+    "knife",
+    "not"
+   ]
+  },
+  {
+   "say": "It was King Tut's, right against his leg. So where did it come from?",
+   "act": "whisper",
+   "hit": [
+    "leg",
     "where"
    ]
   },
   {
-   "say": "It was hidden in King Tut's bandages, right against his leg.",
-   "act": "whisper",
-   "hit": [
-    "hidden",
-    "leg"
-   ]
-  },
-  {
-   "say": "Now, this boy took everything with him. Golden sandals. And a hundred and forty-five pairs of underwear!",
+   "say": "This boy took everything with him. Golden sandals. And a hundred and forty-five pairs of underwear!",
    "act": "laugh",
    "hit": [
     "everything",
@@ -39,46 +40,31 @@
    "say": "To them, it was worth more than gold.",
    "act": "disbelief",
    "hit": [
-    "more"
+    "more",
+    "gold"
    ]
   },
   {
-   "say": "So who made it? An old letter says a foreign king once sent a knife like this, as a wedding present.",
-   "act": "whisper",
-   "hit": [
-    "who",
-    "wedding"
-   ]
-  },
-  {
-   "say": "But where did he get the iron?",
-   "act": "disbelief",
-   "hit": [
-    "he"
-   ],
-   "pause": 0.35
-  },
-  {
-   "say": "So for ninety years, nobody could prove anything. Until they shot X-rays at the blade.",
+   "say": "For ninety years, nobody could prove where it came from. Then they X-rayed it.",
    "act": "dread",
    "hit": [
     "ninety",
-    "X-rays"
+    "X-rayed"
    ]
   },
   {
-   "say": "And the metal was wrong! It was full of nickel. Iron out of the ground is never like that.",
+   "say": "The metal was wrong! It was full of nickel. Iron out of the ground is never like that.",
    "act": "shock",
    "hit": [
     "wrong",
-    "never"
+    "nickel"
    ]
   },
   {
-   "say": "So everybody had looked in the wrong place. They looked down. They should have looked up.",
+   "say": "So it did not come out of the ground. Look up!",
    "act": "reveal",
    "hit": [
-    "down",
+    "not",
     "up"
    ],
    "pause": 0.3
@@ -92,10 +78,10 @@
    ]
   },
   {
-   "say": "So what would you say, if you pulled it out of a mummy?",
-   "act": "laugh",
+   "say": "What would you say, if you pulled that out of a mummy?",
+   "act": "warm",
    "hit": [
-    "you",
+    "say",
     "mummy"
    ]
   }

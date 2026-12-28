@@ -1,13 +1,14 @@
 {
  "slug": "berlin-wall-wrong-answer",
- "title": "One Wrong Word Broke the Berlin Wall",
+ "title": "One Wrong Word Opened the Berlin Wall",
  "ending": "loop",
+ "rank": 15,
  "lines": [
   {
    "say": "One word broke the Berlin Wall. And this man said it by mistake. What was it?",
    "act": "shock",
    "hit": [
-    "broke",
+    "One",
     "mistake"
    ]
   },
@@ -15,7 +16,7 @@
    "say": "For twenty-eight years, that wall cut a city in two. Nobody could just walk through.",
    "act": "whisper",
    "hit": [
-    "cut",
+    "two",
     "Nobody"
    ]
   },
@@ -36,29 +37,30 @@
    ]
   },
   {
-   "say": "So a reporter asked him: when does it start?",
+   "say": "Then a reporter asked him: when does it start?",
    "act": "dread",
    "hit": [
     "when"
    ]
   },
   {
-   "say": "He looked at his papers. He looked again. Nothing. So he guessed, and said one word!",
-   "act": "laugh",
+   "say": "He looked at his papers. He looked again. And he said one word!",
+   "act": "build",
    "hit": [
-    "Nothing",
+    "again",
     "one"
    ]
   },
   {
-   "say": "And thousands of people ran to the wall!",
+   "say": "Thousands of people ran to the wall!",
    "act": "chase",
    "hit": [
-    "thousands"
+    "Thousands",
+    "ran"
    ]
   },
   {
-   "say": "But the guard at the gate was eating his dinner. He nearly choked!",
+   "say": "The guard at the gate was eating his dinner. He nearly choked!",
    "act": "laugh",
    "hit": [
     "dinner",
@@ -66,7 +68,7 @@
    ]
   },
   {
-   "say": "So he called his bosses. He called about thirty times! But nobody wanted to decide.",
+   "say": "He called his bosses. He called about thirty times! But nobody wanted to decide.",
    "act": "disbelief",
    "hit": [
     "thirty",
@@ -74,7 +76,7 @@
    ]
   },
   {
-   "say": "And the crowd got bigger, and bigger. So at half past eleven, all alone, he decided.",
+   "say": "The crowd got bigger, and bigger. And at half past eleven, all alone, he decided.",
    "act": "dread",
    "hit": [
     "bigger",

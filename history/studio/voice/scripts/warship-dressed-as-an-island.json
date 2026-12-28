@@ -1,34 +1,35 @@
 {
  "slug": "warship-dressed-as-an-island",
- "title": "This Island Is Moving Because It Is a Warship",
+ "title": "How One Slow Warship Hid From a Whole Navy",
  "ending": "loop",
+ "rank": 11,
  "lines": [
   {
-   "say": "This island is moving. Because it is not an island!",
+   "say": "Look at that island. It is moving!",
    "act": "shock",
    "hit": [
-    "moving",
-    "not"
+    "island",
+    "moving"
    ]
   },
   {
-   "say": "It is a warship, covered in trees. And it has to sneak past a whole enemy navy. Can that work?",
+   "say": "Because it is a warship, covered in trees. And it has to sneak past a whole enemy navy.",
    "act": "whisper",
    "hit": [
-    "trees",
-    "whole"
+    "warship",
+    "navy"
    ]
   },
   {
    "say": "In nineteen forty-two, the Dutch were losing Java, and their last ships had to get out.",
    "act": "dread",
    "hit": [
-    "losing",
+    "last",
     "out"
    ]
   },
   {
-   "say": "But this one was slow. It had one real gun, and no chance in a fight.",
+   "say": "This one was slow. One real gun, and no chance in a fight.",
    "act": "sad",
    "hit": [
     "slow",
@@ -37,7 +38,7 @@
   },
   {
    "say": "So the captain had an idea. Become an island!",
-   "act": "laugh",
+   "act": "disbelief",
    "hit": [
     "idea",
     "island"
@@ -60,9 +61,10 @@
    ]
   },
   {
-   "say": "But there was one problem. Islands do not move.",
-   "act": "disbelief",
+   "say": "There was one problem. Islands do not move.",
+   "act": "reveal",
    "hit": [
+    "one",
     "not"
    ],
    "pause": 0.35
@@ -76,11 +78,11 @@
    ]
   },
   {
-   "say": "But leaves go brown. So every day, they cut fresh ones. The right kind for every island!",
-   "act": "laugh",
+   "say": "Leaves go brown. So every day, they cut fresh ones.",
+   "act": "warm",
    "hit": [
     "brown",
-    "right"
+    "fresh"
    ]
   },
   {
@@ -94,7 +96,7 @@
   },
   {
    "say": "But nobody ever stopped this little island. Nine days later, it reached Australia!",
-   "act": "warm",
+   "act": "build",
    "hit": [
     "nobody",
     "Australia"
@@ -104,7 +106,8 @@
    "say": "So if you are ever at sea, look closely at the islands.",
    "act": "whisper",
    "hit": [
-    "closely"
+    "closely",
+    "islands"
    ]
   }
  ]

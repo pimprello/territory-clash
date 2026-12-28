@@ -1,43 +1,44 @@
 {
  "slug": "tut-mask-glue",
- "title": "They Broke King Tuts Mask and Used Glue",
+ "title": "How Not to Fix King Tut's Golden Mask",
  "ending": "comments",
+ "rank": 14,
  "lines": [
   {
-   "say": "You just broke the most famous face in the world. So what do you do?",
+   "say": "You just broke the most famous face in the world. What do you do?",
    "act": "shock",
    "hit": [
     "broke",
-    "face"
+    "do"
    ]
   },
   {
    "say": "This is King Tut's golden mask. And that is his beard, in somebody's hand!",
    "act": "whisper",
    "hit": [
-    "golden",
-    "beard"
+    "mask",
+    "hand"
    ]
   },
   {
    "say": "It is more than three thousand years old. And it just came off.",
    "act": "dread",
    "hit": [
-    "thousand",
+    "three",
     "off"
    ],
    "pause": 0.35
   },
   {
-   "say": "So do they call an expert? No. They grab the glue. The kind that never comes off!",
+   "say": "So they grab the glue. The kind that never comes off!",
    "act": "laugh",
    "hit": [
-    "No",
+    "glue",
     "never"
    ]
   },
   {
-   "say": "But now there is glue all over his chin. So they scrape it off, and scratch the gold!",
+   "say": "Now there is glue all over his chin. They scrape it off, and scratch the gold!",
    "act": "chase",
    "hit": [
     "chin",
@@ -45,26 +46,18 @@
    ]
   },
   {
-   "say": "So they just hope that nobody notices. On the most famous face in the world.",
-   "act": "laugh",
+   "say": "And then they just hope that nobody notices. On the most famous face in the world.",
+   "act": "whisper",
    "hit": [
     "nobody",
     "famous"
    ]
   },
   {
-   "say": "Somebody noticed. Eight people had to go to court.",
-   "act": "dread",
+   "say": "Somebody noticed. And the new experts found out that it was not even the first time!",
+   "act": "disbelief",
    "hit": [
-    "Somebody",
-    "Eight"
-   ]
-  },
-  {
-   "say": "Then the real experts came. And they found out that it was not even the first time!",
-   "act": "warm",
-   "hit": [
-    "experts",
+    "noticed",
     "first"
    ]
   },
@@ -77,8 +70,16 @@
    ]
   },
   {
+   "say": "And the people with the glue? Eight people had to go to court.",
+   "act": "dread",
+   "hit": [
+    "Eight",
+    "court"
+   ]
+  },
+  {
    "say": "Would you own up, or grab the glue? Type your answer in the comments!",
-   "act": "laugh",
+   "act": "warm",
    "hit": [
     "own",
     "glue"

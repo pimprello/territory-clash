@@ -71,6 +71,8 @@ def report(d):
     if c:
         lo, hi = min(when(v['published']) for v in c), max(when(v['published']) for v in c); m = [v for v in V if v['kind'] == 'short' and lo - D.timedelta(hours=1) <= when(v['published']) <= hi + D.timedelta(hours=1)]
         p(f"\n**What is normal:** {len(c)} other history Shorts from the same hours ({lo:%d %b %H:%M} to {hi:%d %b %H:%M} UTC) have a middle of {md([v['views'] for v in c]):,} views; ours from those hours: {', '.join(str(v['views']) for v in m) or 'none'}")
+        n = [v['views'] for v in c if v.get('subs') is not None and v['subs'] < 100]
+        if len(n) >= 8: p(f"Of these, {len(n)} are from channels as new as ours (under 100 subscribers): middle {md(n):,} views. **The bar for our Shorts: a quarter of that, {md(n) / 4:,.0f}.**")
     R = J(d + '/rivals.json', {}); hits = sorted(((v['views'], (T - when(v['published'])).days, r['handle'], v['secs'], v['title']) for r in R.get('channels', []) if r.get('videos') and r['subs'] < 3e6 for v in r['videos'] if (T - when(v['published'])).days <= 7 and v['secs'] <= 180), reverse=True)[:12]
     if hits: p('\nThe week\'s biggest Shorts of the channels we learn from:'); [p(f'- {a:,} views in {b} days, {s} s, {h}: {t}') for a, b, h, s, t in hits]
     n = [(s, c_) for s, l in C.items() if isinstance(l, list) for c_ in l]
@@ -80,14 +82,14 @@ def stock(): return subprocess.run(['bash', 'history/stock.sh', 'list'], cwd=ROO
 def waiting():
     have = stock(); P = J(H + '/posted.json', {}); q = [x for x in J(H + '/queue.json', []) if x['slug'] not in P and any(f == x['slug'] + '.mp4' or f.startswith(x['slug'] + '.mp4.') for f in have)]; return sorted(q, key=lambda x: x.get('rank', 100))
 def cards(a):
-    q = waiting(); pick = [x for x in q if x['slug'] in a] if a and not a[0].isdigit() else [x for x in q if (x.get('kind') or 'short') == 'short'][:int(a[0]) if a else 3]; d = os.path.join(TMP, 'cards'); os.makedirs(d, exist_ok=True)
+    q = waiting(); pick = [x for x in q if x['slug'] in a] if a and not a[0].isdigit() else [x for x in q if (x.get('kind') or 'short') == 'short' and (x.get('voice') or not x.get('old'))][:int(a[0]) if a else 3]; d = os.path.join(TMP, 'cards'); os.makedirs(d, exist_ok=True)
     for x in pick:
         f = os.path.join(d, x['slug'] + '.mp4')
         if not os.path.exists(f): subprocess.check_call(['bash', 'history/stock.sh', 'get', x['slug'], f], cwd=ROOT)
         print(f"\n## {x['slug']}: {x['title']}  (pictures: {d}/{x['slug']}/open.jpg and all.jpg)", flush=True); subprocess.call([sys.executable, H + '/studio/watch.py', f, os.path.join(d, x['slug']), '--title', x['title'], '--compare', d])
 def state():
     P = J(H + '/posted.json', {}); print('last uploads:'); [print(' ', p.get('at', '')[:16], p.get('kind'), s, p['status'], 'thumbnail', p.get('thumb')) for s, p in sorted(P.items(), key=lambda x: x[1].get('at', ''))[-6:]]
-    bad = [s for s, p in P.items() if p['status'] != 'posted' and (now() - when(p['at'])).total_seconds() > 5400]; print('stuck:', bad or 'none'); print('waiting, in this order:'); [print(' ', x.get('rank', 100), x.get('kind') or 'short', x['slug'], 'voice', x.get('voice', 'old'), 'ON HOLD' if x.get('hold') else '', '|', x['title']) for x in waiting()]
+    bad = [s for s, p in P.items() if p['status'] != 'posted' and (now() - when(p['at'])).total_seconds() > 5400]; print('stuck:', bad or 'none'); print('waiting, in this order:'); [print(' ', x.get('rank', 100), x.get('kind') or 'short', x['slug'], 'voice', x.get('voice', 'old'), 'ON HOLD' if x.get('hold') else '', {'remake': '(old look: never goes up, its remake does)', 'reserve': '(old look: only after 40 hours without a new Short)'}.get('' if x.get('voice') else x.get('old'), ''), '|', x['title']) for x in waiting()]
     e = {**os.environ, 'STOCK_FILES': ' '.join(stock())}; print('now:', subprocess.run(['node', 'history/next.js', 'auto'], cwd=ROOT, env=e, capture_output=True, text=True).stdout.strip())
     for w in ('clock.yml', 'post-history.yml', 'history-stats.yml'): r = api(f'actions/workflows/{w}/runs?per_page=5')['workflow_runs']; print(w, [(x['created_at'][5:16], x['status'], x['conclusion']) for x in r[:4]])
     for b, f in (('live', 'live.json'), ('main', 'history/status.json')):

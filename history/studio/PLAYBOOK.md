@@ -27,12 +27,15 @@ Status: **new** = in force, not proven on our channel yet. **works** / **dropped
 - **B4 (new).** Every line follows from the last one with "but" or "so". No list of facts. One year at most is said out loud, the rest are small signs.
 - **B5 (new).** At two thirds something turns round: what you believed until now was wrong.
 - **B6 (new).** Talk to "you". The narrator has opinions and says them ("Idiots."). One comparison with today, one real joke. Sad subjects: no jokes, but still "you".
+- **B8 (new).** Not a machine: of our first ten scripts all ten had a question in line 2, five began with "This", six times came "...? No.", half of all lines began with So, But or And, and she laughed 26 times (the Viewer counted, 28 Dec). Now: one laugh and one "...? No." a video, no first word that one of the last three videos had, So/But/And only where the line doesn't stand without it. `voice/check.py` counts it; run it before anything is drawn.
+- **B9 (new).** Nothing that sounds like school: no "historians think", no letter from a king without a name, no photo the viewer "may know". If a line can go without anybody missing it, it goes.
 - **B7 (new).** Show how it works: cutaways, hands at work, things coming apart. "How ..." is the strongest title in our field.
 
 **Shots to choose from, so that no two in a row are alike:** a huge thing (70% of the width, falling, turning, breaking) · a face · hands doing something · a cutaway of a building, ship or body · from above, a table or a map with things sliding over it · a giant and a tiny one · from behind, over a shoulder or a crowd · two halves, then and now · through your own eyes (a helmet, a keyhole, your own hands) · a chase with the ground flying past · black paper shapes in front of a light · one huge number with the thing it counts.
 
 ## C. The end
 
+- **C0 (new).** The strongest consequence comes last, right before the last question. (The glue on King Tut's beard: the court comes at the end, not in the middle. After it nobody stays.)
 - **C1 (new).** The answer lands in the last 5 seconds and the film stops within half a second of the last word.
 - **C2.** Loop: the last sentence opens the story again (rule from Rellz, 23 Dec). Comments ending: a choice with two sides people argue about ("genius or thief?"), never "what do you think?".
 
@@ -59,7 +62,8 @@ YouTube's spam rules name channels that use AI tools for large numbers of simila
 ## G. Pace
 
 - **G1 (new).** One Short a day at 17:00 and a long after every third Short at 12:00, London time (Rellz, 28 Dec: "I think we upload too many videos a day"). The time this frees goes into each video: write three openings, board them all, film the best one.
-- **G2.** The strongest finished video goes first (`rank` in `history/queue.json`, the lowest number goes first).
+- **G2.** The strongest finished video goes first (`rank` in `history/queue.json`, the lowest number goes first). Loop endings and comments endings take turns.
+- **G3 (new).** A film that isn't ready doesn't go up. An old version never takes the place of its remake, and a day without a Short costs nothing.
 
 ## Tests
 
@@ -67,10 +71,15 @@ One line per change, so that we learn from every video. `check` is the day the m
 
 | # | What changed | From video | Expected | Check | Result |
 | --- | --- | --- | --- | --- | --- |
-| T1 | One Short a day instead of eight | dancing-plague-1518 (29 Dec) | middle of the last 5 Shorts above 100 views after 48 hours | 4 Jan 2027 | |
-| T2 | The new voice | the first one that has it | more views and likes than the old voice, side by side in the same fortnight | 11 Jan 2027 | |
-| T3 | Openings by A1 to A4 | the first one that has them | the same | 11 Jan 2027 | |
-| T4 | Titles without capitals, more "How" and "Why" | tut-mask-glue (30 Dec) | the same | 11 Jan 2027 | |
+| T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | 24 hours after it goes up a Short has at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar) | first look 1 Jan, decision 4 Jan 2027 | |
+
+It is one test, because it all starts with the same video. What the decision means:
+- **Bar reached:** the videos were the problem. Carry on, and from then on change one thing at a time (next: two different openings for two similar stories; then the hour).
+- **Far under the bar (under a tenth) for the first three, and YouTube Studio says "shown in feed" is tiny:** the channel is the problem, not the videos. Stop spending the best scripts on it, tell Rellz so in plain words, and let him decide about a fresh channel. Nothing that was public here goes up there again.
+- **"Shown in feed" is large but few stay:** the first second is the problem. Work on nothing else.
+
+**Decided without a test of our own**
+- *Shorter is not better* (28 Dec, 991 Shorts of 29 channels): inside the same channel the shorter half beat the longer half in only 7 of 25 channels. On channels under 30,000 subscribers 20% of the Shorts of 60 to 75 seconds got five times the usual views, 9% of those of 30 to 40 seconds. So 45 to 60 seconds stays, but every line has to earn its place.
 
 ## Sources
 
