@@ -65,10 +65,10 @@ One line per change, so that we learn from every video. `check` is the day the m
 
 | # | What changed | From video | Expected | Check | Result |
 | --- | --- | --- | --- | --- | --- |
-| T1 | One Short a day instead of eight | tut-dagger-from-space | middle of the last 5 Shorts above 100 views after 48 hours | 4 Jan 2027 | |
+| T1 | One Short a day instead of eight | dancing-plague-1518 (29 Dec) | middle of the last 5 Shorts above 100 views after 48 hours | 4 Jan 2027 | |
 | T2 | The new voice | the first one that has it | more views and likes than the old voice, side by side in the same fortnight | 11 Jan 2027 | |
 | T3 | Openings by A1 to A4 | the first one that has them | the same | 11 Jan 2027 | |
-| T4 | Titles without capitals | dancing-plague-1518 | the same | 11 Jan 2027 | |
+| T4 | Titles without capitals, more "How" and "Why" | tut-mask-glue (30 Dec) | the same | 11 Jan 2027 | |
 
 ## Sources
 
