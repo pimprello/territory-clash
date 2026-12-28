@@ -1,0 +1,49 @@
+name: History numbers
+
+# Reads the views, likes and comments of every My History Animated video with the YouTube Data API key and keeps them on the branch "stats"
+# (always one commit). Changes nothing on the channel. clock.yml wakes it every hour; "asks" looks something up on YouTube (history/ask.js).
+on:
+  workflow_dispatch:
+    inputs:
+      asks:
+        description: 'JSON list of look-ups for history/ask.js (empty = only our own numbers)'
+        default: ''
+      rivals:
+        description: 'Read the other channels again now'
+        type: choice
+        options: ['no', 'yes']
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: history-stats
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          sparse-checkout: history
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Read the numbers
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY || secrets.YOUTUBE_API_KEY || secrets.YT_KEY || secrets.API_KEY || secrets.GOOGLE_API_KEY }}
+          RIVALS: ${{ inputs.rivals }}
+          ASKS: ${{ inputs.asks }}
+        run: |
+          mkdir -p /tmp/stats
+          if git ls-remote --exit-code --heads origin stats >/dev/null; then git fetch -q --depth 1 origin stats && git archive FETCH_HEAD | tar -x -C /tmp/stats; fi
+          node history/stats.js /tmp/stats || echo "own numbers failed" > /tmp/failed
+          if [ -n "$ASKS" ]; then node history/ask.js /tmp/stats; fi
+          cd /tmp/stats && rm -rf .git && git init -q -b stats && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Numbers $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" stats
+          [ ! -f /tmp/failed ]
