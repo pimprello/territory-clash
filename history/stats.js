@@ -3,6 +3,7 @@
 // Run by .github/workflows/history-stats.yml, which keeps the folder on the branch "stats" (always one commit, so the repo never grows).
 // Needs YT_API_KEY (a YouTube Data API key). Cost: about 5 units a run, plus 1 per video with comments, plus 2 per rival once a day (10,000 units a day are free).
 // Comments are kept without the names of the people who wrote them.
+// With the secret YT_ANALYTICS_TOKEN (read-only, made by Rellz: history/studio/ANALYTICS.md) it also reads how long people stay: analytics.json.
 'use strict';
 const fs = require('fs'), path = require('path');
 const DIR = process.argv[2] || 'stats-out', KEY = process.env.YT_API_KEY, CH = 'UC57ARvI1a0A7YPIBSKNPRUQ';
@@ -67,5 +68,20 @@ async function videos(ids) {
     } catch (e) { out.push({ ...r, error: e.message }); }
     if (list.length) fs.writeFileSync(RF, JSON.stringify({ t: now.toISOString(), channels: out }, null, 1) + '\n');
   }
+  // how long people stay (YouTube Analytics API, reads only)
+  if (process.env.YT_ANALYTICS_TOKEN) try {
+    const t = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: process.env.YT_CLIENT_ID, client_secret: process.env.YT_CLIENT_SECRET, refresh_token: process.env.YT_ANALYTICS_TOKEN, grant_type: 'refresh_token' }) })).json();
+    if (!t.access_token) throw new Error('sign-in refused: ' + (t.error || ''));
+    const day = d => d.toISOString().slice(0, 10), get = async p => {
+      const r = await fetch('https://youtubeanalytics.googleapis.com/v2/reports?' + new URLSearchParams({ ids: 'channel==MINE', startDate: '2026-12-25', endDate: day(now), ...p }), { headers: { Authorization: `Bearer ${t.access_token}` } }), j = await r.json();
+      if (!r.ok) throw new Error(`${r.status}: ${j.error && j.error.message}`);
+      return (j.rows || []).map(x => Object.fromEntries(x.map((v, i) => [j.columnHeaders[i].name, v])));
+    };
+    const A = { t: now.toISOString(), videos: {} };
+    for (const r of await get({ dimensions: 'video', metrics: 'views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,shares', sort: '-views', maxResults: '200' })) A.videos[r.video] = r;
+    A.sources = await get({ dimensions: 'insightTrafficSourceType', metrics: 'views,averageViewPercentage' });
+    for (const v of V.filter(v => (A.videos[v.id] || {}).views >= 30).slice(0, 25)) A.videos[v.id].curve = (await get({ dimensions: 'elapsedVideoTimeRatio', metrics: 'audienceWatchRatio', filters: `video==${v.id}` })).map(r => [r.elapsedVideoTimeRatio, +r.audienceWatchRatio.toFixed(3)]);
+    fs.writeFileSync(path.join(DIR, 'analytics.json'), JSON.stringify(A) + '\n'); console.log(`how long people stay: ${Object.keys(A.videos).length} videos`);
+  } catch (e) { console.log(`::warning title=Analytics::${e.message}`); }
   console.log(`${V.length} videos, ${V.reduce((s, v) => s + v.views, 0)} views, ${V.reduce((s, v) => s + (v.comments || 0), 0)} comments, ${L.subs} subscribers; ${units} units used`);
 })().catch(e => { console.log(`::error title=Numbers::${e.message}`); process.exit(1); });

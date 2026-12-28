@@ -36,6 +36,9 @@ jobs:
       - name: Read the numbers
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY || secrets.YOUTUBE_API_KEY || secrets.YT_KEY || secrets.API_KEY || secrets.GOOGLE_API_KEY }}
+          YT_ANALYTICS_TOKEN: ${{ secrets.YT_ANALYTICS_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           RIVALS: ${{ inputs.rivals }}
           ASKS: ${{ inputs.asks }}
         run: |
