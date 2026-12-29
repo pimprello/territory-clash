@@ -2,9 +2,16 @@
  "slug": "why-carrots-help-you-see-in-the-dark",
  "title": "Why Your Grandma Says Carrots Help You See in the Dark",
  "ending": "loop",
+ "rank": 22,
+ "sound_idea": "A crunch. The pilot bites a carrot, and we hear that bite again and again, nearer and nearer, whenever he finds a plane. When the green screen is shown for the first time the crunch stops, and the same rhythm goes on as the soft beep of the radar: it was never the carrot.",
+ "film_idea": "The first ten seconds are almost black: only his two eyes, a carrot and the stars. At two thirds the camera slides past his shoulder to the back of the plane, and there, in green light, sits the man who really sees.",
+ "sources": [
+  "https://www.smithsonianmag.com/history/carrots-cant-help-you-see-in-the-dark-heres-how-world-war-ii-propaganda-campaign-popularized-the-myth-28812484/",
+  "https://www.smithsonianmag.com/air-space-magazine/cats-eyes-72622832/"
+ ],
  "lines": [
   {
-   "say": "This pilot can see in the dark!",
+   "say": "A pilot can see in the dark!",
    "act": "shock",
    "hit": [
     "see",
