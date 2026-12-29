@@ -842,32 +842,6 @@
   "old": "remake"
  },
  {
-  "slug": "berlin-wall-wrong-answer",
-  "kind": "short",
-  "title": "One Wrong Answer Opened the Berlin Wall 🧱",
-  "description": "How did the Berlin Wall fall in one single night? In November 1989 a man was handed a piece of paper that nobody had explained to him. Then a reporter asked him one small question, live on TV.\n\nSources:\nhttps://fee.org/articles/the-mistake-that-broke-the-berlin-wall/\nhttps://historycollection.com/berlin-wall-falls/\nhttps://www.aljazeera.com/news/2009/11/13/we-misjudged-desire-for-freedom\nhttps://www.bellaonline.com/articles/art34889.asp\nhttps://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski\nhttps://www.newsweek.com/reporters-notebook-story-lifetime-164020\nhttps://thenewdaily.com.au/news/world/2019/11/09/berlin-wall-30-anniversary/\nhttps://uk.style.yahoo.com/fall-berlin-wall-archive-november-115211398.html\nhttps://www.huffpost.com/entry/1989-a-slip-of-the-tongue_b_354122\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#berlinwall #coldwar #eastgermany #germanhistory #history",
-  "tags": [
-   "berlin wall",
-   "fall of the berlin wall",
-   "1989",
-   "cold war",
-   "east germany",
-   "schabowski",
-   "harald jager",
-   "bornholmer strasse",
-   "germany history",
-   "history facts",
-   "why did the berlin wall fall",
-   "history",
-   "animated history",
-   "my history animated",
-   "history shorts"
-  ],
-  "bytes": 60299297,
-  "rank": 42,
-  "old": "remake"
- },
- {
   "slug": "year-with-445-days",
   "kind": "short",
   "title": "Why One Year in History Had 445 Days 📅",
@@ -1148,6 +1122,32 @@
   ],
   "bytes": 54618919,
   "rank": 12,
+  "voice": "laila2"
+ },
+ {
+  "slug": "berlin-wall-wrong-answer",
+  "kind": "short",
+  "title": "One Wrong Word Opened the Berlin Wall 🧱",
+  "description": "One man read out a note that nobody had explained to him, and said one word too many. A few hours later people danced on the wall.\n\nHere is the whole story. On 9 November 1989 Guenter Schabowski told the press in East Berlin about a new travel rule. At the gate in Bornholmer Strasse the officer Harald Jaeger called his bosses about thirty times, and at about half past eleven at night he let the people through.\n\nSources:\nhttps://fee.org/articles/the-mistake-that-broke-the-berlin-wall/\nhttps://historycollection.com/berlin-wall-falls/\nhttps://www.aljazeera.com/news/2009/11/13/we-misjudged-desire-for-freedom\nhttps://www.bellaonline.com/articles/art34889.asp\nhttps://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski\nhttps://digitalarchive.wilsoncenter.org/node/89307\nhttps://www.bundesregierung.de/breg-en/service/archive/media-center/on-9-november-1989-guenter-schabowski-announced-to-the-press-that-the-politburo-had-agreed-on-a-new-liberalised-travel-regime-when-asked-when-the-new-regulations-were-to-come-into-effect-he-answered-immediately-without-delay--255658\nhttps://www.bundestag.de/parlament/geschichte/19900111-kalenderblatt-reisegesetz-675336\nhttps://uk.style.yahoo.com/fall-berlin-wall-archive-november-115211398.html\nhttps://www.history.com/articles/reasons-berlin-wall-fall\nhttps://en.wikipedia.org/wiki/Harald_J%C3%A4ger\nhttps://www.japantimes.co.jp/news/2014/11/07/world/guard-who-opened-berlin-wall-speaks\nhttps://www.npr.org/transcripts/361785478\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#berlinwall #coldwar #germany #weirdhistory #historyshorts",
+  "tags": [
+   "berlin wall",
+   "fall of the berlin wall",
+   "1989",
+   "cold war",
+   "east germany",
+   "schabowski",
+   "harald jager",
+   "germany history",
+   "why did the berlin wall fall",
+   "history facts",
+   "weird history",
+   "history",
+   "animated history",
+   "my history animated",
+   "history shorts"
+  ],
+  "bytes": 54347536,
+  "rank": 17,
   "voice": "laila2"
  }
 ]
