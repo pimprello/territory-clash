@@ -1,0 +1,168 @@
+{
+ "slug": "he-stole-a-ship-in-the-captains-hat",
+ "title": "He Stole an Army's Ship by Wearing the Captain's Hat",
+ "ending": "comments",
+ "rank": 20,
+ "lines": [
+  {
+   "say": "He is stealing a ship full of cannons. And the guards wave at him!",
+   "act": "shock",
+   "hit": [
+    "stealing",
+    "wave"
+   ]
+  },
+  {
+   "say": "If one of them looks closely, everybody on board will die. So who is he?",
+   "act": "whisper",
+   "hit": [
+    "closely",
+    "who"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "His name is Robert Smalls. He is twenty-three, and by law, another man owns him.",
+   "act": "warm",
+   "hit": [
+    "Robert",
+    "owns"
+   ]
+  },
+  {
+   "say": "His wife and his children belong to somebody else. That man will sell them to Robert. For eight hundred dollars!",
+   "act": "dread",
+   "hit": [
+    "children",
+    "eight"
+   ]
+  },
+  {
+   "say": "That would take him decades. And they could be sold to a stranger any day.",
+   "act": "plain",
+   "hit": [
+    "decades",
+    "stranger"
+   ]
+  },
+  {
+   "say": "But Robert has a job. He steers this ship, for the army that wants to keep him a slave. So he knows every secret signal.",
+   "act": "build",
+   "hit": [
+    "steers",
+    "signal"
+   ]
+  },
+  {
+   "say": "Then one night, all three officers break the rules. They go home, to sleep in their own beds!",
+   "act": "disbelief",
+   "hit": [
+    "three",
+    "beds"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Robert puts on the captain's coat. And the captain's big straw hat.",
+   "act": "whisper",
+   "hit": [
+    "coat",
+    "hat"
+   ]
+  },
+  {
+   "say": "In the dark, he picks up his wife, his children, and the families of his crew. No way back now.",
+   "act": "chase",
+   "hit": [
+    "children",
+    "back"
+   ]
+  },
+  {
+   "say": "Between them and freedom stand the forts. If one signal is wrong, the cannons fire.",
+   "act": "dread",
+   "hit": [
+    "freedom",
+    "fire"
+   ]
+  },
+  {
+   "say": "So he stands like the captain. He even blows the whistle like the captain.",
+   "act": "plain",
+   "hit": [
+    "stands",
+    "whistle"
+   ]
+  },
+  {
+   "say": "The last fort is the biggest. He gives the signal. And nobody answers.",
+   "act": "whisper",
+   "hit": [
+    "biggest",
+    "nobody"
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "Then they let him pass!",
+   "act": "reveal",
+   "hit": [
+    "pass"
+   ]
+  },
+  {
+   "say": "But now the other side aims at him. To them, this is an enemy ship!",
+   "act": "shock",
+   "hit": [
+    "other",
+    "enemy"
+   ]
+  },
+  {
+   "say": "Quick, a white flag! They have no white flag. But his wife has brought a bed sheet.",
+   "act": "chase",
+   "hit": [
+    "flag",
+    "sheet"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Robert takes off the hat. Good morning, sir! I've brought you some of the old United States guns, sir!",
+   "act": "warm",
+   "hit": [
+    "morning",
+    "guns"
+   ],
+   "pause": 0.4,
+   "who": "Robert Smalls"
+  },
+  {
+   "say": "They were free. All of them. And years later, Robert bought a house. The house of the man who had owned him.",
+   "act": "reveal",
+   "hit": [
+    "free",
+    "owned"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Would you have put on that hat? Type your answer in the comments!",
+   "act": "plain",
+   "hit": [
+    "you",
+    "hat"
+   ]
+  }
+ ],
+ "sound_idea": "The ship's whistle. First we hear the real captain blow it: two long, one short. Then Robert blows it exactly the same way, at every fort. At the last fort the answer does not come: only the paddle wheel, water, his breath. At the end it sounds once more, free, in the morning.",
+ "film_idea": "Night on the water, seen from behind the straw hat: we never see his face under it until he takes it off in the first sunlight. The biggest fort rises black in front of the stars and fills the whole picture.",
+ "sources": [
+  "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/which-slave-sailed-himself-to-freedom/",
+  "https://home.nps.gov/articles/000/the-planter.htm",
+  "https://www.battlefields.org/learn/articles/robert-smalls-and-planter",
+  "https://www.worldhistory.org/Robert_Smalls/"
+ ],
+ "length_test": true,
+ "careful": "Slavery is told seriously: no jokes, no comic faces. She plays no accent for him. In the description: 13 May 1862, Charleston; the ship was the armed transport Planter."
+}

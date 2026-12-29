@@ -10,7 +10,8 @@ word = lambda s: re.findall(r"[A-Za-z0-9'-]+", s); first = lambda s: (word(s) or
 YEAR = re.compile(r'\b(1\d{3}|20\d\d|(?:nineteen|eighteen|seventeen|sixteen|fifteen|fourteen) (?:hundred|[a-z]+ty|[a-z]+teen))\b')
 def look(S, before=()):
     L = S['lines']; say = [l['say'] for l in L]; n = len(L); o = []; W = sum(len(word(x)) for x in say); secs = W / 180 * 60 + sum(l.get('pause') or 0 for l in L) + .1 * n
-    if secs > 62: o.append(f'about {secs:.0f} s long: Shorts are 45 to 60 (Rellz: around 45)')
+    if S.get('length_test'): secs > 105 and o.append(f'about {secs:.0f} s long: a length test ends at 105')   # playbook T2
+    elif secs > 62: o.append(f'about {secs:.0f} s long: Shorts are 45 to 60 (Rellz: around 45)')
     if len(word(sent(say[0])[0])) > 10: o.append(f'the first sentence has {len(word(sent(say[0])[0]))} words, 10 at most: "{sent(say[0])[0]}"')
     if YEAR.search(say[0]): o.append('a year in the first line')
     if '?' not in ' '.join(say[:2]) and not re.search(r'nobody|has to|will|should not|never', say[1]): o.append('after two lines nobody knows which question gets answered')

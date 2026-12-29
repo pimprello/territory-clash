@@ -138,6 +138,21 @@ Three to five shots a film, not all of them, and never the same one two films ru
 - **M5.** A second voice makes people listen up, again and again; jingles and effects wear off when they repeat. So one line a film, one that somebody in the story says, comes from that person, with a voice clearly higher or lower than hers.
 - **M6.** No sound without a reason: music and effects that had nothing to do with the matter made people understand and remember less. If a sound can't be named in one word ("razor", "wheels"), it goes. Under a line with a key word the music goes down.
 
+## N. What two channels do that took off just now (Rellz's links, 29 Dec)
+
+Counted with the YouTube Data API (all their Shorts, titles, descriptions, top comments). Nobody of us has watched the pictures themselves. We learn the way they build a story; their stories, words and figures are theirs, so never one of theirs again.
+
+**Zelva** (@zelvastudio): 24 Shorts since 17 November, 18.2 million views, 55,400 subscribers, that is one subscriber for 329 views (the middle of channels like ours: 1,300). True stories of one person. The middle Short is 100 seconds long (77 to 141, one of 200).
+**Oddly Deep Daily** (@oddlydeepdaily): one Short a day. Five in a row had 800 to 2,700 views, the sixth had 1.37 million, the next ones 3,000 to 43,000. So five flops say little; the next one can be the one.
+
+- **N1.** *Somebody who acts beats somebody who suffers.* I split Zelva's 24 by hand: ten in which a person outwits somebody or saves people with an idea had a middle of about 1.1 million, the other fourteen about 0.1 million (burned alive, eaten by maggots, survived an execution). His early ones had more views anyway, so it is a hint. Our stories: one person, one impossible spot, one clever move, and the strong one pays for it.
+- **N2.** *The title is a contradiction with a person in it:* He Paid To Feed His Killers. Why Millions Cheer a Real Killer. 36 to 60 letters, and the reader asks "why would he?".
+- **N3.** *Lay it down early, use it late.* In the dog story the man feeds the dogs for ten days, and only at the end do we see what for. One small thing in the first third (a hat, a bed sheet) must decide the end.
+- **N4.** *The strong one gets surer, the hero stays calm and explains nothing.* Then the turn, shown and not explained, and no moral after it. (Also the advice in revid.ai's guide to such Shorts.)
+- **N5.** *People write when they can take sides:* was he a killer or an avenger, was it her fault or the king's, were the orphans brave or forced? The best comments argue about right and wrong or about "is that true?". So the last question is about right and wrong or "would you have dared?", and what is not certain is said openly in the description.
+- **N6.** *The description talks:* first one or two honest sentences about the story, then "Here is the whole story" with names, place and date, then the sources. She may have an opinion; she never invents a life of her own.
+- **N7.** *Everyday money and tricks travel far* (a hot dog for ten dollars). Once in ten films: the history of a trick everybody knows (the first shop that ..., why prices end in 99).
+
 ## Tests
 
 One line per change, so that we learn from every video. `check` is the day the manager decides.
@@ -147,6 +162,8 @@ One line per change, so that we learn from every video. `check` is the day the m
 | T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | the middle of the first five, 24 hours after each went up, is at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar; 28 Dec: a quarter of 360, 29 Dec: a quarter of 671) | first look when three new-look Shorts have a full day, decision when five have (counted in films, not dates; 1 and 4 Jan 2027 at the earliest) | |
 
 The dancing plague was first loaded with the older recording (28 Dec, 22:10). If that version is the one that goes up, it counts for the look and the voice, not for the script.
+
+| T2 | **Longer:** one true story of about 90 seconds, one person, built by N1 to N5 | he-stole-a-ship-in-the-captains-hat (8 Jan) | more minutes watched and at least as many who stay as the three Shorts before and after it (Rellz's screenshot, "stayed to watch" and "average percentage viewed") | 10 Jan | |
 
 It is one test, because it all starts with the same video. What the decision means:
 - **Bar reached:** the videos were the problem. Carry on, and from then on change one thing at a time (next: two different openings for two similar stories; then the hour).

@@ -5,6 +5,11 @@ Two sources for every claim before a word is written; where a story is only told
 
 | | Story | Kind | The picture on frame 1 | Careful |
 | --- | --- | --- | --- | --- |
+| [written] | **He Stole an Army's Ship by Wearing the Captain's Hat** (Robert Smalls, Charleston 1862) | true story, N1 | a straw hat from behind, a huge dark fort | slavery is told seriously |
+| [ ] | **The Women Who Carried Their Husbands Out of a Castle** (Weinsberg 1140: they may take what they can carry) | true story, N1 | a woman with a knight on her back walks past an army | told by a chronicle: say so |
+| [ ] | **He Invented 27 Spies and Got Paid for All of Them** (Juan Pujol, "Garbo", 1944; medals from both sides) | true story, N1 | one man at a desk, 27 coats on hangers | numbers from the released files |
+| [ ] | **The Doctor Who Faked an Epidemic to Save a Village** (Eugene Lazowski, Poland) | true story, N1 | soldiers afraid of a healthy village | how many he saved is disputed: say so, no jokes |
+| [ ] | **The Princess Who Took a Hundred Horses From Every Man She Beat** (Khutulun) | true story, N1 | a wrestler, a line of men, a sea of horses | Marco Polo tells it: say so |
 | [ ] | **How a Castle Tries to Kill You at the Door** (bridge, gate, murder holes, the second gate) | How | through your own helmet: the gate falls behind you | no clockwise-stairs myth |
 | [ ] | **How to Move a 60-Ton Statue: Pour Water** (the painting in Djehutihotep's tomb, the wet sand test of 2014) | How | a colossal statue on a sledge, one man pouring water | the test was small, say what it showed |
 | [ ] | **How Romans Got Their Clothes Clean** (jars of pee in the street, and an emperor who taxed it) | How | a giant jar, a queue of men | the tax: Suetonius and Dio |
