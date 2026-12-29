@@ -1026,30 +1026,6 @@
   "voice": "laila2"
  },
  {
-  "slug": "chicago-lifted-a-hotel",
-  "kind": "short",
-  "title": "How Chicago Lifted a Hotel With the Guests Inside 🏨",
-  "description": "In the 1850s Chicago is a city made of mud. So somebody has a crazy plan: lift the whole city. With the shops open, and the hotel guests still in their rooms. How do you lift a hotel?\n\nSources:\nhttps://en.wikipedia.org/wiki/Raising_of_Chicago\nhttps://gizmodo.com/chicago-was-raised-more-than-4-feet-in-the-1800s-to-bui-1646409024\nhttps://gapersblock.com/airbags/archives/city_streets_how_chicago_raised_itself_out_of_the_mud_and_astonished_the_world/\nhttps://www.smithsonianmag.com/history/how-chicago-transformed-from-midwestern-outpost-town-to-towering-city-180970526/\nhttps://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough\nhttps://www.wttw.com/node/31148\nhttps://classicchicagomagazine.com/?p=61737\nhttps://spacedaily.com/?p=1088429\nhttps://www.wbez.org/shows/wbez-news/raising-chicago/aae67013-459b-424d-850e-8d9cb6dcadbf\nhttps://drloihjournal.blogspot.com/2017/08/raising-chicago-streets-out-of-mud-in.html\nhttps://digitalchicagohistory.org/items/show/1083\nhttps://ecuip.lib.uchicago.edu/diglib/social/cityofneighborhoods/loop/con_loop-history_images-03(p4).html\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#chicago #engineering #americanhistory #weirdhistory #historyshorts",
-  "tags": [
-   "raising of chicago",
-   "chicago history",
-   "george pullman",
-   "tremont house",
-   "lifting buildings",
-   "engineering history",
-   "american history",
-   "weird history",
-   "history facts",
-   "history",
-   "animated history",
-   "my history animated",
-   "history shorts"
-  ],
-  "bytes": 54673979,
-  "rank": 14,
-  "voice": "laila2"
- },
- {
   "slug": "warship-dressed-as-an-island",
   "kind": "short",
   "title": "How One Slow Warship Hid From a Whole Navy 🏝️",
@@ -1148,6 +1124,30 @@
   ],
   "bytes": 64167088,
   "rank": 13,
+  "voice": "laila2"
+ },
+ {
+  "slug": "chicago-lifted-a-hotel",
+  "kind": "short",
+  "title": "How Chicago Lifted a Hotel With the Guests Inside 🏨",
+  "description": "Chicago was built on mud, so an engineer lifted it. The guests stayed in their hotel while it went up.\n\nHere is the whole story. From 1855 the engineer Ellis Chesbrough put the new drains on top of the streets, and in the following years whole blocks of Chicago were raised with thousands of jackscrews, among them the big Tremont House hotel.\n\nSources:\nhttps://en.wikipedia.org/wiki/Raising_of_Chicago\nhttps://gizmodo.com/chicago-was-raised-more-than-4-feet-in-the-1800s-to-bui-1646409024\nhttps://gapersblock.com/airbags/archives/city_streets_how_chicago_raised_itself_out_of_the_mud_and_astonished_the_world/\nhttps://www.smithsonianmag.com/history/how-chicago-transformed-from-midwestern-outpost-town-to-towering-city-180970526/\nhttps://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough\nhttps://www.wttw.com/node/31148\nhttps://classicchicagomagazine.com/?p=61737\nhttps://spacedaily.com/?p=1088429\nhttps://www.wbez.org/shows/wbez-news/raising-chicago/aae67013-459b-424d-850e-8d9cb6dcadbf\nhttps://drloihjournal.blogspot.com/2017/08/raising-chicago-streets-out-of-mud-in.html\nhttps://digitalchicagohistory.org/items/show/1083\nhttps://ecuip.lib.uchicago.edu/diglib/social/cityofneighborhoods/loop/con_loop-history_images-03(p4).html\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#chicago #engineering #americanhistory #weirdhistory #historyshorts",
+  "tags": [
+   "raising of chicago",
+   "chicago history",
+   "george pullman",
+   "tremont house",
+   "lifting buildings",
+   "engineering history",
+   "american history",
+   "weird history",
+   "history facts",
+   "history",
+   "animated history",
+   "my history animated",
+   "history shorts"
+  ],
+  "bytes": 54846243,
+  "rank": 14,
   "voice": "laila2"
  }
 ]
