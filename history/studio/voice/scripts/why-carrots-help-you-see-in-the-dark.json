@@ -1,0 +1,108 @@
+{
+ "slug": "why-carrots-help-you-see-in-the-dark",
+ "title": "Why Your Grandma Says Carrots Help You See in the Dark",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "This pilot can see in the dark!",
+   "act": "shock",
+   "hit": [
+    "see",
+    "dark"
+   ]
+  },
+  {
+   "say": "No moon, no lights. And he still finds the enemy planes. How?",
+   "act": "whisper",
+   "hit": [
+    "still",
+    "How"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "The papers know why. Carrots! He eats carrots.",
+   "act": "laugh",
+   "hit": [
+    "papers",
+    "Carrots"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "All of Britain eats carrots, too. Carrot jam. Carrot fudge. Even a carrot on a stick, instead of ice cream!",
+   "act": "chase",
+   "hit": [
+    "all",
+    "stick",
+    "ice"
+   ]
+  },
+  {
+   "say": "But there is a problem. No carrot in the world lets you see in the dark.",
+   "act": "disbelief",
+   "hit": [
+    "problem",
+    "No"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "What did he really have? He had a man behind him, with a small green screen.",
+   "act": "whisper",
+   "hit": [
+    "really",
+    "behind",
+    "screen"
+   ]
+  },
+  {
+   "say": "That box sends out radio waves. They hit the enemy, and they come back.",
+   "act": "reveal",
+   "hit": [
+    "waves",
+    "back"
+   ]
+  },
+  {
+   "say": "The man says: a bit left. A bit higher. And there he is!",
+   "act": "chase",
+   "hit": [
+    "left",
+    "higher",
+    "there"
+   ]
+  },
+  {
+   "say": "It is radar, inside a plane. And the enemy must never find out!",
+   "act": "dread",
+   "hit": [
+    "radar",
+    "never"
+   ]
+  },
+  {
+   "say": "They talked about his eyes instead. They even gave him a name: Cat's Eyes. He did not like it.",
+   "act": "disbelief",
+   "hit": [
+    "eyes",
+    "Cat's"
+   ]
+  },
+  {
+   "say": "And that is why your grandma still says: eat your carrots!",
+   "act": "warm",
+   "hit": [
+    "why",
+    "carrots"
+   ]
+  },
+  {
+   "say": "So do you believe everything in the paper?",
+   "act": "whisper",
+   "hit": [
+    "everything"
+   ]
+  }
+ ]
+}

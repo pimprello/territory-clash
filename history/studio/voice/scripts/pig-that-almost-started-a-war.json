@@ -1,0 +1,125 @@
+{
+ "slug": "pig-that-almost-started-a-war",
+ "title": "How a Pig Almost Started a War Between Two Countries",
+ "ending": "comments",
+ "lines": [
+  {
+   "say": "This pig is about to start a war!",
+   "act": "shock",
+   "hit": [
+    "pig",
+    "war"
+   ]
+  },
+  {
+   "say": "America against Britain. How many men will die for a pig?",
+   "act": "dread",
+   "hit": [
+    "many",
+    "pig"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "This little island lies right on the border. And both countries say: mine!",
+   "act": "whisper",
+   "hit": [
+    "border",
+    "mine"
+   ]
+  },
+  {
+   "say": "So an American plants potatoes. And the British keep pigs. You can guess the rest.",
+   "act": "laugh",
+   "hit": [
+    "potatoes",
+    "pigs",
+    "guess"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "One morning, a pig finds the potatoes. And the farmer finds his gun.",
+   "act": "dread",
+   "hit": [
+    "pig",
+    "gun"
+   ]
+  },
+  {
+   "say": "Then he offers ten dollars. But the owner wants a hundred!",
+   "act": "disbelief",
+   "hit": [
+    "ten",
+    "hundred"
+   ]
+  },
+  {
+   "say": "So the British want to arrest him. So America sends soldiers. So Britain sends warships. So America sends cannons!",
+   "act": "chase",
+   "hit": [
+    "arrest",
+    "soldiers",
+    "warships",
+    "cannons"
+   ]
+  },
+  {
+   "say": "Now five warships point at one small hill. And the tourists come by boat, to watch!",
+   "act": "disbelief",
+   "hit": [
+    "five",
+    "tourists"
+   ]
+  },
+  {
+   "say": "Then the governor gives the order. Throw the Americans out!",
+   "act": "dread",
+   "hit": [
+    "order",
+    "out"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "But the admiral says no. He will not start a war over a pig!",
+   "act": "reveal",
+   "hit": [
+    "no",
+    "pig"
+   ]
+  },
+  {
+   "say": "So both armies just stay. For twelve years! And they have parties together.",
+   "act": "warm",
+   "hit": [
+    "twelve",
+    "parties"
+   ]
+  },
+  {
+   "say": "In the end, the German emperor decides. The island is American.",
+   "act": "build",
+   "hit": [
+    "emperor",
+    "American"
+   ]
+  },
+  {
+   "say": "And how many men died? None. Only the pig.",
+   "act": "reveal",
+   "hit": [
+    "None",
+    "Only"
+   ]
+  },
+  {
+   "say": "So who was right: the farmer, or the pig? Type your answer in the comments!",
+   "act": "whisper",
+   "hit": [
+    "farmer",
+    "pig"
+   ]
+  }
+ ]
+}
