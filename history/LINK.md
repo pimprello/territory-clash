@@ -6,11 +6,11 @@ Rellz works in two Claude chats at once (2026-12-25: "these two chats need to be
 - **The video chat** ("Amazigh culture YouTube short") only makes videos and puts them in the library (`queue.json` + the `stock` branch). It wakes itself up again after each round of work, so it carries on.
 - **When videos go up** (Rellz, 2026-12-28: "I think we upload too many videos a day ... Just do whatever is the best"; replaces every 30 minutes, every 3 hours and "upload, create, upload, create"): one Short a day at 17:00, one long at 12:00 after every third Short (`rules.json` `history`, `next.js`, London time). Loading a video only puts it in the library; the lowest `rank` goes first. It is only loaded after every sheet and the thumbnail were looked at and nothing is wrong.
 - **A whole day for one Short:** the time between two uploads goes into making the next one better, never into making more of them. Two or three finished videos ahead are enough.
-- **The manager** (scheduled, twice a day, Rellz, 2026-12-28: "make it run by itself, make it add updates to itself ... create another agent that talks to you ... so that you can go back and forth"): reads the numbers, argues with a second reviewer, updates the playbook and itself, and writes notes to the generator. How: `studio/MANAGER.md`. Their talk: `studio/TALK.md`.
+- **The manager** (scheduled, three times a day, Rellz, 2026-12-28: "make it run by itself, make it add updates to itself ... create another agent that talks to you ... so that you can go back and forth"): reads the numbers, argues with a second reviewer, updates the playbook and itself, and writes notes to the generator. How: `studio/MANAGER.md`. Their talk: `studio/TALK.md`.
 - **The control chat** ("My History Animated: control", Rellz, 2026-12-27, 07:04: "split this into two chats, one where the video generator and the other where i can ask for updates or tell you when to upload, that way I don't stop you everytime I ask for an update"): he asks there how it is going and says there what goes up and when. It reads the live status, starts and pauses uploads, and passes on his wishes. It never makes videos.
 - **Live status:** the generator writes what it is doing every 3 minutes to the branch `live` (`git fetch origin live && git show FETCH_HEAD:live.json`).
 - **Notes to the generator:** the control chat puts his wishes in `notes.md` on the branch `notes` (his words, date and time, one line each, newest last). The generator reads them between two steps and answers in `history/status.json` (`"answers"`).
-- **The uploads check** (scheduled task "My History Animated uploads", 09:35 every morning) looks whether the slots were filled and keeps the chats in step. The manager comes after it, at 10:37 and 21:37, and doesn't repeat it.
+- **The uploads check** (scheduled task "My History Animated uploads", 09:35 every morning) looks whether the slots were filled and keeps the chats in step. The manager comes after it, at 10:37, 15:37 and 21:37, and doesn't repeat it.
 
 ## The video chat, after EVERY finished video, before starting the next one
 
@@ -30,7 +30,7 @@ Never wait for an answer here and never stop the task Rellz gave you. Only text 
 
 - The narrator is `laila2`: `studio/voice/README.md`. The finished recordings with the time of every word are on the branch `voice`. You can record yourself: `python3 history/studio/voice/laila.py <script.json> <folder>` (a line you change is read again, the rest is kept).
 - The words of the waiting scripts in `studio/voice/scripts` are final: the manager and the second reviewer went through them. `title` is the title, `rank` the order. A board that was drawn for older words follows the new ones.
-- A new script goes through `python3 history/studio/voice/check.py <script.json>` before anything is drawn. The manager reads it before it is filmed, if it waits long enough (he comes at 10:37 and 21:37).
+- A new script goes through `python3 history/studio/voice/check.py <script.json>` before anything is drawn. The manager reads it before it is filmed, if it waits long enough (he comes at 10:37, 15:37 and 21:37).
 
 ## Notes for the video chat
 

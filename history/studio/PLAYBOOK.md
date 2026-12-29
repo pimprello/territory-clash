@@ -1,6 +1,6 @@
 # Playbook: what makes people stop, stay and come back
 
-Read this before every script and every board. The manager (`MANAGER.md`) keeps it up to date twice a day: a rule stays only while the numbers agree with it.
+Read this before every script and every board. The manager (`MANAGER.md`) keeps it up to date three times a day: a rule stays only while the numbers agree with it.
 Where a rule here and an older rule disagree, Rellz's own words win, then this file, then the rest.
 
 Status: **new** = in force, not proven on our channel yet. **works** / **dropped** = decided with our own numbers (see Tests at the bottom).
@@ -68,6 +68,36 @@ YouTube's spam rules name channels that use AI tools for large numbers of simila
 - **G1 (new).** One Short a day at 17:00 and a long after every third Short at 12:00, London time (Rellz, 28 Dec: "I think we upload too many videos a day"). The time this frees goes into each video: write three openings, board them all, film the best one.
 - **G2.** The strongest finished video goes first (`rank` in `history/queue.json`, the lowest number goes first). Loop endings and comments endings take turns.
 - **G3 (new).** A film that isn't ready doesn't go up. An old version never takes the place of its remake, and a day without a Short costs nothing.
+
+## H. Nothing lies on top of what it shouldn't (Rellz, 29 Dec)
+
+Look at every `layers_*.jpg` before a film goes into the library; found in the dancing plague of 29 Dec, each one is a rule now:
+
+- **H1.** Captions stay between x 90 and x 860. YouTube's like and comment buttons lie on everything right of that: "dances", "neighbours" and "drums" ended at x 936, under the buttons. `watch.py` measures it.
+- **H2.** Who stands, stands ON something. The dancers hung a hand's height above their own stage; tiny people stood on the sleeves of the doctor and the saint. Feet touch the board, the ground or an open hand, and the shadow starts at the feet.
+- **H3.** Two people never melt into one: no face touches another face, no arm lies over somebody else's face or body unless they really hold on to each other. Crowds: every head in the first two rows is free.
+- **H4.** A body holds together at the waist, neck and wrist in every pose, above all while it leans or dances (the woman's skirt hung beside her waist at 9 to 11 s).
+- **H5.** Two solid things never go through each other (the drumsticks crossed like one piece). They meet, stop and bounce.
+- **H6.** No holes: the background is closed behind every gap (the yellow block between the houses at 12 s).
+- **H7.** A caption never covers feet that dance, hands that do something, or a small person. Move the action up, not the caption down.
+
+## I. More real, still paper (Rellz, 29 Dec)
+
+The paper look and the faces of the characters stay. What gets more real is everything round them:
+
+- **I1.** Weight: a step begins in the hip, knees bend, the body sinks when a foot lands, things that fall bounce once, cloth and hair follow half a beat later.
+- **I2.** Size: a candle is as big as a hand, a door is a head higher than a person, a loaf fits under an arm. Giants only when the story needs one.
+- **I3.** One light a scene. Everything is lit from there and every shadow falls away from it and has the shape of the thing that throws it. Darker where things touch the ground.
+- **I4.** The right things of that year and place: clothes, hats, tools, houses, looked up, not guessed. No peaked caps before 1800.
+- **I5.** Real stuff behaves like itself: water moves, metal shines, smoke rises, breath shows in the cold, mud sticks.
+- **I6.** Once a film, close to the end, the real thing itself, drawn as exactly as we can after the original: the beard coin, the ship under its trees, the stamps on the coat. A small sign says REAL. People stay because it is true, so show them. Only things that still exist or were photographed; never a guess.
+- **I7.** The sound of the place under the voice: cobbles, wood, crowd, wind. Quiet.
+
+## J. Why nobody subscribes, and what to do (29 Dec)
+
+- The number first: on 19 small history channels like ours the middle one gets one subscriber for about 1,300 views (`rivals.json`: all subscribers divided by all views). We have 233 views and 2 subscribers. So it is not the subscribe button, it is the views. One Short that is shown to 10,000 people brings about eight.
+- Still, a reason to come back costs nothing: **J1.** films with a loop ending carry a small paper sign in the top third for the last 2 to 3 seconds: NEXT: and the next strange story in at most five words (NEXT: THE GIRL SENT BY POST). Never spoken, never over a face, no extra second, and only a story whose film comes next. **J2.** The same narrator, the paper look and the hidden fox in every film: whoever sees three knows the channel. **J3.** Never "like and subscribe".
+- Check on 11 January: subscribers per 1,000 views against 0.75, the middle of those channels.
 
 ## Tests
 

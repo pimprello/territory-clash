@@ -40,6 +40,19 @@ if '--compare' in opt:
             if x.shape == fields(o, 16, 9).shape: far.append((round(float(np.abs(x - fields(o, 16, 9)).mean()), 3), os.path.basename(d_)))
     C['openings_like_this_one'] = sorted(far)[:3]
     if far and min(far)[0] < .07: bad.append(f'D1: opens almost like {min(far)[1]}')
+# --- does a caption run under YouTube's buttons? The strip is cream or red paper between 71 and 84% of the height; right of 860 (of 1080) the like and comment buttons lie on it
+if tall:
+    cw, chh = 270, 480; q_ = np.frombuffer(run('ffmpeg', '-v', 'error', '-i', V, '-vf', f'fps=4,scale={cw}:{chh}:flags=area', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-').stdout, 'uint8').reshape(-1, chh, cw, 3).astype(int); ends = []
+    for i, f in enumerate(q_):
+        b = f[int(chh * .715):int(chh * .835)]; m_ = ((b[..., 0] > 205) & (b[..., 1] > 195) & (b[..., 2] > 165)) | ((b[..., 0] > 140) & (b[..., 1] < 65) & (b[..., 2] < 65)); best = (0, 0)
+        for y in range(0, b.shape[0] - 14, 2):
+            ix = np.where(m_[y:y + 14].mean(0) > .35)[0]
+            if len(ix) < 40: continue
+            for r_ in np.split(ix, np.where(np.diff(ix) > 9)[0] + 1):
+                if r_[-1] - r_[0] > best[1] - best[0]: best = (r_[0], r_[-1])
+        if best[1] - best[0] > 70: ends.append((i / 4, int(best[1]) * 4 + 4))
+    far_ = [t for t, e in ends if e > 868]; C['captions'] = dict(reach_right_to=int(np.percentile([e for _, e in ends], 95)) if ends else None, share_under_buttons=round(len(far_) / max(1, len(ends)), 2))
+    if len(far_) > .08 * max(1, len(ends)): bad.append(f"H1: captions reach x {C['captions']['reach_right_to']}, under YouTube's buttons (860 at most), in {100 * len(far_) / len(ends):.0f}% of the pictures with a caption, first at {far_[0]:.0f} s")
 # --- sound
 x = np.frombuffer(run('ffmpeg', '-v', 'error', '-i', V, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-').stdout, 'float32').copy()
 eb = run('ffmpeg', '-hide_banner', '-nostats', '-i', V, '-af', 'ebur128=framelog=quiet', '-f', 'null', '-').stderr.decode(); q = lambda k: (re.findall(k + r':\s+(-?[\d.]+)', eb) or [None])[-1]
@@ -70,4 +83,4 @@ if W_:
         if opt.get('--title'):
             small = set('a an the of to in on at and or is was were did do how why what who it its his her he she they their that this with for from by not no so as had have has be been'.split())
             tw = {w for w in re.findall(r"[a-z']+", opt['--title'].lower()) if w not in small}; late = ' '.join(S[int(len(S) * .75):]).lower(); C['script']['title_words_in_first_sentence'] = sorted(w for w in tw if w in first.lower())
-C['to_fix'] = bad; json.dump(C, open(os.path.join(OUT, 'card.json'), 'w'), indent=1, ensure_ascii=False); print(json.dumps(C, indent=1, ensure_ascii=False))
+C['to_fix'] = bad; json.dump(C, open(os.path.join(OUT, 'card.json'), 'w'), indent=1, ensure_ascii=False); print(json.dumps(C, indent=1, ensure_ascii=False)); subprocess.call([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'layers.py'), V, OUT])

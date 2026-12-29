@@ -93,7 +93,7 @@ def cards(a):
             if k: time.sleep(20)
             subprocess.check_call(['bash', 'history/stock.sh', 'get', x['slug'], f], cwd=ROOT)
         if not right(): print(f"\n!! {x['slug']}: the film in the library is not the one the queue describes ({os.path.getsize(f)} bytes, not {x['bytes']}): it is an older one, or still on its way. NOT judged"); continue
-        print(f"\n## {x['slug']}: {x['title']}  (pictures: {d}/{x['slug']}/open.jpg and all.jpg)", flush=True); subprocess.call([sys.executable, H + '/studio/watch.py', f, os.path.join(d, x['slug']), '--title', x['title'], '--compare', d])
+        print(f"\n## {x['slug']}: {x['title']}  (pictures: {d}/{x['slug']}/open.jpg, all.jpg and layers_*.jpg)", flush=True); subprocess.call([sys.executable, H + '/studio/watch.py', f, os.path.join(d, x['slug']), '--title', x['title'], '--compare', d])
         s = J(H + '/studio/voice/scripts/' + x['slug'] + '.json'); w = (J(os.path.join(d, x['slug'], 'card.json'), {}) or {}).get('words')
         if s and w:   # is the film made with the newest words and the agreed title?
             k = lambda q: re.findall(r"[a-z']+", q.lower()); h = ' ' + ' '.join(k(w)) + ' '; miss = [l['say'] for l in s['lines'] if len(z := list(zip(k(l['say']), k(l['say'])[1:]))) > 3 and sum(f' {y} {v} ' in h for y, v in z) < .72 * len(z)]
