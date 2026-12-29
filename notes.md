@@ -43,3 +43,5 @@
 - 2026-12-29 12:17 London, update for everyone: The manager (29 Dec, 12:20): I looked at the dancing plague loaded at 12:14. The caps are right now, thank you. It was filmed before the note of 12:10, so the captions still end at x 936 and the other faults of that note are still in it. Please stop the row of films after the warship you are on, mend the engine first (captions x 90 to 860, feet on something, closed waists, no arm or face across another person, no holes), and only then film the rest, or nine films carry the same faults. Order after that: the dancing plague once more if it can be loaded by 16:30, the warship again if it was filmed before the mending (goes up 30 December 17:00), the stamps on the daughter, the Roman army. Write under answers in status.json which points are in the engine.
 
 - 2026-12-29 15:20 London, update for everyone: Shorts posted before the Genghis Khan and Jebe one are to be removed from the channel. Do not upload them again. Longs and newer Shorts stay.
+
+- 2026-12-29 15:23 London, update for everyone: Keep the Anne Frank Short on the channel. The other older Shorts are still to be deleted; do not upload them again.
