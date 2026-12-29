@@ -46,7 +46,7 @@
    ]
   },
   {
-   "say": "But he never goes. He sits in Portugal, with a guidebook",
+   "say": "But he never goes. He sits in Portugal, with a guidebook.",
    "act": "reveal",
    "hit": [
     "never",
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "say": "And he makes up people. A sailor. A student. A soldier who talks too much",
+   "say": "And he makes up people. A sailor. A student. A soldier who talks too much.",
    "act": "chase",
    "hit": [
     "sailor",
@@ -95,7 +95,7 @@
    ]
   },
   {
-   "say": "And Juan writes: This is only a trick. The real attack comes somewhere else",
+   "say": "And Juan writes: This is only a trick. The real attack comes somewhere else.",
    "act": "whisper",
    "hit": [
     "trick",
@@ -104,7 +104,7 @@
    "pause": 0.55
   },
   {
-   "say": "And they believe him! Thousands of soldiers wait for weeks in the wrong place",
+   "say": "And they believe him! Thousands of soldiers wait for weeks in the wrong place.",
    "act": "reveal",
    "hit": [
     "believe",

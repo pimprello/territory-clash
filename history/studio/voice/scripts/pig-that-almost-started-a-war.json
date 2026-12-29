@@ -2,6 +2,13 @@
  "slug": "pig-that-almost-started-a-war",
  "title": "How a Pig Almost Started a War Between Two Countries",
  "ending": "comments",
+ "rank": 21,
+ "sound_idea": "The pig chews. Calm, close to the ear, always at the same speed. Potatoes, soldiers, warships, cannons: everything gets louder around it. When the admiral says no, all of it stops at once, and only the chewing is left.",
+ "film_idea": "The pig stands huge in the front, as big as a hill, and two armies as small as toys march up on both sides of its nose. Five warships turn their guns, and the camera flies along one barrel until it ends right at the snout.",
+ "sources": [
+  "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+  "https://www.historylink.org/File/5037"
+ ],
  "lines": [
   {
    "say": "This pig is about to start a war!",
@@ -113,12 +120,5 @@
     "pig"
    ]
   }
- ],
- "rank": 21,
- "sound_idea": "The pig chews. Calm, close to the ear, always at the same speed. Potatoes, soldiers, warships, cannons: everything gets louder around it. When the admiral says no, all of it stops at once, and only the chewing is left.",
- "film_idea": "The pig stands huge in the front, as big as a hill, and two armies as small as toys march up on both sides of its nose. Five warships turn their guns, and the camera flies along one barrel until it ends right at the snout.",
- "sources": [
-  "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
-  "https://www.historylink.org/File/5037"
  ]
 }

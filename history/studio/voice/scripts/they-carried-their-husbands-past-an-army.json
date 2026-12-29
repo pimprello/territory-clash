@@ -37,7 +37,7 @@
    ]
   },
   {
-   "say": "The men are his prisoners. But the women are free to go",
+   "say": "The men are his prisoners. But the women are free to go.",
    "act": "warm",
    "hit": [
     "prisoners",
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "say": "They may take whatever they can carry on their shoulders",
+   "say": "They may take whatever they can carry on their shoulders.",
    "act": "reveal",
    "hit": [
     "whatever",
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "say": "He waits for pots, and pillows, and a bit of silver",
+   "say": "He waits for pots, and pillows, and a bit of silver.",
    "act": "warm",
    "hit": [
     "pots",
@@ -69,7 +69,7 @@
    ]
   },
   {
-   "say": "Then the next one. And the next one! The whole castle walks out on the women's backs",
+   "say": "Then the next one. And the next one! The whole castle walks out on the women's backs.",
    "act": "chase",
    "hit": [
     "next",
@@ -94,7 +94,7 @@
    "pause": 0.55
   },
   {
-   "say": "And the king laughs. A king, he says, does not break his word",
+   "say": "And the king laughs. A king, he says, does not break his word.",
    "act": "laugh",
    "hit": [
     "laughs",
@@ -103,7 +103,7 @@
    "pause": 0.35
   },
   {
-   "say": "A book wrote it down 30 years later. So nobody can be sure of every word",
+   "say": "A book wrote it down 30 years later. So nobody can be sure of every word.",
    "act": "whisper",
    "hit": [
     "later",
@@ -111,7 +111,7 @@
    ]
   },
   {
-   "say": "The ruin is still there. And its name means: loyal wives",
+   "say": "The ruin is still there. And its name means: loyal wives.",
    "act": "warm",
    "hit": [
     "ruin",
