@@ -1001,31 +1001,6 @@
   "voice": "laila2"
  },
  {
-  "slug": "tut-mask-glue",
-  "kind": "short",
-  "title": "How Not to Fix King Tut's Golden Mask 😬",
-  "description": "The most famous face in the world loses its beard. In a museum. And somebody has an idea with a tube of glue. What could go wrong?\n\nSources:\nhttps://www.nationalgeographic.com/culture/article/151217-king-tut-mask-beard-repaired-egypt-archaeology\nhttps://phys.org/news/2015-10-egypt-tutankhamun-mask-botched-epoxy.pdf\nhttps://www.livescience.com/53160-king-tut-beard-restored.html\nhttps://www.npr.org/sections/thetwo-way/2015/01/23/379327803/ancient-egyptian-relic-broken-repaired-with-wrong-adhesive\nhttps://www.nationalgeographic.com/culture/article/160125-tut-mask-repair-egypt-trial\nhttps://www.yahoo.com/news/beard-back-beeswax-fixes-king-tuts-broken-goatee-133303520.html\nhttps://www.pbs.org/newshour/world/prosecutors-claim-cover-up-as-8-face-trial-for-botched-king-tut-repair\nhttps://blog.hmns.org/2015/01/the-battle-of-the-beard-tuts-shave-stirs-controversy/\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#kingtut #ancientegypt #tutankhamun #weirdhistory #historyshorts",
-  "tags": [
-   "king tut",
-   "king tut mask",
-   "tutankhamun",
-   "egyptian museum",
-   "ancient egypt",
-   "museum fail",
-   "mask of tutankhamun",
-   "cairo",
-   "weird history",
-   "history facts",
-   "history",
-   "animated history",
-   "my history animated",
-   "history shorts"
-  ],
-  "bytes": 47767189,
-  "rank": 16,
-  "voice": "laila2"
- },
- {
   "slug": "warship-dressed-as-an-island",
   "kind": "short",
   "title": "How One Slow Warship Hid From a Whole Navy 🏝️",
@@ -1148,6 +1123,31 @@
   ],
   "bytes": 54846243,
   "rank": 14,
+  "voice": "laila2"
+ },
+ {
+  "slug": "tut-mask-glue",
+  "kind": "short",
+  "title": "How Not to Fix King Tut's Golden Mask 😬",
+  "description": "Somebody knocked the beard off the most famous mask in the world, and reached for the glue.\n\nHere is the whole story. It happened in the Egyptian Museum in Cairo in 2014. The glue was scraped off again and left scratches in the gold of Tutankhamun. In 2015 a German and Egyptian team took the beard off and fixed it with beeswax, as the Egyptians had done. Eight people were sent to court.\n\nSources:\nhttps://www.nationalgeographic.com/culture/article/151217-king-tut-mask-beard-repaired-egypt-archaeology\nhttps://phys.org/news/2015-10-egypt-tutankhamun-mask-botched-epoxy.pdf\nhttps://www.livescience.com/53160-king-tut-beard-restored.html\nhttps://www.npr.org/sections/thetwo-way/2015/01/23/379327803/ancient-egyptian-relic-broken-repaired-with-wrong-adhesive\nhttps://www.nationalgeographic.com/culture/article/160125-tut-mask-repair-egypt-trial\nhttps://www.yahoo.com/news/beard-back-beeswax-fixes-king-tuts-broken-goatee-133303520.html\nhttps://www.pbs.org/newshour/world/prosecutors-claim-cover-up-as-8-face-trial-for-botched-king-tut-repair\nhttps://blog.hmns.org/2015/01/the-battle-of-the-beard-tuts-shave-stirs-controversy/\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#kingtut #ancientegypt #tutankhamun #weirdhistory #historyshorts",
+  "tags": [
+   "king tut",
+   "king tut mask",
+   "tutankhamun",
+   "egyptian museum",
+   "ancient egypt",
+   "museum fail",
+   "mask of tutankhamun",
+   "cairo",
+   "weird history",
+   "history facts",
+   "history",
+   "animated history",
+   "my history animated",
+   "history shorts"
+  ],
+  "bytes": 46275009,
+  "rank": 16,
   "voice": "laila2"
  }
 ]

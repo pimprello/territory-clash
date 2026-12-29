@@ -1,0 +1,315 @@
+{
+ "slug": "balloon-escape-1979",
+ "title": "They Sewed a Balloon to Escape",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "Eight people are hanging under a bedsheet!",
+   "act": "shock",
+   "hit": [
+    "hanging",
+    "bedsheet"
+   ]
+  },
+  {
+   "say": "Two kilometres up, in the middle of the night. The youngest is two years old.",
+   "act": "whisper",
+   "hit": [
+    "up",
+    "two"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "They are escaping from their own country. And then, the fire goes out. So did they make it?",
+   "act": "dread",
+   "hit": [
+    "escaping",
+    "out",
+    "make"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Germany was cut in two. And in the East, people were not allowed to leave.",
+   "act": "dread",
+   "hit": [
+    "two",
+    "not"
+   ]
+  },
+  {
+   "say": "There was a fence. There were mines in the ground, and soldiers with guns.",
+   "act": "chase",
+   "hit": [
+    "fence",
+    "guns"
+   ]
+  },
+  {
+   "say": "Peter fixed electric things. Günter built walls. And they had one mad idea.",
+   "act": "whisper",
+   "hit": [
+    "Peter",
+    "mad"
+   ]
+  },
+  {
+   "say": "A hot air balloon!",
+   "act": "reveal",
+   "hit": [
+    "balloon"
+   ]
+  },
+  {
+   "say": "There was just one problem. They had no idea how to build one.",
+   "act": "laugh",
+   "hit": [
+    "no",
+    "build"
+   ]
+  },
+  {
+   "say": "So they went to a shop, and they bought eight hundred metres of cloth.",
+   "act": "warm",
+   "hit": [
+    "shop",
+    "eight"
+   ]
+  },
+  {
+   "say": "The lady in the shop stared at them. So they said that it was for a camping club.",
+   "act": "laugh",
+   "hit": [
+    "stared",
+    "camping"
+   ]
+  },
+  {
+   "say": "For two weeks, Günter sewed, and sewed. And the balloon did not fly. The cloth let all the air out.",
+   "act": "disbelief",
+   "hit": [
+    "sewed",
+    "not"
+   ]
+  },
+  {
+   "say": "So they bought better cloth. And this time, it was for a sailing club!",
+   "act": "laugh",
+   "hit": [
+    "better",
+    "sailing"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "But nothing worked, and Günter gave up. So Peter tried it without him.",
+   "act": "sad",
+   "hit": [
+    "gave",
+    "without"
+   ]
+  },
+  {
+   "say": "One night in July, his family went up, and up, and up. Into a cloud.",
+   "act": "reveal",
+   "hit": [
+    "up",
+    "cloud"
+   ]
+  },
+  {
+   "say": "And the cloud was wet. The balloon got heavy. And it came down.",
+   "act": "dread",
+   "hit": [
+    "wet",
+    "down"
+   ]
+  },
+  {
+   "say": "Now they stood in a dark forest. Was this the West?",
+   "act": "whisper",
+   "hit": [
+    "dark",
+    "West"
+   ]
+  },
+  {
+   "say": "The border was less than two hundred metres away. And they were on the wrong side.",
+   "act": "sad",
+   "hit": [
+    "two",
+    "wrong"
+   ]
+  },
+  {
+   "say": "So they crept home in the dark. And the balloon stayed behind.",
+   "act": "dread",
+   "hit": [
+    "crept",
+    "behind"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Then a hunter found it. And now the secret police were looking for them.",
+   "act": "chase",
+   "hit": [
+    "hunter",
+    "secret"
+   ]
+  },
+  {
+   "say": "They even put their lost pocket knife in the newspaper!",
+   "act": "disbelief",
+   "hit": [
+    "knife",
+    "newspaper"
+   ]
+  },
+  {
+   "say": "So Peter went back to Günter. There was only one way out now. One more balloon.",
+   "act": "whisper",
+   "hit": [
+    "only",
+    "One"
+   ]
+  },
+  {
+   "say": "Much bigger, for all eight of them. And very, very fast.",
+   "act": "chase",
+   "hit": [
+    "bigger",
+    "fast"
+   ]
+  },
+  {
+   "say": "But if they bought too much cloth, somebody would talk. So they bought tiny pieces, in shop after shop.",
+   "act": "whisper",
+   "hit": [
+    "talk",
+    "tiny"
+   ]
+  },
+  {
+   "say": "Umbrella cloth. Tent cloth. Bedsheets. And for six weeks, Günter sewed again.",
+   "act": "chase",
+   "hit": [
+    "Bedsheets",
+    "six"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Then, one night in September, the wind was right. At two in the morning, they lit the fire.",
+   "act": "whisper",
+   "hit": [
+    "right",
+    "fire"
+   ]
+  },
+  {
+   "say": "And the balloon caught fire! They put it out, and up they went.",
+   "act": "shock",
+   "hit": [
+    "caught",
+    "up"
+   ]
+  },
+  {
+   "say": "Two kilometres high. It was freezing. And around them was only a washing line.",
+   "act": "disbelief",
+   "hit": [
+    "Two",
+    "washing"
+   ]
+  },
+  {
+   "say": "Then the searchlights came on.",
+   "act": "dread",
+   "hit": [
+    "searchlights"
+   ]
+  },
+  {
+   "say": "They reached up, and up. But the balloon was too high!",
+   "act": "reveal",
+   "hit": [
+    "up",
+    "high"
+   ]
+  },
+  {
+   "say": "And then, the fire went out. They lit it again. And again. And again.",
+   "act": "chase",
+   "hit": [
+    "out",
+    "again"
+   ]
+  },
+  {
+   "say": "Until there was no gas left. And in the dark, they fell.",
+   "act": "dread",
+   "hit": [
+    "no",
+    "fell"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "They crashed into the trees. Everybody was alive. But where were they?",
+   "act": "whisper",
+   "hit": [
+    "alive",
+    "where"
+   ]
+  },
+  {
+   "say": "Peter and Günter crept through the dark. And then, a police car stopped.",
+   "act": "dread",
+   "hit": [
+    "dark",
+    "police"
+   ]
+  },
+  {
+   "say": "So they asked just one question. Are we in the West?",
+   "act": "whisper",
+   "hit": [
+    "one",
+    "West"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "Yes! They were!",
+   "act": "shock",
+   "hit": [
+    "Yes"
+   ]
+  },
+  {
+   "say": "Their families were still hiding in the dark. So the two men lit a firework.",
+   "act": "warm",
+   "hit": [
+    "hiding",
+    "firework"
+   ]
+  },
+  {
+   "say": "It took them a year and a half to build it. And the flight took twenty-eight minutes.",
+   "act": "reveal",
+   "hit": [
+    "half",
+    "minutes"
+   ]
+  },
+  {
+   "say": "And it all began with an old sewing machine.",
+   "act": "warm",
+   "hit": [
+    "sewing"
+   ]
+  }
+ ]
+}
