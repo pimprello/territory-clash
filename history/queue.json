@@ -684,34 +684,6 @@
   "old": "remake"
  },
  {
-  "slug": "pompeii-18-hours",
-  "kind": "long",
-  "title": "They Had 18 Hours to Leave Pompeii. Why Did They Stay?",
-  "description": "When Vesuvius exploded in AD 79, the people of Pompeii had about 18 hours to leave. About 2,000 stayed. The answer is one missing word.\n\n0:00 Eighteen hours\n0:13 The City\n0:43 The Cloud\n1:22 The Admiral\n1:52 The Morning\n2:05 The Word\n2:25 The Others\n\nSources:\nhttps://www.nationalgeographic.com/premium/article/pompeii-eruption-survivors\nhttps://www.pbs.org/newshour/world/archaeologists-find-records-of-pompeii-survivors-that-reveal-how-they-rebuilt-their-lives\nhttps://www.livescience.com/64854-where-pompeii-refugees-fled.html\nhttps://allthatsinteresting.com/mount-vesuvius-pompeii-eruption\nhttps://www.smithsonianmag.com/history/resurrecting-pompeii-109163501/\nhttps://historycollection.com/discover-the-ancient-roman-city-of-pompeii-buried-in-volcanic-ash-when-mount-vesuvius-erup/\nhttps://mummytombs.com/pompeii/life-before/\nhttps://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD\nhttps://www.history.com/this-day-in-history/August-24/vesuvius-erupts\nhttps://cmuntz.hosted.uark.edu/texts/pliny-the-younger/pliny-on-vesuvius.html\nhttps://www.livescience.com/archaeology/romans/people-made-it-out-of-the-cities-alive-tracing-the-survivors-of-pompeii-and-herculaneum-2-000-years-after-vesuvius-erupted\nhttps://gizmodo.com/survivors-pompeii-rebuilt-lives-archaeological-evidence-1851531984\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#pompeii #vesuvius #ancientrome #volcano #animatedhistory",
-  "tags": [
-   "pompeii",
-   "vesuvius",
-   "mount vesuvius",
-   "pompeii documentary",
-   "ancient rome",
-   "pliny the younger",
-   "pliny the elder",
-   "volcano",
-   "eruption of vesuvius",
-   "pompeii survivors",
-   "roman history",
-   "ancient history",
-   "history documentary",
-   "animated history",
-   "my history animated",
-   "history",
-   "history shorts"
-  ],
-  "bytes": 234960002,
-  "rank": 1,
-  "old": "remake"
- },
- {
   "slug": "cleopatra-not-egyptian",
   "kind": "short",
   "title": "Why Egypt's Most Famous Queen Was Not Egyptian 👑",
@@ -1173,6 +1145,34 @@
   ],
   "bytes": 63165898,
   "rank": 11,
+  "voice": "laila2"
+ },
+ {
+  "slug": "pompeii-18-hours",
+  "kind": "long",
+  "title": "They Had 18 Hours to Leave Pompeii. Why Did They Stay?",
+  "description": "Two thousand people stayed in a city that they could have left. They were not stupid. They did not have the word for what was coming.\n\nHere is the whole story. Pompeii and Herculaneum, on the Bay of Naples, AD 79. We know that day from two letters of Pliny the Younger, from the layers of stone and ash, and from the names of survivors on Roman inscriptions.\n\n0:00 Eighteen hours\n0:13 The City\n0:43 The Cloud\n1:22 The Admiral\n1:52 The Morning\n2:05 The Word\n2:25 The Others\n\nSources:\nhttps://www.nationalgeographic.com/premium/article/pompeii-eruption-survivors\nhttps://www.pbs.org/newshour/world/archaeologists-find-records-of-pompeii-survivors-that-reveal-how-they-rebuilt-their-lives\nhttps://www.livescience.com/64854-where-pompeii-refugees-fled.html\nhttps://allthatsinteresting.com/mount-vesuvius-pompeii-eruption\nhttps://www.smithsonianmag.com/history/resurrecting-pompeii-109163501/\nhttps://historycollection.com/discover-the-ancient-roman-city-of-pompeii-buried-in-volcanic-ash-when-mount-vesuvius-erup/\nhttps://mummytombs.com/pompeii/life-before/\nhttps://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD\nhttps://www.history.com/this-day-in-history/August-24/vesuvius-erupts\nhttps://cmuntz.hosted.uark.edu/texts/pliny-the-younger/pliny-on-vesuvius.html\nhttps://www.livescience.com/archaeology/romans/people-made-it-out-of-the-cities-alive-tracing-the-survivors-of-pompeii-and-herculaneum-2-000-years-after-vesuvius-erupted\nhttps://gizmodo.com/survivors-pompeii-rebuilt-lives-archaeological-evidence-1851531984\nhttps://en.wikipedia.org/wiki/Aulus_Umbricius_Scaurus\nhttps://www.thecollector.com/hidden-stories-pompeii-mosaics/\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#pompeii #vesuvius #ancientrome #volcano #animatedhistory",
+  "tags": [
+   "pompeii",
+   "vesuvius",
+   "mount vesuvius",
+   "pompeii documentary",
+   "ancient rome",
+   "pliny the younger",
+   "pliny the elder",
+   "volcano",
+   "eruption of vesuvius",
+   "pompeii survivors",
+   "roman history",
+   "ancient history",
+   "history documentary",
+   "history shorts",
+   "history",
+   "animated history",
+   "my history animated"
+  ],
+  "bytes": 179772089,
+  "rank": 1,
   "voice": "laila2"
  }
 ]
