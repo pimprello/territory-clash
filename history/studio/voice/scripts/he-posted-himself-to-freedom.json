@@ -1,0 +1,140 @@
+{
+ "slug": "he-posted-himself-to-freedom",
+ "title": "He Posted Himself to Freedom in a Wooden Box",
+ "ending": "loop",
+ "rank": 26,
+ "sound_idea": "His breath, from inside the box. Calm in the first second, quick when the box stands on its head, and then it stops: nothing at all for half a second. When the two men sit down it comes back. At the end somebody knocks, and the breath becomes a voice.",
+ "film_idea": "We are in the box with him: two eyes and three thin rays of light in the black. When the box is put on its head, the whole picture turns over with him.",
+ "sources": [
+  "https://www.worldhistory.org/Henry_Box_Brown/",
+  "https://historynet.com/parcel-post-freedom/",
+  "https://encyclopediavirginia.org/entries/brown-henry-box-1815-or-1816-1897/",
+  "https://www.nps.gov/nebe/learn/historyculture/henryboxbrown.htm"
+ ],
+ "lines": [
+  {
+   "say": "This box is breathing.",
+   "act": "whisper",
+   "hit": [
+    "breathing"
+   ]
+  },
+  {
+   "say": "If anybody hears it, the man inside is lost. What is he doing in there?",
+   "act": "dread",
+   "hit": [
+    "lost",
+    "What"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Henry is a slave in Virginia. One day, his wife and his children are sold, and taken away.",
+   "act": "sad",
+   "hit": [
+    "wife",
+    "sold"
+   ]
+  },
+  {
+   "say": "He can do nothing. So he decides: Nobody will ever own me again.",
+   "act": "whisper",
+   "hit": [
+    "nothing",
+    "again"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "But every road is watched. So he will travel where nobody looks: In the post!",
+   "act": "build",
+   "hit": [
+    "watched",
+    "post"
+   ]
+  },
+  {
+   "say": "He is a big man. And the box is not as long as a guitar.",
+   "act": "reveal",
+   "hit": [
+    "big",
+    "guitar"
+   ]
+  },
+  {
+   "say": "Three small holes for air. A little water. Then two helpers nail it shut.",
+   "act": "whisper",
+   "hit": [
+    "Three",
+    "nail"
+   ]
+  },
+  {
+   "say": "On the lid they write: this side up. But nobody reads it.",
+   "act": "warm",
+   "hit": [
+    "up",
+    "nobody"
+   ]
+  },
+  {
+   "say": "At the river, the box is put on its head. With Henry in it!",
+   "act": "dread",
+   "hit": [
+    "head",
+    "Henry"
+   ]
+  },
+  {
+   "say": "His eyes swell. He cannot shout. He cannot even knock. For an hour and a half!",
+   "act": "dread",
+   "hit": [
+    "shout",
+    "half"
+   ]
+  },
+  {
+   "say": "Then two tired men want to sit down. So they tip the box over. And he can breathe!",
+   "act": "reveal",
+   "hit": [
+    "sit",
+    "breathe"
+   ],
+   "pause": 0.55
+  },
+  {
+   "say": "Twenty-seven hours. Then somebody knocks on the lid. Is all right in there?",
+   "act": "whisper",
+   "hit": [
+    "Twenty-seven",
+    "knocks"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "And the box answers: All right!",
+   "act": "warm",
+   "hit": [
+    "answers",
+    "right"
+   ]
+  },
+  {
+   "say": "They open it. And Henry stands up, a free man.",
+   "act": "reveal",
+   "hit": [
+    "open",
+    "free"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "But first, there is a long, dark road, and one small sound. Listen.",
+   "act": "whisper",
+   "hit": [
+    "dark",
+    "Listen"
+   ]
+  }
+ ]
+}
