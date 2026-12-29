@@ -96,27 +96,27 @@
    ]
   },
   {
-   "say": "This gate is real. It stands in Wales. And you can walk through it today.",
+   "say": "This gate is real. It stands in Wales.",
    "act": "warm",
    "hit": [
     "real",
-    "today"
+    "Wales"
    ]
   },
   {
-   "say": "Why so many doors? Because one day, an army just walked in. On the side that had no wall yet.",
+   "say": "Why so many doors? Because one day, an army got in. On the side that had no wall yet.",
    "act": "reveal",
    "hit": [
-    "why",
+    "got",
     "no"
    ]
   },
   {
-   "say": "So the king built a wall. And he built this gate. And then he waited.",
+   "say": "The king planned the perfect trap. But it was never finished. So maybe you can get in?",
    "act": "whisper",
    "hit": [
-    "gate",
-    "waited"
+    "never",
+    "maybe"
    ]
   }
  ]

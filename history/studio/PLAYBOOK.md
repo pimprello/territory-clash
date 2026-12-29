@@ -52,6 +52,9 @@ YouTube's spam rules name channels that use AI tools for large numbers of simila
 
 - **D1 (new).** No two videos in a row share the kind of story, the first shot, the main colours or the kind of scene changes. What stays the same is the paper, the voice and the fox.
 - **D2.** A video that was deleted is never uploaded again, on any channel.
+- **D4 (new, taste, no number behind it yet).** Counted on 29 Dec in five finished films: 41 of 166 pictures stand in front of striped sun rays instead of a real place (the parcel girl 11, the crown 12, the warship only 4, and the warship feels most like a place). Three at most a film. Eggs lie on the post office counter, a number is scratched into a tent post. `watch.py` counts them.
+- **D5 (new).** Mostly plain cuts. The ray burst, the burning hole, the torn edge and the falling card come once each at most, and only where something really bursts, burns, tears or falls (the Roman film had 13 of them).
+- **D6 (new).** Thumbnails: a real place behind the hero (Rellz's own rule of 24 Dec). All eight new ones have the rays, seven end in "?!". The arrow and the two colours of the words stay, they are his. No two neighbours in one main colour.
 
 ## E. Stories and titles
 
@@ -96,8 +99,9 @@ The paper look and the faces of the characters stay. What gets more real is ever
 - **I4.** The right things of that year and place: clothes, hats, tools, houses, looked up, not guessed. No peaked caps before 1800.
   Found on 29 Dec: fir trees on a jungle coast (warship, 2.6 and 25 s), timbered houses from the Alps and tower blocks in the Chicago of 1855 (hotel, 11 to 19 and 25 s). A background from the library is only right when place AND century fit.
 - **I4b.** A costume belongs to one film. The girl with the stamps (1914) wears the same white bonnet with the blue band as the dancing woman of 1518, in the film and on the thumbnail, two days apart: it looks like the same video again.
+- **I4c.** One person, one face, from the first picture to the last: same beard, hair and nose, and nobody else in the film looks like that (the crown: Blood has a moustache at 21 and 47 s and none in between, and the king has the same one).
 - **I5.** Real stuff behaves like itself: water moves, metal shines, smoke rises, breath shows in the cold, mud sticks.
-- **I6.** Once a film, close to the end, the real thing itself, drawn as exactly as we can after the original: the beard coin, the ship under its trees, the stamps on the coat. A small sign says REAL. People stay because it is true, so show them. Only things that still exist or were photographed; never a guess.
+- **I6.** Once a film, close to the end, the real thing itself, drawn as exactly as we can after the original: the beard coin, the ship under its trees, the stamps on the coat. A small sign says REAL. People stay because it is true, so show them. Only things that still exist or were photographed; never a guess. The sign FROM THE REAL PHOTO, REAL PHOTO or DRAWN FROM A REAL PICTURE only when the original lay beside the drawing and it has the same view, the same things in the same places (warship, 48 s on 29 Dec: our own cartoon island in brown). Otherwise no sign.
 - **I7.** The sound of the place under the voice: cobbles, wood, crowd, wind. Quiet.
 
 ## J. Why nobody subscribes, and what to do (29 Dec)

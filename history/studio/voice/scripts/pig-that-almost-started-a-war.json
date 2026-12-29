@@ -82,7 +82,7 @@
    ]
   },
   {
-   "say": "So both armies just stay. For twelve years! And they have parties together.",
+   "say": "Both armies just stay. For twelve years! And they have parties together.",
    "act": "warm",
    "hit": [
     "twelve",
@@ -98,11 +98,11 @@
    ]
   },
   {
-   "say": "And how many men died? None. Only the pig.",
+   "say": "How many men died? None. Only the pig.",
    "act": "reveal",
    "hit": [
     "None",
-    "Only"
+    "pig"
    ]
   },
   {

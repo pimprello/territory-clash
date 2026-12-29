@@ -2,6 +2,18 @@
 
 Newest on top, at most 15 lines a round.
 
+## 29 December 2026, 22:00: five new films seen, three new scripts read
+
+- **Numbers:** +87 views in five hours. The dancing plague, first film in the new look, has 17 after 4.6 hours. Proves nothing yet.
+- **Viewer:** stays in the warship and the Roman army. Leaves the parcel girl at 6.5 s (an empty board that says WHY), the hotel at 7 s (brown street), the crown at 7 s (postcard "London, 1671").
+- **Manager:** the films look alike through sun rays and effects. **Viewer:** counted: rays 41 of 166 pictures, yes. Effects only half right: the fourth, the falling card, was missed. No number says it costs views, so it is taste. Agreed (D4, D5).
+- **Manager:** the warship shows our own cartoon with FROM THE REAL PHOTO on it. **Viewer:** the parcel girl does the same, and you missed it. He is right; the hotel too. No original beside the drawing, no sign.
+- **Viewer:** hold the warship back if the sign is still there. **Manager:** no, taking it off takes minutes; I look at the film itself at 10:37 and 15:37. Agreed.
+- **Viewer:** Blood has two faces in the crown film, and the king wears one of them. Seen, right (I4c).
+- **Viewer:** drop arrow and lilac and red words on thumbnails. **Manager:** no, Rellz asked for them. The rays go: his own rule says a real place.
+- **Scripts:** husbands, spies and castle gate changed in two rounds. The gate was planned with five doors and six portcullises and never finished; the script hid that. Now it is the ending.
+- **Agreed:** first look at three films, decision at five (1 and 4 January at the earliest).
+
 ## 29 December 2026, 11:00: the generator is silent, three scripts sharper
 
 - **Numbers:** +36 views since last night without a new video. Nothing in the new look is public yet, so nothing about style is decided.

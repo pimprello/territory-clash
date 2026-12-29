@@ -2,6 +2,7 @@
 
 Newest on top: date, what was in the way, what is different now.
 
+- 2026-12-29, 22:20: "the films look alike" was a feeling. `watch.py` counts the pictures in front of sun rays now (D4), quickly enough to run on every film (under two minutes for all of its checks). A sign that claims a real photo can't be measured, so MANAGER.md step 4 asks for it by name. New films get looked at five at a time in the evening: three would have missed the crown, whose hero changes his face.
 - 2026-12-29, 15:55: "listen for one real silence" was a rule nobody can follow by looking at pictures. `watch.py` measures it now (M4): none of the five finished films had one. The report said "-1 views" because 13 videos were deleted that day; it now compares only videos that are still up, also since the last round, and lists what is gone.
 - 2026-12-29, 16:55: two channels Rellz likes counted from end to end (playbook N). New kind of story (one person outwits the strong one), a first script for it and a length test (T2). The crown goes up before the Berlin Wall, because it is that kind of story.
 - 2026-12-29, 15:35: first real numbers from YouTube Studio: about half swipe away. The opening gets its own rule (A0). Research on stories, attention and sound read and turned into parts K, L and M, each with its source and its weak spot. Every script carries one sound idea and one picture idea.

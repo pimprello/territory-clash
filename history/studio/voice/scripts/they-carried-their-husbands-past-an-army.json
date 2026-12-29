@@ -20,28 +20,28 @@
    ]
   },
   {
-   "say": "And the army is not allowed to stop her. Why?",
+   "say": "In front of her stand soldiers with swords. Will they let her through?",
    "act": "whisper",
    "hit": [
-    "not",
-    "Why"
+    "swords",
+    "through"
    ],
    "pause": 0.35
   },
   {
-   "say": "A king wants this castle. The friends who came to help it are beaten",
+   "say": "A king has beaten this castle. Now he decides who may leave.",
    "act": "dread",
    "hit": [
-    "wants",
-    "beaten"
+    "beaten",
+    "leave"
    ]
   },
   {
-   "say": "The men are his prisoners now. But the women are free to go",
+   "say": "The men are his prisoners. But the women are free to go",
    "act": "warm",
    "hit": [
-    "men",
-    "women"
+    "prisoners",
+    "free"
    ]
   },
   {
@@ -111,11 +111,11 @@
    ]
   },
   {
-   "say": "But the castle is still there. Its name means: loyal wives",
+   "say": "The ruin is still there. And its name means: loyal wives",
    "act": "warm",
    "hit": [
-    "castle",
-    "Loyal"
+    "ruin",
+    "wives"
    ]
   },
   {

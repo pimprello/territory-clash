@@ -53,6 +53,23 @@ if tall:
         if best[1] - best[0] > 70: ends.append((i / 4, int(best[1]) * 4 + 4))
     far_ = [t for t, e in ends if e > 868]; C['captions'] = dict(reach_right_to=int(np.percentile([e for _, e in ends], 95)) if ends else None, share_under_buttons=round(len(far_) / max(1, len(ends)), 2))
     if len(far_) > .08 * max(1, len(ends)): bad.append(f"H1: captions reach x {C['captions']['reach_right_to']}, under YouTube's buttons (860 at most), in {100 * len(far_) / len(ends):.0f}% of the pictures with a caption, first at {far_[0]:.0f} s")
+# --- how many pictures stand in front of striped sun rays instead of a real place? The strong edges of the upper 72% all point at one spot (29 Dec, five films: it found 31, the Viewer counted 41 by eye, one of ours was a street: it says too few rather than too many)
+if tall:
+    from PIL import Image, ImageFilter
+    rw, rh, ray = 270, 480, []
+    for s_, e_ in zip(C['pictures']['starts'], C['pictures']['starts'][1:] + [D]):
+        t = round((s_ + e_) / 2, 1); b = run('ffmpeg', '-v', 'error', '-ss', str(t), '-i', V, '-frames:v', '1', '-vf', f'scale={rw}:{rh},format=gray', '-f', 'rawvideo', '-').stdout
+        if len(b) < rw * rh: continue
+        gy, gx = np.gradient(np.asarray(Image.frombytes('L', (rw, rh), b).filter(ImageFilter.GaussianBlur(1.2)), float)); m_ = np.hypot(gx, gy); m_[int(rh * .72):] = 0; m_[:4] = 0; m_[:, :4] = 0; m_[:, -4:] = 0
+        y, x = np.where(m_ > 2.5); nx, ny = gx[y, x] / m_[y, x], gy[y, x] / m_[y, x]; best = (0, 0)
+        for cy in range(168, 312, 8):
+            for cx in range(108, 164, 8):
+                dx, dy = x - cx, y - cy; r_ = np.hypot(dx, dy) + 1e-6; far_r = r_ > 70; al = far_r & (np.abs(dx * nx + dy * ny) / r_ < .045)
+                h_ = np.histogram(np.arctan2(dy[al], dx[al]), 36, (-np.pi, np.pi))[0]; h_[[0, 8, 9, 17, 18, 26, 27, 35]] = 0   # straight up, down and sideways is any wall or shelf
+                best = max(best, (int((h_ > 25).sum()), float(h_.sum() / max(1, far_r.sum()))))
+        if best[0] >= 15 and best[1] >= .05: ray.append(t)
+    C['pictures']['sun_rays'] = ray
+    if len(ray) > 3: bad.append(f"D4: {len(ray)} pictures in front of striped sun rays, three at most, the others in a real place: at {', '.join(str(t) for t in ray)} s")
 # --- sound
 x = np.frombuffer(run('ffmpeg', '-v', 'error', '-i', V, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-').stdout, 'float32').copy()
 eb = run('ffmpeg', '-hide_banner', '-nostats', '-i', V, '-af', 'ebur128=framelog=quiet', '-f', 'null', '-').stderr.decode(); q = lambda k: (re.findall(k + r':\s+(-?[\d.]+)', eb) or [None])[-1]

@@ -62,19 +62,19 @@
    ]
   },
   {
-   "say": "One day, the whole German navy hunts for his ships. They hunt for nothing!",
+   "say": "One day, German ships hunt for a convoy. There is no convoy!",
    "act": "reveal",
    "hit": [
-    "navy",
-    "nothing"
+    "hunt",
+    "no"
    ]
   },
   {
-   "say": "Now the British want him, too. And the lies get bigger",
+   "say": "The British had sent him away three times. Now they want him!",
    "act": "warm",
    "hit": [
-    "British",
-    "bigger"
+    "three",
+    "want"
    ]
   },
   {
