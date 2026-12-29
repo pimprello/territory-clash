@@ -57,6 +57,14 @@ if tall:
 x = np.frombuffer(run('ffmpeg', '-v', 'error', '-i', V, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-').stdout, 'float32').copy()
 eb = run('ffmpeg', '-hide_banner', '-nostats', '-i', V, '-af', 'ebur128=framelog=quiet', '-f', 'null', '-').stderr.decode(); q = lambda k: (re.findall(k + r':\s+(-?[\d.]+)', eb) or [None])[-1]
 C['sound'] = dict(lufs=q('I'), range=q('LRA'))
+lv = 20 * np.log10(np.sqrt((x[:len(x) // 800 * 800].reshape(-1, 800) ** 2).mean(1)) + 1e-6); low = np.append(lv < np.median(lv) - 16, False); C['sound']['silences'] = []; s0 = None   # M4: everything out, 16 dB under the usual, for 0.35 s or more
+for i, z in enumerate(low):
+    if z and s0 is None: s0 = i
+    if not z and s0 is not None:
+        if i - s0 >= 7 and 1 < s0 / 20 < D - 1.5: C['sound']['silences'].append([round(s0 / 20, 1), round((i - s0) / 20, 2)])
+        s0 = None
+if tall and not C['sound']['silences']: bad.append('M4: not one real silence (0.35 s with everything out, music and place too) before the biggest line')
+if tall and len(C['sound']['silences']) > 2: bad.append(f"M4: {len(C['sound']['silences'])} silences, one is the strong one")
 try:
     import parselmouth
     f0 = parselmouth.Sound(x.astype('float64'), 16000).to_pitch_ac(time_step=.01, pitch_floor=60, pitch_ceiling=600).selected_array['frequency']; f0 = f0[f0 > 0]; C['sound']['pitch_hz'] = int(np.median(f0))

@@ -48,8 +48,11 @@ def report(d):
     X = J(d + '/latest.json'); L = [json.loads(l) for l in open(d + '/log.jsonl') if l.strip()]; C = J(d + '/comments.json', {}); V = X['videos']; T = when(X['t']); Q = {q['slug']: q for q in J(H + '/queue.json', [])}; o = []
     p = o.append; md = lambda a: round(st.median(a)) if a else '-'; age = lambda v: (T - when(v['published'])).total_seconds() / 3600
     p(f"# My History Animated, {T:%d %b %Y %H:%M} UTC\n\n{X['subs']} subscribers, {X['n']} videos, {sum(v['views'] for v in V):,} views, {sum(v['likes'] or 0 for v in V)} likes, {sum(v['comments'] or 0 for v in V)} comments")
-    past = [r for r in L if (T - when(r['t'])).total_seconds() > 20 * 3600]
-    if past: r = past[-1]; g = sum(v['views'] for v in V) - sum(x[0] for x in r['v'].values()); h = (T - when(r['t'])).total_seconds() / 3600; p(f"In the last {h:.0f} hours: {g:+,} views, {X['subs'] - r['subs']:+} subscribers")
+    for k in (4.5, 20):   # only videos that are still up are compared: on 29 Dec 13 deleted ones turned +47 into -1
+        past = [r for r in L if (T - when(r['t'])).total_seconds() > k * 3600]
+        if past: r = past[-1]; g = sum(v['views'] - r['v'].get(v['id'], [0])[0] for v in V); h = (T - when(r['t'])).total_seconds() / 3600; p(f"In the last {h:.0f} hours: {g:+,} views on the videos that are up now, {X['subs'] - r['subs']:+} subscribers")
+    up = {v['id'] for v in V}; gone = [(s, x.get('kind') or 'short') for s, x in J(H + '/posted.json', {}).items() if x.get('id') and x['status'] == 'posted' and (T - when(x.get('public') or x['at'])).total_seconds() > 7200 and x['id'] not in up]
+    if gone: p(f"Posted once, not public any more ({len(gone)}; never upload them again): " + ', '.join(f'{s} ({k})' for s, k in gone))
     p('\n| Up for | Kind | s | Views | 3 h | 24 h | 48 h | Likes | Comments | Voice | Title |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |')
     for v in sorted(V, key=lambda v: v['published'], reverse=True)[:40]:
         b = when(v['published']); a = age(v); q = Q.get(v['slug'] or '', {}); n = [at_age(L, v['id'], b, h) for h in (3, 24, 48)]

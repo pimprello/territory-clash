@@ -84,6 +84,7 @@ Look at every `layers_*.jpg` before a film goes into the library; found in the d
 - **H5.** Two solid things never go through each other (the drumsticks crossed like one piece). They meet, stop and bounce.
 - **H6.** No holes: the background is closed behind every gap (the yellow block between the houses at 12 s).
 - **H7.** A caption never covers feet that dance, hands that do something, or a small person. Move the action up, not the caption down.
+- **H8.** Signs and answers (STAY, RUN) keep their own free sky for the whole shot. When something rises or drives into them, the sign leaves first (the hotel, 48.6 s: both signs lay on the guests' faces).
 
 ## I. More real, still paper (Rellz, 29 Dec)
 
@@ -93,6 +94,8 @@ The paper look and the faces of the characters stay. What gets more real is ever
 - **I2.** Size: a candle is as big as a hand, a door is a head higher than a person, a loaf fits under an arm. Giants only when the story needs one.
 - **I3.** One light a scene. Everything is lit from there and every shadow falls away from it and has the shape of the thing that throws it. Darker where things touch the ground.
 - **I4.** The right things of that year and place: clothes, hats, tools, houses, looked up, not guessed. No peaked caps before 1800.
+  Found on 29 Dec: fir trees on a jungle coast (warship, 2.6 and 25 s), timbered houses from the Alps and tower blocks in the Chicago of 1855 (hotel, 11 to 19 and 25 s). A background from the library is only right when place AND century fit.
+- **I4b.** A costume belongs to one film. The girl with the stamps (1914) wears the same white bonnet with the blue band as the dancing woman of 1518, in the film and on the thumbnail, two days apart: it looks like the same video again.
 - **I5.** Real stuff behaves like itself: water moves, metal shines, smoke rises, breath shows in the cold, mud sticks.
 - **I6.** Once a film, close to the end, the real thing itself, drawn as exactly as we can after the original: the beard coin, the ship under its trees, the stamps on the coat. A small sign says REAL. People stay because it is true, so show them. Only things that still exist or were photographed; never a guess.
 - **I7.** The sound of the place under the voice: cobbles, wood, crowd, wind. Quiet.
@@ -131,6 +134,7 @@ Three to five shots a film, not all of them, and never the same one two films ru
 - **M2.** Hear it before you see it: the sound of the next scene starts up to half a second early.
 - **M3.** Whose ears? Dull inside a helmet, under water, behind a door; wide open when we step out.
 - **M4.** Silence is the strongest effect: everything out for 0.4 seconds before the biggest line. Once.
+  Measured on 29 Dec: not one of the five finished films had it, the music or the place always ran on. `watch.py` now looks for it (0.35 s, 16 dB under the rest).
 - **M5.** A second voice makes people listen up, again and again; jingles and effects wear off when they repeat. So one line a film, one that somebody in the story says, comes from that person, with a voice clearly higher or lower than hers.
 - **M6.** No sound without a reason: music and effects that had nothing to do with the matter made people understand and remember less. If a sound can't be named in one word ("razor", "wheels"), it goes. Under a line with a key word the music goes down.
 

@@ -2,6 +2,7 @@
 
 Newest on top: date, what was in the way, what is different now.
 
+- 2026-12-29, 15:55: "listen for one real silence" was a rule nobody can follow by looking at pictures. `watch.py` measures it now (M4): none of the five finished films had one. The report said "-1 views" because 13 videos were deleted that day; it now compares only videos that are still up, also since the last round, and lists what is gone.
 - 2026-12-29, 15:35: first real numbers from YouTube Studio: about half swipe away. The opening gets its own rule (A0). Research on stories, attention and sound read and turned into parts K, L and M, each with its source and its weak spot. Every script carries one sound idea and one picture idea.
 - 2026-12-29, 12:15: three rounds a day now (Rellz). Overlaps were missed because one small picture a second can't show them: `layers.py` makes three big ones of every shot, and `watch.py` measures whether captions run under YouTube's buttons. In the first film I looked at that way there were seven faults that two reviewers had not seen.
 - 2026-12-29, 11:00: the generator had been silent for twelve hours (its chat was at a usage limit) and no film for tomorrow existed, but every tool said "stuck: none". `manage.py state` now starts with its last sign and the number of films ready, and warns.
