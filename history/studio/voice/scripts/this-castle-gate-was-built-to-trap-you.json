@@ -1,0 +1,123 @@
+{
+ "slug": "this-castle-gate-was-built-to-trap-you",
+ "title": "This Castle Gate Was Built to Trap You",
+ "ending": "loop",
+ "rank": 25,
+ "sound_idea": "Your own breath inside the helmet, and a chain. Every new door makes the breath shorter and the chain nearer. At the corner the breath stops, and for half a second there is only one drop of water.",
+ "film_idea": "The whole trap is seen through the slit of your own helmet, with your own hands. Only once the camera leaves you: the gate is cut open like a cake, and you see yourself, very small, in the first of eleven boxes.",
+ "sources": [
+  "https://castlewales.com/caernarf.html",
+  "https://www.worldhistory.org/Caernarfon_Castle/",
+  "https://voicemap.me/tour/caernarfon/caernarfon-and-its-castle-an-exploration-of-a-world-heritage-town/sites/kings-gate"
+ ],
+ "lines": [
+  {
+   "say": "You run into this castle. That was a mistake!",
+   "act": "shock",
+   "hit": [
+    "into",
+    "mistake"
+   ]
+  },
+  {
+   "say": "Because this gate was built to stop you. How?",
+   "act": "whisper",
+   "hit": [
+    "stop",
+    "How"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Behind you, the bridge goes up. You cannot go back",
+   "act": "dread",
+   "hit": [
+    "bridge",
+    "back"
+   ]
+  },
+  {
+   "say": "In front of you, an iron gate falls. Behind you, another. You are in a box!",
+   "act": "chase",
+   "hit": [
+    "falls",
+    "box"
+   ]
+  },
+  {
+   "say": "You look up. There are holes in the ceiling. And somebody looks down at you",
+   "act": "whisper",
+   "hit": [
+    "up",
+    "holes"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Stones! Hot sand! Right down your neck!",
+   "act": "shock",
+   "hit": [
+    "Stones",
+    "neck"
+   ]
+  },
+  {
+   "say": "You jump to the wall. But the wall has slits. Behind every slit, there is an arrow",
+   "act": "chase",
+   "hit": [
+    "wall",
+    "arrow"
+   ]
+  },
+  {
+   "say": "You break down a door. Behind it, there is another door. And another one!",
+   "act": "laugh",
+   "hit": [
+    "door",
+    "another"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Then the way turns a corner. Now your shield is on the wrong side",
+   "act": "dread",
+   "hit": [
+    "corner",
+    "wrong"
+   ],
+   "pause": 0.55
+  },
+  {
+   "say": "That was the plan: five doors. Six iron gates. And one more bridge!",
+   "act": "reveal",
+   "hit": [
+    "Five",
+    "bridge"
+   ]
+  },
+  {
+   "say": "This gate is real. It stands in Wales. And you can walk through it today",
+   "act": "warm",
+   "hit": [
+    "real",
+    "today"
+   ]
+  },
+  {
+   "say": "Why so many doors? Because one day, an army just walked in. On the side that had no wall yet",
+   "act": "reveal",
+   "hit": [
+    "why",
+    "no"
+   ]
+  },
+  {
+   "say": "So the king built a wall. And he built this gate. And then he waited",
+   "act": "whisper",
+   "hit": [
+    "gate",
+    "waited"
+   ]
+  }
+ ]
+}

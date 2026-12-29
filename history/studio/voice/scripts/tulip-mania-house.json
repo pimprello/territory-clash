@@ -1,0 +1,305 @@
+{
+ "slug": "tulip-mania-house",
+ "title": "One Flower Cost More Than a House",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "This sailor is eating a house!",
+   "act": "shock",
+   "hit": [
+    "house"
+   ]
+  },
+  {
+   "say": "Well, he thinks that it is an onion. But it is a tulip. And this tulip costs as much as a grand house in Amsterdam.",
+   "act": "laugh",
+   "hit": [
+    "onion",
+    "tulip",
+    "house"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "So who pays a house for a flower? And is this story even true?",
+   "act": "whisper",
+   "hit": [
+    "house",
+    "true"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "More than four hundred years ago, a new flower came to Holland. From gardens far away, in the land of the Turks.",
+   "act": "warm",
+   "hit": [
+    "new",
+    "Turks"
+   ]
+  },
+  {
+   "say": "It was called the tulip. And nobody there had ever seen such colours.",
+   "act": "reveal",
+   "hit": [
+    "tulip",
+    "colours"
+   ]
+  },
+  {
+   "say": "Rich people put it in their gardens, and showed it to all their friends. Like a fast car today.",
+   "act": "laugh",
+   "hit": [
+    "Rich",
+    "car"
+   ]
+  },
+  {
+   "say": "But the best tulips were not red, or yellow. They had stripes. Like flames.",
+   "act": "whisper",
+   "hit": [
+    "stripes",
+    "flames"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "And nobody knew how to make them.",
+   "act": "whisper",
+   "hit": [
+    "nobody",
+    "make"
+   ]
+  },
+  {
+   "say": "One year, a tulip was red. And the next year, it was full of flames!",
+   "act": "shock",
+   "hit": [
+    "red",
+    "flames"
+   ]
+  },
+  {
+   "say": "It looked like magic. But it was something else.",
+   "act": "dread",
+   "hit": [
+    "magic",
+    "else"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "The flower was sick.",
+   "act": "reveal",
+   "hit": [
+    "sick"
+   ]
+  },
+  {
+   "say": "A virus painted those stripes. And it made the flower weak. So there were never enough of them.",
+   "act": "plain",
+   "hit": [
+    "virus",
+    "weak",
+    "never"
+   ]
+  },
+  {
+   "say": "And the most beautiful one of all was called Semper Augustus.",
+   "act": "warm",
+   "hit": [
+    "beautiful",
+    "Augustus"
+   ]
+  },
+  {
+   "say": "Somebody wanted ten thousand guilders for one single bulb. For that money, you could buy a grand house in Amsterdam!",
+   "act": "shock",
+   "hit": [
+    "ten",
+    "house"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "So more and more people wanted to get rich with tulips.",
+   "act": "chase",
+   "hit": [
+    "rich"
+   ]
+  },
+  {
+   "say": "They met in taverns, with beer and wine. And they bought flowers that were still under the ground.",
+   "act": "whisper",
+   "hit": [
+    "taverns",
+    "under"
+   ]
+  },
+  {
+   "say": "You did not get a flower. You got a piece of paper.",
+   "act": "laugh",
+   "hit": [
+    "flower",
+    "paper"
+   ]
+  },
+  {
+   "say": "Then you sold that paper to somebody else. For more!",
+   "act": "chase",
+   "hit": [
+    "sold",
+    "more"
+   ]
+  },
+  {
+   "say": "And he sold it again. For even more!",
+   "act": "chase",
+   "hit": [
+    "again",
+    "even"
+   ]
+  },
+  {
+   "say": "The Dutch had a name for this. The wind trade. Because they were selling nothing but air.",
+   "act": "laugh",
+   "hit": [
+    "wind",
+    "air"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Then came a day in February. In a tavern in Haarlem, a man was selling tulip bulbs.",
+   "act": "dread",
+   "hit": [
+    "February",
+    "selling"
+   ]
+  },
+  {
+   "say": "Who wants them? Nobody said a word.",
+   "act": "whisper",
+   "hit": [
+    "Who",
+    "Nobody"
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "So he made them cheaper. And cheaper. Still nobody.",
+   "act": "dread",
+   "hit": [
+    "cheaper",
+    "Still"
+   ]
+  },
+  {
+   "say": "And suddenly, everybody wanted to sell! And nobody wanted to pay.",
+   "act": "chase",
+   "hit": [
+    "sell",
+    "nobody"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "And now comes the part that everybody knows. The whole country was ruined! People lost everything!",
+   "act": "chase",
+   "hit": [
+    "ruined",
+    "everything"
+   ]
+  },
+  {
+   "say": "And that hungry sailor went to prison. For his breakfast!",
+   "act": "laugh",
+   "hit": [
+    "prison",
+    "breakfast"
+   ]
+  },
+  {
+   "say": "A writer from Scotland put it all in a famous book. Two hundred years later.",
+   "act": "plain",
+   "hit": [
+    "famous",
+    "later"
+   ]
+  },
+  {
+   "say": "But then a historian looked at the real old papers. And do you know how many ruined people she found?",
+   "act": "whisper",
+   "hit": [
+    "real",
+    "many"
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "Nobody. She could not find one person who went broke.",
+   "act": "reveal",
+   "hit": [
+    "Nobody",
+    "one"
+   ]
+  },
+  {
+   "say": "And the sailor? Just a story.",
+   "act": "laugh",
+   "hit": [
+    "sailor",
+    "story"
+   ]
+  },
+  {
+   "say": "So who told all those stories? Angry people, who thought that loving money was a sin.",
+   "act": "plain",
+   "hit": [
+    "who",
+    "sin"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "But the price was real. So why would anybody pay a house for a flower?",
+   "act": "whisper",
+   "hit": [
+    "real",
+    "why"
+   ]
+  },
+  {
+   "say": "Because it was rare. Because everybody wanted one. And because they thought that the next man would pay even more.",
+   "act": "reveal",
+   "hit": [
+    "rare",
+    "next",
+    "more"
+   ]
+  },
+  {
+   "say": "And that beautiful flower? Nobody can buy it today. It is gone for ever.",
+   "act": "sad",
+   "hit": [
+    "today",
+    "gone"
+   ]
+  },
+  {
+   "say": "The virus that made it so beautiful also killed it.",
+   "act": "sad",
+   "hit": [
+    "beautiful",
+    "killed"
+   ]
+  },
+  {
+   "say": "So, what is the most money that you would pay for a flower?",
+   "act": "disbelief",
+   "hit": [
+    "most",
+    "you"
+   ]
+  }
+ ]
+}

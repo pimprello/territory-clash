@@ -6,11 +6,11 @@ Two sources for every claim before a word is written; where a story is only told
 | | Story | Kind | The picture on frame 1 | Careful |
 | --- | --- | --- | --- | --- |
 | [written] | **He Stole an Army's Ship by Wearing the Captain's Hat** (Robert Smalls, Charleston 1862) | true story, N1 | a straw hat from behind, a huge dark fort | slavery is told seriously |
-| [ ] | **The Women Who Carried Their Husbands Out of a Castle** (Weinsberg 1140: they may take what they can carry) | true story, N1 | a woman with a knight on her back walks past an army | told by a chronicle: say so |
-| [ ] | **He Invented 27 Spies and Got Paid for All of Them** (Juan Pujol, "Garbo", 1944; medals from both sides) | true story, N1 | one man at a desk, 27 coats on hangers | numbers from the released files |
+| [written] | **The Women Who Carried Their Husbands Out of a Castle** (Weinsberg 1140: they may take what they can carry) | true story, N1 | a woman with a knight on her back walks past an army | told by a chronicle: say so |
+| [written] | **He Invented 27 Spies and Got Paid for All of Them** (Juan Pujol, "Garbo", 1944; medals from both sides) | true story, N1 | one man at a desk, 27 coats on hangers | numbers from the released files |
 | [ ] | **The Doctor Who Faked an Epidemic to Save a Village** (Eugene Lazowski, Poland) | true story, N1 | soldiers afraid of a healthy village | how many he saved is disputed: say so, no jokes |
 | [ ] | **The Princess Who Took a Hundred Horses From Every Man She Beat** (Khutulun) | true story, N1 | a wrestler, a line of men, a sea of horses | Marco Polo tells it: say so |
-| [ ] | **How a Castle Tries to Kill You at the Door** (bridge, gate, murder holes, the second gate) | How | through your own helmet: the gate falls behind you | no clockwise-stairs myth |
+| [written] | **How a Castle Tries to Kill You at the Door** (bridge, gate, murder holes, the second gate) | How | through your own helmet: the gate falls behind you | no clockwise-stairs myth |
 | [ ] | **How to Move a 60-Ton Statue: Pour Water** (the painting in Djehutihotep's tomb, the wet sand test of 2014) | How | a colossal statue on a sledge, one man pouring water | the test was small, say what it showed |
 | [ ] | **How Romans Got Their Clothes Clean** (jars of pee in the street, and an emperor who taxed it) | How | a giant jar, a queue of men | the tax: Suetonius and Dio |
 | [ ] | **How Romans Stood on Dry Ground in the Middle of a River** (a ring of wooden posts, clay, and the water scooped out, to build a bridge) | How | a river with a dry hole in it, a man in sandals at the bottom looking up at a fish | Vitruvius describes it; say how sure we are for each bridge |
@@ -20,8 +20,8 @@ Two sources for every claim before a word is written; where a story is only told
 | [ ] | **They Threw Three Men Out of a Window and Started a 30-Year War** (Prague, 1618) | true story | three men in the air | they lived; the dung heap is a story |
 | [ ] | **Why Britain Lost Eleven Days in One Night** (1752, from 2 to 14 September) | Why | a man falls asleep, the calendar eats itself | the "give us our eleven days" riots are a myth |
 | [ ] | **The King Who Thought He Was Made of Glass** (Charles VI of France) | true story | a king wrapped in cushions, a crack running over his hand | an illness: kind, not mocking |
-| [ ] | **How Carrots Hid a Secret Weapon** (Britain, 1940, radar and the pilot who "ate carrots") | How | a carrot with a pilot's goggles | |
-| [ ] | **The War That Started Because of a Pig** (San Juan Island, 1859; the pig was the only one who died) | true story | a pig eating a potato, two armies behind it | |
+| [written] | **How Carrots Hid a Secret Weapon** (Britain, 1940, radar and the pilot who "ate carrots") | How | a carrot with a pilot's goggles | |
+| [written] | **The War That Started Because of a Pig** (San Juan Island, 1859; the pig was the only one who died) | true story | a pig eating a potato, two armies behind it | |
 | [ ] | **How Paris Built a Fake Paris** (1918, lamps and wooden trains to fool the bombers) | How | half a city made of planks and canvas | only partly built, the war ended first |
 | [ ] | **The Smell That Closed Parliament** (London, summer 1858) | true story | curtains dripping, lords holding their noses | |
 | [ ] | **They Took Rats to Court. The Rats Did Not Come** (Autun, France, about 1510) | true story | an empty chair in court with a tiny hat | told by later writers: say so |

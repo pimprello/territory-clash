@@ -1,0 +1,130 @@
+{
+ "slug": "they-carried-their-husbands-past-an-army",
+ "title": "They Carried Their Husbands Past an Entire Army",
+ "ending": "comments",
+ "rank": 23,
+ "sound_idea": "One heavy step in the snow, with a creak of leather under the weight. First one pair of feet, then three, then a hundred, until the women sound like an army. When the king has to answer, every step stops.",
+ "film_idea": "We stand among the soldiers and see it from below their helmets: the black gate, one light, one bent woman with a man on her back. At the end the camera rises, and the line of women goes down the white hill like an army.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Siege_of_Weinsberg",
+  "https://sites.pitt.edu/~dash/legend493.html",
+  "https://www.zum.de/Faecher/G/BW/Landeskunde/schwaben/staedte/weinsberg/burg_weinsberg.pdf"
+ ],
+ "lines": [
+  {
+   "say": "She carries her husband past a whole army!",
+   "act": "shock",
+   "hit": [
+    "husband",
+    "army"
+   ]
+  },
+  {
+   "say": "And the army is not allowed to stop her. Why?",
+   "act": "whisper",
+   "hit": [
+    "not",
+    "Why"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "A king wants this castle. The friends who came to help it are beaten",
+   "act": "dread",
+   "hit": [
+    "wants",
+    "beaten"
+   ]
+  },
+  {
+   "say": "The men are his prisoners now. But the women are free to go",
+   "act": "warm",
+   "hit": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "say": "They may take whatever they can carry on their shoulders",
+   "act": "reveal",
+   "hit": [
+    "whatever",
+    "shoulders"
+   ]
+  },
+  {
+   "say": "He waits for pots, and pillows, and a bit of silver",
+   "act": "warm",
+   "hit": [
+    "pots",
+    "silver"
+   ]
+  },
+  {
+   "say": "The gate opens. The first woman comes out. With her husband on her back!",
+   "act": "reveal",
+   "hit": [
+    "gate",
+    "back"
+   ]
+  },
+  {
+   "say": "Then the next one. And the next one! The whole castle walks out on the women's backs",
+   "act": "chase",
+   "hit": [
+    "next",
+    "walks"
+   ]
+  },
+  {
+   "say": "That is not fair! shouts the king's brother. Stop them!",
+   "act": "shock",
+   "hit": [
+    "fair",
+    "stop"
+   ]
+  },
+  {
+   "say": "Now the king has to choose. His prisoners, or his promise?",
+   "act": "dread",
+   "hit": [
+    "prisoners",
+    "promise"
+   ],
+   "pause": 0.55
+  },
+  {
+   "say": "And the king laughs. A king, he says, does not break his word",
+   "act": "laugh",
+   "hit": [
+    "laughs",
+    "word"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "A book wrote it down 30 years later. So nobody can be sure of every word",
+   "act": "whisper",
+   "hit": [
+    "later",
+    "sure"
+   ]
+  },
+  {
+   "say": "But the castle is still there. Its name means: loyal wives",
+   "act": "warm",
+   "hit": [
+    "castle",
+    "Loyal"
+   ]
+  },
+  {
+   "say": "You can carry one thing out. What is it? Type your answer in the comments!",
+   "act": "whisper",
+   "hit": [
+    "one",
+    "what"
+   ]
+  }
+ ]
+}
