@@ -1,0 +1,271 @@
+{
+ "slug": "pompeii-18-hours",
+ "title": "They Had 18 Hours to Leave Pompeii",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "They had eighteen hours to run. Two thousand people stayed.",
+   "act": "shock",
+   "hit": [
+    "eighteen",
+    "stayed"
+   ]
+  },
+  {
+   "say": "By the next morning, their whole city was gone.",
+   "act": "sad",
+   "hit": [
+    "gone"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "So why did they not run? The answer is one missing word.",
+   "act": "whisper",
+   "hit": [
+    "why",
+    "word"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "This is Pompeii. A busy Roman city, with more than ten thousand people.",
+   "act": "warm",
+   "hit": [
+    "Pompeii"
+   ]
+  },
+  {
+   "say": "There were bakers, and bars, and dogs in the street. And behind the houses stood a big, green mountain.",
+   "act": "plain",
+   "hit": [
+    "bakers",
+    "mountain"
+   ]
+  },
+  {
+   "say": "People loved that mountain. The best grapes grew there.",
+   "act": "warm",
+   "hit": [
+    "loved"
+   ]
+  },
+  {
+   "say": "Seventeen years before, the ground had shaken so hard that houses fell down.",
+   "act": "dread",
+   "hit": [
+    "fell"
+   ]
+  },
+  {
+   "say": "So when it shook again, most people were not afraid. The ground did that sometimes.",
+   "act": "whisper",
+   "hit": [
+    "again",
+    "sometimes"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Then, one day, at lunchtime, the mountain exploded!",
+   "act": "shock",
+   "hit": [
+    "exploded"
+   ]
+  },
+  {
+   "say": "A giant cloud shot up into the sky. A young man across the bay saw it. He said that it looked like a tree.",
+   "act": "reveal",
+   "hit": [
+    "tree"
+   ]
+  },
+  {
+   "say": "And then the sky over Pompeii went dark. And it started to rain stones.",
+   "act": "dread",
+   "hit": [
+    "dark",
+    "stones"
+   ]
+  },
+  {
+   "say": "They were small, and light, and full of holes. So some people ran. And some people waited inside, until it was over.",
+   "act": "whisper",
+   "hit": [
+    "ran",
+    "waited"
+   ]
+  },
+  {
+   "say": "But it was not over. One hour. Five hours. Ten hours.",
+   "act": "dread",
+   "hit": [
+    "not"
+   ]
+  },
+  {
+   "say": "The stones piled up, higher and higher. And the roofs began to fall in.",
+   "act": "chase",
+   "hit": [
+    "higher"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Across the bay, an admiral saw the cloud, too. His name was Pliny. And he did something that almost nobody does.",
+   "act": "whisper",
+   "hit": [
+    "nobody"
+   ]
+  },
+  {
+   "say": "He took his ships, and he sailed straight towards it.",
+   "act": "reveal",
+   "hit": [
+    "towards"
+   ]
+  },
+  {
+   "say": "He wanted to save people. Hot ash fell on the ships. And he did not turn around.",
+   "act": "chase",
+   "hit": [
+    "save",
+    "not"
+   ]
+  },
+  {
+   "say": "On the beach, they tied pillows on their heads, because of the falling stones.",
+   "act": "disbelief",
+   "hit": [
+    "pillows"
+   ]
+  },
+  {
+   "say": "Pliny never came home. But his nephew wrote it all down. That is how we know.",
+   "act": "sad",
+   "hit": [
+    "never"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Then came the morning. And the giant cloud fell down.",
+   "act": "dread",
+   "hit": [
+    "morning",
+    "fell"
+   ]
+  },
+  {
+   "say": "It raced down the mountain, hotter than an oven. Nobody could outrun it.",
+   "act": "chase",
+   "hit": [
+    "Nobody"
+   ]
+  },
+  {
+   "say": "And then, it was quiet.",
+   "act": "whisper",
+   "hit": [
+    "quiet"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "So why did they not run? Because nobody could tell them what was coming.",
+   "act": "disbelief",
+   "hit": [
+    "why",
+    "nobody"
+   ]
+  },
+  {
+   "say": "Today, we have a word for that mountain. Volcano.",
+   "act": "reveal",
+   "hit": [
+    "Volcano"
+   ]
+  },
+  {
+   "say": "The Romans had no word for it. The mountain had been asleep for hundreds of years.",
+   "act": "whisper",
+   "hit": [
+    "no"
+   ]
+  },
+  {
+   "say": "They thought that it was just a mountain.",
+   "act": "sad",
+   "hit": [
+    "just"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "But wait. Let us count again. More than ten thousand people lived there. And about two thousand died.",
+   "act": "reveal",
+   "hit": [
+    "wait"
+   ]
+  },
+  {
+   "say": "So where is everybody else?",
+   "act": "whisper",
+   "hit": [
+    "everybody"
+   ]
+  },
+  {
+   "say": "The horses are missing. The carts are missing. The boats are missing. And so is the money!",
+   "act": "disbelief",
+   "hit": [
+    "money"
+   ]
+  },
+  {
+   "say": "So a historian went looking for their names. In other cities, on old stones.",
+   "act": "whisper",
+   "hit": [
+    "names",
+    "stones"
+   ]
+  },
+  {
+   "say": "And he found them! More than two hundred of them.",
+   "act": "shock",
+   "hit": [
+    "found"
+   ]
+  },
+  {
+   "say": "One man had sold fish sauce in Pompeii. He opened a new shop, in a new city.",
+   "act": "warm",
+   "hit": [
+    "sauce",
+    "new"
+   ]
+  },
+  {
+   "say": "Then he had a baby boy. And he named him after the city that took them in.",
+   "act": "plain",
+   "hit": [
+    "baby",
+    "named"
+   ]
+  },
+  {
+   "say": "So most of the people of Pompeii did run. They did not know what it was. They just did not wait to find out.",
+   "act": "reveal",
+   "hit": [
+    "did"
+   ]
+  },
+  {
+   "say": "So how much time did they really have?",
+   "act": "whisper",
+   "hit": [
+    "really"
+   ]
+  }
+ ]
+}
