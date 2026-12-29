@@ -14,7 +14,11 @@ Status: **new** = in force, not proven on our channel yet. **works** / **dropped
 
 - The newest Shorts of the 32 channels we follow: titles with How or Why reached 5 times their channel's usual views in 71 of 424 (17%), the rest in 82 of 693 (12%). A small lead, not a law. The biggest on small channels show how one physical thing works (a wolf trap, a castle wall, a Roman camp).
 
+**YouTube Studio, 22 to 28 Dec (from Rellz):** all Shorts of the channel together: 24.5% stayed, 75.5% swiped away. Day by day (read off the curve) the old game had about 14 to 20%, the history Shorts 28% on 26 Dec, 45% on the 27th, 47% on the 28th. Other people's figures: the best Shorts keep 70 to 90%, under 60% rarely does well (5,400 Shorts, 2023; YouTube itself names no number). And on 28 Dec all Shorts together had only about 40 views. So both are true: we are hardly shown, AND half of those who do see us swipe. The opening is the first thing to mend. Goal: 60%, then 70%.
+
 ## A. The first second
+
+- **A0 (new).** The first second is the only one that decides. Three openings are drawn for every film and shown to the Viewer as pictures without words; the one that makes him ask something wins. A calm wide view with somebody looking at something is not an opening: put the camera where it is dangerous, too big or too close, and let it move at once, with a sound that doesn't fit the picture.
 
 - **A1 (new).** Open on the strangest picture in the story, already moving, filling the frame: the meteor hitting, the hand holding the dagger, the nose with no beard. Never a person standing still and looking at us. A stranger with the sound off can say what is going on.
 - **A2 (new).** The first sentence is the odd thing itself, 10 words at most, finished by 3.0 seconds. No date, no name nobody knows, no "In 1925".
@@ -99,6 +103,37 @@ The paper look and the faces of the characters stay. What gets more real is ever
 - Still, a reason to come back costs nothing: **J1.** films with a loop ending carry a small paper sign in the top third for the last 2 to 3 seconds: NEXT: and the next strange story in at most five words (NEXT: THE GIRL SENT BY POST). Never spoken, never over a face, no extra second, and only a story whose film comes next. **J2.** The same narrator, the paper look and the hidden fox in every film: whoever sees three knows the channel. **J3.** Never "like and subscribe".
 - Check on 11 January: subscribers per 1,000 views against 0.75, the middle of those channels.
 
+## K. How to tell it: what research says (29 Dec)
+
+Read as hints, not laws: nearly all of it was measured on films, articles and radio, not on Shorts, and most effects are small. What our own numbers say wins.
+
+- **K1.** *Stay with one thing first, speed up later.* In about 42,000 films and 10,578 TV episodes those were liked better whose neighbouring passages were close together at the start and far apart at the end (a link, not a proof). So: until about second 12 one person, one place, one question, seen from new sides; new places and turns come faster and faster after that. A new picture every 2 seconds is still right, a new subject every 2 seconds is not.
+- **K2.** *Let them guess.* We are most curious when we half know something, and more so when we have possible answers in mind. So give two answers before the true one and let them fall (Poison? A curse?), the first by second 10.
+- **K3.** *Worry holds, sadness lets go.* The same article was read to the end by 80% when it was worded anxiously, 71% angrily, 52% sadly. So say what may still go wrong, not what was lost. At most one sad line a film.
+- **K4.** *Show the danger before the hero sees it.* While suspense rises the brain narrows to the middle of the picture. So the danger is seen early, in the middle, and the way out late.
+- **K5.** *Wonder, worry and anger get passed on, sadness does not* (about 7,000 newspaper articles). The last picture is one you want to show somebody.
+- **K6.** *Three faces, not ten.* In an animated film with one to ten close-ups people thought most about what the character feels with three. So three frame-filling faces of the MAIN person, at the turns. The other close shots are hands and things.
+- **K7.** No fixed three-act form: across 40,000 stories, sticking to the usual form had nothing to do with being popular.
+
+## L. Cinema, sometimes (Rellz, 29 Dec)
+
+Three to five shots a film, not all of them, and never the same one two films running. The first shot is one of them. It stays paper: light, lens and camera change, not the drawing.
+
+- **L1.** Light tells the story: one lamp in the dark, light from behind through smoke, a gate that opens and lets the light in, long shadows that arrive before the person.
+- **L2.** The camera has a place: a child's height, the bottom of a boat, over a shoulder, behind a keyhole. Low makes things mighty, high makes people small.
+- **L3.** Depth: something dark and out of focus in front, the story behind it, haze far away. Focus moves once from one to the other.
+- **L4.** One move with a reason: slowly closer while something dawns on somebody, slowly up to show how big it is. Otherwise the camera stands.
+- **L5.** Once a film a wide picture that is held for up to 3 seconds and in which something tiny moves. It is the pause.
+
+## M. Sounds that mean something (Rellz, 29 Dec)
+
+- **M1.** Every film has ONE sound idea, written in the script (`sound_idea`): a sound that is part of the story, comes back and changes (a ship engine under birdsong; a murmur that grows into a roar). `film_idea` is the same for the pictures. `voice/check.py` asks for both.
+- **M2.** Hear it before you see it: the sound of the next scene starts up to half a second early.
+- **M3.** Whose ears? Dull inside a helmet, under water, behind a door; wide open when we step out.
+- **M4.** Silence is the strongest effect: everything out for 0.4 seconds before the biggest line. Once.
+- **M5.** A second voice makes people listen up, again and again; jingles and effects wear off when they repeat. So one line a film, one that somebody in the story says, comes from that person, with a voice clearly higher or lower than hers.
+- **M6.** No sound without a reason: music and effects that had nothing to do with the matter made people understand and remember less. If a sound can't be named in one word ("razor", "wheels"), it goes. Under a line with a key word the music goes down.
+
 ## Tests
 
 One line per change, so that we learn from every video. `check` is the day the manager decides.
@@ -120,6 +155,15 @@ It is one test, because it all starts with the same video. What the decision mea
 
 ## Sources
 
+- K1: Laurino Dos Santos and Berger, The Speed of Stories: https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Speed-of-Stories-1.pdf ; Toubia, Berger, Eliashberg 2021: https://pmc.ncbi.nlm.nih.gov/articles/PMC8256009/
+- K2: https://journalofcognition.org/articles/10.5334/joc.501 ; https://www.psy.ox.ac.uk/publication/2440158
+- K3: Berger and others, what holds attention (35,448 articles, two experiments): https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/main-paper.pdf
+- K4: Bezdek and others 2015: https://control.gatech.edu/wp-content/uploads/pubs/Bezdek-et-al-2015-Neuroscience.pdf
+- K5: Berger and Milkman 2012: https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf
+- K6: Balint, Blessing, Rooney 2020 (495 people; earlier studies differ on which faces work): https://opus.bibliothek.uni-augsburg.de/opus4/files/83435/1-s2.0-S0304422X20302175-main.pdf
+- K7: Boyd, Blackburn, Pennebaker 2020: https://pmc.ncbi.nlm.nih.gov/articles/PMC7413736
+- M5: Potter and others 2018: https://journalofcognition.org/articles/10.5334/joc.43 (abstract only) ; M6: Moreno and Mayer 2000: https://tecfa.unige.ch/tecfa/teaching/methodo/Moreno_Mayer00.pdf ; fitting sounds neither helped nor harmed in a smaller study (Curran 2012)
+- Stayed to watch, what is good: https://www.shortimize.com/blog/youtube-shorts-retention-rate
 - YouTube, spam rules (mass production with AI): https://support.google.com/youtube/answer/2801973
 - YouTube, performance questions (growth does not depend on the time between uploads): https://support.google.com/youtube/answer/141805
 - 18,148 Shorts, time between uploads (less than 1 hour apart did worst, 12 to 48 hours better on most channels): https://www.overseeros.com/blog/how-long-to-wait-between-youtube-shorts

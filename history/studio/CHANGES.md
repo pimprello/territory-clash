@@ -2,6 +2,7 @@
 
 Newest on top: date, what was in the way, what is different now.
 
+- 2026-12-29, 15:35: first real numbers from YouTube Studio: about half swipe away. The opening gets its own rule (A0). Research on stories, attention and sound read and turned into parts K, L and M, each with its source and its weak spot. Every script carries one sound idea and one picture idea.
 - 2026-12-29, 12:15: three rounds a day now (Rellz). Overlaps were missed because one small picture a second can't show them: `layers.py` makes three big ones of every shot, and `watch.py` measures whether captions run under YouTube's buttons. In the first film I looked at that way there were seven faults that two reviewers had not seen.
 - 2026-12-29, 11:00: the generator had been silent for twelve hours (its chat was at a usage limit) and no film for tomorrow existed, but every tool said "stuck: none". `manage.py state` now starts with its last sign and the number of films ready, and warns.
 - 2026-12-28, 22:00: whether a recording still has the words of its script had to be compared by hand. `manage.py state` does it now, and prints the first line next to the last two, so that an ending that doesn't answer its opening is seen (playbook C3).
