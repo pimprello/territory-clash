@@ -1052,31 +1052,6 @@
   "voice": "laila2"
  },
  {
-  "slug": "warship-dressed-as-an-island",
-  "kind": "short",
-  "title": "How One Slow Warship Hid From a Whole Navy 🏝️",
-  "description": "1942. One small, slow warship has to get past a whole enemy navy. So the crew does something very strange. How do you hide a ship in the middle of the sea?\n\nSources:\nhttps://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)\nhttps://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen\nhttps://www.wearethemighty.com/mighty-history/warship-pretended-to-be-an-island.md\nhttps://arhv.sea.museum/en/objects/147219/abraham-crijnssen\nhttps://seapower.navy.gov.au/node/214\nhttps://tracesofwar.com/articles/2728/Escape-of-Hr-Ms-Abraham-Crijnssen.htm\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#ww2 #navy #camouflage #weirdhistory #historyshorts",
-  "tags": [
-   "abraham crijnssen",
-   "warship island",
-   "ww2 navy",
-   "camouflage",
-   "dutch navy",
-   "java sea",
-   "ship disguised as island",
-   "ww2 stories",
-   "weird history",
-   "history facts",
-   "history",
-   "animated history",
-   "my history animated",
-   "history shorts"
-  ],
-  "bytes": 62843148,
-  "rank": 11,
-  "voice": "laila2"
- },
- {
   "slug": "how-parents-posted-their-children",
   "kind": "short",
   "title": "Why These Parents Put Stamps on Their Daughter 📮",
@@ -1148,6 +1123,31 @@
   ],
   "bytes": 65634158,
   "rank": 13,
+  "voice": "laila2"
+ },
+ {
+  "slug": "warship-dressed-as-an-island",
+  "kind": "short",
+  "title": "How One Slow Warship Hid From a Whole Navy 🏝️",
+  "description": "A slow little warship with one real gun, and a whole navy looking for it. Her crew cut down half a jungle and turned her into an island.\n\nHere is the whole story. The Dutch minesweeper HNLMS Abraham Crijnssen, under Lieutenant Anthonie van Miert, left Surabaya on Java in March 1942. By day she lay still at the shore, by night she sailed, and about nine days later she reached Australia.\n\nSources:\nhttps://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)\nhttps://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen\nhttps://www.wearethemighty.com/mighty-history/warship-pretended-to-be-an-island.md\nhttps://arhv.sea.museum/en/objects/147219/abraham-crijnssen\nhttps://seapower.navy.gov.au/node/214\nhttps://tracesofwar.com/articles/2728/Escape-of-Hr-Ms-Abraham-Crijnssen.htm\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#ww2 #navy #camouflage #weirdhistory #historyshorts",
+  "tags": [
+   "abraham crijnssen",
+   "warship island",
+   "ww2 navy",
+   "camouflage",
+   "dutch navy",
+   "java sea",
+   "ship disguised as island",
+   "ww2 stories",
+   "weird history",
+   "history facts",
+   "history",
+   "animated history",
+   "my history animated",
+   "history shorts"
+  ],
+  "bytes": 63100198,
+  "rank": 11,
   "voice": "laila2"
  }
 ]
