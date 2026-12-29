@@ -5,12 +5,14 @@ Where a rule here and an older rule disagree, Rellz's own words win, then this f
 
 Status: **new** = in force, not proven on our channel yet. **works** / **dropped** = decided with our own numbers (see Tests at the bottom).
 
-## What the numbers say (28 Dec 2026)
+## What the numbers say (29 Dec 2026, morning)
 
-- Ours: 17 Shorts, 166 views, middle one 3 views, 1 like, 0 comments. 6 longs, 16 views. 2 subscribers.
+- Ours: 18 Shorts and 6 longs, 227 views, 2 likes, 0 comments, 2 subscribers. The middle Short older than a day has 6 views. All of it is the old look.
 - The same hours, other people: 269 history Shorts published 27 Dec between 06:00 and 15:00 had a middle of 1,097 views a day later. Brand-new channels with under 10 subscribers: 460. So YouTube is hardly showing ours to anyone yet. Too few people have seen them to judge any single video.
 - YouTube still files the channel under "strategy video game" and "puzzle video game", left over from the game that was here before.
 - 26 small history channels that took off, 883 Shorts: they post 0.7 a day (the busiest 3), a Short is about 60 seconds, and one Short in seven gets 5 times the channel's usual views.
+
+- The newest Shorts of the 32 channels we follow: titles with How or Why reached 5 times their channel's usual views in 71 of 424 (17%), the rest in 82 of 693 (12%). A small lead, not a law. The biggest on small channels show how one physical thing works (a wolf trap, a castle wall, a Roman camp).
 
 ## A. The first second
 
@@ -53,6 +55,7 @@ YouTube's spam rules name channels that use AI tools for large numbers of simila
 - **E2 (new).** A good subject is strange, physical, and clear to someone who knows no history.
 - **E3 (new).** Titles of 36 to 60 letters, plain words, one emoji is fine. **No words in capitals**: in our field 7% of those titles did 5 times the usual, against 15% without. Titles that start with "How" 21%, with "The" 8%, under 36 letters 9%. The two hashtags at the end make no difference, so they stay (Rellz, 27 Dec).
 
+- **E5 (new).** What the title promises must be what we see in the middle too: a film about a hotel shows the screws under the hotel, not under the shops next door.
 - **E4 (new).** Every script names its sources, and the claim people will not believe has two that don't copy each other. One wrong detail in the comments costs more than a dull line.
 
 ## F. The voice
@@ -72,7 +75,7 @@ One line per change, so that we learn from every video. `check` is the day the m
 
 | # | What changed | From video | Expected | Check | Result |
 | --- | --- | --- | --- | --- | --- |
-| T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | the middle of the first five, 24 hours after each went up, is at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar; 28 Dec: a quarter of 360) | first look 1 Jan, decision 4 Jan 2027 | |
+| T1 | **The relaunch, all of it together:** one Short a day, the new look, the new voice, openings by A1 to A4, scripts by B8 and B9, new titles | dancing-plague-1518 (29 Dec) | the middle of the first five, 24 hours after each went up, is at least a quarter of what other channels under 100 subscribers get for history Shorts from the same hours (`numbers` prints that bar; 28 Dec: a quarter of 360, 29 Dec: a quarter of 671) | first look when three new-look Shorts have a full day, decision when five have (counted in films, not dates; 1 and 4 Jan 2027 at the earliest) | |
 
 The dancing plague was first loaded with the older recording (28 Dec, 22:10). If that version is the one that goes up, it counts for the look and the voice, not for the script.
 

@@ -2,7 +2,7 @@
  "slug": "tut-mask-glue",
  "title": "How Not to Fix King Tut's Golden Mask",
  "ending": "comments",
- "rank": 14,
+ "rank": 16,
  "lines": [
   {
    "say": "You just broke the most famous face in the world. What do you do?",
@@ -30,11 +30,11 @@
    "pause": 0.35
   },
   {
-   "say": "So they grab the glue. The kind that never comes off!",
+   "say": "So they grab the glue. The strong kind. On King Tut's face!",
    "act": "laugh",
    "hit": [
     "glue",
-    "never"
+    "face"
    ],
    "pause": 0.35
   },

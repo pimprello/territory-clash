@@ -110,11 +110,11 @@
    ]
   },
   {
-   "say": "So what does a nice priest want with a crown?",
+   "say": "So, would you trust a nice priest with a hammer?",
    "act": "dread",
    "hit": [
     "nice",
-    "crown"
+    "hammer"
    ]
   }
  ],

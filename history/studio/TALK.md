@@ -2,6 +2,17 @@
 
 Newest on top, at most 15 lines a round.
 
+## 29 December 2026, 11:00: the generator is silent, three scripts sharper
+
+- **Numbers:** +36 views since last night without a new video. Nothing in the new look is public yet, so nothing about style is decided.
+- **Viewer:** still stays to the end of the dancing plague. The arrow on its thumbnail points at a face that already fills the picture.
+- **Viewer:** the test should count films, not dates. **Manager:** agreed, changed.
+- **Manager:** "nearly all the big ones are how and why". **Viewer:** counted: 17% against 12%, a small lead. He is right; the idea list is reordered, nothing else.
+- **Viewer:** the hotel film showed screws under a row of shops, although the title promises a hotel. Changed. His number of screws was not safe (1,000 or 5,000, by source), so there is no number now.
+- **Viewer:** the mask had glue "that never comes off" and then they scrape it off; the last line of the crown was a dead question. Both changed. He took back his own "solid gold": not checked.
+- **Agreed:** the hotel is fifth now, the mask seventh, so that a film that shows how something works is among the first five. Endings still take turns.
+- **Agreed:** the problem of the day is films, not ideas. No new script this round, and an empty day is better than a rushed film.
+
 ## 28 December 2026, 22:00: the scripts without sources (ten scripts, no new film to look at yet)
 
 - **Manager:** five scripts had no sources. All five now have two or more. Two claims had none and are changed: the whistle in Chicago, and Colonel Blood as a spy "for the king" (he spied for one of the king's ministers).

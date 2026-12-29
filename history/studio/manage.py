@@ -6,6 +6,7 @@
 #   python3 history/studio/manage.py state                  what is up, what is waiting, what the generator is doing, whether the clock runs
 # It never changes anything on YouTube, and nothing in the repo.
 import sys, os, json, re, time, glob, subprocess, statistics as st, datetime as D, urllib.request
+from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); H = os.path.join(ROOT, 'history'); TMP = '/tmp/manage'; API = 'https://api.github.com/repos/pimprello/territory-clash/'
 UTC = D.timezone.utc; now = lambda: D.datetime.now(UTC); when = lambda s: D.datetime.fromisoformat(s.replace('Z', '+00:00'))
 J = lambda f, d=None: json.load(open(f)) if os.path.exists(f) else d
@@ -105,7 +106,18 @@ def recordings():   # does every waiting script have a recording of exactly thes
         if P.get(s['slug'], {}).get('id'): continue
         r = subprocess.run(['git', 'show', f"origin/voice:{s['slug']}.json"], cwd=ROOT, capture_output=True, text=True).stdout; w = ' '.join(x[0] for x in json.loads(r)['words']).split() if r else None; say = [l['say'] for l in s['lines']]
         print(f"  {s.get('rank')} {s['slug']}: {'NOT RECORDED' if w is None else 'recording fits' if w == ' '.join(say).split() else 'OLD RECORDING, other words: read it again'}{', film is loaded' if s['slug'] in have else ''}\n      {say[0]}  ...  {' / '.join(say[-2:])}")
+def asleep():   # is the generator working, and is there a film for the next Short? It is a chat: at a usage limit it just stops, and nothing else says so (29 Dec 2026)
+    f = lambda x: x.astimezone(ZoneInfo('Europe/London')).strftime('%d %b %H:%M'); t = []
+    try:
+        for b in ('live', 'main'):
+            subprocess.check_call(f'git fetch -q --depth 60 origin +refs/heads/{b}:refs/remotes/origin/{b}', shell=True, cwd=ROOT); r = subprocess.run(['git', 'log', '-1', '--format=%cI', f'origin/{b}'] + ([] if b == 'live' else ['--', 'history/status.json']), cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            if r: t.append(when(r))
+    except Exception as x: print('generator: its last sign could not be read:', x)
+    films = [x['slug'] for x in waiting() if (x.get('kind') or 'short') == 'short' and x.get('voice')]; h = (now() - max(t)).total_seconds() / 3600 if t else None
+    print(f"generator: last sign {f'{f(max(t))} London, {h:.0f} hours ago' if t else 'unknown'}; new-look Shorts ready: {len(films)}, enough for {len(films)} day(s): {', '.join(films) or 'none'}")
+    if h and h > 6 and len(films) < 3: print('!! THE GENERATOR IS SILENT AND THE FILMS RUN OUT. list_triggers (include_completed, recurring=false) says whether its check-in is stuck at a usage limit. Nobody here can wake it: tell Rellz to write one word in the video chat, first line of the notification')
 def state():
+    asleep()
     P = J(H + '/posted.json', {}); print('last uploads:'); [print(' ', p.get('at', '')[:16], p.get('kind'), s, p['status'], 'thumbnail', p.get('thumb')) for s, p in sorted(P.items(), key=lambda x: x[1].get('at', ''))[-6:]]
     bad = [s for s, p in P.items() if p['status'] != 'posted' and (now() - when(p['at'])).total_seconds() > 5400]; print('stuck:', bad or 'none'); print('waiting, in this order:'); [print(' ', x.get('rank', 100), x.get('kind') or 'short', x['slug'], 'voice', x.get('voice', 'old'), 'ON HOLD' if x.get('hold') else '', {'remake': '(old look: never goes up, its remake does)', 'reserve': '(old look: only after 40 hours without a new Short)'}.get('' if x.get('voice') else x.get('old'), ''), '|', x['title']) for x in waiting()]
     e = {**os.environ, 'STOCK_FILES': ' '.join(stock())}; print('now:', subprocess.run(['node', 'history/next.js', 'auto'], cwd=ROOT, env=e, capture_output=True, text=True).stdout.strip())

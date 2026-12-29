@@ -2,6 +2,7 @@
 
 Newest on top: date, what was in the way, what is different now.
 
+- 2026-12-29, 11:00: the generator had been silent for twelve hours (its chat was at a usage limit) and no film for tomorrow existed, but every tool said "stuck: none". `manage.py state` now starts with its last sign and the number of films ready, and warns.
 - 2026-12-28, 22:00: whether a recording still has the words of its script had to be compared by hand. `manage.py state` does it now, and prints the first line next to the last two, so that an ending that doesn't answer its opening is seen (playbook C3).
 - 2026-12-28, 22:05: the control chat changed the narrator while I was recording, and lines kept from before would have hidden it. Kept lines are now thrown away when `voice/laila.py` changes. Pull again right before recording.
 - 2026-12-28, 22:25: I nearly judged the old film as the new one, and the new one had older words. `manage.py cards` now checks that the film is the one the queue describes, that every line of the script is in it, and that it has the agreed title.
