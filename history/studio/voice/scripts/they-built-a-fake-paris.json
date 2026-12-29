@@ -1,0 +1,124 @@
+{
+ "slug": "they-built-a-fake-paris",
+ "title": "They Built a Fake Paris to Save the Real One",
+ "ending": "comments",
+ "rank": 25,
+ "sound_idea": "The click of a light switch. Every time it clicks, another piece of the fake city comes to life, and we hear it: a train, a factory. At the end the whole Eiffel Tower goes on with one single click.",
+ "film_idea": "We are the pilot. From up there it is Paris, rows of lights along a river. Then we fly lower and lower, until the houses turn out to be planks, lamps and painted cloth.",
+ "sources": [
+  "https://muse.jhu.edu/books/9780801460258/9780801460258-8.pdf",
+  "https://historynet.com/behind-lines-faux-paris-1918-construire-un-autre-paris-non-cest-impossible/",
+  "https://unjourdeplusaparis.com/en/paris-insolite/faux-paris-1918/amp",
+  "https://www.toureiffel.paris/en/news/history-and-culture/brief-history-towers-lighting"
+ ],
+ "lines": [
+  {
+   "say": "Below you is Paris. But that is not Paris!",
+   "act": "shock",
+   "hit": [
+    "Paris",
+    "not"
+   ]
+  },
+  {
+   "say": "Nobody lives there. And the train has no wheels. Who builds a city like that?",
+   "act": "whisper",
+   "hit": [
+    "Nobody",
+    "wheels"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "It is nineteen eighteen. At night, bombers fly to Paris. And they look for the lights.",
+   "act": "dread",
+   "hit": [
+    "bombers",
+    "lights"
+   ]
+  },
+  {
+   "say": "But one man in Paris knows everything about light. His name is Fernand.",
+   "act": "warm",
+   "hit": [
+    "Fernand",
+    "light"
+   ]
+  },
+  {
+   "say": "You cannot hide a city, he says. So build them another one!",
+   "act": "whisper",
+   "hit": [
+    "hide",
+    "another"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "In the empty fields they build a station. All of it is wood and painted cloth.",
+   "act": "build",
+   "hit": [
+    "station",
+    "cloth"
+   ]
+  },
+  {
+   "say": "The train is only boards on the ground. But lamp after lamp goes on. And from the sky, it drives!",
+   "act": "reveal",
+   "hit": [
+    "boards",
+    "drives"
+   ]
+  },
+  {
+   "say": "They even paint the factory roofs dirty. No real factory is clean!",
+   "act": "laugh",
+   "hit": [
+    "dirty",
+    "clean"
+   ]
+  },
+  {
+   "say": "Then it is almost ready. And everybody waits for the bombers.",
+   "act": "dread",
+   "hit": [
+    "ready",
+    "wait"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "But they never come. The last bombs on Paris have fallen. The war is over!",
+   "act": "reveal",
+   "hit": [
+    "never",
+    "over"
+   ]
+  },
+  {
+   "say": "And Fernand? He still had his lamps. He only needed something higher.",
+   "act": "whisper",
+   "hit": [
+    "Fernand",
+    "higher"
+   ]
+  },
+  {
+   "say": "So he lit up the Eiffel Tower!",
+   "act": "reveal",
+   "hit": [
+    "Eiffel",
+    "Tower"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Would he have fooled you: yes, or never? Type your answer in the comments!",
+   "act": "warm",
+   "hit": [
+    "fooled",
+    "never"
+   ]
+  }
+ ]
+}

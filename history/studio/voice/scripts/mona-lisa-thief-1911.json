@@ -1,0 +1,304 @@
+{
+ "slug": "mona-lisa-thief-1911",
+ "title": "The Thief Who Made the Mona Lisa Famous",
+ "ending": "loop",
+ "rank": 5,
+ "sound_idea": "The creak of a wooden box. We hear it whenever somebody stands next to her without knowing it.",
+ "film_idea": "Her eyes. They look out of the coat, out of the crack of the box, and they follow everybody who does not see her.",
+ "sources": [
+  "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous",
+  "https://www.smithsonianmag.com/arts-culture/stolen-how-the-mona-lisa-became-the-worlds-most-famous-painting-16406234/",
+  "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia"
+ ],
+ "lines": [
+  {
+   "say": "This man is stealing the Mona Lisa under his coat!",
+   "act": "shock",
+   "hit": [
+    "stealing",
+    "coat"
+   ]
+  },
+  {
+   "say": "He walks out of the museum. And for more than a day, nobody knows that she is gone.",
+   "act": "whisper",
+   "hit": [
+    "nobody",
+    "gone"
+   ]
+  },
+  {
+   "say": "The police will stand right next to her. And they will not see her. So where is she?",
+   "act": "whisper",
+   "hit": [
+    "police",
+    "where"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "It is a Monday in Paris. The Louvre is closed. But one man walks in, with the other workers.",
+   "act": "warm",
+   "hit": [
+    "Monday",
+    "closed"
+   ]
+  },
+  {
+   "say": "His name is Vincenzo. He wears a white coat, like everybody who works there.",
+   "act": "plain",
+   "hit": [
+    "Vincenzo",
+    "white"
+   ]
+  },
+  {
+   "say": "And he knows the Mona Lisa very well. He helped to build her glass case!",
+   "act": "reveal",
+   "hit": [
+    "knows",
+    "helped"
+   ]
+  },
+  {
+   "say": "So he takes her off the wall. And on the stairs, he takes her out of her frame.",
+   "act": "chase",
+   "hit": [
+    "off",
+    "frame"
+   ]
+  },
+  {
+   "say": "But the door at the bottom is locked.",
+   "act": "dread",
+   "hit": [
+    "door",
+    "locked"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "He takes off the doorknob. The door still does not open. And now somebody is coming down the stairs!",
+   "act": "chase",
+   "hit": [
+    "doorknob",
+    "Somebody"
+   ]
+  },
+  {
+   "say": "It is a plumber. He looks at Vincenzo. And he opens the door for him. How kind!",
+   "act": "laugh",
+   "hit": [
+    "plumber",
+    "kind"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "The next day, there are four hooks on the wall. And no Mona Lisa.",
+   "act": "whisper",
+   "hit": [
+    "four",
+    "no"
+   ]
+  },
+  {
+   "say": "The guards are not worried. They think that somebody is taking photos of her.",
+   "act": "laugh",
+   "hit": [
+    "worried",
+    "photos"
+   ]
+  },
+  {
+   "say": "Only after more than a day, they understand. She is gone!",
+   "act": "dread",
+   "hit": [
+    "gone"
+   ]
+  },
+  {
+   "say": "The police search cars. They search ships. They find nothing.",
+   "act": "chase",
+   "hit": [
+    "cars",
+    "nothing"
+   ]
+  },
+  {
+   "say": "And when the museum opens again, thousands of people come, to look at an empty wall!",
+   "act": "disbelief",
+   "hit": [
+    "thousands",
+    "empty"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "The police have no idea who it was. So they arrest a poet.",
+   "act": "plain",
+   "hit": [
+    "idea",
+    "poet"
+   ]
+  },
+  {
+   "say": "And the poet has a friend, a young painter. His name is Pablo Picasso!",
+   "act": "reveal",
+   "hit": [
+    "friend",
+    "Picasso"
+   ]
+  },
+  {
+   "say": "Picasso is scared. Because he really does have something from the Louvre at home.",
+   "act": "whisper",
+   "hit": [
+    "scared",
+    "really"
+   ]
+  },
+  {
+   "say": "Two old stone heads! Another thief had taken them. But the Mona Lisa? No.",
+   "act": "laugh",
+   "hit": [
+    "heads",
+    "No"
+   ]
+  },
+  {
+   "say": "So the police let them both go. And they knock on another door. It is Vincenzo's door!",
+   "act": "plain",
+   "hit": [
+    "go",
+    "Vincenzo"
+   ]
+  },
+  {
+   "say": "They ask him a few questions. They look around. And then they leave.",
+   "act": "dread",
+   "hit": [
+    "questions",
+    "leave"
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "She was right there. In his room, in a wooden box!",
+   "act": "reveal",
+   "hit": [
+    "right",
+    "box"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "For more than two years, she lies in that little room. In the dark.",
+   "act": "whisper",
+   "hit": [
+    "two",
+    "dark"
+   ]
+  },
+  {
+   "say": "Then an art dealer in Italy gets a letter. I have the Mona Lisa!",
+   "act": "chase",
+   "hit": [
+    "letter",
+    "have"
+   ]
+  },
+  {
+   "say": "And do you know who signed it? Leonardo!",
+   "act": "laugh",
+   "hit": [
+    "signed",
+    "Leonardo"
+   ]
+  },
+  {
+   "say": "So the dealer goes to a small hotel in Florence. Vincenzo opens his box. It looks empty.",
+   "act": "warm",
+   "hit": [
+    "hotel",
+    "empty"
+   ]
+  },
+  {
+   "say": "But the box has a secret floor. And under it.",
+   "act": "whisper",
+   "hit": [
+    "secret",
+    "under"
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "There she is. And she is smiling!",
+   "act": "reveal",
+   "hit": [
+    "There",
+    "smiling"
+   ]
+  },
+  {
+   "say": "Wait here, says the dealer, we only have to check something. And then he calls the police!",
+   "act": "laugh",
+   "hit": [
+    "Wait",
+    "police"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "But why did he do it? I wanted to bring her home, to Italy, he said.",
+   "act": "whisper",
+   "hit": [
+    "why",
+    "home"
+   ]
+  },
+  {
+   "say": "But he had also asked for money. A lot of money.",
+   "act": "laugh",
+   "hit": [
+    "money",
+    "lot"
+   ]
+  },
+  {
+   "say": "He was in prison for only seven months.",
+   "act": "plain",
+   "hit": [
+    "prison",
+    "seven"
+   ]
+  },
+  {
+   "say": "And here is the strangest part. Before that, most people did not even know her.",
+   "act": "dread",
+   "hit": [
+    "strangest",
+    "Before"
+   ]
+  },
+  {
+   "say": "Then her face was in every newspaper. It was the thief who made her a star!",
+   "act": "reveal",
+   "hit": [
+    "face",
+    "star"
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "And it all began with one white coat.",
+   "act": "whisper",
+   "hit": [
+    "began",
+    "coat"
+   ]
+  }
+ ]
+}

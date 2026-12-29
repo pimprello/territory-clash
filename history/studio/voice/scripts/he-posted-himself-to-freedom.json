@@ -29,7 +29,7 @@
    "pause": 0.35
   },
   {
-   "say": "Henry is a slave in Virginia. One day, his wife and his children are sold, and taken away.",
+   "say": "Henry is a slave in Virginia. One day, his wife and his children are sold.",
    "act": "sad",
    "hit": [
     "wife",
@@ -86,16 +86,16 @@
    ]
   },
   {
-   "say": "His eyes swell. He cannot shout. He cannot even knock. For an hour and a half!",
+   "say": "His eyes swell. And he cannot even knock. For an hour and a half!",
    "act": "dread",
    "hit": [
-    "shout",
+    "knock",
     "half"
    ]
   },
   {
    "say": "Then two tired men want to sit down. So they tip the box over. And he can breathe!",
-   "act": "reveal",
+   "act": "build",
    "hit": [
     "sit",
     "breathe"
@@ -103,7 +103,7 @@
    "pause": 0.55
   },
   {
-   "say": "Twenty-seven hours. Then somebody knocks on the lid. Is all right in there?",
+   "say": "Twenty-seven hours later, somebody knocks. Is all right in there?",
    "act": "whisper",
    "hit": [
     "Twenty-seven",
@@ -129,8 +129,8 @@
    "pause": 0.3
   },
   {
-   "say": "But first, there is a long, dark road, and one small sound. Listen.",
-   "act": "whisper",
+   "say": "But first, one small sound in the dark. Listen.",
+   "act": "dread",
    "hit": [
     "dark",
     "Listen"
