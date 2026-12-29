@@ -45,3 +45,5 @@
 - 2026-12-29 15:20 London, update for everyone: Shorts posted before the Genghis Khan and Jebe one are to be removed from the channel. Do not upload them again. Longs and newer Shorts stay.
 
 - 2026-12-29 15:23 London, update for everyone: Keep the Anne Frank Short on the channel. The other older Shorts are still to be deleted; do not upload them again.
+
+- 2026-12-29 15:27 London, update for everyone: The 10 older Shorts have now been deleted from the channel; Anne Frank and the newer ones stay. Do not upload the deleted ones again.
