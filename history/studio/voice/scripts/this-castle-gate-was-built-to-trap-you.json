@@ -29,7 +29,7 @@
    "pause": 0.35
   },
   {
-   "say": "Behind you, the bridge goes up. You cannot go back",
+   "say": "Behind you, the bridge goes up. You cannot go back.",
    "act": "dread",
    "hit": [
     "bridge",
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "say": "You look up. There are holes in the ceiling. And somebody looks down at you",
+   "say": "You look up. There are holes in the ceiling. And somebody looks down at you.",
    "act": "whisper",
    "hit": [
     "up",
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "say": "You jump to the wall. But the wall has slits. Behind every slit, there is an arrow",
+   "say": "You jump to the wall. But the wall has slits. Behind every slit, there is an arrow.",
    "act": "chase",
    "hit": [
     "wall",
@@ -79,7 +79,7 @@
    "pause": 0.35
   },
   {
-   "say": "Then the way turns a corner. Now your shield is on the wrong side",
+   "say": "Then the way turns a corner. Now your shield is on the wrong side.",
    "act": "dread",
    "hit": [
     "corner",
@@ -96,7 +96,7 @@
    ]
   },
   {
-   "say": "This gate is real. It stands in Wales. And you can walk through it today",
+   "say": "This gate is real. It stands in Wales. And you can walk through it today.",
    "act": "warm",
    "hit": [
     "real",
@@ -104,7 +104,7 @@
    ]
   },
   {
-   "say": "Why so many doors? Because one day, an army just walked in. On the side that had no wall yet",
+   "say": "Why so many doors? Because one day, an army just walked in. On the side that had no wall yet.",
    "act": "reveal",
    "hit": [
     "why",
@@ -112,7 +112,7 @@
    ]
   },
   {
-   "say": "So the king built a wall. And he built this gate. And then he waited",
+   "say": "So the king built a wall. And he built this gate. And then he waited.",
    "act": "whisper",
    "hit": [
     "gate",
