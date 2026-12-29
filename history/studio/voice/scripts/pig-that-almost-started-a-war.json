@@ -21,7 +21,7 @@
    "pause": 0.3
   },
   {
-   "say": "This little island lies right on the border. And both countries say: mine!",
+   "say": "This little island is right on the border. And both say: mine!",
    "act": "whisper",
    "hit": [
     "border",
@@ -47,14 +47,6 @@
    ]
   },
   {
-   "say": "Then he offers ten dollars. But the owner wants a hundred!",
-   "act": "disbelief",
-   "hit": [
-    "ten",
-    "hundred"
-   ]
-  },
-  {
    "say": "So the British want to arrest him. So America sends soldiers. So Britain sends warships. So America sends cannons!",
    "act": "chase",
    "hit": [
@@ -65,11 +57,11 @@
    ]
   },
   {
-   "say": "Now five warships point at one small hill. And the tourists come by boat, to watch!",
+   "say": "Now five warships point at one small hill. And the tourists come to watch!",
    "act": "disbelief",
    "hit": [
     "five",
-    "tourists"
+    "watch"
    ]
   },
   {

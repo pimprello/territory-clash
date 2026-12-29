@@ -1,0 +1,320 @@
+{
+ "slug": "shackleton-28-men-on-the-ice",
+ "title": "28 Men, No Ship, and Nobody Coming to Save Them",
+ "ending": "loop",
+ "lines": [
+  {
+   "say": "The ice is eating this ship!",
+   "act": "shock",
+   "hit": [
+    "eating"
+   ]
+  },
+  {
+   "say": "Twenty-eight men live on it. And nobody knows where they are.",
+   "act": "dread",
+   "hit": [
+    "nobody"
+   ]
+  },
+  {
+   "say": "Soon they will eat penguins. And then the ice breaks, right under their beds.",
+   "act": "disbelief",
+   "hit": [
+    "penguins",
+    "beds"
+   ]
+  },
+  {
+   "say": "So how many of them came home?",
+   "act": "whisper",
+   "hit": [
+    "many",
+    "home"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Their boss was Ernest Shackleton. He wanted to walk all the way across Antarctica.",
+   "act": "warm",
+   "hit": [
+    "Shackleton",
+    "across"
+   ]
+  },
+  {
+   "say": "But the ice closed around his ship. And it did not let go.",
+   "act": "dread",
+   "hit": [
+    "closed",
+    "not"
+   ]
+  },
+  {
+   "say": "They were one day away from land. One day!",
+   "act": "disbelief",
+   "hit": [
+    "one",
+    "One"
+   ]
+  },
+  {
+   "say": "So they waited for the ice to melt. They played football. They raced their dogs.",
+   "act": "laugh",
+   "hit": [
+    "football",
+    "dogs"
+   ]
+  },
+  {
+   "say": "For ten months!",
+   "act": "disbelief",
+   "hit": [
+    "ten"
+   ]
+  },
+  {
+   "say": "And then, the ice began to squeeze. The wood cracked. The water came in.",
+   "act": "dread",
+   "hit": [
+    "squeeze",
+    "cracked"
+   ]
+  },
+  {
+   "say": "Everybody out, said Shackleton. And the ice swallowed the whole ship.",
+   "act": "chase",
+   "hit": [
+    "out",
+    "swallowed"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Now they lived in a camp, on a piece of ice that floated on the sea.",
+   "act": "whisper",
+   "hit": [
+    "camp",
+    "floated"
+   ]
+  },
+  {
+   "say": "It was freezing. For breakfast, you got penguin. For dinner, more penguin.",
+   "act": "laugh",
+   "hit": [
+    "breakfast",
+    "more"
+   ]
+  },
+  {
+   "say": "For more than five months. And then, the ice cracked, right under their tents!",
+   "act": "shock",
+   "hit": [
+    "five",
+    "cracked"
+   ]
+  },
+  {
+   "say": "So they jumped into three little boats. And they fought the sea for almost a week.",
+   "act": "chase",
+   "hit": [
+    "three",
+    "week"
+   ]
+  },
+  {
+   "say": "And then, land! They stood on solid ground, for the first time in more than a year.",
+   "act": "reveal",
+   "hit": [
+    "land",
+    "year"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "It was called Elephant Island. And there was just one problem. Nobody would ever look for them there.",
+   "act": "whisper",
+   "hit": [
+    "one",
+    "Nobody"
+   ]
+  },
+  {
+   "say": "So Shackleton made a mad plan. Six men, in one little boat.",
+   "act": "disbelief",
+   "hit": [
+    "mad",
+    "Six"
+   ]
+  },
+  {
+   "say": "And in front of them, thirteen hundred kilometres of the wildest sea on Earth.",
+   "act": "dread",
+   "hit": [
+    "thirteen",
+    "wildest"
+   ]
+  },
+  {
+   "say": "The other twenty-two stayed behind. They turned their last two boats upside down, and they lived under them.",
+   "act": "sad",
+   "hit": [
+    "behind",
+    "under"
+   ]
+  },
+  {
+   "say": "Out on the sea, the waves were as tall as houses. And ice grew on the little boat.",
+   "act": "dread",
+   "hit": [
+    "houses",
+    "ice"
+   ]
+  },
+  {
+   "say": "But after more than two weeks, they saw mountains. They did it!",
+   "act": "reveal",
+   "hit": [
+    "mountains",
+    "did"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "Well, almost. Because they landed on the wrong side of the island.",
+   "act": "laugh",
+   "hit": [
+    "almost",
+    "wrong"
+   ]
+  },
+  {
+   "say": "All the people lived on the other side. And in between were mountains that nobody had ever crossed.",
+   "act": "whisper",
+   "hit": [
+    "other",
+    "nobody"
+   ]
+  },
+  {
+   "say": "So three of them put screws in their boots, to grip the ice. And they walked.",
+   "act": "chase",
+   "hit": [
+    "screws",
+    "walked"
+   ]
+  },
+  {
+   "say": "High up in the mountains, it got dark. They were freezing. They had to get down, fast.",
+   "act": "dread",
+   "hit": [
+    "dark",
+    "fast"
+   ]
+  },
+  {
+   "say": "So they sat down on a rope, held on to each other, and slid!",
+   "act": "laugh",
+   "hit": [
+    "rope",
+    "slid"
+   ]
+  },
+  {
+   "say": "They screamed, all the way down!",
+   "act": "chase",
+   "hit": [
+    "screamed"
+   ]
+  },
+  {
+   "say": "They walked for thirty-six hours. And then, they heard a whistle.",
+   "act": "whisper",
+   "hit": [
+    "thirty",
+    "whistle"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "It was a factory. It was people! And a man looked at them, and asked who they were.",
+   "act": "reveal",
+   "hit": [
+    "people",
+    "who"
+   ]
+  },
+  {
+   "say": "My name is Shackleton.",
+   "act": "warm",
+   "hit": [
+    "Shackleton"
+   ],
+   "pause": 2.75
+  },
+  {
+   "say": "But twenty-two men were still on the other island. Were they even alive?",
+   "act": "dread",
+   "hit": [
+    "still",
+    "alive"
+   ]
+  },
+  {
+   "say": "He took a ship. The ice stopped it. He took another one. The ice stopped it. And a third one. No!",
+   "act": "chase",
+   "hit": [
+    "stopped",
+    "No"
+   ]
+  },
+  {
+   "say": "And on the island, they told each other the same thing, day after day. The boss may come today.",
+   "act": "whisper",
+   "hit": [
+    "same",
+    "today"
+   ]
+  },
+  {
+   "say": "And after four and a half months, they saw a ship!",
+   "act": "shock",
+   "hit": [
+    "months",
+    "ship"
+   ]
+  },
+  {
+   "say": "Shackleton stood in a little boat. And he shouted, are you all well?",
+   "act": "whisper",
+   "hit": [
+    "stood",
+    "well"
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "All well, boss!",
+   "act": "shock",
+   "hit": [
+    "well"
+   ]
+  },
+  {
+   "say": "Their ship lay at the bottom of the sea for more than a hundred years. In twenty twenty-two, somebody found it.",
+   "act": "warm",
+   "hit": [
+    "bottom",
+    "found"
+   ]
+  },
+  {
+   "say": "And the twenty-eight men? Every single one of them lived.",
+   "act": "reveal",
+   "hit": [
+    "eight",
+    "single"
+   ]
+  }
+ ]
+}
