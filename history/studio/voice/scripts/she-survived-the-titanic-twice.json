@@ -1,0 +1,132 @@
+{
+ "slug": "she-survived-the-titanic-twice",
+ "title": "She Survived the Titanic and Then the Next Ship Sank",
+ "ending": "comments",
+ "rank": 27,
+ "sound_idea": "A cup of tea. Before every disaster it begins to rattle on its saucer, all by itself.",
+ "film_idea": "The cup of tea in her hands. On the first ship it spills a little, on the second it slides away, and on the last picture she drinks it, and nothing happens.",
+ "sources": [
+  "https://www.nationalgeographic.com/magazine/article/titanic-woman-survivor-nurse-illness-unsinkable",
+  "https://www.salon.com/2022/04/23/7-facts-about-titanic-survivor-violet-jessop_partner/",
+  "https://history.co.uk/articles/unsinkable-violet-jessop",
+  "https://en.wikipedia.org/wiki/Violet_Jessop"
+ ],
+ "lines": [
+  {
+   "say": "Violet survived the Titanic. Now her next ship is sinking!",
+   "act": "shock",
+   "hit": [
+    "Titanic",
+    "sinking"
+   ]
+  },
+  {
+   "say": "And before that, another one crashed. Who is unlucky here: Violet, or the ships?",
+   "act": "whisper",
+   "hit": [
+    "crashed",
+    "ships"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "She brings people tea on the biggest ship in the world. And it hits a warship. So she takes the next one.",
+   "act": "warm",
+   "hit": [
+    "tea",
+    "warship"
+   ]
+  },
+  {
+   "say": "That is the Titanic. She is already in bed. And then comes the ice.",
+   "act": "dread",
+   "hit": [
+    "bed",
+    "ice"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "She climbs into a boat. And an officer gives her a baby. Nobody knows whose!",
+   "act": "whisper",
+   "hit": [
+    "baby",
+    "whose"
+   ]
+  },
+  {
+   "say": "She holds it all night. In the morning, a woman takes the baby, and runs away!",
+   "act": "reveal",
+   "hit": [
+    "night",
+    "runs"
+   ]
+  },
+  {
+   "say": "And what does Violet miss? Her toothbrush!",
+   "act": "laugh",
+   "hit": [
+    "miss",
+    "toothbrush"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Four years later, on a hospital ship, there is a bang. And this time, she takes her toothbrush!",
+   "act": "build",
+   "hit": [
+    "bang",
+    "toothbrush"
+   ]
+  },
+  {
+   "say": "But the ship is still moving. And it pulls the little boats into its propeller!",
+   "act": "dread",
+   "hit": [
+    "moving",
+    "propeller"
+   ]
+  },
+  {
+   "say": "Violet cannot swim. And she jumps!",
+   "act": "chase",
+   "hit": [
+    "swim",
+    "jumps"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "She hits her head under the ship. And years later, a doctor sees it. Her skull was broken!",
+   "act": "reveal",
+   "hit": [
+    "head",
+    "broken"
+   ]
+  },
+  {
+   "say": "So does she stay at home? No. She goes back to sea!",
+   "act": "laugh",
+   "hit": [
+    "home",
+    "sea"
+   ]
+  },
+  {
+   "say": "All three ships are gone. Violet lived to be eighty-three.",
+   "act": "warm",
+   "hit": [
+    "gone",
+    "83"
+   ]
+  },
+  {
+   "say": "Would you sail with Violet: yes, or no way? Type your answer in the comments!",
+   "act": "warm",
+   "hit": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}
