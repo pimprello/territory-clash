@@ -840,32 +840,6 @@
   "old": "reserve"
  },
  {
-  "slug": "shackleton-28-men-on-the-ice",
-  "kind": "long",
-  "title": "28 Men, No Ship, and Nobody Coming to Save Them 🧊",
-  "description": "In 1915 the ice crushed the ship of Ernest Shackleton and left 28 men on a piece of floating ice at the bottom of the world. No ship, no rescue, only penguins. How many of them came home?\n\n0:00 28 men, no ship\n0:12 The Trap\n0:45 On the Ice\n1:12 Elephant Island\n1:50 The Wrong Side\n2:33 The Question\n\nSources:\nhttps://livescience.com/shackleton-endurance-expedition\nhttps://ukaht.org/latest-news/interesting-facts-about-ernest-shackleton/\nhttps://utmsi.utexas.edu/science-and-the-sea/radio-program/shackleton-expedition/\nhttps://www.sea.museum/2015/03/30/shackleton/trapped-in-the-weddell-sea-ice\nhttps://www.history.com/news/shackleton-endurance-expedition-antarctica-photos\nhttps://junior.scholastic.com/issues/2022-23/110122/surviving-the-endurance.html\nhttps://burkemuseum.org/static/endurance/expedition2.html\nhttps://www.tes.com/magazine/archive/tales-endurance\nhttps://www.sea.museum/2015/03/30/shackleton/stranded-on-elephant-island\nhttps://www.sl.nsw.gov.au/node/60866\nhttps://www.wikipedia.org/wiki/James_Caird_(boat)\nhttps://nzaht.org/encourage/inspiring-explorers/crossing-south-georgia/\nhttps://explorersweb.com/Shackleton-100-years-South-Georgia-crossing-2016-05-20-46815\nhttps://youngadventuress.com/?p=20896\nhttps://www.pbs.org/wgbh/nova/shackletonexped/dispatches/20000413.html\nhttps://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-10\nhttps://explorersweb.com/2016/06/14/shackleton-1916-the-rescue-attempts-2016-06-14-50375\nhttps://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-12\nhttps://www.coolantarctica.com/Antarctica%20fact%20file/History/on-this-day-in-antarctica/Aug-30.php\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#shackleton #antarctica #endurance #survival #history",
-  "tags": [
-   "shackleton",
-   "ernest shackleton",
-   "endurance",
-   "shackleton endurance",
-   "antarctica",
-   "elephant island",
-   "south georgia",
-   "james caird",
-   "survival story",
-   "frank worsley",
-   "polar exploration",
-   "history documentary",
-   "history",
-   "animated history",
-   "my history animated"
-  ],
-  "bytes": 275595917,
-  "rank": 2,
-  "old": "remake"
- },
- {
   "slug": "balloon-army-1944",
   "kind": "short",
   "title": "How an Army of Balloons Fooled the Germans 🎈",
@@ -1173,6 +1147,32 @@
   ],
   "bytes": 63500887,
   "rank": 15,
+  "voice": "laila2"
+ },
+ {
+  "slug": "shackleton-28-men-on-the-ice",
+  "kind": "long",
+  "title": "28 Men, No Ship, and Nobody Coming to Save Them 🧊",
+  "description": "Twenty-eight men lost their ship in the ice at the bottom of the world, and nobody was looking for them.\n\nHere is the whole story. Ernest Shackleton and the crew of the Endurance, the Weddell Sea, Elephant Island and South Georgia, from January 1915 to 30 August 1916. The wreck was found on 5 March 2022.\n\n0:00 28 men, no ship\n0:12 The Trap\n0:45 On the Ice\n1:12 Elephant Island\n1:50 The Wrong Side\n2:33 The Question\n\nSources:\nhttps://livescience.com/shackleton-endurance-expedition\nhttps://ukaht.org/latest-news/interesting-facts-about-ernest-shackleton/\nhttps://utmsi.utexas.edu/science-and-the-sea/radio-program/shackleton-expedition/\nhttps://www.sea.museum/2015/03/30/shackleton/trapped-in-the-weddell-sea-ice\nhttps://www.history.com/news/shackleton-endurance-expedition-antarctica-photos\nhttps://junior.scholastic.com/issues/2022-23/110122/surviving-the-endurance.html\nhttps://burkemuseum.org/static/endurance/expedition2.html\nhttps://www.tes.com/magazine/archive/tales-endurance\nhttps://www.sea.museum/2015/03/30/shackleton/stranded-on-elephant-island\nhttps://www.sl.nsw.gov.au/node/60866\nhttps://www.wikipedia.org/wiki/James_Caird_(boat)\nhttps://nzaht.org/encourage/inspiring-explorers/crossing-south-georgia/\nhttps://explorersweb.com/Shackleton-100-years-South-Georgia-crossing-2016-05-20-46815\nhttps://youngadventuress.com/?p=20896\nhttps://www.pbs.org/wgbh/nova/shackletonexped/dispatches/20000413.html\nhttps://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-10\nhttps://explorersweb.com/2016/06/14/shackleton-1916-the-rescue-attempts-2016-06-14-50375\nhttps://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-12\nhttps://www.coolantarctica.com/Antarctica%20fact%20file/History/on-this-day-in-antarctica/Aug-30.php\nCrowd sounds: Kyutai Pocket TTS (CC BY 4.0)\n\nVoiceover: Laila Coughman\n\n#shackleton #antarctica #endurance #survival #history",
+  "tags": [
+   "shackleton",
+   "ernest shackleton",
+   "endurance",
+   "shackleton endurance",
+   "antarctica",
+   "elephant island",
+   "south georgia",
+   "james caird",
+   "survival story",
+   "frank worsley",
+   "polar exploration",
+   "history documentary",
+   "history",
+   "animated history",
+   "my history animated"
+  ],
+  "bytes": 155188132,
+  "rank": 2,
   "voice": "laila2"
  }
 ]
