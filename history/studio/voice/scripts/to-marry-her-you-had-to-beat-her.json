@@ -1,0 +1,115 @@
+{
+ "slug": "to-marry-her-you-had-to-beat-her",
+ "title": "No Man Could Beat This Princess in a Fight",
+ "ending": "comments",
+ "rank": 29,
+ "sound_idea": "Hooves. After every fight we hear more horses, until the ground shakes.",
+ "film_idea": "Her herd. It grows behind her in every picture, from one horse to a sea of horses.",
+ "sources": [
+  "https://www.tota.world/article/606",
+  "https://www.medievalists.net/2025/10/mongol-wrestler-princess-qutulun/",
+  "https://www.mentalfloss.com/article/560956/mongolian-princess-who-challenged-her-suitors-wrestling-match-and-always-won",
+  "https://en.wikipedia.org/wiki/Khutulun"
+ ],
+ "lines": [
+  {
+   "say": "To marry this princess, you must throw her down first!",
+   "act": "shock",
+   "hit": [
+    "marry",
+    "throw"
+   ]
+  },
+  {
+   "say": "If you lose, you pay one hundred horses. So how many horses does she win?",
+   "act": "whisper",
+   "hit": [
+    "lose",
+    "many"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Her name is Khutulun. Her father is a Mongol king. And she has fourteen brothers.",
+   "act": "warm",
+   "hit": [
+    "Khutulun",
+    "fourteen"
+   ]
+  },
+  {
+   "say": "In battle, she rides at the enemy, grabs one man, and carries him to her father!",
+   "act": "chase",
+   "hit": [
+    "enemy",
+    "grabs"
+   ]
+  },
+  {
+   "say": "So men come from everywhere. The first one flies. One hundred horses! The next one flies. One hundred horses!",
+   "act": "laugh",
+   "hit": [
+    "flies",
+    "next"
+   ]
+  },
+  {
+   "say": "Then a rich young prince arrives. He is strong. He is beautiful. And he brings one thousand horses!",
+   "act": "build",
+   "hit": [
+    "prince",
+    "thousand"
+   ]
+  },
+  {
+   "say": "This time, her parents beg her: please, let him win.",
+   "act": "whisper",
+   "hit": [
+    "parents",
+    "let"
+   ]
+  },
+  {
+   "say": "They hold each other. They push. They pull. And nobody falls.",
+   "act": "dread",
+   "hit": [
+    "hold",
+    "nobody"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "And then the prince lies on his back! And he goes home, without his horses.",
+   "act": "reveal",
+   "hit": [
+    "back",
+    "without"
+   ]
+  },
+  {
+   "say": "Marco Polo writes: in the end, she wins more than ten thousand horses!",
+   "act": "reveal",
+   "hit": [
+    "ten",
+    "horses"
+   ]
+  },
+  {
+   "say": "Today, Mongolian wrestlers fight with an open jacket. And people say: so that no woman can beat them again!",
+   "act": "laugh",
+   "hit": [
+    "open",
+    "woman"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "What would you do: wrestle her, or run? Type your answer in the comments!",
+   "act": "warm",
+   "hit": [
+    "wrestle",
+    "run"
+   ]
+  }
+ ]
+}

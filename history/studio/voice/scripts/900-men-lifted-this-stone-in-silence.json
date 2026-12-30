@@ -1,0 +1,113 @@
+{
+ "slug": "900-men-lifted-this-stone-in-silence",
+ "title": "900 Men Lifted This Stone and Nobody Could Speak",
+ "ending": "loop",
+ "rank": 30,
+ "sound_idea": "Silence itself. No music, no voice, only the trumpet that means pull and the bell that means stop.",
+ "film_idea": "The stone hangs over everything. In every picture we are under it, and it is never quite still.",
+ "sources": [
+  "https://engines.egr.uh.edu/episode/370",
+  "https://sterncenter.library.jhu.edu/?p=6444",
+  "https://www.turismoroma.it/en/places/vatican-obelisk",
+  "https://www.britishmuseum.org/collection/object/P_1947-0319-26-81"
+ ],
+ "lines": [
+  {
+   "say": "Nine hundred men. And nobody may speak!",
+   "act": "shock",
+   "hit": [
+    "900",
+    "nobody"
+   ]
+  },
+  {
+   "say": "Over them hangs a stone, as heavy as fifty elephants. So how do you lift it, without one word?",
+   "act": "whisper",
+   "hit": [
+    "elephants",
+    "without"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "It is fifteen eighty-six, in Rome. The Pope wants this stone in front of his church.",
+   "act": "warm",
+   "hit": [
+    "Pope",
+    "front"
+   ]
+  },
+  {
+   "say": "But it has not moved for one thousand five hundred years. And everybody says: impossible!",
+   "act": "laugh",
+   "hit": [
+    "impossible"
+   ]
+  },
+  {
+   "say": "Then Domenico Fontana builds a tower around it. With ropes, and forty wheels, and horses to turn them.",
+   "act": "build",
+   "hit": [
+    "tower",
+    "forty"
+   ]
+  },
+  {
+   "say": "But if one wheel pulls too hard, its rope can break. And then the stone falls.",
+   "act": "dread",
+   "hit": [
+    "one",
+    "break"
+   ]
+  },
+  {
+   "say": "So the trumpet means: pull. The bell means: stop. And nobody else makes a sound.",
+   "act": "whisper",
+   "hit": [
+    "trumpet",
+    "bell"
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "The trumpet! The horses walk. The ropes scream. And the stone goes up!",
+   "act": "chase",
+   "hit": [
+    "trumpet!",
+    "up"
+   ]
+  },
+  {
+   "say": "They lay it down, they roll it to the square, and they stand it up again.",
+   "act": "reveal",
+   "hit": [
+    "down",
+    "again"
+   ]
+  },
+  {
+   "say": "And people tell this story: the ropes begin to smoke, and one sailor shouts anyway. Water on the ropes!",
+   "act": "laugh",
+   "hit": [
+    "smoke",
+    "Water"
+   ]
+  },
+  {
+   "say": "That was only written down much later. But the stone is still there.",
+   "act": "plain",
+   "hit": [
+    "later",
+    "still"
+   ]
+  },
+  {
+   "say": "It took them thirteen months. And on the last evening, you could hear nothing.",
+   "act": "whisper",
+   "hit": [
+    "thirteen",
+    "hear"
+   ]
+  }
+ ]
+}

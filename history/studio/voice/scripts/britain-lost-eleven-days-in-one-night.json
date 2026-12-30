@@ -1,0 +1,107 @@
+{
+ "slug": "britain-lost-eleven-days-in-one-night",
+ "title": "Britain Went to Bed and Woke Up Eleven Days Later",
+ "ending": "comments",
+ "rank": 31,
+ "sound_idea": "Snoring. A whole country snores, and with every snore the scissors go snip.",
+ "film_idea": "The calendar on the wall. It is a face in the room: things are cut out of it, and at the end it has a hole.",
+ "sources": [
+  "https://historic-uk.com/HistoryUK/HistoryofBritain/Give-us-our-eleven-days",
+  "https://www.historytoday.com/archive/gregorian-calendar-adopted-england",
+  "https://www.amusingplanet.com/2020/08/why-britain-lost-11-days-in-september.html",
+  "https://daily.jstor.org/never-mind-that-extra-second-what-happened-to-those-11-days"
+ ],
+ "lines": [
+  {
+   "say": "You go to bed on the second of September. You wake up on the fourteenth!",
+   "act": "shock",
+   "hit": [
+    "second",
+    "fourteenth"
+   ]
+  },
+  {
+   "say": "And everybody in Britain does the same. So who stole eleven days?",
+   "act": "whisper",
+   "hit": [
+    "everybody",
+    "stole"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "It is seventeen fifty-two. And Britain is late. Here, it is the second. In France, it is the thirteenth!",
+   "act": "plain",
+   "hit": [
+    "late",
+    "thirteenth"
+   ]
+  },
+  {
+   "say": "It is the fault of Julius Caesar. His year is too long, by eleven minutes. And after one hundred and twenty-eight years, that is one whole day.",
+   "act": "laugh",
+   "hit": [
+    "Caesar",
+    "whole"
+   ]
+  },
+  {
+   "say": "In fifteen eighty-two, a Pope mends the calendar. And Britain says: no!",
+   "act": "plain",
+   "hit": [
+    "Pope",
+    "no"
+   ]
+  },
+  {
+   "say": "So they wait. For one hundred and seventy years. And then come the scissors.",
+   "act": "whisper",
+   "hit": [
+    "wait",
+    "scissors"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "The second is a Wednesday. The next day is a Thursday. But it is the fourteenth!",
+   "act": "reveal",
+   "hit": [
+    "Wednesday",
+    "Thursday"
+   ]
+  },
+  {
+   "say": "On the days between, nobody is born. Nobody dies. And nobody has a birthday!",
+   "act": "laugh",
+   "hit": [
+    "born",
+    "birthday"
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "And people still tell how angry crowds shouted: give us our eleven days! But that is only a story.",
+   "act": "dread",
+   "hit": [
+    "shouted",
+    "story"
+   ]
+  },
+  {
+   "say": "Only the tax men wanted their whole year. So the British tax year still begins on the sixth of April!",
+   "act": "reveal",
+   "hit": [
+    "tax",
+    "April"
+   ]
+  },
+  {
+   "say": "They take eleven days from you. Do you shout, or do you sleep? Type your answer in the comments!",
+   "act": "warm",
+   "hit": [
+    "shout",
+    "sleep"
+   ]
+  }
+ ]
+}
