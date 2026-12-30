@@ -97,14 +97,6 @@
    "pause": 0.4
   },
   {
-   "say": "She hits her head under the ship. And years later, a doctor sees it. Her skull was broken!",
-   "act": "reveal",
-   "hit": [
-    "head",
-    "broken"
-   ]
-  },
-  {
    "say": "So does she stay at home? No. She goes back to sea!",
    "act": "laugh",
    "hit": [
