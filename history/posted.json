@@ -241,6 +241,9 @@
   "kind": "long",
   "day": "2027-01-01",
   "at": "2027-01-01T12:01:19.663Z",
-  "status": "posting"
+  "status": "posted",
+  "id": "uXNWImKcISY",
+  "thumb": "ok",
+  "public": "2027-01-01T12:27:00.000Z"
  }
 }
