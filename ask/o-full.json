@@ -1,0 +1,715 @@
+{
+ "t": "2026-12-29T16:44:30.949Z",
+ "ask": {
+  "name": "o-full",
+  "what": "videos",
+  "params": {
+   "part": "snippet",
+   "id": "LpuaqOw12Wk,_UQw9GW1P_0,aV_evytaN7w,lcrXQ76zpR8,TtpyWMJ8iPY,6hnsy-OsrrQ,vF9G4dmIrw0,IZPdvc4QP2U,4zCdvdsZ_Co,qXk4ELptoDQ,URwnBy-o9Ps"
+  }
+ },
+ "total": 11,
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "-MVzraHdNWnWl-d7iQUrXtBEExg",
+   "id": "LpuaqOw12Wk",
+   "snippet": {
+    "publishedAt": "2026-12-28T19:27:35Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "He Did THIS While the Titanic Sank",
+    "description": "The Titanic is sinking. Everyone runs to the lifeboats. He takes a door off its hinges. 🚪🚢\n\nLife jackets, potatoes and one very good plan… but will it be enough to survive the freezing ocean? 🧊\n\nWould you get on his raft? Tell me in the comments 👇\n\n#titanic #whatif #survival #animation #shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LpuaqOw12Wk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LpuaqOw12Wk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LpuaqOw12Wk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LpuaqOw12Wk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LpuaqOw12Wk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "titanic",
+     "titanic survival",
+     "how to survive the titanic",
+     "titanic door",
+     "titanic sinking",
+     "titanic animation",
+     "titanic story",
+     "smartest man on the titanic",
+     "titanic iceberg",
+     "what if",
+     "survival story",
+     "how to survive",
+     "titanic raft",
+     "titanic lifeboats",
+     "3d animation",
+     "cartoon animation",
+     "stickman animation",
+     "storytime animation",
+     "titanic shorts",
+     "genius survival"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Did THIS While the Titanic Sank",
+     "description": "The Titanic is sinking. Everyone runs to the lifeboats. He takes a door off its hinges. 🚪🚢\n\nLife jackets, potatoes and one very good plan… but will it be enough to survive the freezing ocean? 🧊\n\nWould you get on his raft? Tell me in the comments 👇\n\n#titanic #whatif #survival #animation #shorts"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "do0dcQiWeYim3m3HDH0m1aczxJE",
+   "id": "_UQw9GW1P_0",
+   "snippet": {
+    "publishedAt": "2026-12-27T16:51:34Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "Never Pour Hot Water on a Frozen Windshield",
+    "description": "Kevin poured boiling water on his frozen windshield. It cost him $400... and almost his tongue. 🥶\n\nWhy it cracks: hot water makes the outside of the glass expand fast while the inside stays frozen.\n\nDo this instead:\n✅ Mix 2 parts rubbing alcohol + 1 part water\n✅ Spray it on and wait a minute\n✅ Use a plastic scraper\n❌ Never metal\n❌ Never hot water\n\nHave you ever seen someone do this? 👇\n\n#shorts #winter #carhacks",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_UQw9GW1P_0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_UQw9GW1P_0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_UQw9GW1P_0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_UQw9GW1P_0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_UQw9GW1P_0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "frozen windshield",
+     "hot water on windshield",
+     "how to defrost windshield",
+     "windshield ice",
+     "deicer spray",
+     "diy deicer",
+     "rubbing alcohol deicer",
+     "cracked windshield",
+     "ice scraper",
+     "winter car hacks",
+     "winter driving tips",
+     "car hacks",
+     "frozen car door",
+     "tongue stuck",
+     "winter fails",
+     "funny animation",
+     "3d animation",
+     "cartoon shorts",
+     "life hacks",
+     "comedy shorts"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Never Pour Hot Water on a Frozen Windshield",
+     "description": "Kevin poured boiling water on his frozen windshield. It cost him $400... and almost his tongue. 🥶\n\nWhy it cracks: hot water makes the outside of the glass expand fast while the inside stays frozen.\n\nDo this instead:\n✅ Mix 2 parts rubbing alcohol + 1 part water\n✅ Spray it on and wait a minute\n✅ Use a plastic scraper\n❌ Never metal\n❌ Never hot water\n\nHave you ever seen someone do this? 👇\n\n#shorts #winter #carhacks"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "FT4IBnNzxJNIRYwFudRLOEx8G3A",
+   "id": "aV_evytaN7w",
+   "snippet": {
+    "publishedAt": "2026-12-25T16:52:21Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "It Started With One Nod",
+    "description": "Gary's neighbor bought a bigger grill. Gary took it personally. 🔥\nSix burners. Eight burners. A helicopter. Then the fire chief showed up...\n\nGas or charcoal? Pick a side 👇\n\n#shorts #funny #bbq #grilling #animation\n\nCar model: \"Car Concept\" by Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), modified\nhttps://creativecommons.org/licenses/by/4.0/",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/aV_evytaN7w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/aV_evytaN7w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/aV_evytaN7w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/aV_evytaN7w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/aV_evytaN7w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "funny animation",
+     "bbq",
+     "grilling",
+     "neighbor war",
+     "funny neighbors",
+     "grill",
+     "backyard bbq",
+     "bbq humor",
+     "grill dad",
+     "dad humor",
+     "dad jokes",
+     "gas vs charcoal",
+     "charcoal grill",
+     "gas grill",
+     "fire truck",
+     "fire chief",
+     "3d animation",
+     "cartoon comedy",
+     "funny cartoon",
+     "animated short",
+     "comedy shorts",
+     "american humor",
+     "suburban dad",
+     "bigger grill",
+     "funny shorts"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "It Started With One Nod",
+     "description": "Gary's neighbor bought a bigger grill. Gary took it personally. 🔥\nSix burners. Eight burners. A helicopter. Then the fire chief showed up...\n\nGas or charcoal? Pick a side 👇\n\n#shorts #funny #bbq #grilling #animation\n\nCar model: \"Car Concept\" by Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), modified\nhttps://creativecommons.org/licenses/by/4.0/"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "rSHy--FGLrhmhn-jJc594IUuw-s",
+   "id": "lcrXQ76zpR8",
+   "snippet": {
+    "publishedAt": "2026-12-24T17:00:50Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "Why Do Train Tracks Have Gaps? 🚂",
+    "description": "A railroad owner hates one sound: clickety-clack. So he orders every gap in the rails closed, and fires the man who warned him.\n\nThen summer hits. Hot steel grows, about three feet per mile, and it has nowhere to go.\n\nSo why do most modern tracks have no gaps at all? Watch to the end. 🚂\n\nThe story is fictional. The science is real.\n\nWould you have listened to the old man? 👇\n\n#shorts #trains #science #3danimation #cartoon",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lcrXQ76zpR8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lcrXQ76zpR8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lcrXQ76zpR8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lcrXQ76zpR8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lcrXQ76zpR8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "why train tracks have gaps",
+     "railroad gaps",
+     "train tracks",
+     "clickety clack",
+     "thermal expansion",
+     "rail expansion",
+     "track buckling",
+     "sun kink",
+     "continuous welded rail",
+     "how trains work",
+     "railroad history",
+     "steam train",
+     "train facts",
+     "science explained",
+     "engineering explained",
+     "3d animation",
+     "cartoon short",
+     "animated story",
+     "funny cartoon",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Why Do Train Tracks Have Gaps? 🚂",
+     "description": "A railroad owner hates one sound: clickety-clack. So he orders every gap in the rails closed, and fires the man who warned him.\n\nThen summer hits. Hot steel grows, about three feet per mile, and it has nowhere to go.\n\nSo why do most modern tracks have no gaps at all? Watch to the end. 🚂\n\nThe story is fictional. The science is real.\n\nWould you have listened to the old man? 👇\n\n#shorts #trains #science #3danimation #cartoon"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "7A_6vmSFRJJs9HpG28iheUF3tls",
+   "id": "TtpyWMJ8iPY",
+   "snippet": {
+    "publishedAt": "2026-12-23T17:17:01Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "He Made a Kid Cry. Then He Became Santa",
+    "description": "Christmas season, 1955. A colonel is watching the sky for Russian bombers when his phone rings. A tiny voice asks: \"Is this Santa Claus?\" 🎅☎️\n\nOne wrong number, one very angry colonel, and a Christmas tradition that is still going 70 years later.\n\nWould you have hung up, or said \"Ho ho ho\"? 👇\n\n📌 Based on a true story: the call to Col. Harry Shoup on November 30, 1955, which led to today's NORAD Tracks Santa. The crying kid, the \"ho ho ho\" and the sleigh on the map come from his children's memories. Characters, signs and the phone number are invented.\n\nSources:\nSmithsonian National Air and Space Museum, \"Why NORAD Tracks Santa\"\nhttps://airandspace.si.edu/stories/editorial/why-norad-tracks-santa\nNPR / StoryCorps, \"NORAD's Santa Tracker Began With A Typo And A Good Sport\"\nhttps://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport\n\nNot affiliated with NORAD or the U.S. military.\n\n#Shorts #Christmas #Santa #TrueStory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TtpyWMJ8iPY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TtpyWMJ8iPY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TtpyWMJ8iPY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/TtpyWMJ8iPY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/TtpyWMJ8iPY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "santa tracker",
+     "norad santa tracker",
+     "norad tracks santa",
+     "how norad started tracking santa",
+     "santa wrong number",
+     "kid calls santa",
+     "is this santa claus",
+     "santa claus",
+     "colonel shoup",
+     "santa colonel",
+     "1955",
+     "cold war",
+     "military christmas story",
+     "true christmas story",
+     "christmas history",
+     "christmas eve",
+     "christmas 2026",
+     "funny christmas story",
+     "animated christmas story",
+     "history animation",
+     "funny history",
+     "true story",
+     "christmas shorts"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Made a Kid Cry. Then He Became Santa",
+     "description": "Christmas season, 1955. A colonel is watching the sky for Russian bombers when his phone rings. A tiny voice asks: \"Is this Santa Claus?\" 🎅☎️\n\nOne wrong number, one very angry colonel, and a Christmas tradition that is still going 70 years later.\n\nWould you have hung up, or said \"Ho ho ho\"? 👇\n\n📌 Based on a true story: the call to Col. Harry Shoup on November 30, 1955, which led to today's NORAD Tracks Santa. The crying kid, the \"ho ho ho\" and the sleigh on the map come from his children's memories. Characters, signs and the phone number are invented.\n\nSources:\nSmithsonian National Air and Space Museum, \"Why NORAD Tracks Santa\"\nhttps://airandspace.si.edu/stories/editorial/why-norad-tracks-santa\nNPR / StoryCorps, \"NORAD's Santa Tracker Began With A Typo And A Good Sport\"\nhttps://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport\n\nNot affiliated with NORAD or the U.S. military.\n\n#Shorts #Christmas #Santa #TrueStory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "EMwW-szpA1VE-yum1j7mVfpvBQY",
+   "id": "6hnsy-OsrrQ",
+   "snippet": {
+    "publishedAt": "2026-12-22T17:27:24Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "He Sells $10 Hot Dogs and Drives a Supercar 🌭",
+    "description": "Everyone crossed the street for the $7 hot dog. Nobody asked who owned it. 👀\n\nSame ten dollars. One sign made people leave. The other packed the place.\n\nWould you finish your plate for $10 back? 👇\n\nCar model: \"Car Concept\" by Khronos Group / Darmstadt Graphics Group, based on a model by Unity Fan, CC BY 4.0 (modified)\n\n#shorts #business #psychology #mindset #animation",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "business story",
+     "business mindset",
+     "pricing psychology",
+     "marketing psychology",
+     "consumer psychology",
+     "loss aversion",
+     "reward vs punishment",
+     "hot dog stand story",
+     "smart business ideas",
+     "money mindset",
+     "entrepreneur story",
+     "think different",
+     "animated story",
+     "3d cartoon",
+     "cartoon short",
+     "story with a lesson",
+     "motivational story"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Sells $10 Hot Dogs and Drives a Supercar 🌭",
+     "description": "Everyone crossed the street for the $7 hot dog. Nobody asked who owned it. 👀\n\nSame ten dollars. One sign made people leave. The other packed the place.\n\nWould you finish your plate for $10 back? 👇\n\nCar model: \"Car Concept\" by Khronos Group / Darmstadt Graphics Group, based on a model by Unity Fan, CC BY 4.0 (modified)\n\n#shorts #business #psychology #mindset #animation"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Usu9Ih2lISpwf3NXG0RUWcGgA-4",
+   "id": "vF9G4dmIrw0",
+   "snippet": {
+    "publishedAt": "2026-12-18T17:00:10Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "What Happens If You Build an Elevator for a Goldfish?",
+    "description": "You build an elevator for your goldfish. He sticks his nose in, changes his mind, and sends it upstairs empty.\n\nHow would you make sure his tail is inside, too?\n\n#shorts #goldfish",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vF9G4dmIrw0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vF9G4dmIrw0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vF9G4dmIrw0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vF9G4dmIrw0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vF9G4dmIrw0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "ocean depth",
+     "how deep is the ocean",
+     "ocean depth comparison",
+     "burj khalifa",
+     "jeddah tower",
+     "titanic wreck",
+     "mariana trench",
+     "challenger deep",
+     "deepest shipwreck",
+     "uss samuel b roberts",
+     "midnight zone",
+     "deep sea",
+     "what if",
+     "scale comparison",
+     "oddly enough lab"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "What Happens If You Build an Elevator for a Goldfish?",
+     "description": "You build an elevator for your goldfish. He sticks his nose in, changes his mind, and sends it upstairs empty.\n\nHow would you make sure his tail is inside, too?\n\n#shorts #goldfish"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "u3GDTpLdylVIwisy0ltREjBrVHs",
+   "id": "IZPdvc4QP2U",
+   "snippet": {
+    "publishedAt": "2026-12-17T18:11:36Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "Why do Cashiers ALWAYS win the Lottery?",
+    "description": "Doug the cashier scans a winning ticket, spins the screen around and coughs. Really loud.\n\nIn Ontario, Canada, lottery ticket sellers won around 200 major prizes in about seven years. Luck alone should have given them about 57.\n\nSo sign the back of your ticket, and listen for that little song.\n\nSubscribe for more :)\n\nThe facts are real. Doug and Walt are made up.\n\n📚 Sources:\nJeffrey Rosenthal, University of Toronto: Ontario lottery retailer wins, 1999-2006 (probability.ca)\nFlorida Lottery: Integrity (floridalottery.com/about/integrity)\nKansas Lottery: Security Tips (kslottery.gov/security-tips)\n\n#shorts #lottery #scam #truestory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/IZPdvc4QP2U/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/IZPdvc4QP2U/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/IZPdvc4QP2U/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/IZPdvc4QP2U/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/IZPdvc4QP2U/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "lottery",
+     "lottery ticket",
+     "cashier",
+     "why do cashiers win the lottery",
+     "lottery scam",
+     "lottery winner",
+     "winning ticket",
+     "scratch off",
+     "scratch off tickets",
+     "ontario lottery",
+     "lottery fraud",
+     "undercover cop",
+     "true story",
+     "animated story",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Why do Cashiers ALWAYS win the Lottery?",
+     "description": "Doug the cashier scans a winning ticket, spins the screen around and coughs. Really loud.\n\nIn Ontario, Canada, lottery ticket sellers won around 200 major prizes in about seven years. Luck alone should have given them about 57.\n\nSo sign the back of your ticket, and listen for that little song.\n\nSubscribe for more :)\n\nThe facts are real. Doug and Walt are made up.\n\n📚 Sources:\nJeffrey Rosenthal, University of Toronto: Ontario lottery retailer wins, 1999-2006 (probability.ca)\nFlorida Lottery: Integrity (floridalottery.com/about/integrity)\nKansas Lottery: Security Tips (kslottery.gov/security-tips)\n\n#shorts #lottery #scam #truestory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "CxAYqpNA7hy7jluVet929Z_Senw",
+   "id": "4zCdvdsZ_Co",
+   "snippet": {
+    "publishedAt": "2026-12-16T17:48:47Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "How 3 Men Escaped Alcatraz With Fake Heads",
+    "description": "A guard poked a sleeping prisoner, and his head rolled across the floor. It was made of soap, toilet paper and real human hair.\n\nBy then, three men had already left Alcatraz, the prison built to be escape-proof. They were never found.\n\nDid they drown, or did they make it? Tell me what you think.\n\n#shorts #alcatraz #history #mystery",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4zCdvdsZ_Co/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4zCdvdsZ_Co/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4zCdvdsZ_Co/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4zCdvdsZ_Co/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "alcatraz",
+     "alcatraz escape",
+     "1962 alcatraz escape",
+     "escape from alcatraz",
+     "prison escape",
+     "unsolved mystery",
+     "fake heads alcatraz",
+     "raincoat raft",
+     "true story",
+     "history mystery",
+     "animated history",
+     "history shorts"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How 3 Men Escaped Alcatraz With Fake Heads",
+     "description": "A guard poked a sleeping prisoner, and his head rolled across the floor. It was made of soap, toilet paper and real human hair.\n\nBy then, three men had already left Alcatraz, the prison built to be escape-proof. They were never found.\n\nDid they drown, or did they make it? Tell me what you think.\n\n#shorts #alcatraz #history #mystery"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "5KP-pcfyUU2BSTINwO75ZXpbojg",
+   "id": "qXk4ELptoDQ",
+   "snippet": {
+    "publishedAt": "2026-12-15T17:59:53Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "An Empty Wall Made the Mona Lisa Famous",
+    "description": "In 1911, a handyman in a white apron lifted the Mona Lisa off the wall and walked out of the Louvre. Nobody noticed for 26 hours. Then thousands of people lined up to stare at the empty space she left behind. 🖼️\n\nWould she be this famous if she had never been stolen? 👇\n\n#shorts #monalisa #history #truestory #animation",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qXk4ELptoDQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qXk4ELptoDQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qXk4ELptoDQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qXk4ELptoDQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qXk4ELptoDQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "mona lisa",
+     "mona lisa stolen",
+     "mona lisa theft",
+     "louvre",
+     "louvre heist",
+     "1911",
+     "vincenzo peruggia",
+     "leonardo da vinci",
+     "picasso",
+     "art history",
+     "true story",
+     "history shorts",
+     "animated history"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "An Empty Wall Made the Mona Lisa Famous",
+     "description": "In 1911, a handyman in a white apron lifted the Mona Lisa off the wall and walked out of the Louvre. Nobody noticed for 26 hours. Then thousands of people lined up to stare at the empty space she left behind. 🖼️\n\nWould she be this famous if she had never been stolen? 👇\n\n#shorts #monalisa #history #truestory #animation"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "gJPodqQB37dS9JZk1OkFlmO4ctQ",
+   "id": "URwnBy-o9Ps",
+   "snippet": {
+    "publishedAt": "2026-12-14T18:11:56Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "Burj Khalifa vs Ocean",
+    "description": "#shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/URwnBy-o9Ps/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/URwnBy-o9Ps/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/URwnBy-o9Ps/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/URwnBy-o9Ps/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "tr",
+    "localized": {
+     "title": "Burj Khalifa vs Ocean",
+     "description": "#shorts"
+    }
+   }
+  }
+ ]
+}

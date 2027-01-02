@@ -1,0 +1,184 @@
+{
+ "t": "2026-12-29T16:36:31.058Z",
+ "ask": {
+  "name": "rellz-links",
+  "what": "videos",
+  "params": {
+   "part": "snippet,statistics,contentDetails,topicDetails",
+   "id": "J7AQB3W_VWY,6hnsy-OsrrQ"
+  }
+ },
+ "total": 2,
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "3vlqm8Qgld6B7W36C1AVI0-y5QA",
+   "id": "J7AQB3W_VWY",
+   "snippet": {
+    "publishedAt": "2026-11-17T20:18:45Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Paid To Feed His Killers 🤔",
+    "description": "A loyal advisor is sentenced to death by starving hunting dogs. Instead of begging, he spends ten days feeding them.\n\nThis powerful folktale explores the ultimate act of vengeance and wisdom. See how one man turns a death sentence into his greatest triumph.\n\n#wisdom #wisdomstory #storytime",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/sardefault.jpg",
+      "width": 1530,
+      "height": 2720
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "folktale",
+     "death sentence",
+     "survival",
+     "true story",
+     "legend",
+     "loyalty",
+     "loyal dogs",
+     "hunting dogs",
+     "wisdom",
+     "wisdom story",
+     "story",
+     "storytelling",
+     "short story"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Paid To Feed His Killers 🤔",
+     "description": "A loyal advisor is sentenced to death by starving hunting dogs. Instead of begging, he spends ten days feeding them.\n\nThis powerful folktale explores the ultimate act of vengeance and wisdom. See how one man turns a death sentence into his greatest triumph.\n\n#wisdom #wisdomstory #storytime"
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT1M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "statistics": {
+    "viewCount": "2613880",
+    "likeCount": "81957",
+    "favoriteCount": "0",
+    "commentCount": "657"
+   },
+   "topicDetails": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "rob1EWrsmOjOSvj8d9JqZoc62tM",
+   "id": "6hnsy-OsrrQ",
+   "snippet": {
+    "publishedAt": "2026-12-22T17:27:24Z",
+    "channelId": "UC9JCCehB71gwNeaOX1zsCJg",
+    "title": "He Sells $10 Hot Dogs and Drives a Supercar 🌭",
+    "description": "Everyone crossed the street for the $7 hot dog. Nobody asked who owned it. 👀\n\nSame ten dollars. One sign made people leave. The other packed the place.\n\nWould you finish your plate for $10 back? 👇\n\nCar model: \"Car Concept\" by Khronos Group / Darmstadt Graphics Group, based on a model by Unity Fan, CC BY 4.0 (modified)\n\n#shorts #business #psychology #mindset #animation",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/6hnsy-OsrrQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Oddly Deep Daily",
+    "tags": [
+     "business story",
+     "business mindset",
+     "pricing psychology",
+     "marketing psychology",
+     "consumer psychology",
+     "loss aversion",
+     "reward vs punishment",
+     "hot dog stand story",
+     "smart business ideas",
+     "money mindset",
+     "entrepreneur story",
+     "think different",
+     "animated story",
+     "3d cartoon",
+     "cartoon short",
+     "story with a lesson",
+     "motivational story"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Sells $10 Hot Dogs and Drives a Supercar 🌭",
+     "description": "Everyone crossed the street for the $7 hot dog. Nobody asked who owned it. 👀\n\nSame ten dollars. One sign made people leave. The other packed the place.\n\nWould you finish your plate for $10 back? 👇\n\nCar model: \"Car Concept\" by Khronos Group / Darmstadt Graphics Group, based on a model by Unity Fan, CC BY 4.0 (modified)\n\n#shorts #business #psychology #mindset #animation"
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT1M16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "statistics": {
+    "viewCount": "1360425",
+    "likeCount": "50588",
+    "favoriteCount": "0",
+    "commentCount": "113"
+   },
+   "topicDetails": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  }
+ ]
+}

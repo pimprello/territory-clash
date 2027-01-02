@@ -1,0 +1,76 @@
+{
+ "t": "2026-12-28T16:15:42.576Z",
+ "ask": {
+  "name": "sister-armyclash",
+  "what": "channels",
+  "params": {
+   "part": "snippet,statistics,topicDetails,contentDetails",
+   "forHandle": "@ArmyClash"
+  }
+ },
+ "total": 1,
+ "items": [
+  {
+   "kind": "youtube#channel",
+   "etag": "xDJtBEYiE90AxAvskfXBYsBhiNs",
+   "id": "UCrVhElrLGzKhfjKIaYjmx7A",
+   "snippet": {
+    "title": "Army Clash",
+    "description": "CLASHROCKBAND 🇹🇭⭐️\nV.I.P BB🌻👑",
+    "customUrl": "@armyclash",
+    "publishedAt": "2015-07-22T08:46:21Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/QldOuiDWn7gnmu-0Ai3Oam0exD5BYBeWXol-ZT5uknNLOAacyMn7rLgaeYgTC8IQZ4g2VvnbQw=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/QldOuiDWn7gnmu-0Ai3Oam0exD5BYBeWXol-ZT5uknNLOAacyMn7rLgaeYgTC8IQZ4g2VvnbQw=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/QldOuiDWn7gnmu-0Ai3Oam0exD5BYBeWXol-ZT5uknNLOAacyMn7rLgaeYgTC8IQZ4g2VvnbQw=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Army Clash",
+     "description": "CLASHROCKBAND 🇹🇭⭐️\nV.I.P BB🌻👑"
+    }
+   },
+   "contentDetails": {
+    "relatedPlaylists": {
+     "likes": "",
+     "uploads": "UUrVhElrLGzKhfjKIaYjmx7A"
+    }
+   },
+   "statistics": {
+    "viewCount": "1818",
+    "subscriberCount": "45",
+    "hiddenSubscriberCount": false,
+    "videoCount": "9"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/06by7",
+     "/m/0bzvm2",
+     "/m/04rlf",
+     "/m/025zzc",
+     "/m/019_rr",
+     "/m/03hf_rm"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Rock_music",
+     "https://en.wikipedia.org/wiki/Video_game_culture",
+     "https://en.wikipedia.org/wiki/Music",
+     "https://en.wikipedia.org/wiki/Action_game",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Strategy_video_game"
+    ]
+   }
+  }
+ ]
+}

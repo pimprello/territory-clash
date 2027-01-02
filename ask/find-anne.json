@@ -1,0 +1,2251 @@
+{
+ "t": "2026-12-28T16:13:05.505Z",
+ "ask": {
+  "name": "find-anne",
+  "what": "search",
+  "params": {
+   "part": "snippet",
+   "q": "Anne Frank Hid for 761 Days",
+   "type": "video",
+   "maxResults": 50
+  }
+ },
+ "total": 258,
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "j2Y25qc4E1yageT3pf3w1OGE3g4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "OwxjfHVHqkI"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-24T04:12:20Z",
+    "channelId": "UCDNY0pB9VrUUUr3mstJuqRA",
+    "title": "Anne Frank: 761 Days in Hiding | The Secret Annex Story",
+    "description": "For 761 days, Anne Frank and the people hiding with her lived in the Secret Annex above a business in Nazi-occupied ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/OwxjfHVHqkI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/OwxjfHVHqkI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/OwxjfHVHqkI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/OwxjfHVHqkI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/OwxjfHVHqkI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Chronicles Unearthed",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-24T04:12:20Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "I9Sy8ChCPW1oeMUBHvNvIJG_ZZ4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KzPj0aVsRvU"
+   },
+   "snippet": {
+    "publishedAt": "2026-05-28T12:45:35Z",
+    "channelId": "UC4VthizHTP3H8cYAAZ-Oclg",
+    "title": "The Secret Annex: How Anne Frank Survived 761 Days in Silence",
+    "description": "The Secret Annex: How Anne Frank Survived 761 Days in Silence #annefrank #annex #history #viral #fyp.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KzPj0aVsRvU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KzPj0aVsRvU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KzPj0aVsRvU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KzPj0aVsRvU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KzPj0aVsRvU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Skyversie",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-05-28T12:45:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "j6--dFukM_3FASeC3PaOSIhUnLg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "GYCq_tkqR08"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T12:02:14Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Anne Frank Hid for 761 Days #animation #history",
+    "description": "Anne Frank was given a diary on her 13th birthday. 24 days later, her family went into hiding. Today her diary can be read in more ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T12:02:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nWRmAGIHBgP0O5sPEkTi0-ORCbM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "CIMnkYFhvjk"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-10T18:30:39Z",
+    "channelId": "UCPb-2yTEL-y2Iv1sxTTcR4g",
+    "title": "How Was Anne Frank Discovered After 761 Days in Hiding?",
+    "description": "On August 4, 1944, Anne Frank's time in the Secret Annex came to a tragic end. We examine the exact timeline of the raid that led ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/CIMnkYFhvjk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/CIMnkYFhvjk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/CIMnkYFhvjk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/CIMnkYFhvjk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/CIMnkYFhvjk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "OddRush",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-10T18:30:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "n-qhwfoNmOm2ljNVMrcJL8LF7Ec",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0TiW9RbP-3U"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-19T13:00:21Z",
+    "channelId": "UC_ZDCCrxUfrbIFFAZgvSu9g",
+    "title": "She Hid From the Nazis for 761 Days... #shorts",
+    "description": "Anne Frank was only 13 when her family went into hiding in a secret annexe behind her father's Amsterdam office in July 1942.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0TiW9RbP-3U/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0TiW9RbP-3U/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0TiW9RbP-3U/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0TiW9RbP-3U/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0TiW9RbP-3U/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "History Intercept",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-19T13:00:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "mFc0H1WWZ3oxhnNx7SC8KXGLcag",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "oI9LMOq9FKo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T22:05:50Z",
+    "channelId": "UC4q0VVxsF1TxPkHPGWfMOaQ",
+    "title": "761 Days Hidden Behind a Bookcase: Anne Frank&#39;s Story",
+    "description": "her voice outlasted them all #annefrank #history #wwii #didyouknow #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/oI9LMOq9FKo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/oI9LMOq9FKo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/oI9LMOq9FKo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/oI9LMOq9FKo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/oI9LMOq9FKo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Historical Figures",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T22:05:50Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gjG1wew_dXQG-nvmYCDYiYQz3FU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vSRqQIPqYOU"
+   },
+   "snippet": {
+    "publishedAt": "2025-08-07T10:43:54Z",
+    "channelId": "UClJAYpfNwjEXuhP3ssj71Ug",
+    "title": "The arrest | Part I | Anne Frank House",
+    "description": "Anne and the others had been hiding in the Annex for 761 days. A revolving bookcase had kept their hiding place secret, until 4 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vSRqQIPqYOU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vSRqQIPqYOU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vSRqQIPqYOU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vSRqQIPqYOU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vSRqQIPqYOU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Anne Frank House",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-08-07T10:43:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "AVGTccaJSpuH03nWTPswRrKXzWg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "WmsLkv4WEcs"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-20T11:15:32Z",
+    "channelId": "UCUHh5QeIj2M3Jb6sRYnUwjg",
+    "title": "Anne Frank Part 1 — 761 Days Hiding #shorts",
+    "description": "Anne Frank hid for 761 days before someone reportedly betrayed the hiding place. Part 2 coming. Follow, like and share so you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/WmsLkv4WEcs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/WmsLkv4WEcs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/WmsLkv4WEcs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/WmsLkv4WEcs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/WmsLkv4WEcs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Hidden Story",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-20T11:15:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "s6DQEfaSa1etRruPs0fTsU-S8Kk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "awpee_Tmds8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-09T11:07:50Z",
+    "channelId": "UCS47z74_PMGw8-G11WuResw",
+    "title": "Anne Frank Hid Behind This Bookcase for 761 Days #shorts #annefrank #history #ww2",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/awpee_Tmds8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/awpee_Tmds8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/awpee_Tmds8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/awpee_Tmds8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/awpee_Tmds8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "belowtheyard.3d",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-09T11:07:50Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "j_9RnCLO_UnMQ5-p-67DziZn-0Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uo8_0lIgdsU"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-04T15:43:35Z",
+    "channelId": "UCcISeQ5gsSJA-KoZ8HtnN3Q",
+    "title": "She Wrote 761 Days In Hiding. She Died At 15. | Anne Frank",
+    "description": "She Wrote 761 Days In Hiding. She Died At 15. | Anne Frank Anne Frank, born 12 June 1929, died Feb/March 1945 in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uo8_0lIgdsU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uo8_0lIgdsU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uo8_0lIgdsU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uo8_0lIgdsU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uo8_0lIgdsU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Beyond Belief story",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-04T15:43:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "q1qdIlF7DABgEP4lPkiAiIFiFQM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "spwyrJ1fKyI"
+   },
+   "snippet": {
+    "publishedAt": "2024-05-03T13:05:54Z",
+    "channelId": "UClJAYpfNwjEXuhP3ssj71Ug",
+    "title": "761 days - Keeping courage | Episode 11 | Anne’s story | Anne Frank House",
+    "description": "Imagine having to hide inside for over two years, how did the people in the Secret Annex manage to stay hopeful? In this episode ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/spwyrJ1fKyI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/spwyrJ1fKyI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/spwyrJ1fKyI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/spwyrJ1fKyI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/spwyrJ1fKyI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Anne Frank House",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-05-03T13:05:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nZkjzecAkRxdQNAJVFck5pRJNHw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Gqu5zyhogqE"
+   },
+   "snippet": {
+    "publishedAt": "2025-04-15T14:00:34Z",
+    "channelId": "UCHNEsqvfTZZgb90BVb7hxTA",
+    "title": "She Hid in a Secret Room for 761 Days",
+    "description": "She was just 13 when she went into hiding. For 761 days, Anne Frank lived in silence, writing her dreams, fears, and hopes inside ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Gqu5zyhogqE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Gqu5zyhogqE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Gqu5zyhogqE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Gqu5zyhogqE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Gqu5zyhogqE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "THE ENLIGHTENED ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-04-15T14:00:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "3O6JqWCCaG0-ImKZzuSDD6YpTew",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RdWbc_Li3z4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-19T15:03:46Z",
+    "channelId": "UC1h9DwxCRRegIUz9fHekdrw",
+    "title": "Anne Frank: 761 Days Hidden Behind a Bookcase (1944)",
+    "description": "Anne Frank 1944 — 761 days hidden behind a bookcase in Amsterdam. Naive or brave? Eight people vanished inside a working ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RdWbc_Li3z4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RdWbc_Li3z4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RdWbc_Li3z4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RdWbc_Li3z4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RdWbc_Li3z4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Unearthed Past",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-19T15:03:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "37j_I5XwLcops2oU1I6Qw-htHog",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7c7PVFvy4xI"
+   },
+   "snippet": {
+    "publishedAt": "2026-07-06T16:10:00Z",
+    "channelId": "UCJImBb1E8e0llDt8ISdF_1g",
+    "title": "A Family Vanished Into a Bookcase — And Hid for 761 Days",
+    "description": "On July 6, 1942, Anne Frank and her family stepped behind a hidden bookcase in an Amsterdam warehouse and disappeared ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7c7PVFvy4xI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7c7PVFvy4xI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7c7PVFvy4xI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7c7PVFvy4xI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7c7PVFvy4xI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Histold",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-07-06T16:10:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "RPPcQonB1rX18HWkczVVPmO23Xg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "AsBQghKRK3A"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-28T16:45:12Z",
+    "channelId": "UCSOl_iT3qrwcsfXuMpFd_1w",
+    "title": "The Hidden Rooms That Kept Anne Frank Alive for Two Years — The Tragic Story of the Secret Annex",
+    "description": "Hey guys! We're now live on Spotify. Listen here: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/AsBQghKRK3A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/AsBQghKRK3A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/AsBQghKRK3A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/AsBQghKRK3A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/AsBQghKRK3A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/AsBQghKRK3A/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "WW2 Ruins",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-28T16:45:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "e8mub9SwoJwR3MX62gAtIb_CVX0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RwENFrWjrog"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T12:20:38Z",
+    "channelId": "UCxxQ28YfzUrEkfHPQhpJlDQ",
+    "title": "Anne Frank: The Tragic Story of the Girl Whose Diary the World Still Reads #Shorts",
+    "description": "Anne Frank began her diary at 13, hid for 761 days in Amsterdam's Secret Annex, and died at Bergen-Belsen aged 15 in early ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RwENFrWjrog/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RwENFrWjrog/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RwENFrWjrog/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RwENFrWjrog/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RwENFrWjrog/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/RwENFrWjrog/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Heroes of History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T12:20:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "RLNb8GVKpxNj6Nw65xkeiGRsZvA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "O8o4Ur00myI"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-17T07:09:05Z",
+    "channelId": "UCWWlsCwj1jWxkoUd4CugpWg",
+    "title": "Eight People Hid for 761 Days — Only One Came Home | Anne Frank&#39;s True Story",
+    "description": "For 761 days, eight people lived behind a bookcase in Amsterdam. They could not open a window. They could not step outside.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/O8o4Ur00myI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/O8o4Ur00myI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/O8o4Ur00myI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/O8o4Ur00myI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/O8o4Ur00myI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SW Vlog",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-17T07:09:05Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CVaPUySH3aAK42HB97u4gb68m5g",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "K5WFzIn9eiI"
+   },
+   "snippet": {
+    "publishedAt": "2025-10-10T09:02:57Z",
+    "channelId": "UCFzA0L7YH0o2-MJ80Gd554Q",
+    "title": "Anne Frank: The Diary of a Young Girl | 761 Days in Hiding | اردو Explainer &amp; Hidden Facts",
+    "description": "761 دنوں کی خاموشی اور سچائی۔ (761 days of silence and truth.) In this profound Urdu explainer, we step inside The Secret Annex ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/K5WFzIn9eiI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/K5WFzIn9eiI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/K5WFzIn9eiI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/K5WFzIn9eiI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/K5WFzIn9eiI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "BookMasterPK",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-10-10T09:02:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "eVMOhFdiKBfCQZCUygBda4MmjgM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "UliN6vTQc9c"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-04T22:32:57Z",
+    "channelId": "UC4xSsztIyeJZPcLTTd-YnuQ",
+    "title": "The 761 Days Nobody Talks About | Anne Frank&#39;s Full Hidden Story",
+    "description": "761 days in hiding. One diary. A story the world would never forget. Anne Frank was a young Jewish girl whose life changed ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/UliN6vTQc9c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/UliN6vTQc9c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/UliN6vTQc9c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/UliN6vTQc9c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/UliN6vTQc9c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Forgotten Past",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-04T22:32:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "x8Ne_1Eoa2etrLPoCRwuKD8f7lk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "3BCiStrN5eg"
+   },
+   "snippet": {
+    "publishedAt": "2026-04-27T22:00:07Z",
+    "channelId": "UCKPRzJDgPj81u_FcTYBoSIg",
+    "title": "The Dutch Secretary Who Hid the Frank Family for 761 Days and Saved Anne&#39;s Diary From the Gestapo",
+    "description": "During the Nazi occupation of the Netherlands, a quiet, unassuming secretary named Miep Gies made a choice that would ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/3BCiStrN5eg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/3BCiStrN5eg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/3BCiStrN5eg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/3BCiStrN5eg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/3BCiStrN5eg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Canadian War Stories",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-04-27T22:00:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "P1yKD0DcJuWNEc-ILGNmuqkzNWo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Yi6OaKCkLqs"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-21T15:00:37Z",
+    "channelId": "UCsvi94Ly9qPJ8q6CSmwp2VA",
+    "title": "Así se vivía escondido en la Casa de Ana Frank",
+    "description": "La historia de Ana Frank y la Casa de atrás, vivida en primera persona (Ámsterdam, 1944). 4 de agosto de 1944, diez y media de ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Yi6OaKCkLqs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Yi6OaKCkLqs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Yi6OaKCkLqs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Yi6OaKCkLqs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Yi6OaKCkLqs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Las Huellas del Tiempo",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-21T15:00:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ssChbU6FPnCNsuAj9VJTDFbE3ek",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "54h_0_6f8YQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-07T22:32:47Z",
+    "channelId": "UCNIu8ygNceV2LuCqmtUQMLw",
+    "title": "O Diário de Anne Frank: a menina que se escondeu por 761 dias",
+    "description": "Em 1942, uma menina de 13 anos ganhou um caderno xadrez de aniversário. Três semanas depois, ela e a família ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/54h_0_6f8YQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/54h_0_6f8YQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/54h_0_6f8YQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/54h_0_6f8YQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/54h_0_6f8YQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Pegadas Do Poder",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-07T22:32:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "b2atcau-gZuoVEGSkY6wgvBPr8E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wTvjI2-9ikI"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-26T12:25:27Z",
+    "channelId": "UCRXg2joQkNpVirAAWgK4wig",
+    "title": "761 Days Behind a Bookcase",
+    "description": "Behind a bookcase in Amsterdam, eight people hid for 761 days. Downstairs, Miep Gies worked as if nothing was wrong. #shorts ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wTvjI2-9ikI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wTvjI2-9ikI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wTvjI2-9ikI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wTvjI2-9ikI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wTvjI2-9ikI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Forgotten Heroes WW2 Daily",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-26T12:25:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JZJT8t1LfJT0_szSC4Cljv0LBZ0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ZysT_UdZcOs"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-20T08:30:25Z",
+    "channelId": "UCOAPMo6ploJzs3iN2awK9mQ",
+    "title": "Could You Survive 761 Days in Hiding? #history #challenge",
+    "description": "The last months of Anne Frank Discover the reality of life inside the secret annex where eight people lived for 761 days.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZysT_UdZcOs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZysT_UdZcOs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZysT_UdZcOs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZysT_UdZcOs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZysT_UdZcOs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The war files",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-20T08:30:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Yxi4xQHVLR4mVzMO0odVYP96x40",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lYR_U3X-8Mo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-26T20:40:22Z",
+    "channelId": "UChdtz1AacF_sIcbjFXGT1Iw",
+    "title": "Don&#39;t Move That Bookcase! 😱 #shorts #history #oldhouses",
+    "description": "Don't move that bookcase! Weird Things Hidden In Old Houses – Part 7: how did eight people vanish inside this Amsterdam ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lYR_U3X-8Mo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lYR_U3X-8Mo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lYR_U3X-8Mo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lYR_U3X-8Mo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lYR_U3X-8Mo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/lYR_U3X-8Mo/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "FORGOTTEN DAYS",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-26T20:40:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wEEhkRaQxJgHYaCn0_yDNsRyLjU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5jdKHDthwR4"
+   },
+   "snippet": {
+    "publishedAt": "2025-12-18T12:18:16Z",
+    "channelId": "UCqSYNZZYvipkcb2nhdcqDcg",
+    "title": "[TRUE STORY] The Girl Who Hid for 761 Days",
+    "description": "The true story of Anne Frank, whose diary became one of the most important human records of World War II. #TrueStory ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5jdKHDthwR4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5jdKHDthwR4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5jdKHDthwR4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5jdKHDthwR4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5jdKHDthwR4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "WhatWeImagine",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-12-18T12:18:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "dasVve8zBwHH2zAXKXYKpZjvU7E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "i2wJrs7G1V8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T00:02:58Z",
+    "channelId": "UCLTYdwmZ7FffNsPoPNZYVHQ",
+    "title": "Cô bé trốn sau một giá sách suốt 761 ngày, để lại cuốn nhật ký cả thế giới tìm đọc",
+    "description": "Vì sao Anne Frank phải đi lại bằng tất? Ai đã giữ cuốn nhật ký, và trong 8 người đi trốn, mấy người sống sót trở về? Lần đầu chỉ in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/i2wJrs7G1V8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/i2wJrs7G1V8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/i2wJrs7G1V8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/i2wJrs7G1V8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/i2wJrs7G1V8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/i2wJrs7G1V8/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Tomato Hường",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T00:02:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WmYl41y5Idks6YeSh5ZmpRnkjR8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dUJIikKW0lg"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-07T15:54:43Z",
+    "channelId": "UC_-Bj88yuh1y6n_z6ItsbYA",
+    "title": "She hid for 761 Days Behind a Bookcase/#annefrank #holocaust #ww2 #thediaryofayounggirl #realstory",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dUJIikKW0lg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dUJIikKW0lg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dUJIikKW0lg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dUJIikKW0lg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dUJIikKW0lg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Rambler with Pooja ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-07T15:54:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "NWTN9GiyQ4aKH_kuIJmXtZ7xL0A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "InO45QWNFZM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-10T14:00:26Z",
+    "channelId": "UCVCAKWRUUVyTg43KZMhh0FA",
+    "title": "Anne Frank: The Girl Who Hid for Two Years and Left a Diary That Changed the World",
+    "description": "For 761 days, Anne Frank lived hidden behind a bookcase in Amsterdam — unable to make a sound, unable to go outside, writing ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/InO45QWNFZM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/InO45QWNFZM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/InO45QWNFZM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/InO45QWNFZM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/InO45QWNFZM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "A Fraction of The Story",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-10T14:00:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BZO6dPSpl_q6nbVEvE9GA5Vx97I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "9AlIB6vAWOg"
+   },
+   "snippet": {
+    "publishedAt": "2026-03-16T16:06:00Z",
+    "channelId": "UCtJU_kmwlRQ1EuJqAdh-GWw",
+    "title": "761 Days Behind a Bookcase: Who Exposed Anne Frank?",
+    "description": "Anne Frank and her family hid for more than two years in a secret annex in Amsterdam during the Nazi occupation. In August ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/9AlIB6vAWOg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/9AlIB6vAWOg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/9AlIB6vAWOg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/9AlIB6vAWOg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/9AlIB6vAWOg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Dutch Factor",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-03-16T16:06:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "msBZy5c2vUXce8KogXD2beaiGzQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-HMfJ90JQEI"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-12T12:13:07Z",
+    "channelId": "UCl5taGrfNS5GMVtj7IdJ5EA",
+    "title": "The story of Anne Frank #shorts #history #didyouknow #animatedvideo #animation",
+    "description": "A red checkered diary, a secret annex behind a bookcase, 761 days in hiding, and the book that is now read in more than 70 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-HMfJ90JQEI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-HMfJ90JQEI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-HMfJ90JQEI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-HMfJ90JQEI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-HMfJ90JQEI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/-HMfJ90JQEI/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Vizmo",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-12T12:13:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "oeFCBEWmCq9WSCszb2aGJ-JePGI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uBUuau3frPU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T11:43:24Z",
+    "channelId": "UCsuIh6mJTWen_vNfLQCTGIQ",
+    "title": "Story Of Anne Frank",
+    "description": "Hidden behind a movable bookcase in Amsterdam, eight people lived in total silence for 761 days—unable to flush a toilet or ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uBUuau3frPU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uBUuau3frPU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uBUuau3frPU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uBUuau3frPU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uBUuau3frPU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CapiGouang",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T11:43:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CU-cpeE6MyRhnrguqs-FeLWVmio",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jNL1JgRFtV8"
+   },
+   "snippet": {
+    "publishedAt": "2025-09-05T12:33:53Z",
+    "channelId": "UCIrYAIqjKV79_vsxl25Iflw",
+    "title": "1942 Amsterdam: What Was Hidden Behind the Bookcase for 761 Days?",
+    "description": "For 761 days, a secret world existed behind a bookcase in Nazi-occupied Amsterdam. This is the definitive story of Anne Frank, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jNL1JgRFtV8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jNL1JgRFtV8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jNL1JgRFtV8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jNL1JgRFtV8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jNL1JgRFtV8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Heartland Gothic",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-09-05T12:33:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-AfqnDd506XFfYNGJzwTvpSEmt4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "MIHXRMlU0FA"
+   },
+   "snippet": {
+    "publishedAt": "2026-09-02T13:40:37Z",
+    "channelId": "UCLlsnGTDadvE7hq_ACEpKGQ",
+    "title": "The Fate of Anne Frank and the Other 7 People | What Happened After Anne Frank Was Arrested?",
+    "description": "For 761 days, eight people lived in hiding. Seven never came home. One carried their story forward. The Story of the Secret ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MIHXRMlU0FA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MIHXRMlU0FA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MIHXRMlU0FA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MIHXRMlU0FA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MIHXRMlU0FA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Forgotten Files",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-09-02T13:40:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YKSwxj5NzDSrfyglBhDGMYDfNXg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "hvY1l0zlIs0"
+   },
+   "snippet": {
+    "publishedAt": "2026-04-21T03:39:23Z",
+    "channelId": "UCBMOck53Whby1O1UtN6LjBw",
+    "title": "The Girl Who Survived 761 Days in Silence — Then Was Betrayed. #historyshorts#shorts",
+    "description": "Imagine living for 761 days in a world where a single cough could be your end. This is the true story of Anne Frank and the diary ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/hvY1l0zlIs0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/hvY1l0zlIs0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/hvY1l0zlIs0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/hvY1l0zlIs0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/hvY1l0zlIs0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "AK_Historyteller",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-04-21T03:39:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "l4RiQW-r4n9AJuzvq0vZRrmgxCg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vaYyHJOZRKo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T17:00:29Z",
+    "channelId": "UC7DgxD-qEl--BbFB-Zf0lpw",
+    "title": "Who Really Betrayed Anne Frank?",
+    "description": "Who Really Betrayed Anne Frank? Who betrayed Anne Frank at Prinsengracht 263 remains unanswered 80 years after the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vaYyHJOZRKo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vaYyHJOZRKo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vaYyHJOZRKo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vaYyHJOZRKo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vaYyHJOZRKo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Open Frame",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T17:00:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4JFRZOGXMvppFjlv1sfFmlc8IBE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wpPkWWIq1Ig"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-05T18:03:12Z",
+    "channelId": "UChBEBxND06B4X0YE9GlS0CA",
+    "title": "POV: You&#39;re Anne Frank on the Day They Found the Secret Annex",
+    "description": "4 August 1944, Amsterdam. For 761 days you've hidden behind a bookcase at Prinsengracht 263, writing in your diary.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wpPkWWIq1Ig/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wpPkWWIq1Ig/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wpPkWWIq1Ig/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wpPkWWIq1Ig/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wpPkWWIq1Ig/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "POV.R",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-05T18:03:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wM5F2VDKy8DiOluYYVHcaH7Gios",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4WoSlCDG6CM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T08:42:54Z",
+    "channelId": "UCk8okcZ_sanSMgdW42CUFDA",
+    "title": "WHY SHE HID FOR 761 DAYS | The Diary of a Young Girl",
+    "description": "WHY SHE HID FOR 761 DAYS | The Diary of a Young Girl by Anne Frank* She was just 13 years old when her world changed ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4WoSlCDG6CM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4WoSlCDG6CM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4WoSlCDG6CM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4WoSlCDG6CM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4WoSlCDG6CM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SivaHamsavlogs",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T08:42:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-dIe6mUtUzUpOVexEeybDt4TUCw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "8OoL_svDRO0"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-04T09:45:47Z",
+    "channelId": "UC7JE6HnZGgRGnAtbe0fKeBw",
+    "title": "August 4, 1944: The Arrest of Anne Frank and Her Family in the Secret Annex",
+    "description": "On August 4, 1944, Nazi SS officers arrested Anne Frank and seven others in the Secret Annex after 761 days in hiding. Betrayed ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/8OoL_svDRO0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/8OoL_svDRO0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/8OoL_svDRO0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/8OoL_svDRO0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/8OoL_svDRO0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Info Hub Updates ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-04T09:45:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nOzn5-yfczmjbU2Ak66pQ-a7DEY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "cTZG0YvmDdI"
+   },
+   "snippet": {
+    "publishedAt": "2025-03-16T10:01:30Z",
+    "channelId": "UCYL2WtIPFSrDhgWsA37loBQ",
+    "title": "The Discovery of the Secret Annex Anne Frank&#39;s Arrest",
+    "description": "After two years in hiding, Anne Frank and her family were discovered in the Secret Annex and arrested by the Nazis. Their hopes ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cTZG0YvmDdI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cTZG0YvmDdI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cTZG0YvmDdI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cTZG0YvmDdI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cTZG0YvmDdI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Remember",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-03-16T10:01:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MZ_RU9-Xa8exgma6oUBsw01mq04",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "X_UC8BL7_Y0"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-09T01:00:33Z",
+    "channelId": "UCi1TVhzMVpBeohreJOWpyuQ",
+    "title": "昼はトイレも流せなかった…アンネ・フランク、隠れ家761日の暮らし / 🎞️「心に残る物語",
+    "description": "昼間は、トイレの水さえ自由に流せない。 足音を抑え、声を落とし、誰にも気づかれないように暮らす。 アンネ・フランクが ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/X_UC8BL7_Y0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/X_UC8BL7_Y0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/X_UC8BL7_Y0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/X_UC8BL7_Y0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/X_UC8BL7_Y0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "心に残る物語",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-09T01:00:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4gyK-w3LZUd9YLSySSXQhGdXwMY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "h-EhyBpxQEg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-20T16:00:12Z",
+    "channelId": "UCPX2yzCoP9vRr8kyE9J06Sg",
+    "title": "She Saved Anne Frank&#39;s Diary Without Reading It: Miep Gies",
+    "description": "She saved Anne Frank's diary, and would not read a single page: the true story of Miep Gies. For two years she risked her life to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/h-EhyBpxQEg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/h-EhyBpxQEg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/h-EhyBpxQEg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/h-EhyBpxQEg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/h-EhyBpxQEg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/h-EhyBpxQEg/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Everything Knowledge",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-20T16:00:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kAa7kn2lM1rFx9NyeoUsbqwrlWs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "W6zN3BRFoj4"
+   },
+   "snippet": {
+    "publishedAt": "2022-07-16T15:36:18Z",
+    "channelId": "UCKKy_pNKZBX4KcCct8505HA",
+    "title": "How did Nazis murder Anne Frank? Life of Anne Frank in the Secret Annex and her painful death - WW2",
+    "description": "Anne Frank's story remains one of the most powerful personal testimonies of the Holocaust during the Second World War. Born in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/W6zN3BRFoj4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/W6zN3BRFoj4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/W6zN3BRFoj4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/W6zN3BRFoj4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/W6zN3BRFoj4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "World History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-07-16T15:36:18Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "N98HGEQ8iCyBSYN-tSwk02TUSjw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "TO5TxSXMk4A"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T22:00:35Z",
+    "channelId": "UCukTLrOkWRiSPTx-MzSNb_A",
+    "title": "Anne Frank Won&#39;t Survive. You, Her Father, Will. 📖 #shorts",
+    "description": "Amsterdam, 1944. Eight of you have hidden behind a bookcase for 761 days. Your daughter Anne writes every day in her ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TO5TxSXMk4A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TO5TxSXMk4A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TO5TxSXMk4A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/TO5TxSXMk4A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/TO5TxSXMk4A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Erafork",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T22:00:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5XHovdo1U73QnxfPb_cQhpEDtq4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "8a9kPzLTfOw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-05T15:00:17Z",
+    "channelId": "UCI7G6ITK7okAzDwhUC2l0jg",
+    "title": "Her Diary Outlived the Darkness | Anne Frank",
+    "description": "She never lived to see her own words in print — yet her diary survived when she did not. Anne Frank, born 12 June 1929 in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/8a9kPzLTfOw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/8a9kPzLTfOw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/8a9kPzLTfOw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/8a9kPzLTfOw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/8a9kPzLTfOw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "World's Great Heroes",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-05T15:00:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "id946mryQfZgdz4D5yxpFInmq2U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "is0Xr-s9ir0"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-04T01:42:38Z",
+    "channelId": "UClBy6E_r6NEf2VB9PrMmFQg",
+    "title": "Aug 4 - The Morning Anne Frank&#39;s Diary Went Silent (1944) | History Happened Today",
+    "description": "August 4, 1944 — Amsterdam, Netherlands. In a secret annex behind a warehouse on Prinsengracht, a teenage girl had spent ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/is0Xr-s9ir0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/is0Xr-s9ir0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/is0Xr-s9ir0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/is0Xr-s9ir0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/is0Xr-s9ir0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Just History Today",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-04T01:42:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "UulrnCRqs6GSgd4mvAA9Plu0Cts",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "FuhCQl9y1ro"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-21T13:33:36Z",
+    "channelId": "UCxxQ28YfzUrEkfHPQhpJlDQ",
+    "title": "Anne Frank: The Tragic Story of the Girl Who Hid for 761 Days and Died at 15",
+    "description": "Anne Frank biography: the Frankfurt-born Jewish girl who fled to Amsterdam, hid for 761 days in the Secret Annex at ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FuhCQl9y1ro/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FuhCQl9y1ro/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FuhCQl9y1ro/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/FuhCQl9y1ro/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/FuhCQl9y1ro/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Heroes of History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-21T13:33:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-z0L74SzV7Jp0CDqBhbyQ5xdklA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "qV3qL51tH_8"
+   },
+   "snippet": {
+    "publishedAt": "2022-08-24T12:43:15Z",
+    "channelId": "UCKKy_pNKZBX4KcCct8505HA",
+    "title": "Her End in Conc. Camp Was WORSE Than You Think: Margot Frank",
+    "description": "Margot Frank was just 14 when the Nazis invaded the Netherlands, ending her dreams of freedom once again. Born in Frankfurt in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qV3qL51tH_8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qV3qL51tH_8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qV3qL51tH_8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qV3qL51tH_8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qV3qL51tH_8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "World History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-08-24T12:43:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "XltPosmIzhr5lybcazZG9T_G3v0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dAsxgxM7XEA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-10T18:24:24Z",
+    "channelId": "UCtKJG8jXeR1hr1tsN-QlSNA",
+    "title": "She is gone, her story remains | Anne Frank True Story",
+    "description": "Anne Frank was born in 1929 in Frankfurt, Germany. In 1942, her family went into hiding in a Secret Annex in Amsterdam to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dAsxgxM7XEA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dAsxgxM7XEA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dAsxgxM7XEA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dAsxgxM7XEA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dAsxgxM7XEA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Story Corner Global",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-10T18:24:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4mLJj4ceKziNBKewDWTSUqFPSi4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Xiw9XwMgnDo"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-05T21:57:13Z",
+    "channelId": "UCKKz1EQfzPwCo5p2OioGxfA",
+    "title": "4th August 1944 - The Secret Annex is Raided",
+    "description": "Just before 11am on the 4th August 1944, police officers arrived at 263 Prinsengracht, the building where Anne Frank & her family ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Xiw9XwMgnDo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Xiw9XwMgnDo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Xiw9XwMgnDo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Xiw9XwMgnDo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Xiw9XwMgnDo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "All Aboard Stephan’s Bike",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-05T21:57:13Z"
+   }
+  }
+ ]
+}

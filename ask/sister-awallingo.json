@@ -1,0 +1,13 @@
+{
+ "t": "2026-12-28T16:15:45.197Z",
+ "ask": {
+  "name": "sister-awallingo",
+  "what": "channels",
+  "params": {
+   "part": "snippet,statistics,topicDetails,contentDetails",
+   "forHandle": "@AwalLingo"
+  }
+ },
+ "total": 0,
+ "items": []
+}

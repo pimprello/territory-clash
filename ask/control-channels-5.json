@@ -1,0 +1,740 @@
+{
+ "t": "2026-12-28T16:14:54.042Z",
+ "ask": {
+  "name": "control-channels-5",
+  "what": "channels",
+  "params": {
+   "part": "snippet,statistics,topicDetails",
+   "id": "UCwNWX7HzKBrkB-GjWTi2myw,UCwyu8i439mWGUEfUqsJ27gQ,UCx-Ip50ZU2J1OIgy4Cu4-0A,UCx1NXAluc4mZnIf6P59Rh2g,UCx7vV_AbaMBqacvEAJjCCTw,UCx9W0RGSQIDaHOBWIYWqt_g,UCxOVpqOX72DEtxHdfCxyS9Q,UCxhoevGEfRi5B0M8IvQEOQg,UCyFQwJ8pOK6maO0RXZeJtkQ,UCz-p2iDElPspM1cczySYlYQ,UCzCRMdjY2xWw-UrdK-v9dzQ,UCzIGVCUSb6V_cIs5cEBNlxA,UCzb5fKy3r9U3dKPZ9kICW1Q,UCzf0O4Wqj51r4MdtxjjI5Kw,UCzok0PH6jGBRLQZtyw8eiww,UCzvVSvdSzJ0JEND2HWIHWfA",
+   "maxResults": 50
+  }
+ },
+ "total": 16,
+ "items": [
+  {
+   "kind": "youtube#channel",
+   "etag": "EJD4EfSgbY_k7S4abThhMpa0lAc",
+   "id": "UCx9W0RGSQIDaHOBWIYWqt_g",
+   "snippet": {
+    "title": "zippyzoo13",
+    "description": "",
+    "customUrl": "@zippyzoo13",
+    "publishedAt": "2026-12-26T18:48:14.94827Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/WfXKuk6bYHknm1r_tRpcgPSFUibgZYWkevD7d5fqL3pFngaQfmMmPaev7B2A9gRWXS_gvsR2=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/WfXKuk6bYHknm1r_tRpcgPSFUibgZYWkevD7d5fqL3pFngaQfmMmPaev7B2A9gRWXS_gvsR2=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/WfXKuk6bYHknm1r_tRpcgPSFUibgZYWkevD7d5fqL3pFngaQfmMmPaev7B2A9gRWXS_gvsR2=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "zippyzoo13",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "1834",
+    "subscriberCount": "4",
+    "hiddenSubscriberCount": false,
+    "videoCount": "5"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "c10baUqY0NkU2YfIneGBYFqwG2g",
+   "id": "UCz-p2iDElPspM1cczySYlYQ",
+   "snippet": {
+    "title": "Josh",
+    "description": "",
+    "customUrl": "@mcjoe012",
+    "publishedAt": "2026-01-04T13:04:32.141027Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/iYqPaRpclmNXbooTubdSfXLOVNAVrMSpKprbQjx_f7gzKkPV9p4LFSTvZG8UMvf5yy9EWkcpDGI=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/iYqPaRpclmNXbooTubdSfXLOVNAVrMSpKprbQjx_f7gzKkPV9p4LFSTvZG8UMvf5yy9EWkcpDGI=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/iYqPaRpclmNXbooTubdSfXLOVNAVrMSpKprbQjx_f7gzKkPV9p4LFSTvZG8UMvf5yy9EWkcpDGI=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Josh",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "312",
+    "subscriberCount": "2",
+    "hiddenSubscriberCount": false,
+    "videoCount": "20"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/09kqc"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Humour"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "b_5UMFtUk3_sFRhosIRpJ9YlCk0",
+   "id": "UCzb5fKy3r9U3dKPZ9kICW1Q",
+   "snippet": {
+    "title": "Household Grudges",
+    "description": "Every ordinary object in your house survived a fight. We find out who lost.\n\nHousehold Grudges is an animated series about the rivalries, bans, lawsuits and terrible ideas behind everyday things. Why was margarine pink by law? Who fined companies for making light bulbs last too long? Why did America ban sliced bread for 49 days?\n\nOne object. One grudge. One winner. One loser.\n\n🕵️ Hosted by a detective who takes staplers far too seriously\n📁 New cases every Tuesday, Thursday and Saturday\n🔎 Sources listed with every episode\n\nSubscribe before your toaster finds out.\n\nOriginal scripts and animation. Narration uses an AI voice.\n\nGot a household object with a suspicious past? Leave it in the comments and we'll open a case.\n",
+    "customUrl": "@householdgrudges",
+    "publishedAt": "2026-12-22T15:56:56.039495Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/CkbA0hyfzrjtzr9EGWulEed42oB991zyvvbPgVnsRLKf8Uq8iHKJgFImUK9DdZ1p-dVFiwek=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/CkbA0hyfzrjtzr9EGWulEed42oB991zyvvbPgVnsRLKf8Uq8iHKJgFImUK9DdZ1p-dVFiwek=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/CkbA0hyfzrjtzr9EGWulEed42oB991zyvvbPgVnsRLKf8Uq8iHKJgFImUK9DdZ1p-dVFiwek=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Household Grudges",
+     "description": "Every ordinary object in your house survived a fight. We find out who lost.\n\nHousehold Grudges is an animated series about the rivalries, bans, lawsuits and terrible ideas behind everyday things. Why was margarine pink by law? Who fined companies for making light bulbs last too long? Why did America ban sliced bread for 49 days?\n\nOne object. One grudge. One winner. One loser.\n\n🕵️ Hosted by a detective who takes staplers far too seriously\n📁 New cases every Tuesday, Thursday and Saturday\n🔎 Sources listed with every episode\n\nSubscribe before your toaster finds out.\n\nOriginal scripts and animation. Narration uses an AI voice.\n\nGot a household object with a suspicious past? Leave it in the comments and we'll open a case.\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "17202",
+    "subscriberCount": "9",
+    "hiddenSubscriberCount": false,
+    "videoCount": "14"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/02jjt",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "BzNZD5byQMH6RuIlhTQVKFAuVs4",
+   "id": "UCxhoevGEfRi5B0M8IvQEOQg",
+   "snippet": {
+    "title": "Brainandbeats",
+    "description": "",
+    "customUrl": "@brainbeat03",
+    "publishedAt": "2025-08-16T13:04:12.9131Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/r1ETGjCTNSYTYG3EGAgHSlQD5eyPWc_tB1UuwwCI7LRSYKCgPwwsm_dkFKaCdZJ8lu4MLT0ATA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/r1ETGjCTNSYTYG3EGAgHSlQD5eyPWc_tB1UuwwCI7LRSYKCgPwwsm_dkFKaCdZJ8lu4MLT0ATA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/r1ETGjCTNSYTYG3EGAgHSlQD5eyPWc_tB1UuwwCI7LRSYKCgPwwsm_dkFKaCdZJ8lu4MLT0ATA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Brainandbeats",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "81358",
+    "subscriberCount": "232",
+    "hiddenSubscriberCount": false,
+    "videoCount": "97"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "kiI-YFvLl-bdvEJ5GfjwvjrPEJw",
+   "id": "UCzIGVCUSb6V_cIs5cEBNlxA",
+   "snippet": {
+    "title": "SomehowItWorked",
+    "description": "",
+    "customUrl": "@somehow-itworked",
+    "publishedAt": "2026-12-26T11:28:51.803388Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/uWeir0RK6tHBt2Pps9YBoMjyLWlFxwANQ929pv2pgm96CYlEXYrIGrk4v2hJ25koMhYYKZINfcI=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/uWeir0RK6tHBt2Pps9YBoMjyLWlFxwANQ929pv2pgm96CYlEXYrIGrk4v2hJ25koMhYYKZINfcI=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/uWeir0RK6tHBt2Pps9YBoMjyLWlFxwANQ929pv2pgm96CYlEXYrIGrk4v2hJ25koMhYYKZINfcI=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "SomehowItWorked",
+     "description": ""
+    },
+    "country": "RO"
+   },
+   "statistics": {
+    "viewCount": "6774",
+    "subscriberCount": "11",
+    "hiddenSubscriberCount": false,
+    "videoCount": "11"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "FVhf9pYuKWa-H73pcw3C8VdG3AY",
+   "id": "UCx1NXAluc4mZnIf6P59Rh2g",
+   "snippet": {
+    "title": "Don H",
+    "description": "Ich bin cool 😎",
+    "customUrl": "@don-don-don-don",
+    "publishedAt": "2020-03-24T19:56:43.030091Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_m_sA3rOwy9z-s044x1l-cAAH31Q3EQoR53gn90Pms=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_m_sA3rOwy9z-s044x1l-cAAH31Q3EQoR53gn90Pms=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_m_sA3rOwy9z-s044x1l-cAAH31Q3EQoR53gn90Pms=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Don H",
+     "description": "Ich bin cool 😎"
+    }
+   },
+   "statistics": {
+    "viewCount": "5",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "1"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Ns2SqrPRrJFjlJB3SCE79jfez88",
+   "id": "UCzCRMdjY2xWw-UrdK-v9dzQ",
+   "snippet": {
+    "title": "History for dummies",
+    "description": "Big questions about history and science, answered by stick figures in under 60 seconds. 🧠\n\nEver wondered how people invented the wheel, why empires fell, or what daily life was really like thousands of years ago? Did you know? New Shorts every week on history, science and the human story, explained simply for anyone, no textbook needed.\n\nHave a question you want answered? Drop it in the comments and it might be our next video!\n\nFollow us on Instagram: @historyfordummies",
+    "customUrl": "@historyfor.dummies",
+    "publishedAt": "2026-12-18T15:36:36.136437Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/4IFd6B77y_hIBOIwn-N9OV6afxC8EtKofwGjQkFkE58W_b6B5d4kH6om_PE34kfd_kWl2tL5QQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/4IFd6B77y_hIBOIwn-N9OV6afxC8EtKofwGjQkFkE58W_b6B5d4kH6om_PE34kfd_kWl2tL5QQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/4IFd6B77y_hIBOIwn-N9OV6afxC8EtKofwGjQkFkE58W_b6B5d4kH6om_PE34kfd_kWl2tL5QQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "History for dummies",
+     "description": "Big questions about history and science, answered by stick figures in under 60 seconds. 🧠\n\nEver wondered how people invented the wheel, why empires fell, or what daily life was really like thousands of years ago? Did you know? New Shorts every week on history, science and the human story, explained simply for anyone, no textbook needed.\n\nHave a question you want answered? Drop it in the comments and it might be our next video!\n\nFollow us on Instagram: @historyfordummies"
+    }
+   },
+   "statistics": {
+    "viewCount": "13406",
+    "subscriberCount": "15",
+    "hiddenSubscriberCount": false,
+    "videoCount": "17"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/02jjt",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "wpRz7uWyZYwJxv0AnRCDMkaiCvI",
+   "id": "UCzok0PH6jGBRLQZtyw8eiww",
+   "snippet": {
+    "title": "Chrono Oddity",
+    "description": "History is stranger than you think. ⏳\n\nWelcome to Chrono Oddity — where history meets curiosity, imagination, and cinematic adventure.\n\nJoin Milo Chronos, a curious time traveler, as he explores forgotten civilizations, bizarre historical traditions, ancient inventions, extraordinary human experiences, and fascinating what-if scenarios.\n\nDiscover how people lived before modern technology, uncover forgotten secrets, and explore what happens when the present collides with the past.\n\nThrough original characters, cinematic 3D animation, AI-powered storytelling, and historical discoveries, we bring the past to life.\n\nSubscribe and discover something extraordinary from another century.\n\n🌍 Ancient Civilizations\n⏳ Time Travel Adventures\n💡 Forgotten Inventions\n📜 Strange Historical Facts\n🔮 Historical What-If Scenarios\n\nEvery century has a story. Let's discover it.\n",
+    "customUrl": "@chronooddity",
+    "publishedAt": "2026-11-28T19:12:43.216425Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/rslVhNv61hcbfW1Ysbi57wj_kamFiufsga_AU_q8inCEAhft_UvTHUkx6LIEfI_Xbq_aNFJ2rQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/rslVhNv61hcbfW1Ysbi57wj_kamFiufsga_AU_q8inCEAhft_UvTHUkx6LIEfI_Xbq_aNFJ2rQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/rslVhNv61hcbfW1Ysbi57wj_kamFiufsga_AU_q8inCEAhft_UvTHUkx6LIEfI_Xbq_aNFJ2rQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Chrono Oddity",
+     "description": "History is stranger than you think. ⏳\n\nWelcome to Chrono Oddity — where history meets curiosity, imagination, and cinematic adventure.\n\nJoin Milo Chronos, a curious time traveler, as he explores forgotten civilizations, bizarre historical traditions, ancient inventions, extraordinary human experiences, and fascinating what-if scenarios.\n\nDiscover how people lived before modern technology, uncover forgotten secrets, and explore what happens when the present collides with the past.\n\nThrough original characters, cinematic 3D animation, AI-powered storytelling, and historical discoveries, we bring the past to life.\n\nSubscribe and discover something extraordinary from another century.\n\n🌍 Ancient Civilizations\n⏳ Time Travel Adventures\n💡 Forgotten Inventions\n📜 Strange Historical Facts\n🔮 Historical What-If Scenarios\n\nEvery century has a story. Let's discover it.\n"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "2050",
+    "subscriberCount": "9",
+    "hiddenSubscriberCount": false,
+    "videoCount": "4"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/01k8wb",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "GXvkXBakIIGyAnoMtLXEQ-76-G0",
+   "id": "UCwNWX7HzKBrkB-GjWTi2myw",
+   "snippet": {
+    "title": "kahanihamarizubani",
+    "description": "",
+    "customUrl": "@kahanihumarizubani",
+    "publishedAt": "2026-12-27T14:40:44.10407Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/UovqO9xrAGvumzzgemmq4zCnUViCCzrzHYHy0-l26m4gphEb8Q2Xf8r4jOXspsPKiJHqyznT1Q=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/UovqO9xrAGvumzzgemmq4zCnUViCCzrzHYHy0-l26m4gphEb8Q2Xf8r4jOXspsPKiJHqyznT1Q=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/UovqO9xrAGvumzzgemmq4zCnUViCCzrzHYHy0-l26m4gphEb8Q2Xf8r4jOXspsPKiJHqyznT1Q=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "kahanihamarizubani",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "394",
+    "subscriberCount": "2",
+    "hiddenSubscriberCount": false,
+    "videoCount": "2"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "ddxAlI3Ry3pt2zvyzK6YAAgRqHg",
+   "id": "UCwyu8i439mWGUEfUqsJ27gQ",
+   "snippet": {
+    "title": "SharkyClips",
+    "description": "Real stories with a hidden trick. 🦈 New shorts every day.\n",
+    "customUrl": "@sharkyclips11",
+    "publishedAt": "2019-12-08T20:21:25.045782Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/z1xnFD_zRRG0aSFoXhV6ktHKXpr94aXL2mh31K0EWHilmHp7zIi3DbmV2VWEyRCiv-ll82y4-w=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/z1xnFD_zRRG0aSFoXhV6ktHKXpr94aXL2mh31K0EWHilmHp7zIi3DbmV2VWEyRCiv-ll82y4-w=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/z1xnFD_zRRG0aSFoXhV6ktHKXpr94aXL2mh31K0EWHilmHp7zIi3DbmV2VWEyRCiv-ll82y4-w=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "SharkyClips",
+     "description": "Real stories with a hidden trick. 🦈 New shorts every day.\n"
+    },
+    "country": "ES"
+   },
+   "statistics": {
+    "viewCount": "192649",
+    "subscriberCount": "52",
+    "hiddenSubscriberCount": false,
+    "videoCount": "61"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "igrtttOWRA01oX3TsiAm1JCKrdA",
+   "id": "UCzf0O4Wqj51r4MdtxjjI5Kw",
+   "snippet": {
+    "title": "Beyond The What",
+    "description": "Welcome to BEYOND THE WHAT\n\nCuriosity begins where ordinary knowledge ends\n\nExplore fascinating facts, mind-blowing science, mysterious phenomena, thought-provoking What If scenarios, history, and stories that reveal the world from a different perspective\n\nFrom the smallest details of our universe to the biggest questions about existence, there's always something new to discover\n\nSubscribe and look beyond what you know\n\nBEYOND THE WHAT | Look Beyond What You Know.\n",
+    "customUrl": "@beyondthewhat6",
+    "publishedAt": "2026-12-01T17:49:54.825885Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/oSOcsduBBVMsOtyydr4FA_QHZ9UFyxyZVm34QvemLRLYwrSQGOuaZp3s5vqE9zWltj0Th9FizQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/oSOcsduBBVMsOtyydr4FA_QHZ9UFyxyZVm34QvemLRLYwrSQGOuaZp3s5vqE9zWltj0Th9FizQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/oSOcsduBBVMsOtyydr4FA_QHZ9UFyxyZVm34QvemLRLYwrSQGOuaZp3s5vqE9zWltj0Th9FizQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Beyond The What",
+     "description": "Welcome to BEYOND THE WHAT\n\nCuriosity begins where ordinary knowledge ends\n\nExplore fascinating facts, mind-blowing science, mysterious phenomena, thought-provoking What If scenarios, history, and stories that reveal the world from a different perspective\n\nFrom the smallest details of our universe to the biggest questions about existence, there's always something new to discover\n\nSubscribe and look beyond what you know\n\nBEYOND THE WHAT | Look Beyond What You Know.\n"
+    },
+    "country": "ID"
+   },
+   "statistics": {
+    "viewCount": "20465",
+    "subscriberCount": "24",
+    "hiddenSubscriberCount": false,
+    "videoCount": "16"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "CiQLPZVv6-nGdi6CaUDuO9Y4woE",
+   "id": "UCyFQwJ8pOK6maO0RXZeJtkQ",
+   "snippet": {
+    "title": "They Never Wrote",
+    "description": "",
+    "customUrl": "@theyneverwrote",
+    "publishedAt": "2026-09-06T11:53:02.236091Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/xG5MXQ8iUit2IXlKG-wLi5YMPQ0O7JtDF-39AlCNI3NQkIuuBwPWPbysJV7JQ20SxJ3UW4eDevI=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/xG5MXQ8iUit2IXlKG-wLi5YMPQ0O7JtDF-39AlCNI3NQkIuuBwPWPbysJV7JQ20SxJ3UW4eDevI=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/xG5MXQ8iUit2IXlKG-wLi5YMPQ0O7JtDF-39AlCNI3NQkIuuBwPWPbysJV7JQ20SxJ3UW4eDevI=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "They Never Wrote",
+     "description": ""
+    },
+    "country": "BA"
+   },
+   "statistics": {
+    "viewCount": "3467326",
+    "subscriberCount": "2940",
+    "hiddenSubscriberCount": false,
+    "videoCount": "78"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/01h6rj"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Military"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "wYtoVktWMjYeiUnFdys2AnWfV9s",
+   "id": "UCzvVSvdSzJ0JEND2HWIHWfA",
+   "snippet": {
+    "title": "Forgotten History TV",
+    "description": "subscribe for more ",
+    "customUrl": "@historytv-b9s",
+    "publishedAt": "2026-06-28T09:46:26.98703Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/WXbkYiX9TuPIGPdpc4BMSSEC582ZEMaMuQQPIoGld1V5qja_ZL7CHFu02njiqjPohB77ULTGolU=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/WXbkYiX9TuPIGPdpc4BMSSEC582ZEMaMuQQPIoGld1V5qja_ZL7CHFu02njiqjPohB77ULTGolU=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/WXbkYiX9TuPIGPdpc4BMSSEC582ZEMaMuQQPIoGld1V5qja_ZL7CHFu02njiqjPohB77ULTGolU=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Forgotten History TV",
+     "description": "subscribe for more "
+    }
+   },
+   "statistics": {
+    "viewCount": "6391649",
+    "subscriberCount": "19700",
+    "hiddenSubscriberCount": false,
+    "videoCount": "579"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "ZKj5n-oZyfU8RkAlg-qCxjwHdqw",
+   "id": "UCx-Ip50ZU2J1OIgy4Cu4-0A",
+   "snippet": {
+    "title": "Chronicles Uncovered",
+    "description": "History is full of decisions that changed the world — and stories that were never fully told.\n\nChronicles Uncovered brings you the hidden stories of wars, empires, kings and turning points: the mistakes that destroyed armies, the secrets behind famous victories, and the moments when history could have gone another way.\n\nNew documentary-style history videos every week. Subscribe and uncover the past with us. 🏛️\n\n#History #WW2 #Empires #HistoryDocumentary #ChroniclesUncovered\n",
+    "customUrl": "@chroniclesuncoveredtvofficial",
+    "publishedAt": "2026-12-24T10:44:37.476102Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/hXzxzxTSpEEYbnDUK82IM_x0KHOHkhNQvaDtNCrgRAaechIeqtG5qLtpef6ZLTXr9jDSFTKA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/hXzxzxTSpEEYbnDUK82IM_x0KHOHkhNQvaDtNCrgRAaechIeqtG5qLtpef6ZLTXr9jDSFTKA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/hXzxzxTSpEEYbnDUK82IM_x0KHOHkhNQvaDtNCrgRAaechIeqtG5qLtpef6ZLTXr9jDSFTKA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Chronicles Uncovered",
+     "description": "History is full of decisions that changed the world — and stories that were never fully told.\n\nChronicles Uncovered brings you the hidden stories of wars, empires, kings and turning points: the mistakes that destroyed armies, the secrets behind famous victories, and the moments when history could have gone another way.\n\nNew documentary-style history videos every week. Subscribe and uncover the past with us. 🏛️\n\n#History #WW2 #Empires #HistoryDocumentary #ChroniclesUncovered\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "1430",
+    "subscriberCount": "1",
+    "hiddenSubscriberCount": false,
+    "videoCount": "4"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/098wr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Society"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "77lU_xh9ELpvRyafuxToEvtpLpk",
+   "id": "UCx7vV_AbaMBqacvEAJjCCTw",
+   "snippet": {
+    "title": "Faktro Clips",
+    "description": "Hey iAM Faktro l thank's for joining my wonderful journey of YouTube l.  in this channel you gonna  see l \n\nentertaining ,creative ,and mind-blowing 3D stick style animated videos l\n\n Which is made by me l  and amazing fact about anything l\n\nFrom this you can learn facts through amazing animation l\n\n If you love unique animation and interesting videos ,you are in right place l\n\nSubscribe and join the journey! ❤️\n\nbusiness email : raturimanish495@gmail.com",
+    "customUrl": "@faktroclips1",
+    "publishedAt": "2026-12-26T06:38:48.967077Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/WJVO9ZzczHNY1Wy6h-9XR68Jyun3USTTY7Jm-oxEmDZiKAagTJHvf_VN25bZVeGAdIhFOMNbGA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/WJVO9ZzczHNY1Wy6h-9XR68Jyun3USTTY7Jm-oxEmDZiKAagTJHvf_VN25bZVeGAdIhFOMNbGA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/WJVO9ZzczHNY1Wy6h-9XR68Jyun3USTTY7Jm-oxEmDZiKAagTJHvf_VN25bZVeGAdIhFOMNbGA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Faktro Clips",
+     "description": "Hey iAM Faktro l thank's for joining my wonderful journey of YouTube l.  in this channel you gonna  see l \n\nentertaining ,creative ,and mind-blowing 3D stick style animated videos l\n\n Which is made by me l  and amazing fact about anything l\n\nFrom this you can learn facts through amazing animation l\n\n If you love unique animation and interesting videos ,you are in right place l\n\nSubscribe and join the journey! ❤️\n\nbusiness email : raturimanish495@gmail.com"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "2061",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "2"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "nUUkS1xvaP7nd7CUrQuawOWSh2Y",
+   "id": "UCxOVpqOX72DEtxHdfCxyS9Q",
+   "snippet": {
+    "title": "Vedharth Tales",
+    "description": "Small people. Big stories.\n\nFunny animated shorts about crazy plans, clever tricks and people everyone laughed at... until it worked.\n\nMost stories are based on real events, with jokes and characters added. If a story is invented, we tell you.\n",
+    "customUrl": "@vedharthtales",
+    "publishedAt": "2025-09-13T16:48:41.220423Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/3MHix_hQTeK8VP-9iemzMN1bSdFajrs09_h5cNiSVcQaWelBfjqaiCCgVgu4z6GlVuk2dtEB=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/3MHix_hQTeK8VP-9iemzMN1bSdFajrs09_h5cNiSVcQaWelBfjqaiCCgVgu4z6GlVuk2dtEB=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/3MHix_hQTeK8VP-9iemzMN1bSdFajrs09_h5cNiSVcQaWelBfjqaiCCgVgu4z6GlVuk2dtEB=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Vedharth Tales",
+     "description": "Small people. Big stories.\n\nFunny animated shorts about crazy plans, clever tricks and people everyone laughed at... until it worked.\n\nMost stories are based on real events, with jokes and characters added. If a story is invented, we tell you.\n"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "62703",
+    "subscriberCount": "39",
+    "hiddenSubscriberCount": false,
+    "videoCount": "3"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  }
+ ]
+}

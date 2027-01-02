@@ -1,0 +1,1937 @@
+{
+ "t": "2026-12-29T16:44:30.904Z",
+ "ask": {
+  "name": "z-full",
+  "what": "videos",
+  "params": {
+   "part": "snippet",
+   "id": "TeyquR714aM,IigjG_pH2vM,J7AQB3W_VWY,RJj3416ss34,4dQZZ1sYVwY,4pz5ogZprEo,vak4Wii5u54,ETBMM8iK-kA,u3DRph6VJGo,L9qhJ-tpdeQ,nS2rfO9gUKY,bWVInx31YCc,sL0xUT1HK1I,LM5sPG8Usx4,06zjd6N_3b4,iR9QMrGfuf0,VgjOg5IciqE,nXlfdB9wqbY,92633A3xa6w,iyjYab2cBLA,mB3BM7ST_oQ,HSxJah-b38E,XyuxfII9OIY,znIzAn88lSU"
+  }
+ },
+ "total": 24,
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "XusonXsKwrQgxsVYsHStpSahkrc",
+   "id": "TeyquR714aM",
+   "snippet": {
+    "publishedAt": "2026-11-22T16:00:12Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "Why Millions Cheer A Real Killer 🤔",
+    "description": "My honest thoughts... I'm not even sure we should call him a killer. He watched his brave dad stand up for a vulnerable community and get murdered for it. He gave his whole youth to chasing justice, which was so hard to get back then... and even now. Times are different. The plot twist is insane. I think I'm now cheering for Oklahoma State and for Pistol Pete.\n\nHere is the complete story.\n\nIn 1868, the Eaton family moved to a homestead in Kansas. One night, eight-year-old Frank Eaton watched six men shoot his father dead in the doorway of their cabin. They were former Confederate raiders from the Campsey and Ferber families, and they whipped little Frank with a horsewhip before they rode away. After the funeral, his father's friend Mose Beaman gave Frank a pistol and taught him to shoot. Frank swore he would find all six.\n\nBy his teens, Frank was outshooting the soldiers at Fort Gibson, and the commander gave him a new name: Pistol Pete. At 17 he became a deputy U.S. marshal for \"Hanging Judge\" Isaac Parker, and he spent the next years hunting the men who killed his father. By his own account, he got five of them. The sixth was shot in a barroom fight before Frank could reach him.\n\nFrank lived to 97. In 1923, Oklahoma A&M students saw him ride in a parade in Stillwater and made him their mascot. Today he's Pistol Pete, the face of Oklahoma State University.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#TrueStory #Revenge #WildWest #Justice",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TeyquR714aM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TeyquR714aM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TeyquR714aM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/TeyquR714aM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/TeyquR714aM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/TeyquR714aM/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "revenge",
+     "cowboy",
+     "Western tale",
+     "gunslinger",
+     "wild west stories",
+     "wild west",
+     "Pistol Pete",
+     "Frank Eaton",
+     "Oklahoma State mascot",
+     "OSU mascot",
+     "Oklahoma State Cowboys",
+     "true story",
+     "Wild West history",
+     "American frontier",
+     "Old West gunfighter",
+     "historical true stories",
+     "crazy history facts",
+     "history shorts",
+     "true stories",
+     "Wild West outlaws",
+     "gunfighter stories",
+     "American history",
+     "untold history",
+     "revenge stories",
+     "justice"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Why Millions Cheer A Real Killer 🤔",
+     "description": "My honest thoughts... I'm not even sure we should call him a killer. He watched his brave dad stand up for a vulnerable community and get murdered for it. He gave his whole youth to chasing justice, which was so hard to get back then... and even now. Times are different. The plot twist is insane. I think I'm now cheering for Oklahoma State and for Pistol Pete.\n\nHere is the complete story.\n\nIn 1868, the Eaton family moved to a homestead in Kansas. One night, eight-year-old Frank Eaton watched six men shoot his father dead in the doorway of their cabin. They were former Confederate raiders from the Campsey and Ferber families, and they whipped little Frank with a horsewhip before they rode away. After the funeral, his father's friend Mose Beaman gave Frank a pistol and taught him to shoot. Frank swore he would find all six.\n\nBy his teens, Frank was outshooting the soldiers at Fort Gibson, and the commander gave him a new name: Pistol Pete. At 17 he became a deputy U.S. marshal for \"Hanging Judge\" Isaac Parker, and he spent the next years hunting the men who killed his father. By his own account, he got five of them. The sixth was shot in a barroom fight before Frank could reach him.\n\nFrank lived to 97. In 1923, Oklahoma A&M students saw him ride in a parade in Stillwater and made him their mascot. Today he's Pistol Pete, the face of Oklahoma State University.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#TrueStory #Revenge #WildWest #Justice"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "no73JZ7q9mCFyD_NDd3tnO1uYqg",
+   "id": "IigjG_pH2vM",
+   "snippet": {
+    "publishedAt": "2026-11-28T22:00:33Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "How a Chinese Spy Destroyed An Empire 💋",
+    "description": "In 494 BC, during ancient China’s Spring and Autumn period, a conquered king couldn't defeat a rival empire with an army—so he trained a village silk-washer named Xi Shi to destroy it from the inside. Set between the rival states of Yue and Wu (modern-day Zhejiang and Suzhou), this is the real story of King Goujian, King Fuchai, strategist Fan Li, and General Wu Zixu—and history's most infamous honey trap.\n\nAfter a brutal war leaves the State of Yue conquered by King Fuchai of Wu, a desperate King Goujian plots to dismantle his enemy's kingdom from within. Alongside his minister Fan Li, he selects Xi Shi—a young girl from the village of Zhuji—as his instrument, spending three years preparing her for a lethal game of espionage where one misstep means certain death. This account follows their complex plan of sacrifice, forbidden love, and deception.\n\nSee how this ancient power struggle unfolds inside the State of Wu, from the hollow-jar Guanwa Palace built for Xi Shi to General Wu Zixu’s fatal warning in 484 BC and the final collapse of Wu in 473 BC. It is a haunting look at how the ambition of a fallen ruler led to a calculated betrayal—and the extreme measures taken to bring down an empire.\n\nDo you think Xi Shi was silenced by King Goujian, or vanished by boat with Fan Li? \n\n#chinesespy #truestory #history #historyshorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/IigjG_pH2vM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/IigjG_pH2vM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/IigjG_pH2vM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/IigjG_pH2vM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/IigjG_pH2vM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/IigjG_pH2vM/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "chinese spy",
+     "true story",
+     "chinese history",
+     "history",
+     "fun history",
+     "real history",
+     "empire",
+     "nvidia ceo",
+     "china",
+     "xi shi",
+     "trojan horse",
+     "nvidia",
+     "history shorts",
+     "honey trap",
+     "ancient china",
+     "female spy",
+     "spy story",
+     "chinese spy story",
+     "king goujian",
+     "king fuchai",
+     "real stories",
+     "historical events",
+     "ancient history",
+     "history facts",
+     "crazy history facts",
+     "forgotten history",
+     "dark history",
+     "untold history",
+     "chinese legends",
+     "revenge story",
+     "world history",
+     "espionage",
+     "historical facts",
+     "shorts"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How a Chinese Spy Destroyed An Empire 💋",
+     "description": "In 494 BC, during ancient China’s Spring and Autumn period, a conquered king couldn't defeat a rival empire with an army—so he trained a village silk-washer named Xi Shi to destroy it from the inside. Set between the rival states of Yue and Wu (modern-day Zhejiang and Suzhou), this is the real story of King Goujian, King Fuchai, strategist Fan Li, and General Wu Zixu—and history's most infamous honey trap.\n\nAfter a brutal war leaves the State of Yue conquered by King Fuchai of Wu, a desperate King Goujian plots to dismantle his enemy's kingdom from within. Alongside his minister Fan Li, he selects Xi Shi—a young girl from the village of Zhuji—as his instrument, spending three years preparing her for a lethal game of espionage where one misstep means certain death. This account follows their complex plan of sacrifice, forbidden love, and deception.\n\nSee how this ancient power struggle unfolds inside the State of Wu, from the hollow-jar Guanwa Palace built for Xi Shi to General Wu Zixu’s fatal warning in 484 BC and the final collapse of Wu in 473 BC. It is a haunting look at how the ambition of a fallen ruler led to a calculated betrayal—and the extreme measures taken to bring down an empire.\n\nDo you think Xi Shi was silenced by King Goujian, or vanished by boat with Fan Li? \n\n#chinesespy #truestory #history #historyshorts"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "MJPPWdtsaAweCshvDRzerD4zvPg",
+   "id": "J7AQB3W_VWY",
+   "snippet": {
+    "publishedAt": "2026-11-17T20:18:45Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Paid To Feed His Killers 🤔",
+    "description": "A loyal advisor is sentenced to death by starving hunting dogs. Instead of begging, he spends ten days feeding them.\n\nThis powerful folktale explores the ultimate act of vengeance and wisdom. See how one man turns a death sentence into his greatest triumph.\n\n#wisdom #wisdomstory #storytime",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/J7AQB3W_VWY/sardefault.jpg",
+      "width": 1530,
+      "height": 2720
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "folktale",
+     "death sentence",
+     "survival",
+     "true story",
+     "legend",
+     "loyalty",
+     "loyal dogs",
+     "hunting dogs",
+     "wisdom",
+     "wisdom story",
+     "story",
+     "storytelling",
+     "short story"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Paid To Feed His Killers 🤔",
+     "description": "A loyal advisor is sentenced to death by starving hunting dogs. Instead of begging, he spends ten days feeding them.\n\nThis powerful folktale explores the ultimate act of vengeance and wisdom. See how one man turns a death sentence into his greatest triumph.\n\n#wisdom #wisdomstory #storytime"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "-8WDdfXfQipCZ1bhMusxvDnQcK8",
+   "id": "RJj3416ss34",
+   "snippet": {
+    "publishedAt": "2026-11-17T03:57:48Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "How He Became California’s First Millionaire 💰",
+    "description": "During the California Gold Rush of 1848, one shopkeeper turns a small bottle of gold dust into a fortune and becomes California's first millionaire. Based on a real story.\n\n#sucessstory #selfmademillionaire #moneymindset #entrepreneur",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RJj3416ss34/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RJj3416ss34/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RJj3416ss34/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RJj3416ss34/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RJj3416ss34/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/RJj3416ss34/sardefault.jpg",
+      "width": 1530,
+      "height": 2720
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "success story",
+     "success",
+     "entrepeneur",
+     "first millionaire",
+     "Sam Brannan",
+     "California Gold Rush",
+     "gold rush 1848",
+     "California first millionaire",
+     "how he got rich",
+     "true story",
+     "history",
+     "millionaire",
+     "from broke to rich",
+     "entrepreneur",
+     "Zelva",
+     "money mindset",
+     "money",
+     "gold",
+     "gold rush",
+     "successful",
+     "how to make money"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How He Became California’s First Millionaire 💰",
+     "description": "During the California Gold Rush of 1848, one shopkeeper turns a small bottle of gold dust into a fortune and becomes California's first millionaire. Based on a real story.\n\n#sucessstory #selfmademillionaire #moneymindset #entrepreneur"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "-7C9R9oF_1jX7nVhNLYkPxr4jq8",
+   "id": "4dQZZ1sYVwY",
+   "snippet": {
+    "publishedAt": "2026-11-25T15:00:07Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "How He Won the Impossible Medal Twice 🎖️",
+    "description": "When I first read this story, Dan Stockwell inspired me. How brave do you have to be to face someone holding a gun... and speak calmly? That's a whole other level of courage and self-control, beyond anything I can imagine, haha. I want to believe I'd do the same... but we never know. I just hope people get inspired by Dan and show up for the people who need help. Maybe we can achieve more than we think.\n\nHere is the complete story.\n\nOctober 15, 1991. East Swanzey, New Hampshire. A 16-year-old walks into the cafeteria at Monadnock Regional High School with a high-powered rifle and fires, wounding two students. Then he forces 15 seventh-graders into a classroom and reloads.\n\nThe principal, Dan Stockwell, 49, hears what's happening. He gets everyone else out of the school, then walks to that classroom and opens the door. The rifle points straight at his head. Dan offers to take the kids' place, and for the next 40 minutes he keeps the boy talking at gunpoint, calm the whole time, until police storm in and take him down. All 15 kids walk out unharmed.\n\nIt wasn't the first time Dan risked his life for strangers. In 1963, as a 20-year-old college student in Maine, he ran into the Atlantic and pulled a drowning man back to shore. Both times he received the Carnegie Medal, North America's highest award for civilian heroism. Only a handful of people in history have earned it twice.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#Shorts #TrueStory #Hero #Inspiring",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4dQZZ1sYVwY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4dQZZ1sYVwY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4dQZZ1sYVwY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4dQZZ1sYVwY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4dQZZ1sYVwY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/4dQZZ1sYVwY/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "school shooting",
+     "principal",
+     "active shooter",
+     "classroom emergency",
+     "school incident",
+     "Dan Stockwell",
+     "Carnegie Hero Medal",
+     "true survival stories",
+     "real life heroes",
+     "principal saves students",
+     "hostage negotiation story",
+     "incredible true stories",
+     "historical stories",
+     "heroic rescues",
+     "acts of bravery",
+     "untold history",
+     "crazy history facts",
+     "real heroes",
+     "history shorts",
+     "true story shorts",
+     "survival story",
+     "bravery",
+     "hero medal",
+     "zelva",
+     "zelva studio",
+     "heroic",
+     "school shooter",
+     "new hampshire"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How He Won the Impossible Medal Twice 🎖️",
+     "description": "When I first read this story, Dan Stockwell inspired me. How brave do you have to be to face someone holding a gun... and speak calmly? That's a whole other level of courage and self-control, beyond anything I can imagine, haha. I want to believe I'd do the same... but we never know. I just hope people get inspired by Dan and show up for the people who need help. Maybe we can achieve more than we think.\n\nHere is the complete story.\n\nOctober 15, 1991. East Swanzey, New Hampshire. A 16-year-old walks into the cafeteria at Monadnock Regional High School with a high-powered rifle and fires, wounding two students. Then he forces 15 seventh-graders into a classroom and reloads.\n\nThe principal, Dan Stockwell, 49, hears what's happening. He gets everyone else out of the school, then walks to that classroom and opens the door. The rifle points straight at his head. Dan offers to take the kids' place, and for the next 40 minutes he keeps the boy talking at gunpoint, calm the whole time, until police storm in and take him down. All 15 kids walk out unharmed.\n\nIt wasn't the first time Dan risked his life for strangers. In 1963, as a 20-year-old college student in Maine, he ran into the Atlantic and pulled a drowning man back to shore. Both times he received the Carnegie Medal, North America's highest award for civilian heroism. Only a handful of people in history have earned it twice.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#Shorts #TrueStory #Hero #Inspiring"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "D-o2SVBgJkX1SJcaxojtP9LGNro",
+   "id": "4pz5ogZprEo",
+   "snippet": {
+    "publishedAt": "2026-11-21T16:00:22Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "How 22 Orphans Saved Millions of Lives 😮",
+    "description": "This is the true story of the Balmis Expedition—one of the most extraordinary medical missions in history.\n\nA daring medical experiment at sea once held the lives of millions of children in the balance. See the race against time.\n\nOn a ship crossing the ocean, a small blade was used to perform a critical procedure on a child's arm. The stakes were absolute: if a blister failed to form within ten days, a deadly outbreak could claim millions of lives. This medical mission required absolute precision to ensure the safety of everyone on board.\n\nBelow deck, children waited as supplies were prepared for a mass vaccination effort. The journey concluded when the ship reached Asia, where the group celebrated their survival. It is a rare look at how early public health efforts relied on such high-stakes, manual interventions to stop a global catastrophe.\n\nSubscribe for weekly historical breakdowns, and comment if you think the crew made the right call by performing the procedure at sea.\n\n#medicalhistory #funhistory #truestory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4pz5ogZprEo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4pz5ogZprEo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4pz5ogZprEo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4pz5ogZprEo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4pz5ogZprEo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/4pz5ogZprEo/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "public health",
+     "historical event",
+     "history shorts",
+     "true story",
+     "smallpox",
+     "medical history",
+     "crazy history",
+     "history facts",
+     "untold history",
+     "historical stories",
+     "balmis expedition",
+     "vaccine history",
+     "world history",
+     "weird history",
+     "viral history",
+     "real life story",
+     "educational shorts",
+     "dark history",
+     "spanish empire",
+     "survival story",
+     "human chain",
+     "storytime",
+     "emotional story",
+     "forgotten history",
+     "insane history",
+     "wild history",
+     "human resilience",
+     "heroic stories"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How 22 Orphans Saved Millions of Lives 😮",
+     "description": "This is the true story of the Balmis Expedition—one of the most extraordinary medical missions in history.\n\nA daring medical experiment at sea once held the lives of millions of children in the balance. See the race against time.\n\nOn a ship crossing the ocean, a small blade was used to perform a critical procedure on a child's arm. The stakes were absolute: if a blister failed to form within ten days, a deadly outbreak could claim millions of lives. This medical mission required absolute precision to ensure the safety of everyone on board.\n\nBelow deck, children waited as supplies were prepared for a mass vaccination effort. The journey concluded when the ship reached Asia, where the group celebrated their survival. It is a rare look at how early public health efforts relied on such high-stakes, manual interventions to stop a global catastrophe.\n\nSubscribe for weekly historical breakdowns, and comment if you think the crew made the right call by performing the procedure at sea.\n\n#medicalhistory #funhistory #truestory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Vjnc1GufsmtbBMk-yMla_yl2QRo",
+   "id": "vak4Wii5u54",
+   "snippet": {
+    "publishedAt": "2026-11-27T20:40:23Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "They Sent Divers Into A Desert Mine 😱",
+    "description": "Can you imagine being trapped underground, in complete darkness, in a tiny pocket of air where you can't even fall asleep because you might drown... with no idea if anyone will ever come to help you? He must have felt so helpless. I bet the moment he saw someone coming, he felt so much hope! That light and that food must have felt like heaven. He clearly had to keep his mind strong... and then he went back to work in the mines! Honestly, I'd quit and find a job where I never have to go underground ever again. That's just my 2 cents, haha.\n\nHere is the complete story.\n\nMarch 1907, Bonnievale, a gold-mining town in the Western Australian desert. A huge storm dumps a flood of water into the Westralia East mine. Nine men are working underground. Eight make it out. Modesto \"Charlie\" Varischetti doesn't. He's an Italian miner, 32 years old, a widower with five kids. The water traps him about 1,000 feet down, in a tiny pocket of air in total darkness.\n\nUp top, they hear him knocking on the rock: ten knocks, for level 10. He's alive. But pumping out the mine will take about ten days, and nobody thinks he can last that long. So the government sends a special train racing across the desert with diving gear. It breaks a world speed record for that distance. Local miner Frank Hughes, who knows how to dive, puts on a heavy diving suit and goes down into the flooded tunnels, feeling his way through black water and mud. On the third try he reaches Charlie and brings him food, candles and letters from home.\n\nFor days, the divers keep going down to keep him alive. On March 28, after nine days underground, Charlie is carried out alive. He thought he'd only been down there three days. The crowd mobbed Frank Hughes like a hero. And once Charlie recovered, he went right back to mining.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#survival #truestory #history #survivalstory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vak4Wii5u54/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vak4Wii5u54/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vak4Wii5u54/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vak4Wii5u54/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vak4Wii5u54/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/vak4Wii5u54/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "rescue mission",
+     "natural disasters",
+     "underground miner",
+     "natural disaster",
+     "survival",
+     "survival story",
+     "true story",
+     "historical event",
+     "flooded",
+     "Modesto Varischetti",
+     "Herbert Hoover",
+     "real life survival story",
+     "historical events",
+     "history facts",
+     "crazy history facts",
+     "unbelievable true stories",
+     "survival stories",
+     "trapped underground",
+     "mine rescue story",
+     "Australian history",
+     "forgotten history",
+     "weird history",
+     "real stories",
+     "history shorts",
+     "flooded gold mine",
+     "rescue operation"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "They Sent Divers Into A Desert Mine 😱",
+     "description": "Can you imagine being trapped underground, in complete darkness, in a tiny pocket of air where you can't even fall asleep because you might drown... with no idea if anyone will ever come to help you? He must have felt so helpless. I bet the moment he saw someone coming, he felt so much hope! That light and that food must have felt like heaven. He clearly had to keep his mind strong... and then he went back to work in the mines! Honestly, I'd quit and find a job where I never have to go underground ever again. That's just my 2 cents, haha.\n\nHere is the complete story.\n\nMarch 1907, Bonnievale, a gold-mining town in the Western Australian desert. A huge storm dumps a flood of water into the Westralia East mine. Nine men are working underground. Eight make it out. Modesto \"Charlie\" Varischetti doesn't. He's an Italian miner, 32 years old, a widower with five kids. The water traps him about 1,000 feet down, in a tiny pocket of air in total darkness.\n\nUp top, they hear him knocking on the rock: ten knocks, for level 10. He's alive. But pumping out the mine will take about ten days, and nobody thinks he can last that long. So the government sends a special train racing across the desert with diving gear. It breaks a world speed record for that distance. Local miner Frank Hughes, who knows how to dive, puts on a heavy diving suit and goes down into the flooded tunnels, feeling his way through black water and mud. On the third try he reaches Charlie and brings him food, candles and letters from home.\n\nFor days, the divers keep going down to keep him alive. On March 28, after nine days underground, Charlie is carried out alive. He thought he'd only been down there three days. The crowd mobbed Frank Hughes like a hero. And once Charlie recovered, he went right back to mining.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#survival #truestory #history #survivalstory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "oD4XGbcTy7EGfN1-A1pKjGQ5VZ4",
+   "id": "ETBMM8iK-kA",
+   "snippet": {
+    "publishedAt": "2026-11-19T14:30:18Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Planted Flowers For His Blind Wife 🥹",
+    "description": "Toshiyuki Kuroki and his wife Yasuko spent 30 years milking cows together on their dairy farm in Shintomi, Miyazaki, Japan. Their plan was simple: retire, then travel the country together.\n\nThen, at 52, Yasuko suddenly went blind. The trip was gone. She stopped going out and stayed inside the house, alone. Toshiyuki couldn’t fix her eyes, so he found another way. He gave up the farm, cleared the land with his own hands and spent two years planting thousands of sweet-smelling pink flowers, so she could smell them and the world would come to her.\n\nToday their garden turns pink every spring, and up to 7,000 visitors a day come to see it. Yasuko is out there with them, walking the garden and talking with strangers. This true story shows that after a lifetime of hard work, love can still find a way to bring someone back into the light.\n\nBased on a true story.\n\n#lovestory #truelove #romantic #wholesome",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ETBMM8iK-kA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ETBMM8iK-kA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ETBMM8iK-kA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ETBMM8iK-kA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ETBMM8iK-kA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/ETBMM8iK-kA/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "retirement plan",
+     "couple",
+     "true love",
+     "romantic",
+     "love story",
+     "true story",
+     "retirement planning",
+     "blind",
+     "blind wife",
+     "heartwarming story",
+     "emotional story",
+     "faith in humanity",
+     "inspiring story",
+     "true love story",
+     "japanese love story",
+     "toshiyuki kuroki",
+     "shibazakura",
+     "flower garden",
+     "unconditional love",
+     "short story",
+     "shorts"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Planted Flowers For His Blind Wife 🥹",
+     "description": "Toshiyuki Kuroki and his wife Yasuko spent 30 years milking cows together on their dairy farm in Shintomi, Miyazaki, Japan. Their plan was simple: retire, then travel the country together.\n\nThen, at 52, Yasuko suddenly went blind. The trip was gone. She stopped going out and stayed inside the house, alone. Toshiyuki couldn’t fix her eyes, so he found another way. He gave up the farm, cleared the land with his own hands and spent two years planting thousands of sweet-smelling pink flowers, so she could smell them and the world would come to her.\n\nToday their garden turns pink every spring, and up to 7,000 visitors a day come to see it. Yasuko is out there with them, walking the garden and talking with strangers. This true story shows that after a lifetime of hard work, love can still find a way to bring someone back into the light.\n\nBased on a true story.\n\n#lovestory #truelove #romantic #wholesome"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "nN9AN0Tzgf5-EXWXvZ_J0cOGpbg",
+   "id": "u3DRph6VJGo",
+   "snippet": {
+    "publishedAt": "2026-12-03T15:00:05Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "History's Most Shameless Gold Digger 💰",
+    "description": "History's most shameless   This true story of love, money and betrayal at the French royal court is one of the biggest royal scandals in French history.\n\nIn 1670 in Paris, Anne Marie Louise d'Orléans, Duchess of Montpensier, known as La Grande Mademoiselle, was the richest woman in Europe and the cousin of King Louis XIV. She turned down princes and kings, then proposed to a penniless courtier, Antoine Nompar de Caumont, later Duke of Lauzun. He was a gold digger who won her by playing hard to get.\n\nThe King said yes, then canceled the royal wedding three days before it happened. In 1671 Lauzun was locked in the Alpine prison fortress of Pignerol. She fought for 10 years and gave up her lands to the King's son to set him free in 1681. Then the gold digger gambled her money and cheated on her, so she banned him from her life forever. She died in Paris in 1693.\n\nA true history story about fake love, a royal scandal and the most shameless gold digger in history.\n\nBased on a real story.\n\n#TrueStory #History #Betrayal #darkpsychology",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/u3DRph6VJGo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/u3DRph6VJGo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/u3DRph6VJGo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/u3DRph6VJGo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/u3DRph6VJGo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/u3DRph6VJGo/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "power dynamics",
+     "true story",
+     "history shorts",
+     "royal history",
+     "french history",
+     "La Grande Mademoiselle",
+     "Duke of Lauzun",
+     "Lauzun",
+     "Lauzon",
+     "Louis XIV",
+     "gold digger",
+     "dark psychology",
+     "manipulation",
+     "love scam",
+     "historical drama",
+     "betrayal",
+     "karma",
+     "royal scandal",
+     "crazy history",
+     "weird history",
+     "17th century history",
+     "animated history",
+     "storytime",
+     "Anne Marie Louise d'Orleans",
+     "toxic relationships",
+     "revenge story",
+     "history facts",
+     "royal family",
+     "cheaters",
+     "zelva"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "History's Most Shameless Gold Digger 💰",
+     "description": "History's most shameless   This true story of love, money and betrayal at the French royal court is one of the biggest royal scandals in French history.\n\nIn 1670 in Paris, Anne Marie Louise d'Orléans, Duchess of Montpensier, known as La Grande Mademoiselle, was the richest woman in Europe and the cousin of King Louis XIV. She turned down princes and kings, then proposed to a penniless courtier, Antoine Nompar de Caumont, later Duke of Lauzun. He was a gold digger who won her by playing hard to get.\n\nThe King said yes, then canceled the royal wedding three days before it happened. In 1671 Lauzun was locked in the Alpine prison fortress of Pignerol. She fought for 10 years and gave up her lands to the King's son to set him free in 1681. Then the gold digger gambled her money and cheated on her, so she banned him from her life forever. She died in Paris in 1693.\n\nA true history story about fake love, a royal scandal and the most shameless gold digger in history.\n\nBased on a real story.\n\n#TrueStory #History #Betrayal #darkpsychology"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "hmmJXzrGc9skx0tnjGsn48-zK9Q",
+   "id": "L9qhJ-tpdeQ",
+   "snippet": {
+    "publishedAt": "2026-11-18T01:44:56Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Built The Monster That Killed Him 😨",
+    "description": "I first read this story in Robert Greene's The 48 Laws of Power. He's one of my favorite writers! This story shook me. It shows how your closest friend can do a lot more damage than your worst enemy... because you don't expect it. By the time the emperor realized what was going on, it was too late. Can you imagine giving everything, money, power and trust, to a person who had none... and then being murdered for it? The lesson is clear, but it sucks to know... sometimes you have to watch your back, even with your closest friends.\n\nHere is the complete story.\n\nConstantinople, the 9th century. Basil is a poor peasant boy from Macedonia with one gift: he can tame any horse. His talent gets him a job in the stables of the young emperor, Michael III, and the two boys become best friends. Basil rises from the stables to the palace. He becomes the emperor's bodyguard, then his closest adviser. Michael even has Basil marry his own lover, Eudokia Ingerina, so she can stay close to the palace.\n\nBut one man stands in Basil's way: Bardas, the emperor's uncle and the real power behind the throne. Basil convinces Michael that his uncle is a threat. In 866, right in front of the emperor, Basil kills Bardas with his own hands. A month later, Michael crowns Basil co-emperor.\n\nIt isn't enough. On September 24, 867, while Michael lies passed out drunk, Basil's men burst into his bedroom and murder him. That same night, the stable boy becomes the sole emperor. His family, the Macedonian dynasty, rules the Byzantine Empire for almost 200 years.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#darkhistory #betrayal #truestory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/L9qhJ-tpdeQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/L9qhJ-tpdeQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/L9qhJ-tpdeQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/L9qhJ-tpdeQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/L9qhJ-tpdeQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/L9qhJ-tpdeQ/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "historical stories",
+     "fun history",
+     "betrayal",
+     "crazy history",
+     "weird history",
+     "dark history",
+     "history facts",
+     "true story",
+     "history shorts",
+     "byzantine empire",
+     "emperor michael",
+     "roman empire history",
+     "true crime history",
+     "rags to riches",
+     "stable boy"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Built The Monster That Killed Him 😨",
+     "description": "I first read this story in Robert Greene's The 48 Laws of Power. He's one of my favorite writers! This story shook me. It shows how your closest friend can do a lot more damage than your worst enemy... because you don't expect it. By the time the emperor realized what was going on, it was too late. Can you imagine giving everything, money, power and trust, to a person who had none... and then being murdered for it? The lesson is clear, but it sucks to know... sometimes you have to watch your back, even with your closest friends.\n\nHere is the complete story.\n\nConstantinople, the 9th century. Basil is a poor peasant boy from Macedonia with one gift: he can tame any horse. His talent gets him a job in the stables of the young emperor, Michael III, and the two boys become best friends. Basil rises from the stables to the palace. He becomes the emperor's bodyguard, then his closest adviser. Michael even has Basil marry his own lover, Eudokia Ingerina, so she can stay close to the palace.\n\nBut one man stands in Basil's way: Bardas, the emperor's uncle and the real power behind the throne. Basil convinces Michael that his uncle is a threat. In 866, right in front of the emperor, Basil kills Bardas with his own hands. A month later, Michael crowns Basil co-emperor.\n\nIt isn't enough. On September 24, 867, while Michael lies passed out drunk, Basil's men burst into his bedroom and murder him. That same night, the stable boy becomes the sole emperor. His family, the Macedonian dynasty, rules the Byzantine Empire for almost 200 years.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#darkhistory #betrayal #truestory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "DUGYO4rOGFZszoKwfnheXpUQJ7M",
+   "id": "nS2rfO9gUKY",
+   "snippet": {
+    "publishedAt": "2026-12-01T16:00:11Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "She Ate Toothpaste for 39 Days 😨",
+    "description": "Okay... I don't even know if you can truly survive on toothpaste. My honest guess is hell no... but mind over matter, I guess. The truth is, the pilot wasn't ready for an emergency. We live in a world where we feel so safe that we never imagine something like this could happen to us. So the moral is: always be prepared for anything... maybe with something a little more than toothpaste.\n\nHere is the complete story.\n\nFebruary 1963. Helen Klaben, 21, from New York, wants to see the world. To get from Alaska to Whitehorse in the Yukon, she catches a ride on a small single-engine plane flown by Ralph Flores, 42, an aircraft mechanic. In a snowstorm, the plane crashes into the frozen wilderness. Helen wakes up with a broken arm. Ralph has a broken jaw and broken ribs.\n\nIt's -40 degrees. They have almost no food and no winter survival gear. Within days the food is gone, and all they have left is melted snow... and two tubes of toothpaste. Planes fly over, but nobody sees them, and eventually the search is called off.\n\nWeek after week, they ration the toothpaste. Ralph gives Helen the bigger share because she's getting so thin. Then Ralph makes a last move. He walks miles through deep snow and stamps a giant SOS into a clearing. On day 49, bush pilot Chuck Hamilton flies over and spots it. Helen has dropped from 140 to 100 pounds and loses some of her toes to frostbite, but they both make it home alive.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#survival #survivalstory #truestory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nS2rfO9gUKY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nS2rfO9gUKY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nS2rfO9gUKY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/nS2rfO9gUKY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/nS2rfO9gUKY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/nS2rfO9gUKY/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "survival story",
+     "plane crash",
+     "rescue mission",
+     "survival documentary",
+     "survival stories",
+     "Helen Klaben",
+     "Ralph Flores",
+     "true survival story",
+     "Yukon plane crash",
+     "plane crash survival",
+     "survived on toothpaste",
+     "animated story",
+     "animated shorts",
+     "crazy true stories",
+     "unbelievable survival stories",
+     "wilderness survival",
+     "winter survival",
+     "real survival stories",
+     "plane crash survivor",
+     "true story shorts",
+     "storytelling shorts",
+     "true story",
+     "zelva",
+     "frozen mountain"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "She Ate Toothpaste for 39 Days 😨",
+     "description": "Okay... I don't even know if you can truly survive on toothpaste. My honest guess is hell no... but mind over matter, I guess. The truth is, the pilot wasn't ready for an emergency. We live in a world where we feel so safe that we never imagine something like this could happen to us. So the moral is: always be prepared for anything... maybe with something a little more than toothpaste.\n\nHere is the complete story.\n\nFebruary 1963. Helen Klaben, 21, from New York, wants to see the world. To get from Alaska to Whitehorse in the Yukon, she catches a ride on a small single-engine plane flown by Ralph Flores, 42, an aircraft mechanic. In a snowstorm, the plane crashes into the frozen wilderness. Helen wakes up with a broken arm. Ralph has a broken jaw and broken ribs.\n\nIt's -40 degrees. They have almost no food and no winter survival gear. Within days the food is gone, and all they have left is melted snow... and two tubes of toothpaste. Planes fly over, but nobody sees them, and eventually the search is called off.\n\nWeek after week, they ration the toothpaste. Ralph gives Helen the bigger share because she's getting so thin. Then Ralph makes a last move. He walks miles through deep snow and stamps a giant SOS into a clearing. On day 49, bush pilot Chuck Hamilton flies over and spots it. Helen has dropped from 140 to 100 pounds and loses some of her toes to frostbite, but they both make it home alive.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#survival #survivalstory #truestory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "tJNf39-nRR54OWpzfBuMXVYWuSI",
+   "id": "bWVInx31YCc",
+   "snippet": {
+    "publishedAt": "2026-12-05T04:01:19Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "How He Escaped The Real-Life Dexter Killer 😨",
+    "description": "The man who escaped the real-life Dexter Killer's garage, and the man who didn't.\n\nEdmonton, Canada, October 3, 2008. Gilles Tetreault drives to meet \"Sheena,\" a woman he met online. She tells him to come in through the garage. Inside, a man in a hockey mask hits him with a stun baton and points a gun at him. Gilles fights back, finds out the gun is fake, and escapes. He's too embarrassed to tell anyone and convinces himself it was a mugging.\n\nOne week later, on October 10, Johnny Altinger, 38, answers the same fake dating profile. He walks into the garage and never comes home. His friends still have the directions he sent them, and those lead police to a garage rented by filmmaker Mark Twitchell, a huge fan of the TV show Dexter. On his laptop, police find \"SK Confessions,\" the killing written step by step like a movie script, including the man who got away.\n\nTwitchell was arrested on Halloween 2008, convicted of first-degree murder in April 2011 and sentenced to life in prison. Gilles later told his story in his book \"The One Who Got Away.\"\n\nBased on a real story.\n\n#Shorts #truecrime #truestory #crimestory #dexter",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bWVInx31YCc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bWVInx31YCc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bWVInx31YCc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bWVInx31YCc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bWVInx31YCc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/bWVInx31YCc/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "scary stories",
+     "real crime",
+     "true crime documentary",
+     "murder documentary",
+     "crime documentaries",
+     "true crime stories",
+     "true crime stories documentaries",
+     "crime documentary",
+     "survivor",
+     "crime",
+     "crime stories",
+     "dexter",
+     "real life dexter",
+     "dexter killer",
+     "mark twitchel",
+     "gilles tetreault",
+     "john altinger",
+     "sk confessions",
+     "canadian true crime",
+     "true crime shorts",
+     "true crime story",
+     "scary true stories",
+     "survival story",
+     "worst date",
+     "serial killer",
+     "murder",
+     "canada",
+     "canada crime",
+     "bad date",
+     "scary",
+     "horror"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How He Escaped The Real-Life Dexter Killer 😨",
+     "description": "The man who escaped the real-life Dexter Killer's garage, and the man who didn't.\n\nEdmonton, Canada, October 3, 2008. Gilles Tetreault drives to meet \"Sheena,\" a woman he met online. She tells him to come in through the garage. Inside, a man in a hockey mask hits him with a stun baton and points a gun at him. Gilles fights back, finds out the gun is fake, and escapes. He's too embarrassed to tell anyone and convinces himself it was a mugging.\n\nOne week later, on October 10, Johnny Altinger, 38, answers the same fake dating profile. He walks into the garage and never comes home. His friends still have the directions he sent them, and those lead police to a garage rented by filmmaker Mark Twitchell, a huge fan of the TV show Dexter. On his laptop, police find \"SK Confessions,\" the killing written step by step like a movie script, including the man who got away.\n\nTwitchell was arrested on Halloween 2008, convicted of first-degree murder in April 2011 and sentenced to life in prison. Gilles later told his story in his book \"The One Who Got Away.\"\n\nBased on a real story.\n\n#Shorts #truecrime #truestory #crimestory #dexter"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "ZVICRMm7uqwTvdljX06PdagVMEw",
+   "id": "sL0xUT1HK1I",
+   "snippet": {
+    "publishedAt": "2026-11-19T00:15:29Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "The Smartest Man on Earth’s Dumbest Mistake 🤦‍♂️",
+    "description": "Human nature is so unpredictable. I once lost all my money trading crypto. That's how I learned what FOMO and a market crash really mean... the difference is, I didn't invent anything, haha. That being said, losing most of your money at 77 years old is wild! He gave us the laws of motion, gravity, calculus and the reflecting telescope... and he also taught us this: be careful when anything sounds too good to be true!\n\nHere is the complete story.\n\nLondon, 1720. Everyone is going crazy over one stock: the South Sea Company. Its share price shoots up month after month. Isaac Newton, the genius who figured out gravity and one of the smartest men who ever lived, owns shares too. In the spring he decides the market has gone mad, so he sells and walks away with a big profit.\n\nBut the price keeps climbing, higher and higher. His friends keep getting richer, and Newton can't stand watching from the sidelines. So in June, right near the top, he buys back in, and in August he buys even more.\n\nThree weeks later, the bubble bursts. By October, the shares have lost about 70% of their value. Newton loses around £20,000, a fortune worth millions today. Legend says he later admitted he could calculate the motion of the planets, but not the madness of people. For the rest of his life, nobody was allowed to say \"South Sea\" in front of him.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#historyfacts #historyshorts #investing",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/sL0xUT1HK1I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/sL0xUT1HK1I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/sL0xUT1HK1I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/sL0xUT1HK1I/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/sL0xUT1HK1I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/sL0xUT1HK1I/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "Isaac Newton",
+     "South Sea Company",
+     "stock market",
+     "history channel",
+     "fun history",
+     "financial history",
+     "economic history",
+     "history of england",
+     "english history",
+     "uk history",
+     "market crash",
+     "investing",
+     "isaac newton",
+     "isaac newton story",
+     "south sea bubble",
+     "south sea company",
+     "history shorts",
+     "true history",
+     "dark psychology",
+     "human psychology",
+     "FOMO",
+     "stock market crash",
+     "historical facts",
+     "finance history",
+     "investing mistakes",
+     "did you know",
+     "investing for beginners"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "The Smartest Man on Earth’s Dumbest Mistake 🤦‍♂️",
+     "description": "Human nature is so unpredictable. I once lost all my money trading crypto. That's how I learned what FOMO and a market crash really mean... the difference is, I didn't invent anything, haha. That being said, losing most of your money at 77 years old is wild! He gave us the laws of motion, gravity, calculus and the reflecting telescope... and he also taught us this: be careful when anything sounds too good to be true!\n\nHere is the complete story.\n\nLondon, 1720. Everyone is going crazy over one stock: the South Sea Company. Its share price shoots up month after month. Isaac Newton, the genius who figured out gravity and one of the smartest men who ever lived, owns shares too. In the spring he decides the market has gone mad, so he sells and walks away with a big profit.\n\nBut the price keeps climbing, higher and higher. His friends keep getting richer, and Newton can't stand watching from the sidelines. So in June, right near the top, he buys back in, and in August he buys even more.\n\nThree weeks later, the bubble bursts. By October, the shares have lost about 70% of their value. Newton loses around £20,000, a fortune worth millions today. Legend says he later admitted he could calculate the motion of the planets, but not the madness of people. For the rest of his life, nobody was allowed to say \"South Sea\" in front of him.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#historyfacts #historyshorts #investing"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "LhXfYVoO4nTfVg2wqLE5dkF0DDE",
+   "id": "LM5sPG8Usx4",
+   "snippet": {
+    "publishedAt": "2026-11-19T19:46:13Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "How A Whole Town Got Away With Murder 🤫",
+    "description": "This story made my blood boil. You know what the worst part is? I had to cut so many of the wilder and more horrible things he did. The houses he burned and the pets he killed belonged to the parents of a young girl he went after, all because they wanted to protect her. The law failed this town completely... so the town took justice into their own hands. Honestly, I'm not so against the final outcome. Obviously a life sentence in prison would have been better, and real justice... but enough is enough, and the town finally got some peace after that.\n\nHere is the complete story.\n\nSkidmore, Missouri, a tiny farm town. For years, one man terrorizes everyone: Ken Rex McElroy. He steals cattle, shoots at neighbors and stalks anyone who stands up to him. When the parents of a 12-year-old girl try to keep him away from their daughter, he burns their house down and shoots their dog. Then he does it again. He's charged with crimes 21 times, and every time he walks free. Witnesses get scared off, and the cases fall apart.\n\nIn July 1980, McElroy's young daughter gets accused of stealing candy at the town grocery. A few days later, McElroy shoots the 70-year-old grocer, Ernest \"Bo\" Bowenkamp, in the neck. Bo survives. This time McElroy is finally convicted, but the court lets him out on bond while he appeals. Days later he's back in town, carrying a rifle and threatening Bo again.\n\nOn the morning of July 10, 1981, the townspeople meet at the Legion Hall to figure out how to protect themselves. Then word comes in: McElroy is at the tavern. Dozens of people walk over and gather outside. When he climbs into his pickup truck with his wife, shots ring out, and Ken McElroy dies right there on Main Street.\n\nAbout 46 people were there. Nobody called an ambulance. Nobody saw who pulled the trigger. Over 40 years later, no one has ever been charged.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truecrime #revenge #realstory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LM5sPG8Usx4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LM5sPG8Usx4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LM5sPG8Usx4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LM5sPG8Usx4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LM5sPG8Usx4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/LM5sPG8Usx4/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "true crime",
+     "true crime story",
+     "mystery",
+     "crime",
+     "true crime documentary",
+     "revenge",
+     "karma",
+     "unsolved mysteries",
+     "ken rex mcelroy",
+     "skidmore missouri",
+     "town bully",
+     "unsolved murder",
+     "true story",
+     "history documentary",
+     "crazy history",
+     "dark history",
+     "true crime shorts",
+     "scary stories",
+     "street justice",
+     "history shorts",
+     "true crime podcast",
+     "true crime stories",
+     "true crime cases",
+     "crime stories"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How A Whole Town Got Away With Murder 🤫",
+     "description": "This story made my blood boil. You know what the worst part is? I had to cut so many of the wilder and more horrible things he did. The houses he burned and the pets he killed belonged to the parents of a young girl he went after, all because they wanted to protect her. The law failed this town completely... so the town took justice into their own hands. Honestly, I'm not so against the final outcome. Obviously a life sentence in prison would have been better, and real justice... but enough is enough, and the town finally got some peace after that.\n\nHere is the complete story.\n\nSkidmore, Missouri, a tiny farm town. For years, one man terrorizes everyone: Ken Rex McElroy. He steals cattle, shoots at neighbors and stalks anyone who stands up to him. When the parents of a 12-year-old girl try to keep him away from their daughter, he burns their house down and shoots their dog. Then he does it again. He's charged with crimes 21 times, and every time he walks free. Witnesses get scared off, and the cases fall apart.\n\nIn July 1980, McElroy's young daughter gets accused of stealing candy at the town grocery. A few days later, McElroy shoots the 70-year-old grocer, Ernest \"Bo\" Bowenkamp, in the neck. Bo survives. This time McElroy is finally convicted, but the court lets him out on bond while he appeals. Days later he's back in town, carrying a rifle and threatening Bo again.\n\nOn the morning of July 10, 1981, the townspeople meet at the Legion Hall to figure out how to protect themselves. Then word comes in: McElroy is at the tavern. Dozens of people walk over and gather outside. When he climbs into his pickup truck with his wife, shots ring out, and Ken McElroy dies right there on Main Street.\n\nAbout 46 people were there. Nobody called an ambulance. Nobody saw who pulled the trigger. Over 40 years later, no one has ever been charged.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truecrime #revenge #realstory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "1_15QFACJOSNMxf6RrK2WyOk7xY",
+   "id": "06zjd6N_3b4",
+   "snippet": {
+    "publishedAt": "2026-12-02T15:00:29Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Scammed The Wrong Cowboy 🤠",
+    "description": "Being scammed out of $45,000 back then is about $850,000 today. Can you imagine saving your entire life, hoping for a better future for your family, only for some con man to prey on your hopes and dreams and take it all away? Yes, he was naive, but haven't we all been naive at some point? Has being naive ever cost you that much? My honest thoughts: this con man created a whole new level of monster. One act of revenge put so many more scammers and con men in prison. He's now my favorite cowboy.\n\nHere is the complete story.\n\nNovember 1919, Dallas, Texas. Frank Norfleet is a 54-year-old rancher from the Texas Panhandle, a simple, hardworking man who built everything he has from nothing. He's in town to sell some land when a friendly stranger named \"Mr. Stetson\" pulls him into a fake stock exchange. It looks real, it feels real, and Frank's money seems to multiply overnight. But it's all a show. When the con men disappear, Frank has lost $45,000, and he's $90,000 in debt.\n\nThe police can't help him, so Frank decides to do it himself. With no experience in law enforcement, he spends two years hunting the gang across more than 30,000 miles: Texas, California, Mexico, Canada and Florida. He uses disguises and fake names, and he always carries a gun. Finally, in 1921, he catches the ringleader, whose real name is Joe Furey, in Florida and puts him in handcuffs. Furey is sent back to Texas and sentenced to 20 years in prison.\n\nAnd Frank doesn't stop there. He keeps helping the law take down more con men, until whole gangs of swindlers end up behind bars.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truestory #revenge #cowboys #justice",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/06zjd6N_3b4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/06zjd6N_3b4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/06zjd6N_3b4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/06zjd6N_3b4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/06zjd6N_3b4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/06zjd6N_3b4/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "train robbery",
+     "wild west",
+     "true story",
+     "cowboy revenge",
+     "texas cowboy",
+     "frank norfleet",
+     "crazy history",
+     "wild west history",
+     "true crime shorts",
+     "animated history",
+     "historical stories",
+     "justice served",
+     "karma story",
+     "unbelievable true stories",
+     "storytime shorts",
+     "2d animation",
+     "the great train robbery",
+     "cowboys",
+     "old west",
+     "texas",
+     "old west history",
+     "american history",
+     "western",
+     "cowboy",
+     "rancher",
+     "justice"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Scammed The Wrong Cowboy 🤠",
+     "description": "Being scammed out of $45,000 back then is about $850,000 today. Can you imagine saving your entire life, hoping for a better future for your family, only for some con man to prey on your hopes and dreams and take it all away? Yes, he was naive, but haven't we all been naive at some point? Has being naive ever cost you that much? My honest thoughts: this con man created a whole new level of monster. One act of revenge put so many more scammers and con men in prison. He's now my favorite cowboy.\n\nHere is the complete story.\n\nNovember 1919, Dallas, Texas. Frank Norfleet is a 54-year-old rancher from the Texas Panhandle, a simple, hardworking man who built everything he has from nothing. He's in town to sell some land when a friendly stranger named \"Mr. Stetson\" pulls him into a fake stock exchange. It looks real, it feels real, and Frank's money seems to multiply overnight. But it's all a show. When the con men disappear, Frank has lost $45,000, and he's $90,000 in debt.\n\nThe police can't help him, so Frank decides to do it himself. With no experience in law enforcement, he spends two years hunting the gang across more than 30,000 miles: Texas, California, Mexico, Canada and Florida. He uses disguises and fake names, and he always carries a gun. Finally, in 1921, he catches the ringleader, whose real name is Joe Furey, in Florida and puts him in handcuffs. Furey is sent back to Texas and sentenced to 20 years in prison.\n\nAnd Frank doesn't stop there. He keeps helping the law take down more con men, until whole gangs of swindlers end up behind bars.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truestory #revenge #cowboys #justice"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Dpdl1_GpKHHlAe4X8nhvUJabkRk",
+   "id": "iR9QMrGfuf0",
+   "snippet": {
+    "publishedAt": "2026-12-29T00:00:13Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "The Man 500 Soldiers Couldn't Move ⚔️",
+    "description": "I love this story. Your enemy turns into your brother, and your brother by blood turns into your enemy. Battles back then were brutal, and finding a true friend in someone you never expected was gold. This is the story of Benkei and Yoshitsune. #japan \n\nHere is the complete story.\n\nIn 12th-century Japan, legend says a giant warrior monk named Musashibo Benkei roamed Kyoto at night, beating samurai and taking their swords. He had 999. For the last one, he chose a small young samurai playing a flute: Minamoto no Yoshitsune. Benkei lost. They fought again at Kiyomizu Temple, and he lost again. From then on, he never left Yoshitsune's side.\n\nYoshitsune was the younger half-brother of Minamoto no Yoritomo, the head of the powerful Minamoto family. In the Genpei War (1180–1185), Yoshitsune won the battles that destroyed their enemies, the Taira. He became a hero, and Yoritomo turned against him. Yoshitsune and Benkei escaped north to Hiraizumi, where a lord named Fujiwara no Hidehira protected them. But Hidehira died in 1187, and his son Yasuhira gave in to Yoritomo.\n\nOn June 15, 1189, about 500 of Yasuhira's men surrounded Yoshitsune and his last loyal men. Legend says Benkei guarded the entrance alone, so his friend could have his final moments in peace. Even covered in arrows, he didn't fall. He had died standing. Yoshitsune was only 30. And betraying him didn't save Yasuhira: that same year, Yoritomo destroyed him and his family too.\n\nFun fact: in Japan, the shin is still called \"Benkei's crying spot\", because getting hit there hurts so much that even Benkei would cry.\n\nTheir legend comes from the Gikeiki (\"The Chronicle of Yoshitsune\"), a Japanese book written more than 500 years ago by an unknown author.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#Samurai #historyshorts   #legend  #epicbattle",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/iR9QMrGfuf0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/iR9QMrGfuf0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/iR9QMrGfuf0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/iR9QMrGfuf0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/iR9QMrGfuf0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/iR9QMrGfuf0/sardefault.jpg",
+      "width": 1530,
+      "height": 2720
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "epic battle",
+     "true story",
+     "benkei",
+     "yoshitsune",
+     "Minamoto no Yoshitsune",
+     "minamoto",
+     "japanese history",
+     "fun history",
+     "samurai",
+     "samurai battle",
+     "historical legends",
+     "japanese legend",
+     "japan",
+     "samurai history",
+     "history of japan",
+     "ancient japan",
+     "shogunate",
+     "japan history",
+     "last stand",
+     "history",
+     "Benkei",
+     "Japanese history",
+     "Japanese legends",
+     "samurai stories",
+     "animated history",
+     "feudal Japan",
+     "Battle of Koromogawa",
+     "history shorts",
+     "samurai animation",
+     "brotherhood",
+     "Japanese folklore",
+     "zelva",
+     "history japan"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "The Man 500 Soldiers Couldn't Move ⚔️",
+     "description": "I love this story. Your enemy turns into your brother, and your brother by blood turns into your enemy. Battles back then were brutal, and finding a true friend in someone you never expected was gold. This is the story of Benkei and Yoshitsune. #japan \n\nHere is the complete story.\n\nIn 12th-century Japan, legend says a giant warrior monk named Musashibo Benkei roamed Kyoto at night, beating samurai and taking their swords. He had 999. For the last one, he chose a small young samurai playing a flute: Minamoto no Yoshitsune. Benkei lost. They fought again at Kiyomizu Temple, and he lost again. From then on, he never left Yoshitsune's side.\n\nYoshitsune was the younger half-brother of Minamoto no Yoritomo, the head of the powerful Minamoto family. In the Genpei War (1180–1185), Yoshitsune won the battles that destroyed their enemies, the Taira. He became a hero, and Yoritomo turned against him. Yoshitsune and Benkei escaped north to Hiraizumi, where a lord named Fujiwara no Hidehira protected them. But Hidehira died in 1187, and his son Yasuhira gave in to Yoritomo.\n\nOn June 15, 1189, about 500 of Yasuhira's men surrounded Yoshitsune and his last loyal men. Legend says Benkei guarded the entrance alone, so his friend could have his final moments in peace. Even covered in arrows, he didn't fall. He had died standing. Yoshitsune was only 30. And betraying him didn't save Yasuhira: that same year, Yoritomo destroyed him and his family too.\n\nFun fact: in Japan, the shin is still called \"Benkei's crying spot\", because getting hit there hurts so much that even Benkei would cry.\n\nTheir legend comes from the Gikeiki (\"The Chronicle of Yoshitsune\"), a Japanese book written more than 500 years ago by an unknown author.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#Samurai #historyshorts   #legend  #epicbattle"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "tCTe_4q3FplOHuiCwPb1LQPpHEI",
+   "id": "VgjOg5IciqE",
+   "snippet": {
+    "publishedAt": "2026-12-04T01:00:13Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "The Most Dangerous Man Is A Dad 💪🔥",
+    "description": "A dad breaks into a stranger's yacht to rescue his missing 14-year-old daughter after 26 days.\n\nOn December 9, 2024, a 14-year-old girl left her home in Patchogue, Long Island, New York, and got into a stranger's car. For almost a month her father, Frank Gervasi, searched every day, posted her picture everywhere and offered a reward for anyone who brought her home.\n\nOn January 3, 2025, an anonymous tip told him she was on a boat. He went straight to the WhiteCap Marina in Islip, forced his way onto a 56-foot yacht called \"The Phoenix,\" and found his daughter inside. The yacht's owner, Francis Buckheit, was arrested that same night.\n\nProsecutors allege she was passed between several people for money and drugs during those weeks. By March 2025, 13 people had been arrested, and later reports say more than 20 people now face charges, including kidnapping, rape and promoting prostitution.\n\nThis is an ongoing case. Everything shown in this video is alleged, and everyone charged is presumed innocent until proven guilty in court. Some scenes are dramatized.\n\n#truestory #dadlove #justice #hero",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/VgjOg5IciqE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/VgjOg5IciqE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/VgjOg5IciqE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/VgjOg5IciqE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/VgjOg5IciqE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/VgjOg5IciqE/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "criminal investigation",
+     "security breach",
+     "true crime",
+     "true crime stories",
+     "true story",
+     "crime stories",
+     "real crime",
+     "true crime story",
+     "dad",
+     "rescue",
+     "dad love",
+     "Frank Gervasi",
+     "real life Taken",
+     "true crime shorts",
+     "animated true story",
+     "crazy true stories",
+     "Emmarae Gervasi",
+     "Emma Gervasi",
+     "Long Island missing teen",
+     "real life taken",
+     "father rescues daughter",
+     "Suffolk County",
+     "true crime documentary",
+     "missing persons",
+     "animated true crime",
+     "hero dad",
+     "storytime",
+     "hero"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "The Most Dangerous Man Is A Dad 💪🔥",
+     "description": "A dad breaks into a stranger's yacht to rescue his missing 14-year-old daughter after 26 days.\n\nOn December 9, 2024, a 14-year-old girl left her home in Patchogue, Long Island, New York, and got into a stranger's car. For almost a month her father, Frank Gervasi, searched every day, posted her picture everywhere and offered a reward for anyone who brought her home.\n\nOn January 3, 2025, an anonymous tip told him she was on a boat. He went straight to the WhiteCap Marina in Islip, forced his way onto a 56-foot yacht called \"The Phoenix,\" and found his daughter inside. The yacht's owner, Francis Buckheit, was arrested that same night.\n\nProsecutors allege she was passed between several people for money and drugs during those weeks. By March 2025, 13 people had been arrested, and later reports say more than 20 people now face charges, including kidnapping, rape and promoting prostitution.\n\nThis is an ongoing case. Everything shown in this video is alleged, and everyone charged is presumed innocent until proven guilty in court. Some scenes are dramatized.\n\n#truestory #dadlove #justice #hero"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "zzdBTWctfxu97o4o2j566V8gGMQ",
+   "id": "nXlfdB9wqbY",
+   "snippet": {
+    "publishedAt": "2026-11-24T15:00:21Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Burned Alive To Save 400 Strangers ❤️‍🔥",
+    "description": "If I touch a hot stove for one second, my hand goes straight into ice... This man's entire body was burning, and he REFUSED to let go. He could have jumped. This is one of the most selfless and heroic acts a human being can make: save himself, or save 400 people... through one of the worst deaths there is. His family must have mourned him, yet been so proud of him. Let's never forget the selfless people. They truly deserve to be remembered.\n\nHere is the complete story.\n\nThe night of July 25, 1956, in India. A passenger train is racing toward Kharagpur with about 400 people on board, most of them asleep. Up front, in the steam engine, driver Manasser Johannes, known as \"Mack,\" is at the controls with two firemen. Suddenly a blast of fire bursts out of the firebox and fills the cab. The flames catch the men's clothes, and the fire damages the brakes.\n\nThe firemen want to jump, and Mack tells them to save themselves. They leap from the moving train. Mack could jump too. Instead he stays. Burning, he keeps fighting the brakes, because he knows this isn't a cargo train. It's full of people. He finally brings the train to a stop near the signal outside Kharagpur station. Every passenger survives.\n\nMack's burns are too severe, and he dies in the hospital. In 1957, India awards him the Kirti Chakra, one of its highest honors for bravery, and President Rajendra Prasad presents it to his widow, Marjorie, and his son, Michael.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truestory #hero #india #truehero",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nXlfdB9wqbY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nXlfdB9wqbY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nXlfdB9wqbY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/nXlfdB9wqbY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/nXlfdB9wqbY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/nXlfdB9wqbY/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "train emergency",
+     "locomotive",
+     "mechanical failure",
+     "Manasser Johannes",
+     "Indian Railways hero",
+     "true hero story",
+     "real life heroes",
+     "historical shorts",
+     "untold history",
+     "incredible sacrifice",
+     "railway disaster",
+     "Ashok Chakra",
+     "true stories",
+     "history shorts",
+     "heroism",
+     "survival",
+     "hero",
+     "true story",
+     "india",
+     "brave",
+     "untold story",
+     "saving people",
+     "heroic acts of bravery"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Burned Alive To Save 400 Strangers ❤️‍🔥",
+     "description": "If I touch a hot stove for one second, my hand goes straight into ice... This man's entire body was burning, and he REFUSED to let go. He could have jumped. This is one of the most selfless and heroic acts a human being can make: save himself, or save 400 people... through one of the worst deaths there is. His family must have mourned him, yet been so proud of him. Let's never forget the selfless people. They truly deserve to be remembered.\n\nHere is the complete story.\n\nThe night of July 25, 1956, in India. A passenger train is racing toward Kharagpur with about 400 people on board, most of them asleep. Up front, in the steam engine, driver Manasser Johannes, known as \"Mack,\" is at the controls with two firemen. Suddenly a blast of fire bursts out of the firebox and fills the cab. The flames catch the men's clothes, and the fire damages the brakes.\n\nThe firemen want to jump, and Mack tells them to save themselves. They leap from the moving train. Mack could jump too. Instead he stays. Burning, he keeps fighting the brakes, because he knows this isn't a cargo train. It's full of people. He finally brings the train to a stop near the signal outside Kharagpur station. Every passenger survives.\n\nMack's burns are too severe, and he dies in the hospital. In 1957, India awards him the Kirti Chakra, one of its highest honors for bravery, and President Rajendra Prasad presents it to his widow, Marjorie, and his son, Michael.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truestory #hero #india #truehero"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "fuQQMV6kLUPQdAMSQiQFW1TcXnM",
+   "id": "92633A3xa6w",
+   "snippet": {
+    "publishedAt": "2026-12-11T21:00:11Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "He Broke Out To Fight Lions 🦁",
+    "description": "I had no idea how badass honey badgers are. They really are the most fearless animal on the planet. They don't back down, and they are incredibly resilient and clever. How such a small animal can hold so much of a grudge against its enemies is beyond me... It has officially become my new spirit animal. And not even the power couple from GTA VI, Jason and Lucia, can match what these two badgers pull off together.\n\nHere is the complete story.\n\nStoffel grew up on a farm in South Africa, until he wrecked the farmer's house one too many times. He was sent to the Moholoholo Wildlife Rehabilitation Centre near Kruger National Park, where founder Brian Jones took him in. Stoffel broke out of his pen to pick a fight with the lions next door. He lost, and spent two months in the animal hospital. The moment he healed, he tried to get back to the lions.\n\nBrian brought in a female honey badger, Hammy, to calm him down. Instead, she became his partner in crime: she climbed on top of him to open the top latch of the gate while he worked the bottom one. Brian then built a brick pen the BBC called \"Honey Badger Alcatraz\". Stoffel used branches, rocks, a forgotten rake and balls of mud to climb out. In the end, only an electric fence kept him in. His escapes became famous in the 2014 BBC documentary \"Honey Badgers: Masters of Mayhem\".\n\nFun fact: the honey badger was listed by Guinness World Records as the world's most fearless animal. Its skin is so thick and loose that it can twist around inside it and bite back. Today Stoffel is almost 30, still at Moholoholo, taking it easy with Hammy by his side.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#TrueStory #HoneyBadger #powercouple #gta6",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/92633A3xa6w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/92633A3xa6w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/92633A3xa6w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/92633A3xa6w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/92633A3xa6w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/92633A3xa6w/sardefault.jpg",
+      "width": 1530,
+      "height": 2720
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "honey badger documentary",
+     "honey badger vs lion",
+     "wild life",
+     "honey badger attack",
+     "nature shorts",
+     "lion vs honey badger",
+     "Stoffel",
+     "gta",
+     "gta6",
+     "jason and lucia",
+     "power couple",
+     "partner in crime",
+     "honey badger",
+     "prision break",
+     "escape",
+     "animal facts",
+     "wild animals",
+     "wildlife shorts",
+     "wildlife facts",
+     "animal documentary",
+     "funny",
+     "true story",
+     "funny story",
+     "based on a true story",
+     "wildlife documentary",
+     "nature animals",
+     "nature",
+     "game gta",
+     "gta vi",
+     "animal kingdom",
+     "honey badger fight"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "He Broke Out To Fight Lions 🦁",
+     "description": "I had no idea how badass honey badgers are. They really are the most fearless animal on the planet. They don't back down, and they are incredibly resilient and clever. How such a small animal can hold so much of a grudge against its enemies is beyond me... It has officially become my new spirit animal. And not even the power couple from GTA VI, Jason and Lucia, can match what these two badgers pull off together.\n\nHere is the complete story.\n\nStoffel grew up on a farm in South Africa, until he wrecked the farmer's house one too many times. He was sent to the Moholoholo Wildlife Rehabilitation Centre near Kruger National Park, where founder Brian Jones took him in. Stoffel broke out of his pen to pick a fight with the lions next door. He lost, and spent two months in the animal hospital. The moment he healed, he tried to get back to the lions.\n\nBrian brought in a female honey badger, Hammy, to calm him down. Instead, she became his partner in crime: she climbed on top of him to open the top latch of the gate while he worked the bottom one. Brian then built a brick pen the BBC called \"Honey Badger Alcatraz\". Stoffel used branches, rocks, a forgotten rake and balls of mud to climb out. In the end, only an electric fence kept him in. His escapes became famous in the 2014 BBC documentary \"Honey Badgers: Masters of Mayhem\".\n\nFun fact: the honey badger was listed by Guinness World Records as the world's most fearless animal. Its skin is so thick and loose that it can twist around inside it and bite back. Today Stoffel is almost 30, still at Moholoholo, taking it easy with Hammy by his side.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#TrueStory #HoneyBadger #powercouple #gta6"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "6p-am0zqCw8WGydW-M9LKcGylzA",
+   "id": "iyjYab2cBLA",
+   "snippet": {
+    "publishedAt": "2026-11-20T18:53:45Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "The World's Youngest Soldier of WWII 🎖️",
+    "description": "Sergey Aleshkov was only 6 years old when he became the youngest soldier of World War I\n\nGerman soldiers attacked his village and killed his mother and big brother. He hid alone in the forest for weeks until Soviet soldiers found him, and their major took him in. The whole regiment became his new family. They made him a tiny uniform, and he ran letters and bullets to the trenches, caught two German spies, and survived a river crossing, a landmine and a bullet.\n\nThen a bomb buried the major inside his bunker. The little boy ran through the explosions to get help and saved his life. At just 7 years old, he got the Medal for Combat Merit.\n\nBased on a real story.\n\n#historyshorts #ww2 #truestory",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/iyjYab2cBLA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/iyjYab2cBLA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/iyjYab2cBLA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/iyjYab2cBLA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/iyjYab2cBLA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/iyjYab2cBLA/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "historical story",
+     "survivor",
+     "Sergey Aleshkov",
+     "history",
+     "history shorts",
+     "true story",
+     "hero",
+     "Sergei Aleshkov",
+     "ww2",
+     "world war 2",
+     "world war ii",
+     "ww2 history",
+     "ww2 stories",
+     "true war stories",
+     "wartime stories",
+     "wartime",
+     "segunda guerra mundial",
+     "young soldier",
+     "russian soldiers",
+     "history documentary",
+     "history channel",
+     "warzone",
+     "zelva"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "The World's Youngest Soldier of WWII 🎖️",
+     "description": "Sergey Aleshkov was only 6 years old when he became the youngest soldier of World War I\n\nGerman soldiers attacked his village and killed his mother and big brother. He hid alone in the forest for weeks until Soviet soldiers found him, and their major took him in. The whole regiment became his new family. They made him a tiny uniform, and he ran letters and bullets to the trenches, caught two German spies, and survived a river crossing, a landmine and a bullet.\n\nThen a bomb buried the major inside his bunker. The little boy ran through the explosions to get help and saved his life. At just 7 years old, he got the Medal for Combat Merit.\n\nBased on a real story.\n\n#historyshorts #ww2 #truestory"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "taumRJVu4o02UEbDdc9XsQmrzT8",
+   "id": "mB3BM7ST_oQ",
+   "snippet": {
+    "publishedAt": "2026-12-10T22:00:18Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "Why She Risked Her Son's Life 😨",
+    "description": "A 13-year-old boy swims 4 hours through the open ocean, with no life jacket, to save his mom, little brother and sister after they're swept out to sea. Based on a real story.\n\nOn January 30, 2026, Austin Appelbee (13) was spending a beach day in Quindalup, Western Australia, with his mom Joanne, his brother Beau (12) and his sister Grace (8). The sea turned rough fast, and the wind started pushing them away from shore. Stuck out there with two little kids, Joanne had to make the hardest choice of her life: she asked Austin to go get help.\n\nHis kayak kept filling with water, so he left it and swam. About two hours in, his life jacket was slowing him down, so he took it off and swam two more hours through big waves, telling himself \"Not today, not today, not today.\" He even said he thought about Thomas the Tank Engine to keep the scary thoughts away. He's 13. 🥹\n\nAround 6 PM he reached the beach and collapsed. Then he got back up and ran about 1.5 km to the family's phone to call for help. At 8:30 PM a rescue helicopter found Joanne, Beau and Grace still holding on to the paddleboard, 14 km from shore, after up to 10 hours in the water. All three alive.\n\n#truestory #survivalstory #hero #australia",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mB3BM7ST_oQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mB3BM7ST_oQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mB3BM7ST_oQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mB3BM7ST_oQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/mB3BM7ST_oQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/mB3BM7ST_oQ/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "survival",
+     "Austin Appelbee",
+     "Austin Applebee",
+     "true survival stories",
+     "real life hero",
+     "lost at sea true story",
+     "real life survival",
+     "survival shorts",
+     "true story shorts",
+     "youtube shorts",
+     "shorts",
+     "lost at sea",
+     "search and rescue",
+     "true story",
+     "storytime",
+     "inspiration",
+     "australia",
+     "real hero",
+     "brave",
+     "amazing",
+     "based on a true story",
+     "survival story",
+     "fun story",
+     "rescue",
+     "survival documentary",
+     "ocean survival",
+     "wilderness survival",
+     "extreme survival",
+     "true survival story",
+     "survival stories"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Why She Risked Her Son's Life 😨",
+     "description": "A 13-year-old boy swims 4 hours through the open ocean, with no life jacket, to save his mom, little brother and sister after they're swept out to sea. Based on a real story.\n\nOn January 30, 2026, Austin Appelbee (13) was spending a beach day in Quindalup, Western Australia, with his mom Joanne, his brother Beau (12) and his sister Grace (8). The sea turned rough fast, and the wind started pushing them away from shore. Stuck out there with two little kids, Joanne had to make the hardest choice of her life: she asked Austin to go get help.\n\nHis kayak kept filling with water, so he left it and swam. About two hours in, his life jacket was slowing him down, so he took it off and swam two more hours through big waves, telling himself \"Not today, not today, not today.\" He even said he thought about Thomas the Tank Engine to keep the scary thoughts away. He's 13. 🥹\n\nAround 6 PM he reached the beach and collapsed. Then he got back up and ran about 1.5 km to the family's phone to call for help. At 8:30 PM a rescue helicopter found Joanne, Beau and Grace still holding on to the paddleboard, 14 km from shore, after up to 10 hours in the water. All three alive.\n\n#truestory #survivalstory #hero #australia"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "s5IKa6YkF6dLRrnmXHnnCLaOLhE",
+   "id": "HSxJah-b38E",
+   "snippet": {
+    "publishedAt": "2026-12-21T00:00:08Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "She Survived Her Own Execution 😱",
+    "description": "I had to cut this story short. After carefully reading all the facts, it's possible it was her baby, BUT the background is a lot darker than you think. She claimed she had been assaulted, and I can't help wondering if she was set up. I left that part out because it's all in the air, with no hard evidence. But her death sentence and surviving the execution—all of that is written.\n\nJust know that I don't think the executioner deserved what happened to him, and neither did his wife. Why? Being an executioner back then was a living hell. You were born into it, your whole family was shunned, your kids couldn't go to school, and there was no way out. His wife was his assistant, so her reaction can be mistaken for evil, but a botched execution could turn the whole town against them... and that's exactly what happened. The whole system was broken. She paid the consequences, and so did the executioner and his wife. So many injustices... but at least she survived against all odds. Very rarely did anyone survive a sentence like that, and even those who did were sometimes simply sent back. That's what makes what happened to Hélène so remarkable.\n\nThis happened on May 12, 1625, in Dijon, France. Hélène Gillet was 21. The executioner was Simon Grandjean. King Louis XIII pardoned her, and she is said to have spent the rest of her life in a convent.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truestory #darkhistory #survival #zelva",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HSxJah-b38E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HSxJah-b38E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HSxJah-b38E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HSxJah-b38E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HSxJah-b38E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/HSxJah-b38E/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "historical reenactment",
+     "medieval sword",
+     "medieval",
+     "survival",
+     "true story",
+     "france",
+     "based on a true story",
+     "Helene Gillet",
+     "survived execution",
+     "failed execution",
+     "botched execution",
+     "executioner",
+     "survival story",
+     "dark history",
+     "history stories",
+     "French history",
+     "Zelva Studio",
+     "zelva",
+     "real story",
+     "survivor",
+     "epic story",
+     "history facts",
+     "injustice",
+     "fun history",
+     "french history",
+     "history legends",
+     "unbelievable",
+     "death sentence",
+     "world history"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "She Survived Her Own Execution 😱",
+     "description": "I had to cut this story short. After carefully reading all the facts, it's possible it was her baby, BUT the background is a lot darker than you think. She claimed she had been assaulted, and I can't help wondering if she was set up. I left that part out because it's all in the air, with no hard evidence. But her death sentence and surviving the execution—all of that is written.\n\nJust know that I don't think the executioner deserved what happened to him, and neither did his wife. Why? Being an executioner back then was a living hell. You were born into it, your whole family was shunned, your kids couldn't go to school, and there was no way out. His wife was his assistant, so her reaction can be mistaken for evil, but a botched execution could turn the whole town against them... and that's exactly what happened. The whole system was broken. She paid the consequences, and so did the executioner and his wife. So many injustices... but at least she survived against all odds. Very rarely did anyone survive a sentence like that, and even those who did were sometimes simply sent back. That's what makes what happened to Hélène so remarkable.\n\nThis happened on May 12, 1625, in Dijon, France. Hélène Gillet was 21. The executioner was Simon Grandjean. King Louis XIII pardoned her, and she is said to have spent the rest of her life in a convent.\n\nWritten, designed, animated and edited by Zelva Studio. Music by Artlist.\n© 2026 Zelva Studio. All rights reserved. Reuploading this video is not allowed.\n\n#truestory #darkhistory #survival #zelva"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "L_dXQt7rlf2zJwPFESvXUAXh3H8",
+   "id": "XyuxfII9OIY",
+   "snippet": {
+    "publishedAt": "2026-11-25T16:00:18Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "The Most Brutal Punishment Rich Lords Ever Invented 👑🔥",
+    "description": "Do you think he deserved this punishment?\n\nThe brutal 1514 Hungary peasant revolt ended in a horrific execution. Witness the final moments of a man once hailed as a hero. György Dózsa\n\nAfter leading an uprising, the leader is brought before royalty in chains. The scene captures the chilling reality of his punishment, where he is forced onto a heated iron throne as a crown of red-hot metal is placed upon his head. This footage examines the extreme measures taken by the royal court to suppress the rebellion and silence its leader.\n\nIt is a stark look at the violent history of 1514 Hungary and the eventual downfall of the peasant uprising. See how the crown utilized public torture to assert total control over the populace and finalize the end of the insurrection.\n\n#truestory #darkhistory #funhistory #hungary",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XyuxfII9OIY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XyuxfII9OIY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XyuxfII9OIY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XyuxfII9OIY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XyuxfII9OIY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/XyuxfII9OIY/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "true story",
+     "fun history",
+     "dark history",
+     "gyorgy dozsa",
+     "peasant king",
+     "medieval torture",
+     "animated history",
+     "medieval history documentary",
+     "historical storytelling",
+     "weird history",
+     "forgotten history",
+     "history explained",
+     "game of thrones",
+     "hungarian history",
+     "history documentary",
+     "medieval history",
+     "european history",
+     "1514 Hungary",
+     "iron throne",
+     "funny history",
+     "weird facts",
+     "history channel",
+     "casually explained",
+     "history",
+     "history of hungary",
+     "hungary",
+     "dózsa györgy",
+     "iron throne execution"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "The Most Brutal Punishment Rich Lords Ever Invented 👑🔥",
+     "description": "Do you think he deserved this punishment?\n\nThe brutal 1514 Hungary peasant revolt ended in a horrific execution. Witness the final moments of a man once hailed as a hero. György Dózsa\n\nAfter leading an uprising, the leader is brought before royalty in chains. The scene captures the chilling reality of his punishment, where he is forced onto a heated iron throne as a crown of red-hot metal is placed upon his head. This footage examines the extreme measures taken by the royal court to suppress the rebellion and silence its leader.\n\nIt is a stark look at the violent history of 1514 Hungary and the eventual downfall of the peasant uprising. See how the crown utilized public torture to assert total control over the populace and finalize the end of the insurrection.\n\n#truestory #darkhistory #funhistory #hungary"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "FqR6QL1XQmISSyx8SbwvRyMh5dk",
+   "id": "znIzAn88lSU",
+   "snippet": {
+    "publishedAt": "2026-12-09T19:00:28Z",
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "title": "Why He Let Maggots Eat Him Alive 😨",
+    "description": "The true story of Hugh Glass, the fur trapper who was mauled by a grizzly bear and left to die by his own crew. Based on a real story.\n\n📍 August 1823, near the forks of the Grand River in what is now northwestern South Dakota. Glass was scouting ahead for the Ashley-Henry fur expedition when he surprised a mother grizzly with her two cubs.\n\n💀 His captain, Andrew Henry, paid two men to stay with him until he died and bury him: John Fitzgerald and a 19-year-old Jim Bridger, who later became one of the most famous mountain men in American history. Bridger was supporting his younger sister with his wages. They took Glass's rifle, knife and gear, and told the crew he was dead.\n\n🐛 Glass set his own broken leg, wrapped himself in the bear hide they left as his burial shroud, and crawled. He let maggots eat the dead flesh in his wounds to stop the infection, and ate whatever he could find. About six weeks and more than 200 miles later, he reached Fort Kiowa on the Missouri River.\n\n🎯 He forgave Bridger because of his age. He found Fitzgerald in June 1824 at Fort Atkinson, Nebraska, wearing an army uniform. Killing a soldier meant hanging, so the captain had Fitzgerald return the stolen rifle, and Glass warned him never to leave the army. About 10 years later, Glass was killed on the Yellowstone River. A monument at Shadehill Reservoir, South Dakota, marks the spot where his crawl began.\n\n🎬 His story inspired The Revenant (2015), and the role won Leonardo DiCaprio his first Oscar. The movie changed the ending: it gave Glass a son who never existed, Fitzgerald murders him, and Glass hunts Fitzgerald down for revenge. In real life, nobody died. Glass let both men live.\n\n#TrueStory #Survival #Revenge #History",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/znIzAn88lSU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/znIzAn88lSU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/znIzAn88lSU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/znIzAn88lSU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/znIzAn88lSU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/znIzAn88lSU/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "Zelva",
+    "tags": [
+     "true survival story",
+     "true survival stories",
+     "survival stories",
+     "true story",
+     "the revenant",
+     "leonardo dicaprio",
+     "zelva",
+     "survival",
+     "revenge",
+     "justice",
+     "hugh glass",
+     "viral",
+     "true history",
+     "fun history",
+     "exciting stories",
+     "history documentary",
+     "wildwest",
+     "western",
+     "grizzly",
+     "extreme survival",
+     "bear attack",
+     "animated history",
+     "jim bridger",
+     "maggots",
+     "animal attack",
+     "real history",
+     "western stories",
+     "survival documentary",
+     "true story documentary"
+    ],
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Why He Let Maggots Eat Him Alive 😨",
+     "description": "The true story of Hugh Glass, the fur trapper who was mauled by a grizzly bear and left to die by his own crew. Based on a real story.\n\n📍 August 1823, near the forks of the Grand River in what is now northwestern South Dakota. Glass was scouting ahead for the Ashley-Henry fur expedition when he surprised a mother grizzly with her two cubs.\n\n💀 His captain, Andrew Henry, paid two men to stay with him until he died and bury him: John Fitzgerald and a 19-year-old Jim Bridger, who later became one of the most famous mountain men in American history. Bridger was supporting his younger sister with his wages. They took Glass's rifle, knife and gear, and told the crew he was dead.\n\n🐛 Glass set his own broken leg, wrapped himself in the bear hide they left as his burial shroud, and crawled. He let maggots eat the dead flesh in his wounds to stop the infection, and ate whatever he could find. About six weeks and more than 200 miles later, he reached Fort Kiowa on the Missouri River.\n\n🎯 He forgave Bridger because of his age. He found Fitzgerald in June 1824 at Fort Atkinson, Nebraska, wearing an army uniform. Killing a soldier meant hanging, so the captain had Fitzgerald return the stolen rifle, and Glass warned him never to leave the army. About 10 years later, Glass was killed on the Yellowstone River. A monument at Shadehill Reservoir, South Dakota, marks the spot where his crawl began.\n\n🎬 His story inspired The Revenant (2015), and the role won Leonardo DiCaprio his first Oscar. The movie changed the ending: it gave Glass a son who never existed, Fitzgerald murders him, and Glass hunts Fitzgerald down for revenge. In real life, nobody died. Glass let both men live.\n\n#TrueStory #Survival #Revenge #History"
+    },
+    "defaultAudioLanguage": "en-US"
+   }
+  }
+ ]
+}

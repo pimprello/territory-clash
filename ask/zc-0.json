@@ -1,0 +1,1720 @@
+{
+ "t": "2026-12-29T16:44:29.922Z",
+ "ask": {
+  "name": "zc-0",
+  "what": "commentThreads",
+  "params": {
+   "part": "snippet",
+   "videoId": "TeyquR714aM",
+   "order": "relevance",
+   "maxResults": 50,
+   "textFormat": "plainText"
+  }
+ },
+ "total": 50,
+ "items": [
+  {
+   "kind": "youtube#commentThread",
+   "etag": "6DetcqR9eESX1AcJJPDew5AOXEw",
+   "id": "Ugzh7Y8DtGM9C966OgN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "WPZn8NfbQU7lqgc5UkZBc3PjCow",
+     "id": "Ugzh7Y8DtGM9C966OgN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "For anyone wondering, Pete was a real person but it's debated whether this is a true story. Frank \"Pistol Pete\" Eaton (1860–1958) was a famous American frontier marksman whose life was defined by a childhood vow to avenge his father's murder by former Confederate outlaws in Kansas when Eaton was just eight years old. Driven by a family friend's advice to practice drawing and firing a revolver until he could hit a falling target, Eaton honed his marksmanship to legendary levels, eventually outshooting seasoned cavalry troopers at Fort Gibson at age fifteen and earning the iconic nickname \"Pistol Pete.\" According to his own widely told accounts, he spent the following years tracking down and killing five of the men responsible for his father's death before settling into careers as a frontier scout, lawman, blacksmith, and farmer in Oklahoma. While modern historians note that his 1952 memoir, Pistol Pete, Veteran of the Old West, likely blends real frontier history with classic Wild West exaggeration, his larger-than-life persona left a lasting cultural mark when Oklahoma State University officially adopted his likeness as its \"Pistol Pete\" mascot in 1958.( it's worth noting that these claims are not supported by historians and come from his own accounts)",
+      "textOriginal": "For anyone wondering, Pete was a real person but it's debated whether this is a true story. Frank \"Pistol Pete\" Eaton (1860–1958) was a famous American frontier marksman whose life was defined by a childhood vow to avenge his father's murder by former Confederate outlaws in Kansas when Eaton was just eight years old. Driven by a family friend's advice to practice drawing and firing a revolver until he could hit a falling target, Eaton honed his marksmanship to legendary levels, eventually outshooting seasoned cavalry troopers at Fort Gibson at age fifteen and earning the iconic nickname \"Pistol Pete.\" According to his own widely told accounts, he spent the following years tracking down and killing five of the men responsible for his father's death before settling into careers as a frontier scout, lawman, blacksmith, and farmer in Oklahoma. While modern historians note that his 1952 memoir, Pistol Pete, Veteran of the Old West, likely blends real frontier history with classic Wild West exaggeration, his larger-than-life persona left a lasting cultural mark when Oklahoma State University officially adopted his likeness as its \"Pistol Pete\" mascot in 1958.( it's worth noting that these claims are not supported by historians and come from his own accounts)",
+      "authorDisplayName": "@khabibNurmegaodev",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kas6X4RE9OrumSMOauLs9F85YDpS0dyU7y3GvuibY4cV97vNuf-W-urvKuvU_cTNmFzA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@khabibNurmegaodev",
+      "authorChannelId": {
+       "value": "UCAQgl2hLAK15qx_6w3jz4jw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 8661,
+      "publishedAt": "2026-11-23T14:29:24Z",
+      "updatedAt": "2026-11-24T09:53:28Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 69,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Csn-TDtzQtpbgFMA8osX2mdw8l8",
+   "id": "UgwD2sAQzqG3DX9BJYx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "-c-qrjOA4D2u-2ByPYy3RmsGSLc",
+     "id": "UgwD2sAQzqG3DX9BJYx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Red dead revolver i see",
+      "textOriginal": "Red dead revolver i see",
+      "authorDisplayName": "@TiWhite-v3g",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ntIewhqHLJ0jb4i8htlVqSetwgNKRcHmRn-O7k5fEhFy5geBaAVhx4v3nsZfmDVAxzbw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TiWhite-v3g",
+      "authorChannelId": {
+       "value": "UCopRpJcyERi4ae15Hl5OWIg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 7503,
+      "publishedAt": "2026-11-22T20:51:06Z",
+      "updatedAt": "2026-11-22T20:51:06Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 34,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "PtSwAqiIziTAVGd0Qh1St9vVKEs",
+   "id": "UgxsG_psW0383lCOqY94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "UzuT6lu8cwUCiUcB-07coZuFa8I",
+     "id": "UgxsG_psW0383lCOqY94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "he wasn't a killer,he was just an avenger",
+      "textOriginal": "he wasn't a killer,he was just an avenger",
+      "authorDisplayName": "@laalyrics4828",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/_Dc1Zvm_5oAnMFVzcBXAEVuOu33ZDnmhDiASddQYnWKWvMMXLJZ6L2WACSDyf2FYwsc6pFHQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@laalyrics4828",
+      "authorChannelId": {
+       "value": "UCPSRYYeeWya3XdR1_IAAKgw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3521,
+      "publishedAt": "2026-11-22T16:08:55Z",
+      "updatedAt": "2026-11-22T16:08:55Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 58,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "dwUg3iX7OJVYKaQBf210SI2aT8w",
+   "id": "UgyKJB_4Xg2-Wt08tN14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "kaMSiP9wDDb4BA-JFCnCTCpcBBE",
+     "id": "UgyKJB_4Xg2-Wt08tN14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "A small fun fact, Pistol Pete was aware that he had become a Mascot, he died in 1958 so he witnessed a lot in his life, both World\nWars, Korea, cars being the norm. Had he lived a few months and 2 years later he would have been 100, he died at just 97 years old",
+      "textOriginal": "A small fun fact, Pistol Pete was aware that he had become a Mascot, he died in 1958 so he witnessed a lot in his life, both World\nWars, Korea, cars being the norm. Had he lived a few months and 2 years later he would have been 100, he died at just 97 years old",
+      "authorDisplayName": "@SpeedyWings2323",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l85xnRl4vHOAWyo7Yk0nrugFPMr1T7LAGbEVt4p_2RV50=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@SpeedyWings2323",
+      "authorChannelId": {
+       "value": "UCltbrauqXAb_OHyxQecCNCw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1409,
+      "publishedAt": "2026-11-23T18:22:16Z",
+      "updatedAt": "2026-11-23T18:22:16Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 6,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "R7oUUxsvteWhVnXIwTBDLKz36dk",
+   "id": "UgzHofxD-EanO0h3Rh94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "sf8aWycBD9sgMVT_MBWWujCEkU8",
+     "id": "UgzHofxD-EanO0h3Rh94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Someone should make a movie  about this, it got potential",
+      "textOriginal": "Someone should make a movie  about this, it got potential",
+      "authorDisplayName": "@kusumotirtoanggoro_2451",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/y904stUhSXv7v18l3QTYOBa6dFobjs3p_1mbt8cFlaLlhA7rOWAaCeMVx4DtfGjwi7FpL5DX=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@kusumotirtoanggoro_2451",
+      "authorChannelId": {
+       "value": "UCBXa0OyvwMODFdvngDVBiuw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1095,
+      "publishedAt": "2026-11-23T09:23:30Z",
+      "updatedAt": "2026-11-23T09:23:30Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 34,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Cx_9lCGfZjZLwG93hE6UwXEkNgg",
+   "id": "UgxcCE3UJVcvrMigaZ94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "2kbmlZHUxfmyFpwkjrZqPE5KYmU",
+     "id": "UgxcCE3UJVcvrMigaZ94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "\"Revenge is a fools game.\"\n- Arthur Morgan",
+      "textOriginal": "\"Revenge is a fools game.\"\n- Arthur Morgan",
+      "authorDisplayName": "@SVASH-hz5ji",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kwUJ52Erk6wR94Gud_u_ZaQHV3HT_DQuF_5gQRYqU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@SVASH-hz5ji",
+      "authorChannelId": {
+       "value": "UCmt5im5ckgZUAleua0PB2WQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 874,
+      "publishedAt": "2026-11-23T11:56:29Z",
+      "updatedAt": "2026-11-23T11:56:29Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 33,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "jx8iMDGZmnwOSnjm7PiQ1gjXRIA",
+   "id": "Ugz9IX5qGlxE5HavFXt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "eEY3hThOMiao6rtOhrniV3RHav4",
+     "id": "Ugz9IX5qGlxE5HavFXt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Bro did the \"double tap\" on the dead guy😂",
+      "textOriginal": "Bro did the \"double tap\" on the dead guy😂",
+      "authorDisplayName": "@JoyPalisbo",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mhsmnYE8s43yKvrOUEuO15ubUhsinTg2sCvnzOqI9_bv10vBFKsBHnJGDP5ESWQFEWmg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@JoyPalisbo",
+      "authorChannelId": {
+       "value": "UCbktdJEFHbZwhUMzpJIiWCg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 136,
+      "publishedAt": "2026-11-23T23:48:54Z",
+      "updatedAt": "2026-11-23T23:48:54Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Yt8y0gtXIxWdzYt_haORrlCVAY8",
+   "id": "UgyK1fNXvu5_iFr9_R54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "O1169PTEWL3I9JvJFHHa7LBS5S0",
+     "id": "UgyK1fNXvu5_iFr9_R54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "2025: This is A.I\n2026: This is A.I?",
+      "textOriginal": "2025: This is A.I\n2026: This is A.I?",
+      "authorDisplayName": "@AnAwesomeRainbow",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/0JdAoI2KBc3S_UlVejbZZFGhzpix6K8Pr3iBOyUpqx3Yhmmp7iYzndZqxkZjF4wysi4VJQJSRJQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@AnAwesomeRainbow",
+      "authorChannelId": {
+       "value": "UCJRbfEcpsk5CMH2DrIiVwkw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 231,
+      "publishedAt": "2026-11-23T19:17:05Z",
+      "updatedAt": "2026-11-23T19:17:05Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 24,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "IeWZC_F5frfdRfc5_zaqnmVyYrg",
+   "id": "UgwnqJMLe4o940GwMit4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "mIIDq06sIQMLqD3oV1yn_F40eR0",
+     "id": "UgwnqJMLe4o940GwMit4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "First second of the video: \"Huh, this art style looks weird\"\n\nFinishing the video: \"I love it and want more.\"",
+      "textOriginal": "First second of the video: \"Huh, this art style looks weird\"\n\nFinishing the video: \"I love it and want more.\"",
+      "authorDisplayName": "@kosta5571",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nxAc0YQNFaiBSWa_7tMQI-CL0oDp-tzQAzD0qvFmavTGw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@kosta5571",
+      "authorChannelId": {
+       "value": "UCgPyHEK4vVv-QLX3pGbrkZg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 134,
+      "publishedAt": "2026-11-23T10:54:45Z",
+      "updatedAt": "2026-11-23T10:54:45Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 13,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "hL-ud5-roPQbubWXy1t6A-sZYVk",
+   "id": "Ugzr2NYl4H1PgdCE1q94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "YDeiS3LqdMifSTbRLncprjxyDI8",
+     "id": "Ugzr2NYl4H1PgdCE1q94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Glad someone back then knew and spoke out against slavery",
+      "textOriginal": "Glad someone back then knew and spoke out against slavery",
+      "authorDisplayName": "@Zaywitha8",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/4UkbeQaXDF3PeJFjPuEU50_cB6l2NoY9LJfPibq5K4C8NS4Nz8t_lttg9VUMoJ0l255U8iGz=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Zaywitha8",
+      "authorChannelId": {
+       "value": "UCcatQV-XNyoELK4uPiyHnEw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 245,
+      "publishedAt": "2026-11-24T11:36:30Z",
+      "updatedAt": "2026-11-24T11:36:30Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 13,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "fk7zgZ6-LAAApi1Sye0Jy-hM2gw",
+   "id": "Ugz6RfgGIp-aAOyit_d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "fqvUPn0Xl1lvbPdj314wbveCcJs",
+     "id": "Ugz6RfgGIp-aAOyit_d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "This guy sounds like he should be in a certain Rockstar game.",
+      "textOriginal": "This guy sounds like he should be in a certain Rockstar game.",
+      "authorDisplayName": "@afrikasmith1049",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nrcExwE5LeEMXifMgXv8TqSUMVxX2tUiXkJqZ5xdU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@afrikasmith1049",
+      "authorChannelId": {
+       "value": "UCgtf3SprQzx-G8aXo7y8wjw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 46,
+      "publishedAt": "2026-11-23T13:13:28Z",
+      "updatedAt": "2026-11-23T13:13:28Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "0ENl6t_xbFfYv5dGDSYIXz8kGoA",
+   "id": "Ugwp_SXpMspEyDktChl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "DD7hCfWhDVN6kjUYU7cB2eV9NnQ",
+     "id": "Ugwp_SXpMspEyDktChl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Someone said \"great animation\" 🥀🥀🥀",
+      "textOriginal": "Someone said \"great animation\" 🥀🥀🥀",
+      "authorDisplayName": "@Gingawr",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Ws0fTW3NC7Gayzpg9EjSiculdHkWgeozo9yzTEnrdDYLnoMcYd3Ch6Kh6KJi-5B8nv7d5U_0=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Gingawr",
+      "authorChannelId": {
+       "value": "UCuy0QPxiPp1kNNHsdTxjEOw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 206,
+      "publishedAt": "2026-11-23T14:49:37Z",
+      "updatedAt": "2026-11-23T14:49:37Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 17,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "IMcRmtfU01ECNUcLcDB-WKCN28A",
+   "id": "Ugx9j7KH0bXUuQ-lp_J4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "BLuyYL4zQhK48rMlqhIqUFlmVUY",
+     "id": "Ugx9j7KH0bXUuQ-lp_J4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "\"want some jellybeans I got jellybeans\"",
+      "textOriginal": "\"want some jellybeans I got jellybeans\"",
+      "authorDisplayName": "@Ayanokoji-editz-ytz",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/LJzJnSQs5Fkh6DqKisTju0BMAFK9Xj_tui_6aHWluVezAc7PC_cxwXi9_Dy7bQJSD1LHu9ab4A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Ayanokoji-editz-ytz",
+      "authorChannelId": {
+       "value": "UCHlClo2unhQ4x69UvP7hdcw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-21T06:45:11Z",
+      "updatedAt": "2026-12-21T06:45:11Z",
+      "imageUrl": "https://i.ytimg.com/c_exp/Ugx9j7KH0bXUuQ-lp_J4AaABAg/IMRrSb-6nKjWg_webp_animated_original_aspect_ratio.webp?sqp=CI6oz9kGGOCoAQ==&rs=AOn4CLBe9nX0651aTipwFnWlnmIAFSqc4g"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "cWnpAC_eY5dTyPiquQ9Cuk2k7i0",
+   "id": "Ugym6OW31Cga5TdD3EF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9jIurj-iT_IA1NDSz029r2o0JQc",
+     "id": "Ugym6OW31Cga5TdD3EF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "My dumb ahh though it was John brown 😂😂😂",
+      "textOriginal": "My dumb ahh though it was John brown 😂😂😂",
+      "authorDisplayName": "@IdkMan-w4f",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kGA5P-5Pg3ckSU5VlRG1_fFC18y55u3dDG0Ahmc47IGG1eOkHfbuwB80QnYpNLIXa46g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@IdkMan-w4f",
+      "authorChannelId": {
+       "value": "UCv1h09t0ob5fFDSAl23jGFw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 36,
+      "publishedAt": "2026-11-23T23:20:15Z",
+      "updatedAt": "2026-11-23T23:20:15Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 2,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZKSvDAQzBCCY6lKAWqBTXjp0mfE",
+   "id": "UgwHTPOXCQd7fmNvgsJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "WA88Gciza6SmoDAks_MDno5lFzc",
+     "id": "UgwHTPOXCQd7fmNvgsJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Wait,is that red dead revolver?",
+      "textOriginal": "Wait,is that red dead revolver?",
+      "authorDisplayName": "@pezhman_jaghi",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/rexpzcETLTso-zHykZ6QOqldoZyxGvpXfhoaoulrUBwRprVRUonlzVFrIqJDv4ovVRpJ9s7HgQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@pezhman_jaghi",
+      "authorChannelId": {
+       "value": "UCKZFeRVaDEF_mh7hoY_2hBA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-25T13:13:05Z",
+      "updatedAt": "2026-12-25T13:13:05Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "T3us8MJ7TEySVe-9TMrQvAiZ4Ms",
+   "id": "UgySgZXY5tcJrMJlCAJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "M3r-BjrQZSJGWiOf-pQCZyyhJMI",
+     "id": "UgySgZXY5tcJrMJlCAJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "As a non USA citizen I say thst was a time were commiting crimes and atrocitities mostly went unpunished, and I am pretty sure without even reading a thing that THAT wasn't the first norbthe last life and crime those acumbags took and made in theirblige... the kid grew up to be a deputy and whike using his position to kill (again, it was an extremely morally grey time period) he avenged not only his father's atsth and who knows how many other family lossess or people that were wronged and their lifes were destroyed by this monsters... he never killed them unarmed, never shoot in the back, he had no intentions in bringing them in alive of coursebbut they fell and he almost died in the process offing 3 men in a short range gun fight and living long enough to tell the story... also eliminating the scum in an era were the justice system was either corrupted scared or fidn't even exhist in some places, he made sure thst those bastarfs never hurt anyone else until he found them...saving Gid knows how many lifes we can imagine (so this is a perfect case of lesser evil that essentially his utilitarism)... that kid may be a killer for today's standards but for the time he didn't just avenge gus father's death but many ither and made us a favour\nP.S. I've read that he also participated in some battles of sorts and that everyone told that he was an excellent marksman, reliying very little on police brutality (which was common at the time) making him a fucking badass\nThis boy was a minor historical hero, very few things can be said against him",
+      "textOriginal": "As a non USA citizen I say thst was a time were commiting crimes and atrocitities mostly went unpunished, and I am pretty sure without even reading a thing that THAT wasn't the first norbthe last life and crime those acumbags took and made in theirblige... the kid grew up to be a deputy and whike using his position to kill (again, it was an extremely morally grey time period) he avenged not only his father's atsth and who knows how many other family lossess or people that were wronged and their lifes were destroyed by this monsters... he never killed them unarmed, never shoot in the back, he had no intentions in bringing them in alive of coursebbut they fell and he almost died in the process offing 3 men in a short range gun fight and living long enough to tell the story... also eliminating the scum in an era were the justice system was either corrupted scared or fidn't even exhist in some places, he made sure thst those bastarfs never hurt anyone else until he found them...saving Gid knows how many lifes we can imagine (so this is a perfect case of lesser evil that essentially his utilitarism)... that kid may be a killer for today's standards but for the time he didn't just avenge gus father's death but many ither and made us a favour\nP.S. I've read that he also participated in some battles of sorts and that everyone told that he was an excellent marksman, reliying very little on police brutality (which was common at the time) making him a fucking badass\nThis boy was a minor historical hero, very few things can be said against him",
+      "authorDisplayName": "@marinotopgun5370",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ki2XW_uOBxdxSP882LrAwwxQsT_11pSv50Ipjs7FM=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@marinotopgun5370",
+      "authorChannelId": {
+       "value": "UCdXrESba68M5xC3-zoSGZ_w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 17,
+      "publishedAt": "2026-11-23T11:13:41Z",
+      "updatedAt": "2026-11-23T11:13:41Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "-bI3fT3rmnL9BKXFwsKEcRjnd0c",
+   "id": "Ugzd2faYxkb0NS7r8vp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Rea4kJjK_zU-4wqsRtaxwQZ75J8",
+     "id": "Ugzd2faYxkb0NS7r8vp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Literally Jack Marston:",
+      "textOriginal": "Literally Jack Marston:",
+      "authorDisplayName": "@TatsatV1",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/d-9X8L2VhihywOmKoliFk3dd85NmPB4xcyfvpH4a1gluxrfWudVjJt9dXrcWMIM2X8JM5uOx4g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TatsatV1",
+      "authorChannelId": {
+       "value": "UCYHJUvv3uiNtK3qZpjGJDcQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 11,
+      "publishedAt": "2026-11-25T08:56:33Z",
+      "updatedAt": "2026-11-25T08:56:43Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "qL_G_f__4Cfw0qXIfwiWzNSCrNQ",
+   "id": "UgwYuJNM9jeMYuDJmxt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "pyZMavm6MoS68h87tbRLHNJ_4l8",
+     "id": "UgwYuJNM9jeMYuDJmxt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "The amount of potential this animation style has !",
+      "textOriginal": "The amount of potential this animation style has !",
+      "authorDisplayName": "@l.samuelvijayraj9572",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lFsYlCdxNxIegcTWm-TILkNq9JEEhv53YJncWvE6JoMCEn=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@l.samuelvijayraj9572",
+      "authorChannelId": {
+       "value": "UC2WDPT0W0fHU2XX4K5gawbQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 112,
+      "publishedAt": "2026-11-23T11:46:46Z",
+      "updatedAt": "2026-11-23T11:46:46Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 23,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9DaqSXNyStMzbz4_vldDNF3lesI",
+   "id": "UgxzwADlY0O_r5cOGGJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "0Vpzd-wVLQVVjJeeGbpP3kae0yg",
+     "id": "UgxzwADlY0O_r5cOGGJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "The real buster scruggs",
+      "textOriginal": "The real buster scruggs",
+      "authorDisplayName": "@Arihant-f2i",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/wL6eIjlNIxU5fBHGc6A6gX2woaiUzxvawsrJRh725yYRS9_4txR0jiTjDy-5wXy4f5MFSvBR=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Arihant-f2i",
+      "authorChannelId": {
+       "value": "UCi3XaXToSinimnYnpoNGxKg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-20T04:58:23Z",
+      "updatedAt": "2026-12-20T04:58:23Z",
+      "imageUrl": "https://i.ytimg.com/c_exp/UgxzwADlY0O_r5cOGGJ4AaABAg/IMdhN7jQBNSIQ_webp_animated_original_aspect_ratio.webp?sqp=CLeKz9kGGOCoAQ==&rs=AOn4CLCf6knFu0Q_Rtui3PbUibJ4Eq-H4Q"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9q128Q4pt1JxbuPz3TpV7ERCo8c",
+   "id": "UgyN1SQS-yuanVyKTj54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "LDYw20V98eZJYdTSNdly9AhMtcU",
+     "id": "UgyN1SQS-yuanVyKTj54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "In a time where there were no gps and no technology, there were people that were still able to find other people and each town didn't have a big population. Everyone knew each other and everyone was always sharing news of what was going on every day with each other.",
+      "textOriginal": "In a time where there were no gps and no technology, there were people that were still able to find other people and each town didn't have a big population. Everyone knew each other and everyone was always sharing news of what was going on every day with each other.",
+      "authorDisplayName": "@Jay-k9v3y",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_khSbcYOk-ZJpJdnM0KT63okOiFU3WwtWMvAi-S5gxJah9fOAID9GlTIjWJnSHyDKWk4A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Jay-k9v3y",
+      "authorChannelId": {
+       "value": "UCo2xt3S_u92OgEbMTZg__eQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 13,
+      "publishedAt": "2026-11-23T19:00:08Z",
+      "updatedAt": "2026-11-23T19:00:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "EePLledjAi5q2tOnpFhmSLJD4RE",
+   "id": "UgwEffM3au0DUzQyywl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "u1ntNrKuZ824Mh3DghcXbA7yoNc",
+     "id": "UgwEffM3au0DUzQyywl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "I grew up next to his house in Perkins Oklahoma",
+      "textOriginal": "I grew up next to his house in Perkins Oklahoma",
+      "authorDisplayName": "@REELHUNT918",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/eVU9i86E698Tf6uSbQ94P8K5pNexeeImkCKzbdYygBtUaVgqmgeBfKLum70YeRTgtjAnAikB7Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@REELHUNT918",
+      "authorChannelId": {
+       "value": "UC4ca4rmLvh9XyLXYl7TLjrA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-27T18:41:12Z",
+      "updatedAt": "2026-12-27T18:41:12Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "CDFd6GZh9evY4ZuVb9MstvxgL5M",
+   "id": "UgyiQIK27n7nZdBQQax4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "L-_mbKQLu29NS5OJdZkTsKU1Tws",
+     "id": "UgyiQIK27n7nZdBQQax4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "The neighbor was his father’s friend Mose Beaman, and that colonel that gave him the nickname “Pistol Pete” was John J. Coppinger, an interesting man in military history, he was an Irishman who served in the British Army and then the Papal army of the Papal States (which became Italy) and immigrated to the U.S. to serve as a captain in the Union during the civil war",
+      "textOriginal": "The neighbor was his father’s friend Mose Beaman, and that colonel that gave him the nickname “Pistol Pete” was John J. Coppinger, an interesting man in military history, he was an Irishman who served in the British Army and then the Papal army of the Papal States (which became Italy) and immigrated to the U.S. to serve as a captain in the Union during the civil war",
+      "authorDisplayName": "@SpeedyWings2323",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l85xnRl4vHOAWyo7Yk0nrugFPMr1T7LAGbEVt4p_2RV50=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@SpeedyWings2323",
+      "authorChannelId": {
+       "value": "UCltbrauqXAb_OHyxQecCNCw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 8,
+      "publishedAt": "2026-11-23T18:18:01Z",
+      "updatedAt": "2026-11-23T18:18:01Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "BBMUvkXC5su4IkF3Pj_u25rVImY",
+   "id": "UgwN2eDb30q-7mijWkF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "c97Wi7fZqNDnaka5K2p42_mzQJY",
+     "id": "UgwN2eDb30q-7mijWkF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Pistol Pete should have been a character in RDR2",
+      "textOriginal": "Pistol Pete should have been a character in RDR2",
+      "authorDisplayName": "@benji89917",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/8u-oV7i3Sy_LbHineBvNa_H2aBKWwCEdkxB02jTACT8KiyDclKznxXcSimsAZ-uNpjXMhvjX4g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@benji89917",
+      "authorChannelId": {
+       "value": "UCkBYThsh3uNu05enw3s8tmQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 19,
+      "publishedAt": "2026-11-23T05:49:49Z",
+      "updatedAt": "2026-11-23T05:49:49Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "zzNFlo1ieKjShi8vtuU8j7V4JOo",
+   "id": "Ugzf0h99f4KvgX4STDR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "2QBi1ZtdPY_PcYb54_RS0ECKHFg",
+     "id": "Ugzf0h99f4KvgX4STDR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "This Avenger really made it their Doomsday.",
+      "textOriginal": "This Avenger really made it their Doomsday.",
+      "authorDisplayName": "@iamalampthatdoeslampthings",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/NZqTn9eaK7XTP8-xy1q-cLRKSUJFFd-m2W0Sny8lEKQ9Scp06AbaSQpOXdVA66xuYx7uWZ7n=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@iamalampthatdoeslampthings",
+      "authorChannelId": {
+       "value": "UCsiE3ckZDhuSrl0usKqOSCA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-21T14:45:32Z",
+      "updatedAt": "2026-12-21T14:45:32Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "qPwtqeCacYjJJv34jdz_chEzpHg",
+   "id": "Ugzt51WrMSzPFp6Z2fp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "J0elsHK3vOr88dQCK3XrAGuZnSo",
+     "id": "Ugzt51WrMSzPFp6Z2fp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "RIP Pistol Pete and his daddy",
+      "textOriginal": "RIP Pistol Pete and his daddy",
+      "authorDisplayName": "@lilcamjax",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_meGFXS8Zm_EX3jl2VAnJGISrcXN98Ji98d4ORxvo_jSRA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@lilcamjax",
+      "authorChannelId": {
+       "value": "UC2pcUdgBmiAzJpwc_-_0UUw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 24,
+      "publishedAt": "2026-11-23T11:54:20Z",
+      "updatedAt": "2026-11-23T11:54:20Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "YvLILgS5kciwnJwH-FN1Lbh2tAA",
+   "id": "UgzppBPi01tHKhLFwwF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Udhx8Ai6OqvwGrix4C04WRLPnaQ",
+     "id": "UgzppBPi01tHKhLFwwF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Just research this. Apparently, this was heavily based on the true story of a man name Frank Eaton who died at around 1950s, which this is where Oklama State University had a idea to make him a mascot and name it Pistol Pete",
+      "textOriginal": "Just research this. Apparently, this was heavily based on the true story of a man name Frank Eaton who died at around 1950s, which this is where Oklama State University had a idea to make him a mascot and name it Pistol Pete",
+      "authorDisplayName": "@greathanel908",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/wbs8NZkmOfPaDg3DGTyXZ4xePywWZVMMrsLYUq5Dsa17htXCYUclr9k5vWnE745_fFfOl56X4yU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@greathanel908",
+      "authorChannelId": {
+       "value": "UCDFWjQVQQNpbxSZUQ6IWOFg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 9,
+      "publishedAt": "2026-11-23T11:04:22Z",
+      "updatedAt": "2026-11-23T11:04:22Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "4beNl3UPIlyDTKdd21Ii5rBuZ6Y",
+   "id": "Ugz6lu22ekkiFksZV4F4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "z_3_B4UdLsKYUwwUw6AT9-2bB40",
+     "id": "Ugz6lu22ekkiFksZV4F4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Where does he buy bullets from",
+      "textOriginal": "Where does he buy bullets from",
+      "authorDisplayName": "@IshanDuttagglblord",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lCGyyH4n78AwkWT5N-Zgd6BJKjWhVRIpEiNn2BH4WGVXc=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@IshanDuttagglblord",
+      "authorChannelId": {
+       "value": "UCXfUBp5TCC037saNd0xaIRQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 22,
+      "publishedAt": "2026-11-22T17:51:38Z",
+      "updatedAt": "2026-11-22T17:51:38Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "lSsXFYLVTHyUZ350kjKmsEriIdM",
+   "id": "UgyhiWff5GLl2X5ujSR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "847n9mJzeV3YPCIiN6B6BBx-c-o",
+     "id": "UgyhiWff5GLl2X5ujSR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "The glow up is crazy",
+      "textOriginal": "The glow up is crazy",
+      "authorDisplayName": "@Parveen-g5c",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lDEcvZu9Ma2FG9uoD0zoy5fomWlP39McilMj_VU1TjJ_gf71EBO-aqzKbq64nmLcwjHg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Parveen-g5c",
+      "authorChannelId": {
+       "value": "UCtzbIpPzNQ1NCfuAYvciuJQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-23T06:34:03Z",
+      "updatedAt": "2026-12-23T06:34:03Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "P126d_cvk504rhBRY5guvUlftUs",
+   "id": "Ugzwoaub5KmhaZDYBHN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "r5e1DNGim_LJ26UFfdOYh59rJi8",
+     "id": "Ugzwoaub5KmhaZDYBHN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "At twenty-nine, he joined the land rush to Oklahoma Territory. \n\nHe settled southwest of Perkins, Oklahoma, where he served as sheriff and later became a blacksmith. \n\nHe was married twice, had nine children, 31 grandchildren, and lived to see three great-great-grandchildren. \n\nHe died on April 8, 1958, aged 97",
+      "textOriginal": "At twenty-nine, he joined the land rush to Oklahoma Territory. \n\nHe settled southwest of Perkins, Oklahoma, where he served as sheriff and later became a blacksmith. \n\nHe was married twice, had nine children, 31 grandchildren, and lived to see three great-great-grandchildren. \n\nHe died on April 8, 1958, aged 97",
+      "authorDisplayName": "@slenderfan-101j.g.4",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mDoCXAlUsV2LOAHiE4vcHiyCee44RVmuPcK4g4z-PFPA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@slenderfan-101j.g.4",
+      "authorChannelId": {
+       "value": "UCvtiiMRIpI2lg0oacjoiDdg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-23T19:27:08Z",
+      "updatedAt": "2026-11-23T19:27:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "CtxwVnWJHX-4RUsp_o4-f2NRJ3c",
+   "id": "Ugzwpo-9dyxLnIGodvt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "SiQ7qSjmKSYSeuifjGREeVvNMkg",
+     "id": "Ugzwpo-9dyxLnIGodvt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "\"You see , in this world , there's two kind of people my friend\" \n- Blondie",
+      "textOriginal": "\"You see , in this world , there's two kind of people my friend\" \n- Blondie",
+      "authorDisplayName": "@ragnarok998",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/0Nq2fw_wUkTSsg1T-3pZuvwUM8a458zl_hArcQ4yOPj7JCVRDgA7uOYOpjSqPKVNYfmMUeNOhw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ragnarok998",
+      "authorChannelId": {
+       "value": "UCYnQvvj-fBMkQG7V1II_w6w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 5,
+      "publishedAt": "2026-11-23T06:17:34Z",
+      "updatedAt": "2026-11-23T06:17:34Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "lBiGObBie4cjotWb1VFjLAycyLs",
+   "id": "UgyDQsgIFJSOpu-SQjJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "YwNW1Q3Vm90z8t5kB-XNpi84gJs",
+     "id": "UgyDQsgIFJSOpu-SQjJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Bro the soldier's  face  deforms  then got back to normal 😭✌️🥀",
+      "textOriginal": "Bro the soldier's  face  deforms  then got back to normal 😭✌️🥀",
+      "authorDisplayName": "@OpmWorld-w1r",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/XZiyUw6T_Bv-RD4XRVsRXqv9Jgny1VvPt3cqQpxdk50EG-ZEY3ElYl_A0KE1D6awX27IJur7qA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@OpmWorld-w1r",
+      "authorChannelId": {
+       "value": "UCHzzZ6rK6qeb0xzjAikBBEA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-23T11:27:06Z",
+      "updatedAt": "2026-11-23T11:29:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "3Y35-eWnMFr6qi7jUKMKnCNfYRQ",
+   "id": "Ugyg07gplKlc9jGGvg14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9U91B537h3jxXKFl_WKe7QldLVE",
+     "id": "Ugyg07gplKlc9jGGvg14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "W neighbor. He said get it back in blood 😂",
+      "textOriginal": "W neighbor. He said get it back in blood 😂",
+      "authorDisplayName": "@Quez_Mcintyre",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/FSfyrVeZvWlfe3onvk68erOq5_5lNJTe9sVx9-3AS7yqu6xXfNerrSX9WA4FNxQ-Fg4KBCgJvo4=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Quez_Mcintyre",
+      "authorChannelId": {
+       "value": "UCPymx99_VyJbU39s9TtqTfg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T15:16:10Z",
+      "updatedAt": "2026-11-23T15:16:10Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "CZJWxlpfe3_xcz3AAhpw4jKjr1A",
+   "id": "Ugz-9evfnYfpnC_LevF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "iQhk_8l8spgXbUlYgoWNX4FPpxg",
+     "id": "Ugz-9evfnYfpnC_LevF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Wow, great animation",
+      "textOriginal": "Wow, great animation",
+      "authorDisplayName": "@ceritastanley",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/RgkVBe-pDKeFdr5p13PMC8v7yorgnfZqKxwYfAuX3oVuFr4m5R1CxFrF0Y_TJswyAzhk8f_1Pg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ceritastanley",
+      "authorChannelId": {
+       "value": "UCvToHr6BMYSrbZWqx5uFdtQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 87,
+      "publishedAt": "2026-11-22T16:57:51Z",
+      "updatedAt": "2026-11-22T16:57:51Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 8,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Ap7_1hSKbaj7Zh2zny4mxr87cio",
+   "id": "UgxwMojO2r77jG7pCYN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "6rOn2zPxWygZXG9uZnsUQxKiw6M",
+     "id": "UgxwMojO2r77jG7pCYN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Dead eye feature unlocked💀",
+      "textOriginal": "Dead eye feature unlocked💀",
+      "authorDisplayName": "@Inviberate",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/OcPKfyx6P7vQAibdHygxjeAcMmcXzEKkQspD29gQh_PjfbwRTeIacC-smHBmfXPB24K8CP0UwMQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Inviberate",
+      "authorChannelId": {
+       "value": "UCC3-vH4lCFIyKe37AeJi8ww"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-26T08:32:25Z",
+      "updatedAt": "2026-11-26T08:32:25Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "TxrOqQfTFawB-Sk4pKhy0sFf7Kg",
+   "id": "UgzJ_mcMZ3HEe17zFcJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "KEK0ombBY7J89kq1_Rk7wJZtow8",
+     "id": "UgzJ_mcMZ3HEe17zFcJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Even thou im a short creator too i really like ur vids bro , good for u",
+      "textOriginal": "Even thou im a short creator too i really like ur vids bro , good for u",
+      "authorDisplayName": "@MrMowahid",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/BZQVooM_1N7DmFNIjKLZQrJZq3TPrpXn6sTuREIihWZc9LX_mX-YXRWgq8Mq-yD54Ek8u2Bs=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@MrMowahid",
+      "authorChannelId": {
+       "value": "UCQdWcTcM7ze73-nKwrZWOaQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 13,
+      "publishedAt": "2026-11-23T10:37:59Z",
+      "updatedAt": "2026-11-23T10:37:59Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "YqpTVtPNJ6OL_yvHYAJq3dSVi2c",
+   "id": "Ugx1K_K58ELUGmi94F14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "OBu52EooMDtfXVAWrWcDbPOf4Q4",
+     "id": "Ugx1K_K58ELUGmi94F14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Bro's the real avenger🗿",
+      "textOriginal": "Bro's the real avenger🗿",
+      "authorDisplayName": "@voqtale",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/gv4Qjq22wdBmAWYP2QGBUCTHghfefjJwl8R3LrxUJx-Z3l2AGbjOdJJV5bzktQHXiwEWQwmFfA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@voqtale",
+      "authorChannelId": {
+       "value": "UCR4b7vn3Y6EyOQyXLHeN0ng"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-22T15:40:50Z",
+      "updatedAt": "2026-12-22T15:40:50Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "c4NN1AmJp5W_cqSiwsaR7tWxpQA",
+   "id": "UgzxEgBRLqNYCRbF4yR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "7u7fVWFDsqaroL8VajXBOJ2Ncsg",
+     "id": "UgzxEgBRLqNYCRbF4yR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "This AI is actually pretty good instead of most AI videos",
+      "textOriginal": "This AI is actually pretty good instead of most AI videos",
+      "authorDisplayName": "@JacobRamos-t1s",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nbnIwyYsF5KGzS2pWd-Bbv2zgtWKXIXYtKtnh9Q669BzQAGM9gxLELfbqgp3aEheu7BQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@JacobRamos-t1s",
+      "authorChannelId": {
+       "value": "UCb9Z0-K6jyM2O6Xr1-9eYhg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-24T22:07:48Z",
+      "updatedAt": "2026-11-24T22:07:48Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "uHg9sTFCkmCltE2NR6JmYl2MB08",
+   "id": "UgwXvu4ZSMERDXvmh3B4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "sP0EgaJU8DMLTcgEPtEniJtl9So",
+     "id": "UgwXvu4ZSMERDXvmh3B4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Im a fly fisherman,  I use a fly called The Pistol Pete.  Its basically a Wooly bugger with a propeller nose..its highly effective",
+      "textOriginal": "Im a fly fisherman,  I use a fly called The Pistol Pete.  Its basically a Wooly bugger with a propeller nose..its highly effective",
+      "authorDisplayName": "@mr.robinson1982",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/l9XV5Aj8yKsA4_iotsnROoWZ8gshGgXYwS0K2w81xCSfiVIJDlX4yV2BDsiXl2-Be_cCUQun=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mr.robinson1982",
+      "authorChannelId": {
+       "value": "UCplBEwLAcwY3P9B20Qvo_1g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-25T14:13:03Z",
+      "updatedAt": "2026-11-25T14:13:03Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "V0f54Gx49MeI7pXSzamSCQqX68Y",
+   "id": "UgzcYKT_HlJN6SdJsT54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "8sKWHOmG7A7KduKrjs-czjEGNWY",
+     "id": "UgzcYKT_HlJN6SdJsT54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "🙌🏾 keep up the great work 👏🏾",
+      "textOriginal": "🙌🏾 keep up the great work 👏🏾",
+      "authorDisplayName": "@danieldidier4646",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kdAjw7Uo3BRI1_SnvBBwQGv97GsPKND8FHnfzzC0U=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@danieldidier4646",
+      "authorChannelId": {
+       "value": "UCyN-nxg9EIu39lxDGUA2JbA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 10,
+      "publishedAt": "2026-11-22T23:06:26Z",
+      "updatedAt": "2026-11-22T23:06:26Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "eKkPv82WS3EN_wbNEdRsMbdeKVA",
+   "id": "UgxWYnGZ__azfYNUoG14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "_j_lNDAkstSAX5T2vjwUrnG3Xn0",
+     "id": "UgxWYnGZ__azfYNUoG14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "\"Where'd you learn to shoot like that?\"\n\"7 Eleven.\"",
+      "textOriginal": "\"Where'd you learn to shoot like that?\"\n\"7 Eleven.\"",
+      "authorDisplayName": "@FastCarsNoRules220",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Y7AWt19k2k7vGZnukEP_yMaVOT201J16BbEljxdEg_RdVrXVteYYXIsKc_ck1Z2-QDXk1kPFxg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@FastCarsNoRules220",
+      "authorChannelId": {
+       "value": "UCHxG5Fyl7rnvj04Yl54AsLw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-26T04:53:57Z",
+      "updatedAt": "2026-11-26T04:53:57Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "CxiCNjkj7aTYENJQZT48MN1Gzpw",
+   "id": "UgyS-2YUqdAsJQcJS7J4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "3vEKLtiSv3U5WuGv7ut_T8dGyUI",
+     "id": "UgyS-2YUqdAsJQcJS7J4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "you got em pete",
+      "textOriginal": "you got em pete",
+      "authorDisplayName": "@shadeempire5830",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lVPXUGy0L-bbuwEmSyB4XJ4JUaGbcdlmpqOZG6Fho2al8=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@shadeempire5830",
+      "authorChannelId": {
+       "value": "UCljC1h8Tmc4ftYH6edta9vg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 34,
+      "publishedAt": "2026-11-22T21:48:46Z",
+      "updatedAt": "2026-11-22T21:48:46Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "RU_eBDKhHFkxr6GK8We0QT53Ens",
+   "id": "Ugz2T2gIdgDqeSFX5Zt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "7-GJpTUs3S3uwGXdpNV0Co6hvKw",
+     "id": "Ugz2T2gIdgDqeSFX5Zt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "“Big Iron, Big Iron, we he tried to match the ranger with a big iron on his hip.”",
+      "textOriginal": "“Big Iron, Big Iron, we he tried to match the ranger with a big iron on his hip.”",
+      "authorDisplayName": "@markuzt5069",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/hqeErur9OeRAG_c4yih566BjZV1yQtTWp2lDtCZwVhXxUVUPQk7hKqi3gZPzh6e1LSKZFAc9ow=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@markuzt5069",
+      "authorChannelId": {
+       "value": "UC5u9hiFsBq8uYKRq59aZu8A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T22:02:27Z",
+      "updatedAt": "2026-11-26T22:02:27Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "YJZM3lhZVpp1vyWnc-WIU4gn5Uc",
+   "id": "UgzPZYGildtNfOzsRJ14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "ObX5Uokmnz7ubUWrdcltWUZZYNQ",
+     "id": "UgzPZYGildtNfOzsRJ14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "I love your animation style and story telling ❤",
+      "textOriginal": "I love your animation style and story telling ❤",
+      "authorDisplayName": "@OnU_UnO",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/PYMxQUNtbOG_HoAE2rzezGKbsdiveaTCgVDSOHxosLMcMxs3EdfsOitjEGEhhE9RmE2JMr_3xg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@OnU_UnO",
+      "authorChannelId": {
+       "value": "UCULY7x5OJhFRV820V7gVHOQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-27T08:22:34Z",
+      "updatedAt": "2026-11-27T08:22:34Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "VqDeHVCuWOta1JujYvZCHtCTfks",
+   "id": "Ugyyf0Bmix_Ikr1CNth4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "lVawEESHdwWhy71Zz1YMa8HOuz4",
+     "id": "Ugyyf0Bmix_Ikr1CNth4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Don’t know if anyone knows the song big iron but it reminds me of that and rdr2",
+      "textOriginal": "Don’t know if anyone knows the song big iron but it reminds me of that and rdr2",
+      "authorDisplayName": "@SianahClements-q9t",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/31Re1ZxQiUgX9Aj8g2Ox03QUUhqxJquN2atu64PDvLwZtRuMAOnQFOSsJrrxJxFUcKy0JMKs=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@SianahClements-q9t",
+      "authorChannelId": {
+       "value": "UCb_cF-4UWyFgetC5ZQ2f4yg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-22T06:50:19Z",
+      "updatedAt": "2026-12-22T06:50:19Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "bq9H_zFlqjzKObI-7ImVJWwc6r4",
+   "id": "UgyPzAzbCuRCUdtpOwx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "D3u67yJI4kzuxmRFKYgWtNQNyto",
+     "id": "UgyPzAzbCuRCUdtpOwx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "The legend of PP",
+      "textOriginal": "The legend of PP",
+      "authorDisplayName": "@Chaozikgamer",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/SI3A38J5a_24mL41eoSWJP5DNCvkKjFhnAa_9WQb9phpvQP2avLgOaTb7Vyky3uVJFeeG0Ch_A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Chaozikgamer",
+      "authorChannelId": {
+       "value": "UC5ZlU0v4p7fcZHnB6jWLnUQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-24T03:25:37Z",
+      "updatedAt": "2026-11-24T03:25:37Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "DNz2opIxVvVcm-mtsXWKRUPO3z4",
+   "id": "Ugz2FN2_5Iv-9NUU5VR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "v5XnEWVjjG90vQ4P-ki1QAPe40I",
+     "id": "Ugz2FN2_5Iv-9NUU5VR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Even if this is ai,(or not) this is peak",
+      "textOriginal": "Even if this is ai,(or not) this is peak",
+      "authorDisplayName": "@YOUR_FAV_HOST",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/QMxCS-qhoFU7Q-63_kLua2A02clFAd_5NuOqNdzIwqSlgWinFju94AhpB2Ni5pUNwdVBn7AncDo=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@YOUR_FAV_HOST",
+      "authorChannelId": {
+       "value": "UCwMNgafD30i2EgokTKOBgig"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-28T04:44:19Z",
+      "updatedAt": "2026-12-28T04:44:19Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "FkO5Zd27hjX-_Ne-VgxyQM9EGAg",
+   "id": "Ugz6pNIFOVIJSQXw1QB4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "cmQLW6wFlHiXHhA9IYXSoE6LImU",
+     "id": "Ugz6pNIFOVIJSQXw1QB4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Amazing that this is actually a true story.",
+      "textOriginal": "Amazing that this is actually a true story.",
+      "authorDisplayName": "@matthewlunde5270",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/FufG-PN3OFDHI-nnUAxLGmgP9YIEKO30QvblgZeAjjagHPa9S_JX7tKzLu7to_kpjmjSqWZTDtY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@matthewlunde5270",
+      "authorChannelId": {
+       "value": "UCpqcNmbaC3eN8o0NgCF_SkQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-23T15:51:36Z",
+      "updatedAt": "2026-11-23T15:51:36Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "z6DyYKqgbLPO2GM2MSBHARtDeOU",
+   "id": "UgxsGPaEC8lLogEZBy54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "jqxLkWqYFf5oqZ-kcDKmSlFzD70",
+     "id": "UgxsGPaEC8lLogEZBy54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Popsicle Pete: I also died decades ago. Sold alot of popsicles.....😎 When popsicles were.....cool😳",
+      "textOriginal": "Popsicle Pete: I also died decades ago. Sold alot of popsicles.....😎 When popsicles were.....cool😳",
+      "authorDisplayName": "@cherylannburke-wx3ko",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kO4_YFEfK3ODw3QQTSbFjaG5_M3D8IST7z-VXZmnTEh-Aq3hi_OdWLaUpAEE2hmLQIiQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@cherylannburke-wx3ko",
+      "authorChannelId": {
+       "value": "UCPuBl71ntMJpjFHppY54VPg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T19:15:06Z",
+      "updatedAt": "2026-11-23T19:15:06Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "2eS9-rlWAySqzAIWByO7Pc3Fico",
+   "id": "UgynRc-4ajIh-0T0eFp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "FZjsLUhRKAoqgM50xsUZXqe9aaU",
+     "id": "UgynRc-4ajIh-0T0eFp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "This should be a movie!",
+      "textOriginal": "This should be a movie!",
+      "authorDisplayName": "@miguelsantana6044",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kAvXwKhF9W-758960a9XjLrXxvSdrZkX4XZl0vZ0CotMcCwuJe0HKveyMX8NMWQ9UFfw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@miguelsantana6044",
+      "authorChannelId": {
+       "value": "UCdg9NU-TFr-frYPwQRYdOaQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-25T20:39:12Z",
+      "updatedAt": "2026-11-25T20:39:12Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "p2n1ksvjVjQtlokYvVgb7l9aGuI",
+   "id": "UgyoyiM1Q-TrODhD8eN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "TeyquR714aM",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "7_pr4VJUJXLNJwhrLzlWEff4ejE",
+     "id": "UgyoyiM1Q-TrODhD8eN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "TeyquR714aM",
+      "textDisplay": "Is that boy SpongeBob?",
+      "textOriginal": "Is that boy SpongeBob?",
+      "authorDisplayName": "@Algebrapage40",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ZCTUYIrtrva-i5B1y3TfA2J_WCClUE6ys3eVH3cmCr2HJ6-AJs5TTykz0YpUoZ8nyYbqrB9imQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Algebrapage40",
+      "authorChannelId": {
+       "value": "UCbrr1VO3vGO4RhGRBScykKw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-27T12:13:02Z",
+      "updatedAt": "2026-12-27T12:13:02Z",
+      "imageUrl": "https://i.ytimg.com/c_exp/UgyoyiM1Q-TrODhD8eN4AaABAg/IMctrwkVzgLWI_webp_animated_original_aspect_ratio.webp?sqp=CNqCz9kGGOCoAQ==&rs=AOn4CLBUzwQFfTLRsxEaD-VdepwYvw_pcQ"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  }
+ ]
+}

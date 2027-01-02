@@ -1,0 +1,1719 @@
+{
+ "t": "2026-12-29T16:44:30.327Z",
+ "ask": {
+  "name": "zc-3",
+  "what": "commentThreads",
+  "params": {
+   "part": "snippet",
+   "videoId": "RJj3416ss34",
+   "order": "relevance",
+   "maxResults": 50,
+   "textFormat": "plainText"
+  }
+ },
+ "total": 50,
+ "items": [
+  {
+   "kind": "youtube#commentThread",
+   "etag": "eKiSa84tGSmBsWJJwa39i66vXio",
+   "id": "Ugy9dcdavHxbKSLSQo14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "-6ClRaAVI_o2Wbhnk7IFYXK7hUU",
+     "id": "Ugy9dcdavHxbKSLSQo14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "This my friends is how YouTubers say you can use AI to make YouTube videos and make a bazillion dollars a week.",
+      "textOriginal": "This my friends is how YouTubers say you can use AI to make YouTube videos and make a bazillion dollars a week.",
+      "authorDisplayName": "@_TheChikoo",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/d8XF5v1ECfuFkLSBtF6DGSKAkBIJzDnxLcpAjmLvYnsukIXWOscB07SGuDb3iAEEx81laDNXZA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@_TheChikoo",
+      "authorChannelId": {
+       "value": "UChKXvaNuBk6F4wPS9aOdBvw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 978,
+      "publishedAt": "2026-11-21T18:13:13Z",
+      "updatedAt": "2026-11-21T18:13:13Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 31,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "PHlaUa8QbZIXlgV63pr0P_8qiCI",
+   "id": "UgzsQNZWgEaEiE0T2zJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "PJfmyUaCwhL8YMHOgjQ1EnwC6H0",
+     "id": "UgzsQNZWgEaEiE0T2zJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Ah so that's the story behind the gold rush. Nothing like in the Looney Tunes then.",
+      "textOriginal": "Ah so that's the story behind the gold rush. Nothing like in the Looney Tunes then.",
+      "authorDisplayName": "@KaiMangaKnight",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k05-k4ockD9sIskU-1hWQSDvwc-6l0wMIp6doDAFwdPkY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@KaiMangaKnight",
+      "authorChannelId": {
+       "value": "UCSEtL4rbbx0xkrENMNAjDwQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 219,
+      "publishedAt": "2026-11-25T00:43:45Z",
+      "updatedAt": "2026-11-25T00:43:45Z",
+      "imageUrl": "https://i.ytimg.com/c_exp/UgzsQNZWgEaEiE0T2zJ4AaABAg/IMfPzXQrhPlJM_webp_animated_original_aspect_ratio.webp?sqp=COCDz9kGGOCoAQ==&rs=AOn4CLAb23uTbXSUjaRkpGurzClGvi4TwA"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "WiCxBhntUCmbPFe3t6HV1_kE6FQ",
+   "id": "UgxwfSNecfyejXr5FG94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "gGPJaJ6Tzb8gSy5C44IP0tX_bMU",
+     "id": "UgxwfSNecfyejXr5FG94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "\"The only gold in this town is my GRANDPA'S tooth. And SHE'S still using it\"",
+      "textOriginal": "\"The only gold in this town is my GRANDPA'S tooth. And SHE'S still using it\"",
+      "authorDisplayName": "@oilbaroncombs",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/A-vU_BdfZj6waJCdOGJ7Ksqb7v4Qs9EKCXoIP9mCY39Gd-KZhuCDLT1il5_rhMdTMHg9MxxTww=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@oilbaroncombs",
+      "authorChannelId": {
+       "value": "UClA1lgby_nkZFuRaq3z0E6w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 191,
+      "publishedAt": "2026-11-18T01:24:59Z",
+      "updatedAt": "2026-11-18T01:24:59Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 4,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Agheal97QyF0P8pWZ09bzBV-PJA",
+   "id": "Ugw6eWmKDa4kv0_tQNB4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "oCs9YNXMUriKmK-DahH8LC7JA-0",
+     "id": "Ugw6eWmKDa4kv0_tQNB4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Welcome to modern day Nvdia 😂",
+      "textOriginal": "Welcome to modern day Nvdia 😂",
+      "authorDisplayName": "@roz1",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/apAjvxirHBTTju8CrVtwdMbWrsFzTWWUC2O7bJqj7rGQS8APV4tqwwTblH8nWvR4zxNi7kzZ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@roz1",
+      "authorChannelId": {
+       "value": "UCkq1t9OoFDbew-1ILLymsWg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 115,
+      "publishedAt": "2026-11-25T02:26:37Z",
+      "updatedAt": "2026-11-25T02:26:37Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 4,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "UL9qoOeCjEMo9zxFB3Z7oaZQBcc",
+   "id": "Ugz8DxsjlNYWlMFsjjV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "4s_TPshSp4M_MDbriFULtLXICDM",
+     "id": "Ugz8DxsjlNYWlMFsjjV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Holy moly what is this animation, it's amazing!!",
+      "textOriginal": "Holy moly what is this animation, it's amazing!!",
+      "authorDisplayName": "@mr.riskyfox6854",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nS_4nBQel6q5claxxd49Y3yr5XqW68Z0N9MjSSBNa2yV8=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mr.riskyfox6854",
+      "authorChannelId": {
+       "value": "UCXrP7WDiu-WrJprxL4rAHhA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 103,
+      "publishedAt": "2026-11-17T21:28:30Z",
+      "updatedAt": "2026-11-17T21:28:30Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 10,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "kgq0NmUk7NK5M4rIu2pqGR4-_gM",
+   "id": "UgzahzWbyjZUXqvxseF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "GBAgRRVMjCpqjLux22B8XB-Q5BU",
+     "id": "UgzahzWbyjZUXqvxseF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "So , California's first millionaire  became a millionaire by stealing everyones money.\nIt's still that way today😂😂😂",
+      "textOriginal": "So , California's first millionaire  became a millionaire by stealing everyones money.\nIt's still that way today😂😂😂",
+      "authorDisplayName": "@digdog57",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mIGlqIYYtCZsZjLU94fyeijqO7zN80pJGCEL9w-uNr2PTUIGNAmRqf5z40HG5jVFRm1w=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@digdog57",
+      "authorChannelId": {
+       "value": "UCI1SG1EpSUUZ2SsF4OYIogA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 99,
+      "publishedAt": "2026-11-18T03:33:20Z",
+      "updatedAt": "2026-11-18T03:33:20Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 14,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "DeChMXSlqV8AFusAx9wSLZIk-F0",
+   "id": "UgyrqsQYEfHW5-PBPgB4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "E5hZ0qMmsZ_z1sMqrn7t7CydhoQ",
+     "id": "UgyrqsQYEfHW5-PBPgB4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "That guy fooled 400 thousand ppl into moving to California",
+      "textOriginal": "That guy fooled 400 thousand ppl into moving to California",
+      "authorDisplayName": "@purplemuzrOomz",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/HmFxGNtmYEdQ2vf043mnNDqJezzWOrsD881hbFVnP4Klx2pi8N9ANsRBzmGB_jScjDn8FyxnyrY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@purplemuzrOomz",
+      "authorChannelId": {
+       "value": "UChZ5aCgIWpPmt_uZo_ONL0w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 9,
+      "publishedAt": "2026-11-22T12:12:49Z",
+      "updatedAt": "2026-11-22T12:12:49Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "eSbzLD71letG3YTOSQvMIBXvQtU",
+   "id": "UgwriE3V0vOogLjjD-14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "H4xerLs3ZhvVO-MXCWIVcbRfwXo",
+     "id": "UgwriE3V0vOogLjjD-14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Heard this proverb saying \"Sell shovels while everyone is digging for gold\"",
+      "textOriginal": "Heard this proverb saying \"Sell shovels while everyone is digging for gold\"",
+      "authorDisplayName": "@outterspace7240",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nHHcUtNkNRlYwYbeWcsPcVjeQqlIhPd52seoIkqTcZs0Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@outterspace7240",
+      "authorChannelId": {
+       "value": "UCdWoPhlbOBSxYxJTDlxNfpQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-25T19:30:07Z",
+      "updatedAt": "2026-11-25T19:30:07Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "2bkH41_ww2kNVQBQJ35ZRV9SQws",
+   "id": "UgyBdJ25TS2LodlO83l4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Cn3Rs9MJUHaipbiz-V7zgmJlfTc",
+     "id": "UgyBdJ25TS2LodlO83l4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "What he felt after",
+      "textOriginal": "What he felt after",
+      "authorDisplayName": "@orthosie-explainer",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/g0MIyw0IDLkClQ4rPNIPEkDpWO3rds11h4BkxGx7E36LL6XFmggSbGsD8loCfplaq0OFWpv2Fco=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@orthosie-explainer",
+      "authorChannelId": {
+       "value": "UCALXeqZQt9N9D_NWwhdvslQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 10,
+      "publishedAt": "2026-11-22T07:10:22Z",
+      "updatedAt": "2026-11-22T07:10:22Z",
+      "imageUrl": "https://i.ytimg.com/c_exp/UgyBdJ25TS2LodlO83l4AaABAg/IMCeG5Wn1bJN8_webp_animated_original_aspect_ratio.webp?sqp=CM2Kz9kGGOCoAQ==&rs=AOn4CLDwAbwHGwHxQm5UE-evy4viuZ04cw"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "jz7vS8omYh007nHMTlctOcnRUtw",
+   "id": "UgwbKfL8fgg953tjo7F4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "fc9985fAFGUGzsbiwNUvKsAzY7g",
+     "id": "UgwbKfL8fgg953tjo7F4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "When there's a gold rush, the real winner is always the guy selling shovels 💀",
+      "textOriginal": "When there's a gold rush, the real winner is always the guy selling shovels 💀",
+      "authorDisplayName": "@maheshbhagwani1777",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k4eAKU4z0RxgANO204km7Tl81ifZmvpOAqdFx1J1-j6pJ9=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@maheshbhagwani1777",
+      "authorChannelId": {
+       "value": "UCYu9c3RqSNwotov6ZjdzNgw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-25T17:05:36Z",
+      "updatedAt": "2026-11-25T17:05:36Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "SftRqf1RlYqw166tRCCAqQb1bQo",
+   "id": "UgwdhnFcNZH7uBYA9gR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "36rH95ytwnpCooYVwu3w48Ry1s0",
+     "id": "UgwdhnFcNZH7uBYA9gR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "This animation is nuts!",
+      "textOriginal": "This animation is nuts!",
+      "authorDisplayName": "@thesupernaturalbook",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/-jr_ahFDr6eafQByUWxDta6vdjH8CUpIeGTzNJSVgqMV_f28yFMIIIM9B5DuIYlYUkT4NRzgWQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@thesupernaturalbook",
+      "authorChannelId": {
+       "value": "UCDNkmd98po5C-_QCSXYXINw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-26T15:13:08Z",
+      "updatedAt": "2026-11-26T15:13:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "dSUvIsXs80mCZcf49GimAVeIfOE",
+   "id": "UgyNUcl5zcM_UOQQZq94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "-YLlqOeOSHkiFKrx670azj_jnR4",
+     "id": "UgyNUcl5zcM_UOQQZq94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "I've watched all of your shorts, i need more😢😢",
+      "textOriginal": "I've watched all of your shorts, i need more😢😢",
+      "authorDisplayName": "@aldoanom8575",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nQAnuoWfwt16NZcKuH66MnHdc2Rer_yToLFEThMRfwB44=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@aldoanom8575",
+      "authorChannelId": {
+       "value": "UCh4pVLQukJ3Dd74hB4wHyTw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-25T17:47:04Z",
+      "updatedAt": "2026-11-25T17:47:04Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "njOivsG1YEZ0egZy4eJqRcPFvI8",
+   "id": "UgySauYwN42P5P5tFMZ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "HAliggTvVUKLEhYT31LEuvS3hVg",
+     "id": "UgySauYwN42P5P5tFMZ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "15 dollars a pan? That sounds unrealistic in that time for only a pan",
+      "textOriginal": "15 dollars a pan? That sounds unrealistic in that time for only a pan",
+      "authorDisplayName": "@Kild02",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Xa9nbXyiROYDeeYb3AlWKktshKACflDXsjwc9qJcHngQG7vOnjjpIU437KTjEyGb74uJ7hdaOQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Kild02",
+      "authorChannelId": {
+       "value": "UC9prQwQKOsh1Zct2JeQ1VVA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-26T11:31:42Z",
+      "updatedAt": "2026-11-26T11:31:42Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "HgtP96ERAidUQTcYkbLja3IXTkk",
+   "id": "Ugw9nTAjvZyEJyBbZXB4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "4Mpzjq-wqnbGoXj0HOuDyNZFg0Y",
+     "id": "Ugw9nTAjvZyEJyBbZXB4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Not to mention that $15 back then was a lot. Today, that $15 is equivalent to $640.84; so, that pan was almost the same price as a 1TB PS5 with a disc drive.",
+      "textOriginal": "Not to mention that $15 back then was a lot. Today, that $15 is equivalent to $640.84; so, that pan was almost the same price as a 1TB PS5 with a disc drive.",
+      "authorDisplayName": "@matthewtourtellot8846",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k4cvnEKxodjQh_1c4F3gWAR4Qz7KAN6r_sQtn5kCw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@matthewtourtellot8846",
+      "authorChannelId": {
+       "value": "UCcBIOkWar8o3Lral2FzsHJg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T00:30:31Z",
+      "updatedAt": "2026-11-26T00:31:19Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "J14PnDSazvojkO-3ti_oviuXx30",
+   "id": "Ugw_WXNGRWdMkMEBI8x4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "lI-R9ThD4_sx1YTjG4XRav_IlZU",
+     "id": "Ugw_WXNGRWdMkMEBI8x4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Ah, the adage of selling shovels in the gold rush.",
+      "textOriginal": "Ah, the adage of selling shovels in the gold rush.",
+      "authorDisplayName": "@joshuarobinson8529",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nyoFmroV7I8yrQduyZ-rmR7C8zshW9D2NZTrxGNII=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@joshuarobinson8529",
+      "authorChannelId": {
+       "value": "UC9ixft9SlD0P3Xa3NVh-uPg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-27T01:31:44Z",
+      "updatedAt": "2026-11-27T01:31:44Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "5puRMX5LGlAlgNy4aj5gysa1ZJQ",
+   "id": "Ugwhuwo8Leo9jiUeIlh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "LHTG4wEQ0Tkp7FKH9DT-Vxd75kU",
+     "id": "Ugwhuwo8Leo9jiUeIlh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "This guy was Samuel Brannan.  He made his real wealth in land and other businesses not in pie pans.  Unfortunately, he was an alcoholic and died in poverty in Escondido, CA.",
+      "textOriginal": "This guy was Samuel Brannan.  He made his real wealth in land and other businesses not in pie pans.  Unfortunately, he was an alcoholic and died in poverty in Escondido, CA.",
+      "authorDisplayName": "@MrRar66",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kcFd7n8ZhkfBF8A8Mw-pEkQZi13oHFC4MjKNtghkH7jC4=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@MrRar66",
+      "authorChannelId": {
+       "value": "UCJGI592pHmV8IBQnRy1OJlw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 11,
+      "publishedAt": "2026-11-25T18:34:57Z",
+      "updatedAt": "2026-11-25T18:34:57Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "BCOWpSOfFCPQB1KzOnyDH2pCWi4",
+   "id": "UgydUO4IHTgJsrNsFQN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "6exECQ7ZDnPJuch83rnj1iLs8bg",
+     "id": "UgydUO4IHTgJsrNsFQN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Bro definitely deserve to be rich 🤑",
+      "textOriginal": "Bro definitely deserve to be rich 🤑",
+      "authorDisplayName": "@neo_notes",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/otvV5BBGWdKzWoTN0Tc5CCIKx3n1LHk8K8LT81c9Q5TKXUg_-WIR69Um7QgJ3MeMMAoD2IKtaA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@neo_notes",
+      "authorChannelId": {
+       "value": "UClaX7I4wfkzYv71eczBzjdQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-25T23:58:08Z",
+      "updatedAt": "2026-11-25T23:58:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "13F2GIB891gwVMyf3t0rsdXD22Q",
+   "id": "Ugxzz_qzi-8KcPIMwTV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "d_u8Sptn66zG0J6PKHWlrmQhX_w",
+     "id": "Ugxzz_qzi-8KcPIMwTV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Bro had a vision",
+      "textOriginal": "Bro had a vision",
+      "authorDisplayName": "@Hortas_K",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/PKN1VFaQann_d3B_K9HYbfeekEI6D-t-ddWPKZHhdp4jmlIdWhL5BypF8y9r4rx9zU4FVF_O=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Hortas_K",
+      "authorChannelId": {
+       "value": "UC313MvaBXrufXUGEhOoBkww"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-27T19:48:22Z",
+      "updatedAt": "2026-11-27T19:48:22Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "YkfO-1y0tWPv153Iu8ySoP56NXg",
+   "id": "Ugw_7ceHBsbzGVh34Zl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "8c9CTumv1p2F8AyGbMTs_Hb-uSA",
+     "id": "Ugw_7ceHBsbzGVh34Zl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "The video that shaped my YouTube journey",
+      "textOriginal": "The video that shaped my YouTube journey",
+      "authorDisplayName": "@TheShadowedPastt",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/vLqzGzI86VnGlJpokdFCy6OQYF_pR9p0FGem7knmF6T8Jg70Bj3eaFDCzHC42PKORl0S6NlxAA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TheShadowedPastt",
+      "authorChannelId": {
+       "value": "UC0Rad48uVt31LKZD_drYN8w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-27T08:36:29Z",
+      "updatedAt": "2026-12-27T08:36:29Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "6hbKO47HGMgIFpvvDmewcmUkJk8",
+   "id": "UgzViPxRUZvkJcWK10l4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "eHnWW5qAwNKway_xOxxpwe14fVM",
+     "id": "UgzViPxRUZvkJcWK10l4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Those who are confused. Yes it is AI but with human touch. In HIGGSFIELD there is an option where you first animate something with simple shapes render the video and ask ai to transform it into realistic or any type of style you want. It will make the video but follow the exact camrea movement you did in the blender video. He most likely use that.",
+      "textOriginal": "Those who are confused. Yes it is AI but with human touch. In HIGGSFIELD there is an option where you first animate something with simple shapes render the video and ask ai to transform it into realistic or any type of style you want. It will make the video but follow the exact camrea movement you did in the blender video. He most likely use that.",
+      "authorDisplayName": "@knotvisuals",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/C77F_SEu-PCFsSUWomV9xpmxb5z24PAFZGGYWT_jZXX63n-D7pen_W7wTXwVs1VbaXvzf063LsQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@knotvisuals",
+      "authorChannelId": {
+       "value": "UC5Vv8FovoQ3tehYfZhmkcqA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-23T15:36:01Z",
+      "updatedAt": "2026-11-23T15:36:01Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 2,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "SK14IGBsDhN7Sgqh7g6JBmSBN14",
+   "id": "Ugy2PhV_Mz-YX4gPg2J4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "frh0WHFvTAJvuqjJg7azI3DrMZc",
+     "id": "Ugy2PhV_Mz-YX4gPg2J4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "That's a genius man using the opprtunity  correctly",
+      "textOriginal": "That's a genius man using the opprtunity  correctly",
+      "authorDisplayName": "@double.coverage.10",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/FVYqPhLhtZWPSd0aJ3bE0q4S9GWkgnjXvtnsJvmZ_9UtIdDihyIKSOgfjOOKFAOsJLMeeOT4_1Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@double.coverage.10",
+      "authorChannelId": {
+       "value": "UCAfqngrpYnD2eXrPtxseirw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-29T02:46:52Z",
+      "updatedAt": "2026-11-29T02:46:52Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "OnswUw0dM8M2MNnaX730lDL60Ic",
+   "id": "Ugx58CyDBtoP4gW-D894AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "qlD3NSkLmI2VEeqX9BJAoru3_B0",
+     "id": "Ugx58CyDBtoP4gW-D894AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Love the edit thank you",
+      "textOriginal": "Love the edit thank you",
+      "authorDisplayName": "@polyglot1135",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m6BDTaJTMu7b7Nb-ebkB26mZzFz6tAL4aQFey9KQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@polyglot1135",
+      "authorChannelId": {
+       "value": "UCQBh6Uyz4O9cN0pSyOhx3SA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-28T04:17:30Z",
+      "updatedAt": "2026-11-28T04:17:30Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "2rmf6VAWgzNabH_A0-ue75qpW5I",
+   "id": "UgwP2cX34iyHZp2RN3B4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "-QMALAjZIf9YrzBpZURzL_FvxBg",
+     "id": "UgwP2cX34iyHZp2RN3B4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "I actually didn’t realize that, it is a great money lesson indeed",
+      "textOriginal": "I actually didn’t realize that, it is a great money lesson indeed",
+      "authorDisplayName": "@Penguinguy.mp4",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/PoDpqswz0vhgTm8TPVuv5kAHz8l85NPtWV8ZaRIgyO1JcuPxJXGdMELyZQO-73ttUrPR2K0rdqo=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Penguinguy.mp4",
+      "authorChannelId": {
+       "value": "UCwpgca96mxGt7MGmKetuW4A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-26T20:40:27Z",
+      "updatedAt": "2026-12-26T20:40:27Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "5-9kfw-no08Rg32ccGdFGb3QU9o",
+   "id": "Ugw8ky52Xx0vEOUkfT94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "dppjCiKaSuKC_URhpQfpjShsUWU",
+     "id": "Ugw8ky52Xx0vEOUkfT94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Во времена золотой лихорадки заработал тот кто продавал лопаты😂",
+      "textOriginal": "Во времена золотой лихорадки заработал тот кто продавал лопаты😂",
+      "authorDisplayName": "@maksimvinogradov9713",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m4MPHqyRx3_sRb85y7VY1Y3V4Z4ZCzR1bgAZECkOA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@maksimvinogradov9713",
+      "authorChannelId": {
+       "value": "UCHQb4LTyWA17OyhnGdtVWRw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T02:15:07Z",
+      "updatedAt": "2026-11-26T02:15:07Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "vZqkJY6XH32yWtCewjqFTohqgRk",
+   "id": "UgwWFeDLg7X_hWAN7kt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Fk4ZWdvIh-Rjs-gOVX1kJwRuQLo",
+     "id": "UgwWFeDLg7X_hWAN7kt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "And ladies and gentlemen that's jensen huwang",
+      "textOriginal": "And ladies and gentlemen that's jensen huwang",
+      "authorDisplayName": "@mrsomeone0796",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/vYY80LlLhriQ3x9nuf7kDVk9QIlt75pWQ3QrABwX3YzFQ-u7PRa8IXlDhNRvm9lLKHmLqjrwiA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mrsomeone0796",
+      "authorChannelId": {
+       "value": "UCBzF9oelbLwejgQKbQWN0tA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-29T04:08:48Z",
+      "updatedAt": "2026-11-29T04:08:48Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "YReXdGR7Uz9-BYTl2EMOHCnL0SU",
+   "id": "Ugw90JDeI2LIG7ucCe14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "NYsFbnLK_CtCSVlbVYv_gYkRVBY",
+     "id": "Ugw90JDeI2LIG7ucCe14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "So its the same business model as buying a 20 dollar printer but the ink is the real money maker",
+      "textOriginal": "So its the same business model as buying a 20 dollar printer but the ink is the real money maker",
+      "authorDisplayName": "@Thetruthisoutthere99",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k_YYK3DguaTmEf0OS9ni-p8B3OjUgYPwUVGcv44bnzgXOkhkPcnYEaaiqygACONf8Oaw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Thetruthisoutthere99",
+      "authorChannelId": {
+       "value": "UC_qo6Ly_h03AROCyOmENpkQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-22T14:09:15Z",
+      "updatedAt": "2026-11-22T14:09:15Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "lP_8XrEEA2-ctyv2Rqvsh0U2Nbs",
+   "id": "Ugz9DmKMJGg2WYXvYf94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "3acE0_ZHJRH_ZFsGoSBntH1bAuE",
+     "id": "Ugz9DmKMJGg2WYXvYf94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "If i heard about something like gold coming from the river and everyone running to get it i wouldn't want to go there iykyk",
+      "textOriginal": "If i heard about something like gold coming from the river and everyone running to get it i wouldn't want to go there iykyk",
+      "authorDisplayName": "@onlyonewaytotruth",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mdraRvtsV7TrcgRRHdsLXJvpS8Uj_E1Vt05uArdqaJOb_-NkpcjOwq2BAVlmg5I3L81w=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@onlyonewaytotruth",
+      "authorChannelId": {
+       "value": "UChQxEhinDHLynN_hbdX8kmg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-26T14:02:30Z",
+      "updatedAt": "2026-11-26T14:02:30Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "D3PYMBGvveG_c2IJ8k8tcF_a8so",
+   "id": "Ugw9C682b-cAG8eCuvt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "4Ugz5yJmfEaN6uzwQMKToI4x2Uc",
+     "id": "Ugw9C682b-cAG8eCuvt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "clean style yoo",
+      "textOriginal": "clean style yoo",
+      "authorDisplayName": "@yojacq",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/2oqf9wt_pz07UIssbu-IpLaKMXC-4VlLgk-2TKATwy0Qnn-sdf_HRZGerU9x38HoUyEXzKVjydM=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@yojacq",
+      "authorChannelId": {
+       "value": "UCmm1_5R36vLFc88hESni85w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-25T02:02:31Z",
+      "updatedAt": "2026-11-25T02:02:31Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 2,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "8yChQ92r2MyAHDuNfkSMOnL6OXo",
+   "id": "Ugw36HeWUexiK3qHMF54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "BjzogAT6s_HSn4C0vEKoXXYJlm4",
+     "id": "Ugw36HeWUexiK3qHMF54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Holy moly💀 this animation is fire 🔥",
+      "textOriginal": "Holy moly💀 this animation is fire 🔥",
+      "authorDisplayName": "@voqtale",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/gv4Qjq22wdBmAWYP2QGBUCTHghfefjJwl8R3LrxUJx-Z3l2AGbjOdJJV5bzktQHXiwEWQwmFfA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@voqtale",
+      "authorChannelId": {
+       "value": "UCR4b7vn3Y6EyOQyXLHeN0ng"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-22T15:24:58Z",
+      "updatedAt": "2026-12-22T15:24:58Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "uMcgwYMZPCgOqh3X9d3VtlsEOn0",
+   "id": "UgyZlLSBdPYhVqKo0HN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "6WEAP5r4v5UCsPhP_qgGHnHiwrM",
+     "id": "UgyZlLSBdPYhVqKo0HN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "How you make your animation? is beautiful :)",
+      "textOriginal": "How you make your animation? is beautiful :)",
+      "authorDisplayName": "@serpent6918",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/fU5PPC8LiRY_gC8dajE4LKNnNYRVs-ZMHeRQL77YVw8Z3QeVqNxqR7Mx-s8AmWEE3RYwrXQo9g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@serpent6918",
+      "authorChannelId": {
+       "value": "UCYt3dctBi5M0eRhOv7fi9AQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-30T01:35:45Z",
+      "updatedAt": "2026-11-30T01:35:45Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "yQCJ8alHIDdmuYON47JKSi1yLYU",
+   "id": "UgzXPtnI0WzzJpbANtx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "xFXs3KQ8LQVxwccsVaLf_fSMQsA",
+     "id": "UgzXPtnI0WzzJpbANtx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Love your work 😍",
+      "textOriginal": "Love your work 😍",
+      "authorDisplayName": "@tinytale-k4m",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/FkuhEwsPlOinAhv3LzP1gqFXYZWgtSDZYRidXNonGBebkszs6UhGSURc8fgixm64D2f2D5e4=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@tinytale-k4m",
+      "authorChannelId": {
+       "value": "UCoYJj82ha2zQpmX5qwdy_wg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T03:50:21Z",
+      "updatedAt": "2026-11-24T03:50:21Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "X11AgDs7W4Ng4YeDUxaWPkJML-0",
+   "id": "Ugxxvriiu4EQpkB39dp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "lUZczeM0znRewxcVdvqKZWVVoFE",
+     "id": "Ugxxvriiu4EQpkB39dp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "\"I was there selling shovels_",
+      "textOriginal": "\"I was there selling shovels_",
+      "authorDisplayName": "@Leksu7288",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/PlotMiaha5vRxpnWxcJJdmesXN64kLfaE4TmZA8CE3M4VK-ag9l7mY0P0-ToYbYrdI4AVXvgV8c=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Leksu7288",
+      "authorChannelId": {
+       "value": "UCD0n3Noc3lzq6tEKoMRviRg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-20T15:00:23Z",
+      "updatedAt": "2026-11-20T15:00:23Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "LergNrfXldEBdmVEq2BzADxAsko",
+   "id": "UgwQyXYUFJw_I57G_kR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "H3A9TBNjU1R9PaqKF6AhAEXORas",
+     "id": "UgwQyXYUFJw_I57G_kR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "This reminds me of Jensen Huang and NVIDIA’s chips 😼\nIYKYK",
+      "textOriginal": "This reminds me of Jensen Huang and NVIDIA’s chips 😼\nIYKYK",
+      "authorDisplayName": "@XYZ-i4r6z",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l-XfW2Ke-zC0K3L6M_DdytBOlgTQoUJ3_pkAyjz6t6R7kisypC2zLkzd9acRUIrhUdZg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@XYZ-i4r6z",
+      "authorChannelId": {
+       "value": "UC8aqopj5lum_zhHjofDG5Xg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-26T11:58:39Z",
+      "updatedAt": "2026-11-26T11:58:39Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "5pn_kBaefOoci8oDucwu8Aul51Y",
+   "id": "UgzCxsZryp3I8sgWGSh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "FWw1-fHbeRjMFU8mbXzM_cIhKcA",
+     "id": "UgzCxsZryp3I8sgWGSh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "The same idea as Bitcoin mining devices 😂",
+      "textOriginal": "The same idea as Bitcoin mining devices 😂",
+      "authorDisplayName": "@mustafamahmoud3585",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kawPQRafZLqV5WKhmbd7ceXVqN9bPpTUOhrKJKsDHbXQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mustafamahmoud3585",
+      "authorChannelId": {
+       "value": "UCKH4ivCzMm802vD8A1DgG3Q"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-16T23:50:47Z",
+      "updatedAt": "2026-12-16T23:50:47Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "-oPsnLVmk-00DhH-cm7iH0mexhw",
+   "id": "UgxDrACpxnONC-AfpU14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "l-yLP5qB4HOe9J7wluSK8SfkVIs",
+     "id": "UgxDrACpxnONC-AfpU14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Love this",
+      "textOriginal": "Love this",
+      "authorDisplayName": "@canvasofRia",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ngvZj3wIIs532rFtR-KSh-bMTKL3PKti3X2tFxvjcVlxM=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@canvasofRia",
+      "authorChannelId": {
+       "value": "UC7MYZJxInJXAo_6HiuAiN8w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-25T04:30:20Z",
+      "updatedAt": "2026-12-25T04:30:20Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "SWy4e_4mloEHNq7v-V2aYLM1-eE",
+   "id": "UgxAxMwtB_On6yRI8VJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "bnndtN8_bCXpwr2g1nEguG4jtDQ",
+     "id": "UgxAxMwtB_On6yRI8VJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "no way. AI is getting this good at replicating this art style!? it looks alot like its actualy made by real people.",
+      "textOriginal": "no way. AI is getting this good at replicating this art style!? it looks alot like its actualy made by real people.",
+      "authorDisplayName": "@LiamVelasco-kc2sq",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/b673vnJjAPEUJQbN0PjmVc8DeQL69hv8cCqcD3BaGp3z1tRjuZU0y7RiW2Qvo2ku4lO3_tyG4Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@LiamVelasco-kc2sq",
+      "authorChannelId": {
+       "value": "UCUksCRQw85JCZDLtH9yBSQQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-27T08:13:05Z",
+      "updatedAt": "2026-12-27T08:13:05Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZX25TrEWV6rD1nsLHXHPI6jlon4",
+   "id": "Ugwusxra6OZzO2fBloZ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "ecjAcZ4yyMFmeO2ra5T3BnNx3P4",
+     "id": "Ugwusxra6OZzO2fBloZ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "And his name was Moshe Shovelstein",
+      "textOriginal": "And his name was Moshe Shovelstein",
+      "authorDisplayName": "@dawidkarta1260",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ki9f-Jn5V2gscq-Y2hVpHYmu2N89H2YadFeFvqGx8=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@dawidkarta1260",
+      "authorChannelId": {
+       "value": "UCNNjpgytlml6iTfj3cyq4CA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T22:09:23Z",
+      "updatedAt": "2026-11-23T22:09:23Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9Vc5yhSJZCHiLYAmdzxwIpWGNdU",
+   "id": "UgxiO-LU3M8olhN3fqJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "DEQeQtddhm1qjhuTQ8DNbIQeCoE",
+     "id": "UgxiO-LU3M8olhN3fqJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "omg this animation is amazing!! ❤❤",
+      "textOriginal": "omg this animation is amazing!! ❤❤",
+      "authorDisplayName": "@raeviolliz",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/vkivEIUXo9q_ii2QU0OJYBwXEc5Le3E553xbdXtrud9WzSvu8SaOezET6-YgutZkpCdtfL9bMg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@raeviolliz",
+      "authorChannelId": {
+       "value": "UC4AK6SNkqFXAxX5zsAupq1w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-18T12:39:31Z",
+      "updatedAt": "2026-11-18T12:39:31Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "QNIgfutjIoQ_TcmGLEQElQYwicc",
+   "id": "UgxEctShDC3PaJDf6G54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "ZyCz7enO8EAsmhaDvSBE048I-Xs",
+     "id": "UgxEctShDC3PaJDf6G54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Very good !",
+      "textOriginal": "Very good !",
+      "authorDisplayName": "@elenyra1",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/uih0K4VANJHhS0Y05h1zNSN3WhXqjC0eTy7q7lnIQ7oDCVnM8haaIPI50armHct-NB1iWlKL6Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@elenyra1",
+      "authorChannelId": {
+       "value": "UCiMMf74uwCuPYDuPgeAd6Hg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-24T09:11:49Z",
+      "updatedAt": "2026-11-24T09:11:49Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "-kBEUoiNMSnDKPi0S3MkD-NrzEQ",
+   "id": "UgxihzCJjrMPSqdp8_B4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "_1GTFnHx5k8hiHx6ypzu0gbfBQM",
+     "id": "UgxihzCJjrMPSqdp8_B4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "This is exactly how I see this AI apps 😂",
+      "textOriginal": "This is exactly how I see this AI apps 😂",
+      "authorDisplayName": "@RYC12",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/tMk2dTqEpoouqdeLvw21Sqv4gBpYhkuol-NayJaGEsC63gB3Pow2gRJWE_wL5XL_PH9OHmFvabA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@RYC12",
+      "authorChannelId": {
+       "value": "UCR8I_Lz5UsLrKSKtxqcmiJA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-27T11:20:40Z",
+      "updatedAt": "2026-11-27T11:20:40Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "jIi_grKyWSFfhz84Yw8hrMidqU4",
+   "id": "UgwnrvZEGf3C-02Yb0N4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "VQQksw1hbkVO8Pf3nqHSYygd7Ys",
+     "id": "UgwnrvZEGf3C-02Yb0N4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Hello film very good 😊",
+      "textOriginal": "Hello film very good 😊",
+      "authorDisplayName": "@ZeluneStudioOfficial",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/wldpUtCaqhZs6B2JHqCoqrDo1CpDarUsTKfRC0Hkhv5rxmTjBiTQ8VhR1vrzASdTCxL4S6gQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ZeluneStudioOfficial",
+      "authorChannelId": {
+       "value": "UCV366TGuKueEEWznwV9GpdA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-19T07:48:17Z",
+      "updatedAt": "2026-12-19T07:48:17Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "oCYZSL28U5wAXX2n4RAIXWojzKY",
+   "id": "UgzkLAkHASA2mtcdRTF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "iryXaxxbei_XIe6kD8lU46G2DrU",
+     "id": "UgzkLAkHASA2mtcdRTF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Did u use Claude code sir ? \nAnd if yeah which skill it is ?",
+      "textOriginal": "Did u use Claude code sir ? \nAnd if yeah which skill it is ?",
+      "authorDisplayName": "@Roninxplain09",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/n1_rrMBmpG8VixGR7Rdzjk5P140xeW6e7GPBiN6DEixhL_H39hPF6VvnLhi0FCj_70v_C2vJ0Gg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Roninxplain09",
+      "authorChannelId": {
+       "value": "UCHnNWcsy2-tLrkyStnEO4Ig"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-22T04:37:15Z",
+      "updatedAt": "2026-11-22T04:37:15Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9p-42MHbauXGSMdIqbDRjcH1UHc",
+   "id": "UgwQhFZ7EUc0ok1e5_54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "d0AhL47-aa9Cmbh6KuDqun3nsh8",
+     "id": "UgwQhFZ7EUc0ok1e5_54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "great animation",
+      "textOriginal": "great animation",
+      "authorDisplayName": "@23Dm3",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/VcnyUQUk3aXsjQc_2MN4F_ENRFtgGMRIEYoVBSH4lhPiu1TKfBT9MEXFx37R38gYsXwv3uo4jyQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@23Dm3",
+      "authorChannelId": {
+       "value": "UCbXxd1Vgoe-a2jvObBI2A3Q"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-03T16:25:51Z",
+      "updatedAt": "2026-12-03T16:25:51Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "HbKnJvSJV4KxzDJu_VBYgFcl7SY",
+   "id": "UgwvvJI7cNV1EEXNX3F4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "I2PjB0uIIvqFJLCZBn7HWs8nAmQ",
+     "id": "UgwvvJI7cNV1EEXNX3F4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "this AI animations are getting pretty good already <3",
+      "textOriginal": "this AI animations are getting pretty good already <3",
+      "authorDisplayName": "@momoshorts2025",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Whwq8-y7kdFWh15xykDow9WxMu8bMZMQcUXmoLSqLALEXMPghiXP6_c_zmmj3rDrLzUIGL4ijGg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@momoshorts2025",
+      "authorChannelId": {
+       "value": "UC0zGpDbhbQ14eKZRm-YZYAA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-29T15:24:38Z",
+      "updatedAt": "2026-11-29T15:24:38Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "17U0DyIl-TfiAhSJ9lgH1evWYUU",
+   "id": "UgxALT-9ObZzunO-MPl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "u7x1-0xVp5vVxcQO_85QhfNQSYw",
+     "id": "UgxALT-9ObZzunO-MPl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "No\nMention of the little hat?",
+      "textOriginal": "No\nMention of the little hat?",
+      "authorDisplayName": "@jimacheson",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mP5LT842LaaYkxyx0Mctw0J6IORPsPOFKeksvPW_MmZg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@jimacheson",
+      "authorChannelId": {
+       "value": "UCG0htpurklEm99fq3p8LNPw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-04T03:48:07Z",
+      "updatedAt": "2026-12-04T03:48:07Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "RXDOUHATOMXp10eUbKjRVcQhDl0",
+   "id": "Ugy1dPfv48up-j9T_4V4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "tBzaHJCoTtRhhUsEyE-qmeTaI68",
+     "id": "Ugy1dPfv48up-j9T_4V4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "nice animation",
+      "textOriginal": "nice animation",
+      "authorDisplayName": "@RoffyMotion",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ORtArTRAXik85zflfuTVGMdlHy37tsz6OZgJXbmViazOUfPvXjO30D1HXqvCpndEjqM-RnDG0g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@RoffyMotion",
+      "authorChannelId": {
+       "value": "UCfv6Tbunq6Z_TjLEBfhZgWA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-08T01:25:09Z",
+      "updatedAt": "2026-12-08T01:25:09Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "a_XYkja4YY2VObEUhqwR5p3R44k",
+   "id": "Ugy2TCv26VgQjgqCEfJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "T5Qq0kOIS1uLyd03GLKhEhuqqT8",
+     "id": "Ugy2TCv26VgQjgqCEfJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Good one",
+      "textOriginal": "Good one",
+      "authorDisplayName": "@paperEmpi",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/7oXp5zL88tqvzjLRkDAvw1LFlv2ytDuuJvgUzurNvRqef3ku26rD3_rxwk1f_RPFEaBdeghVLw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@paperEmpi",
+      "authorChannelId": {
+       "value": "UCgsrOpysoyYjGAlNBTqQOLQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-03T13:45:25Z",
+      "updatedAt": "2026-12-03T13:45:25Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "WOeKqIBccaZKOf_t2LK1ieD20iQ",
+   "id": "UgyhvZGtCB8BRt1OowZ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "OWfI4qTBqMQLonZi4KyqK3TXbUI",
+     "id": "UgyhvZGtCB8BRt1OowZ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "В золотую лихорадку зарабатывают только продавцы лопат😂😂😂",
+      "textOriginal": "В золотую лихорадку зарабатывают только продавцы лопат😂😂😂",
+      "authorDisplayName": "@dazdrastvuetmirbolshoy2035",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lUXEx_4ZewI3DW3ok24nDv3x_aJYHSqqXolLCg-XDA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@dazdrastvuetmirbolshoy2035",
+      "authorChannelId": {
+       "value": "UCnFfMdcVBStOLkEqbvrMvdQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-21T13:33:09Z",
+      "updatedAt": "2026-11-21T13:33:09Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "mn0i64f_AAA0uTO0Tie-3Nls1Sw",
+   "id": "Ugz5Xt61sGwTUtdUIFJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "2ClOU1MCimkY5JzBwwsnV0yomzw",
+     "id": "Ugz5Xt61sGwTUtdUIFJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Really good animation bro i am trying to make animation like this 🎉❤",
+      "textOriginal": "Really good animation bro i am trying to make animation like this 🎉❤",
+      "authorDisplayName": "@ItsBuiltDifferent12",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/5rWtncPUppUUtLK-cH7aiMrLGiM9q2a67RHgAN1RqYrhIg7VOOxXe4UumPafQfvrdCLU0udm=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ItsBuiltDifferent12",
+      "authorChannelId": {
+       "value": "UCWmLxJGKqO-PS4McEBT7S2A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-21T14:32:56Z",
+      "updatedAt": "2026-11-21T14:32:56Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "NRD9XHF1NnnbygTyMUkEqif8iJA",
+   "id": "Ugw878zAe6hngEiFar94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "RJj3416ss34",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "f_c_4BTDetw9TPvVjvCZAaOOb2w",
+     "id": "Ugw878zAe6hngEiFar94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "RJj3416ss34",
+      "textDisplay": "Lying to get rich. What a great moral of the story...",
+      "textOriginal": "Lying to get rich. What a great moral of the story...",
+      "authorDisplayName": "@Chezkenny",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/pzFPlouXD0c3JO8D5G8uIB8lAOmGnNNzZzGsxRpQJq_gxHdVlo9qJdNG8j4Fc3agYWWAy8qYXw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Chezkenny",
+      "authorChannelId": {
+       "value": "UC7u6YxkYIfJ-PN-jEHpwh5g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-28T12:46:08Z",
+      "updatedAt": "2026-11-28T12:46:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  }
+ ]
+}

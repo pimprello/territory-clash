@@ -1,0 +1,2271 @@
+{
+ "t": "2026-12-28T16:13:05.931Z",
+ "ask": {
+  "name": "find-bluetooth",
+  "what": "search",
+  "params": {
+   "part": "snippet",
+   "q": "Your Bluetooth Is Named After a ROTTEN Tooth",
+   "type": "video",
+   "maxResults": 50
+  }
+ },
+ "total": 1000000,
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "G9nwdvibxo961404hzCJfKBc-M0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BOZCHVZfxU4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T16:23:46Z",
+    "channelId": "UCvaWgYkCU9-No1ImS9uCMLg",
+    "title": "Why &quot;Bluetooth&quot; Is Named After a Viking King&#39;s Rotten Tooth 🦷👑",
+    "description": "That \"Bluetooth\" in your earbuds isn't a tech term—it's the nickname of a 10th-century Viking king. In 958 AD, King Harald ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BOZCHVZfxU4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BOZCHVZfxU4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BOZCHVZfxU4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/BOZCHVZfxU4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/BOZCHVZfxU4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "TonyLongEcho",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T16:23:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "P56W-2MJbyvBWvG-TazPiv-8lI0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dPIwX5rnifc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-17T22:49:30Z",
+    "channelId": "UCwa3eGmICaaxl7CCVLKmCvg",
+    "title": "Bluetooth Is Named After a Viking&#39;s Rotten Tooth 🦷",
+    "description": "That little logo on your phone? It's two Viking runes: the initials of King Harald \"Bluetooth\" Gormsson, who united Denmark and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dPIwX5rnifc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dPIwX5rnifc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dPIwX5rnifc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dPIwX5rnifc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dPIwX5rnifc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Curious Archive",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-17T22:49:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CfbNc5tLb5AzrbGScbGBZp8uAaU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5eeXngig5FA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T10:18:09Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Your Bluetooth Is Named After a ROTTEN Tooth 🦷 #animation #history",
+    "description": "Your Bluetooth is named after a Viking king with a rotten tooth. What does he have to do with your headphones? Sources: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T10:18:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TCv5ShNvsNZWT0YJMc1-yTxuu_8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "XeMk8vREI6M"
+   },
+   "snippet": {
+    "publishedAt": "2026-07-03T12:02:22Z",
+    "channelId": "UCv1RnNzXtHnQS9sruvh6IbQ",
+    "title": "Your Bluetooth Is Named After A Viking King&#39;s Rotten Tooth 🦷",
+    "description": "A dead Viking king lives in your pocket #history #vikings #funfacts #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XeMk8vREI6M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XeMk8vREI6M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XeMk8vREI6M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XeMk8vREI6M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XeMk8vREI6M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Now You Know Stories",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-07-03T12:02:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5nLr43Ks_v1CwWGgi0VnHzo_VGw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bpUr_sMCIjk"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T10:26:17Z",
+    "channelId": "UCieRZ946hSdJqheq0vI0ArA",
+    "title": "Your Headphones Are Named After a King With a Rotten Tooth 🦷",
+    "description": "Why is it called Bluetooth? Because of Harald, a Viking king from a thousand years ago. The story goes, one of his teeth was dead ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bpUr_sMCIjk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bpUr_sMCIjk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bpUr_sMCIjk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bpUr_sMCIjk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bpUr_sMCIjk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/bpUr_sMCIjk/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "NYKT",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T10:26:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "2pyv0Kph0adTaxChw4n87YeMaD0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "sgQ1uuQO8ok"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-19T20:00:28Z",
+    "channelId": "UCpv32DM0acss6DUDO0xgJWw",
+    "title": "Bluetooth Is Named After a Viking King With a Rotten Tooth 🦷",
+    "description": "Every time you connect your headphones, you're saying the name of a Viking king. Harald Gormsson ruled Denmark in the 10th ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/sgQ1uuQO8ok/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/sgQ1uuQO8ok/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/sgQ1uuQO8ok/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/sgQ1uuQO8ok/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/sgQ1uuQO8ok/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Scribbleyard",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-19T20:00:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rEy53WNBYiM_AwUQhYCr9UDbd6A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "pgbB4AySAbY"
+   },
+   "snippet": {
+    "publishedAt": "2026-02-06T03:31:27Z",
+    "channelId": "UCvGFDwaPa-vlNkCLYzzUs4Q",
+    "title": "Your Phone&#39;s Bluetooth Is Named After a Viking King with a Dead Tooth",
+    "description": "bluetooth = viking king with dead tooth mind blown #techfacts #bluetooth #vikings #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pgbB4AySAbY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pgbB4AySAbY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pgbB4AySAbY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/pgbB4AySAbY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/pgbB4AySAbY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Lucid Facts",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-02-06T03:31:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "N_31QNsUKoaEyK0pJYVc0QiVLlc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-hJPzjc1GDU"
+   },
+   "snippet": {
+    "publishedAt": "2026-06-04T06:03:35Z",
+    "channelId": "UCRvy7-Ib7YRq9fQ49IOfcKQ",
+    "title": "Your Bluetooth Was Named After a Viking King With a Rotten Tooth 🦷",
+    "description": "accidental Viking tribute every single day #history #funfacts #didyouknow #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-hJPzjc1GDU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-hJPzjc1GDU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-hJPzjc1GDU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-hJPzjc1GDU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-hJPzjc1GDU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "BlueSad",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-06-04T06:03:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "X8SlgNXvqZRvtW1Gm7Uecu6QqrM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Z6v4TdXYips"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-15T23:00:04Z",
+    "channelId": "UCFp235hmTG2EVGaKsvH5jEg",
+    "title": "Bluetooth Is Named After a Dead Tooth 🦷",
+    "description": "Your earbuds are named after a Viking king with a dead tooth. In 1996 an Intel engineer picked \"Bluetooth\" as a temporary code ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Z6v4TdXYips/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Z6v4TdXYips/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Z6v4TdXYips/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Z6v4TdXYips/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Z6v4TdXYips/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Technically True",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-15T23:00:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HqB65dD97R--ZJJjQ2yyWTBRGvw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "6AI1CYF9hok"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-17T01:10:38Z",
+    "channelId": "UCjoYplDQTwVN8-GnmMibQEw",
+    "title": "Bluetooth Is Named After a Dead Tooth",
+    "description": "The Bluetooth symbol is not a letter B. It is two Viking runes, and the name belongs to a real king who died over a thousand years ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/6AI1CYF9hok/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/6AI1CYF9hok/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/6AI1CYF9hok/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/6AI1CYF9hok/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/6AI1CYF9hok/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Other Door",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-17T01:10:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zvN5wBNzggr_pTviRcmLXmgMjLY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "J6we1Bf24fU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T15:10:31Z",
+    "channelId": "UCuPVxN8pAfDSWhzKVmIIOsg",
+    "title": "Bluetooth is named after a rotten tooth 🦷👑 #shorts",
+    "description": "Bluetooth is named after Harald \"Bluetooth\" Gormsson, a tenth-century Viking king who united Denmark and Norway.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/J6we1Bf24fU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/J6we1Bf24fU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/J6we1Bf24fU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/J6we1Bf24fU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/J6we1Bf24fU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/J6we1Bf24fU/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Unfoldology",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T15:10:31Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "M0OtpEkPsOwzDl_5NNcRs_WDGpc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1SEd5b_d21A"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T22:26:04Z",
+    "channelId": "UC-WwnDJ5xhi8cLWZ6qD27fw",
+    "title": "Bluetooth Is Named After a Viking King&#39;s Dead Tooth 🦷  The Hidden Story Behind BT #shorts #history",
+    "description": "The Bluetooth icon on your phone is hiding two Viking runes. ⚡ In 1997, engineers building short-range wireless needed a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1SEd5b_d21A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1SEd5b_d21A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1SEd5b_d21A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1SEd5b_d21A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1SEd5b_d21A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Palace Jack",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T22:26:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GzuHqFYzv01UwVX96td9FDnctgI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "u853-jJS-_A"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-18T14:30:22Z",
+    "channelId": "UCD4RTyaAf8VBR55Fny-9m5A",
+    "title": "Bluetooth Is Named After a Viking King With a Bad Tooth",
+    "description": "The Bluetooth symbol on your phone is actually the signature of a 10th-century Viking king. King Harald of Denmark brought ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/u853-jJS-_A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/u853-jJS-_A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/u853-jJS-_A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/u853-jJS-_A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/u853-jJS-_A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/u853-jJS-_A/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Short History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-18T14:30:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "7BIft7M8pMEo-x0S70SlMNFdrUA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ARFlxo1X5Xg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T04:15:45Z",
+    "channelId": "UC0XhC379qMN_1eoVS3vUdJQ",
+    "title": "Bluetooth Is Named After a Dead Tooth. Maybe.",
+    "description": "Bluetooth takes its name from Harald Bluetooth, the Viking-age king who united Denmark. The traditional story says he had a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ARFlxo1X5Xg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ARFlxo1X5Xg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ARFlxo1X5Xg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ARFlxo1X5Xg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ARFlxo1X5Xg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/ARFlxo1X5Xg/sardefault.jpg",
+      "width": 1778,
+      "height": 3160
+     }
+    },
+    "channelTitle": "The Junk Drawer",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T04:15:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZVxPGOE2yP6JOvXS8Lig5q057ZY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "78OxT3aSCJU"
+   },
+   "snippet": {
+    "publishedAt": "2026-05-26T14:16:46Z",
+    "channelId": "UCafEaEJKbjaKPCmPJiAxBOw",
+    "title": "Why Your Bluetooth Is Named After a Viking King&#39;s Rotten Tooth",
+    "description": "bluetooth named after viking king's bad tooth lol #history #tech #bluetooth #viking #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/78OxT3aSCJU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/78OxT3aSCJU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/78OxT3aSCJU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/78OxT3aSCJU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/78OxT3aSCJU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Legendary_HF",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-05-26T14:16:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JXB0c2cdWvYECdsMSIzHJsUQQ-4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Bi8MGLTK0F4"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-28T09:00:09Z",
+    "channelId": "UCVM_l7nFi1NIrs9uiGOGkUw",
+    "title": "How A 10th-Century Viking King With A Rotten Tooth Named &#39;Bluetooth&#39;! 🤯 #Shorts",
+    "description": "Every single day you connect your headphones to Bluetooth—a wireless technology named after a tenth-century Viking king who ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Bi8MGLTK0F4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Bi8MGLTK0F4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Bi8MGLTK0F4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Bi8MGLTK0F4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Bi8MGLTK0F4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "WordBizarre ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-28T09:00:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "FwORdY8zsyxqVUE8annhvw8zUck",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "3U7G3YrXAvE"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-12T18:15:08Z",
+    "channelId": "UCq7Rl5XK9vm57WuzJmUfSFA",
+    "title": "Bluetooth Is Named After a Viking&#39;s Dead Tooth #shorts #howitworks #bluetooth #vikings #history",
+    "description": "Your earbuds are named after a Viking king with one rotten blue tooth. And the logo? Even weirder. What would YOU have named ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/3U7G3YrXAvE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/3U7G3YrXAvE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/3U7G3YrXAvE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/3U7G3YrXAvE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/3U7G3YrXAvE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ByteTalks",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-12T18:15:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IxywPn5XcUkip2A3Yaq77C9UgA4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "8woxv2z06mo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-04T08:17:25Z",
+    "channelId": "UC4B_q5YP4ORfO5jQFUznVdQ",
+    "title": "Bluetooth Is Named After a Viking King With a Bad Tooth 🦷",
+    "description": "The Bluetooth on your phone is named after a Viking king with a bad tooth. Harald Gormsson ruled Denmark from around 958 to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/8woxv2z06mo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/8woxv2z06mo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/8woxv2z06mo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/8woxv2z06mo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/8woxv2z06mo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Blame History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-04T08:17:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "FQvOaCGKsCkKrlwSDiWMwyTl3Sg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KFMut39No8M"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T13:26:02Z",
+    "channelId": "UC0uYnzCVd94EMqCDpLAYTNQ",
+    "title": "Bluetooth Is Named After a Viking King&#39;s Bad Tooth 🦷 #shorts",
+    "description": "A thousand years ago, King Harald of Denmark had one dead tooth. They say it looked blue, so people called him Bluetooth.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KFMut39No8M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KFMut39No8M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KFMut39No8M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KFMut39No8M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KFMut39No8M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "whiteshoes365",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T13:26:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GKEHa5v3e4kbx7hfNJdbExF6UFg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ICFyUDCFImc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T09:47:04Z",
+    "channelId": "UCTW2KKEOtMGW8oZIu7k09zQ",
+    "title": "Your Bluetooth Is Named After a Viking King",
+    "description": "Did you know the Bluetooth in your earphones is named after a Viking king? And, as the story goes, after his dead tooth. In 1997 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ICFyUDCFImc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ICFyUDCFImc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ICFyUDCFImc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ICFyUDCFImc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ICFyUDCFImc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "jeclip",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T09:47:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_9J-nZo2s9bwxeqDRDP-Mk9BkjU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ss8p9NxRwGE"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-14T16:00:37Z",
+    "channelId": "UCjVbdmZhHqqRfID8leemvaw",
+    "title": "Bluetooth Is Named After a Viking King&#39;s Dead Tooth",
+    "description": "Bluetooth is named after King Harald 'Bluetooth' Gormsson, who united Denmark and Norway in 958 and was nicknamed for a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ss8p9NxRwGE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ss8p9NxRwGE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ss8p9NxRwGE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ss8p9NxRwGE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ss8p9NxRwGE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "NexTech Feed",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-14T16:00:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PS3HCgs59BFhRI4UkMCNilJ5Oh4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "xH7gACaFarA"
+   },
+   "snippet": {
+    "publishedAt": "2025-06-29T13:54:41Z",
+    "channelId": "UCSAFLWgAou5Jn5lOf_cCpyw",
+    "title": "Your Bluetooth Is Named After This Tooth–Rot Viking??😮 | Crazy History Facts #history",
+    "description": "Ever wonder why it's called “Bluetooth”? Turns out, it's not some fancy tech word—it's named after a real Viking king with a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/xH7gACaFarA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/xH7gACaFarA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/xH7gACaFarA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/xH7gACaFarA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/xH7gACaFarA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The BonkBox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-06-29T13:54:41Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tCCIStdGxs5KKMemE0OSfRzyL_0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5F6ocmSs_bA"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-03T18:02:07Z",
+    "channelId": "UCFnh-3nP7rBf4egpCuRo29A",
+    "title": "Your Bluetooth Is Named After a Viking King&#39;s Dead Tooth",
+    "description": "A rotten tooth lives in your phone #history #funfacts #didyouknow #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5F6ocmSs_bA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5F6ocmSs_bA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5F6ocmSs_bA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5F6ocmSs_bA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5F6ocmSs_bA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Relaxing and meditate",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-03T18:02:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "NPxJKUYGSSyi6HuReoLV08OVEAE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "LYhOr-PlQcI"
+   },
+   "snippet": {
+    "publishedAt": "2026-04-28T01:03:34Z",
+    "channelId": "UClBK-TyTEX8AOcIcWqZJqjw",
+    "title": "Your Bluetooth is Named After a Viking King with a Dead Tooth",
+    "description": "bluetooth named after viking king with rotten tooth mind blown #history #tech #viking #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LYhOr-PlQcI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LYhOr-PlQcI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LYhOr-PlQcI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LYhOr-PlQcI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LYhOr-PlQcI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "True Past Tales",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-04-28T01:03:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "bx7XXZdiy_oNc8x5Yd0C-bukQvI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jaa1Uwpsq6A"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T06:45:55Z",
+    "channelId": "UCc2eTcBt2dHsxkop6FwwZPg",
+    "title": "Bluetooth Is Named After a Viking&#39;s Dead Tooth 🦷",
+    "description": "Bluetooth is named after a Viking king… with a dead tooth. How Bluetooth works: • The name comes from King Harald ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jaa1Uwpsq6A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jaa1Uwpsq6A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jaa1Uwpsq6A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jaa1Uwpsq6A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jaa1Uwpsq6A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/jaa1Uwpsq6A/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "sesotech",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T06:45:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ucN2JBzaFVeGFDdElumZX8Cmcgg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Wh0g3DtAECo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T08:09:16Z",
+    "channelId": "UCiSTxACQSw_z8urwXoRxUeg",
+    "title": "The Bluetooth Logo Is a Viking King&#39;s Initials #shorts",
+    "description": "That little symbol on your phone is a Viking king's initials. His name was Harald, and his nickname was Bluetooth. He ruled over a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Wh0g3DtAECo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Wh0g3DtAECo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Wh0g3DtAECo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Wh0g3DtAECo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Wh0g3DtAECo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Fact Spoon",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T08:09:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "K5nboGtX90FRjosqUoWcYWVrhhY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "XvDhcuWrEmE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-09T15:33:35Z",
+    "channelId": "UCWC9MGAIS6ub-8A7Bh6eDJA",
+    "title": "Bluetooth Is Named After a Viking King With a Bad Tooth 🦷📱 #shorts",
+    "description": "Every time you pair your headphones, you're using the name of a 10th-century Danish king. Harald \"Bluetooth\" Gormsson ruled ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XvDhcuWrEmE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XvDhcuWrEmE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XvDhcuWrEmE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XvDhcuWrEmE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XvDhcuWrEmE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Crime Doodles",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-09T15:33:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "twcG-EwoIm68h9egEnAjya8Cj18",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vQZH4J__6mM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T10:15:04Z",
+    "channelId": "UCTW2KKEOtMGW8oZIu7k09zQ",
+    "title": "The Bluetooth Is named after a Viking?! ",
+    "description": "The Bluetooth in your earphones is named after a Viking king. And, as the story goes, after his dead tooth. So how did he end up ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vQZH4J__6mM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vQZH4J__6mM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vQZH4J__6mM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vQZH4J__6mM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vQZH4J__6mM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/vQZH4J__6mM/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "jeclip",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T10:15:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "H708E01iLn1lrFvu2orvtktNs3s",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dEO6Lm27mhk"
+   },
+   "snippet": {
+    "publishedAt": "2025-04-17T10:08:32Z",
+    "channelId": "UCLCpw9wbuXhnOjAQEGkAsag",
+    "title": "Bluetooth History: How a Rotten Tooth Named Your Tech#shorts",
+    "description": "Bluetooth #TechHistory #VikingFacts #WirelessTech #TechTrivia #Innovation #NorseHistory #DidYouKnow #Engineering ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dEO6Lm27mhk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dEO6Lm27mhk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dEO6Lm27mhk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dEO6Lm27mhk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "FactsbyFarhz",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-04-17T10:08:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "RH3AIRvBw8HvJm4OfmIqgg43AXA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ubC-uYeWh_0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-02T16:49:30Z",
+    "channelId": "UCq4tIyStxkkGxl4SnSjCg8Q",
+    "title": "Why Bluetooth Is Named After a Viking King",
+    "description": "You use it every day to connect your headphones, speakers and laptop. But “Bluetooth” isn't an acronym or a tech term. It's the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ubC-uYeWh_0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ubC-uYeWh_0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ubC-uYeWh_0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ubC-uYeWh_0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ubC-uYeWh_0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Perilous Facts",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-02T16:49:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nD_Y3YEfRvaHv0iaffq1x0nRXYk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "77lT6iqgvho"
+   },
+   "snippet": {
+    "publishedAt": "2023-02-02T09:24:55Z",
+    "channelId": "UCSTb6toD2hSYvUSttFrbVGw",
+    "title": "How to Find Lost Device - Bluetooth Device Tracker 👍",
+    "description": "You will no longer have to worry about losing your device. Best finder gives you the easiest and convenient device tracking ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/77lT6iqgvho/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/77lT6iqgvho/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/77lT6iqgvho/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/77lT6iqgvho/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/77lT6iqgvho/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Airpodsfinder",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-02-02T09:24:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "96512-isJ0wtsMUy9PhLuBrXeHk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lqp_lxqGM7I"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-30T11:00:18Z",
+    "channelId": "UC03jkV6EbOqOQA6gIm6vMGQ",
+    "title": "Why Bluetooth Was Named After a Dead Viking King",
+    "description": "The Bluetooth logo on your phone isn't a stylized B - it's the runic monogram of a Danish king who's been dead for over a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lqp_lxqGM7I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lqp_lxqGM7I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lqp_lxqGM7I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lqp_lxqGM7I/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lqp_lxqGM7I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "So How Does It Work | Everyday Science",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-30T11:00:18Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "vo2S8jiy5jwQXgQ9huriMowOboI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fN-NUpa_caE"
+   },
+   "snippet": {
+    "publishedAt": "2022-09-28T15:50:15Z",
+    "channelId": "UCxRyaI55RSCVOfa6V4WcZlA",
+    "title": "Brush me -  Brush your teeth - Dental Health - Kindergarten - Healthy Habits - Easy English",
+    "description": "shorts Oh, no! Now the Tooth Monster is coming. \"Brush me!\" Who saves the dirty Tooth?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fN-NUpa_caE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fN-NUpa_caE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fN-NUpa_caE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fN-NUpa_caE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fN-NUpa_caE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Genki Park",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-09-28T15:50:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4JyDXHVgBcYYW5EVZLcplVUbFX0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "EtIaqGXjWnc"
+   },
+   "snippet": {
+    "publishedAt": "2026-05-21T11:30:55Z",
+    "channelId": "UCNsc-YoP_7gPMvLnRgALVJA",
+    "title": "Why Bluetooth is Named After a Viking King with a Dead Tooth",
+    "description": "mind blown viking king in your phone #bluetooth #history #tech #vikings #Shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EtIaqGXjWnc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EtIaqGXjWnc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EtIaqGXjWnc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/EtIaqGXjWnc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/EtIaqGXjWnc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ghostlens Hub",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-05-21T11:30:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "uKGNkfrp6H_m98mqcixu_zCEcNk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "UcZ0JS6t3Ak"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-26T23:30:24Z",
+    "channelId": "UC6Z_7Q2rPWubYq3LQBuArLw",
+    "title": "The Disgusting Reason Bluetooth Got Its Name 🦷 #name ",
+    "description": "The Disgusting Reason Bluetooth Got Its Name Did you know your wireless headphones and tech devices are named after a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/UcZ0JS6t3Ak/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/UcZ0JS6t3Ak/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/UcZ0JS6t3Ak/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/UcZ0JS6t3Ak/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/UcZ0JS6t3Ak/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Namevault Global ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-26T23:30:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5-mEJk5YRiMP2nnEE4mJv8u6QlA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PtIXfAoaYKw"
+   },
+   "snippet": {
+    "publishedAt": "2026-06-09T02:30:26Z",
+    "channelId": "UCiCsy_O9JXKebxwG3qypZ0A",
+    "title": "Show bluetooth devices without names |Bluetooth display settings |oppo Phone #shorts",
+    "description": "Show bluetooth devices without names |Bluetooth display settings |oppo Phone #shorts.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PtIXfAoaYKw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PtIXfAoaYKw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PtIXfAoaYKw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PtIXfAoaYKw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PtIXfAoaYKw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Tech sanjay 02",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-06-09T02:30:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8icMu7AWCh-ijqJhFBBpWnUr73g",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vvlnzOdDvXY"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T11:34:58Z",
+    "channelId": "UCNI76KBPrrIQ1gabMF-JUdg",
+    "title": "Bluetooth is named after a Viking king #shorts",
+    "description": "Bluetooth is named after a Viking king Your headphones are named after a Viking king with a bad tooth. Harald Bluetooth ruled ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vvlnzOdDvXY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vvlnzOdDvXY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vvlnzOdDvXY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vvlnzOdDvXY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vvlnzOdDvXY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ClipXS",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T11:34:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Hvw4PDn4Tv_6o40U1uOkeC9YSwI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zJGV3ATMp1o"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-16T16:30:13Z",
+    "channelId": "UCxfnDRlqQOKQLrNXRWK3gVA",
+    "title": "Why bluetooth was named after a king&#39;s tooth",
+    "description": "Ever wondered why a wireless technology is named after a tooth? In this 3D animated breakdown on Inner View, we uncover ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zJGV3ATMp1o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zJGV3ATMp1o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zJGV3ATMp1o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zJGV3ATMp1o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/zJGV3ATMp1o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "InnerView",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-16T16:30:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nR7UT5cg7aywUmONeE4llNttA3M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jnruSVmbFNU"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-17T16:00:18Z",
+    "channelId": "UCaTkWVkjZn_yu4cxZNntPKg",
+    "title": "Why Bluetooth Is Named After a Viking King",
+    "description": "The Bluetooth symbol on your phone is two Viking runes: H and B, for Harald Bluetooth, the tenth-century king of Denmark ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jnruSVmbFNU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jnruSVmbFNU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jnruSVmbFNU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jnruSVmbFNU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jnruSVmbFNU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Curiouser Facts",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-17T16:00:18Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "g-15VVLxmnj658Wmrw1_8hqGKhk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PCn6asinfTE"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-09T15:50:57Z",
+    "channelId": "UCSBkRRqW6K_k7cZCqJMPZwg",
+    "title": "Your Phone&#39;s Bluetooth Is Named After a Viking King | Denmark",
+    "description": "Your phone's Bluetooth is named after a Viking king. Harald Bluetooth united Denmark and Norway over 1000 years ago.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PCn6asinfTE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PCn6asinfTE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PCn6asinfTE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PCn6asinfTE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PCn6asinfTE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Far Corners Earth",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-09T15:50:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aBLllm4WPk3cJisDPgsUzVJQ4zo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1VlegolhZyw"
+   },
+   "snippet": {
+    "publishedAt": "2026-08-28T07:30:02Z",
+    "channelId": "UCXL0ZVaG1ao3nS-WNEiNilA",
+    "title": "Bluetooth Connect Nahi Ho Raha Hai? Bluetooth Me Device Show Nahi Ho Raha Hai #Shorts",
+    "description": "Bluetooth connect nahi ho raha hai ya Bluetooth me device show nahi ho raha hai? Is video me phone me Bluetooth connect nahi ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1VlegolhZyw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1VlegolhZyw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1VlegolhZyw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1VlegolhZyw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1VlegolhZyw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Tech Manan Hindi",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-08-28T07:30:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Y2LkWQRgjodSYDK9W3-_5bt-JzQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "OnOO09LQS1M"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-23T00:00:12Z",
+    "channelId": "UCkkIU-_ST1jllX8aOlE5X1Q",
+    "title": "How to Fix Bluetooth Connected but No Sound on Android | Bluetooth Audio Problem",
+    "description": "Is your Bluetooth connected but no sound on Android? In this video, I'll show you how to fix Bluetooth connected but no sound on ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/OnOO09LQS1M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/OnOO09LQS1M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/OnOO09LQS1M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/OnOO09LQS1M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/OnOO09LQS1M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/OnOO09LQS1M/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "BinTech",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-23T00:00:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cHCh6CRoMU9OC8PlPJS2cQLZnOg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lyzHuvMHf_4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-16T18:00:23Z",
+    "channelId": "UCVkf_acPLl_bGmVu_Y05LSg",
+    "title": "Bluetooth Is Named After a Viking King #shorts",
+    "description": "Did you know Bluetooth is named after a Viking king? Over a thousand years ago, King Harald of Denmark, who reigned from ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lyzHuvMHf_4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lyzHuvMHf_4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lyzHuvMHf_4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lyzHuvMHf_4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lyzHuvMHf_4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/lyzHuvMHf_4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Sketch To Scale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-16T18:00:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "C0hkFLOTGd1oyTOHBRkoqEu1Zjk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uQzQyoeR1SU"
+   },
+   "snippet": {
+    "publishedAt": "2026-10-27T17:30:37Z",
+    "channelId": "UCkkIU-_ST1jllX8aOlE5X1Q",
+    "title": "Bluetooth Connected But No Sound? Fix It in Seconds (Android)",
+    "description": "Is your Bluetooth connected but no sound coming from your Android phone? In this video, I'll show you how to fix Bluetooth ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uQzQyoeR1SU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uQzQyoeR1SU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uQzQyoeR1SU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uQzQyoeR1SU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uQzQyoeR1SU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/uQzQyoeR1SU/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "BinTech",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-10-27T17:30:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "3nFOF2ujMuFOvcoWCxddzrEH1LU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "xKmg5SRBGEc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-20T09:08:09Z",
+    "channelId": "UCFWaXdiV5196NmbMXGUmORA",
+    "title": "Bluetooth is named after a VIKING KING?! 🦷👑 #shorts",
+    "description": "Why is it called \"Bluetooth\"? It's named after King Harald \"Bluetooth\", a Viking king with a dead blue-grey tooth, who united ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/xKmg5SRBGEc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/xKmg5SRBGEc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/xKmg5SRBGEc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/xKmg5SRBGEc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/xKmg5SRBGEc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/xKmg5SRBGEc/sardefault.jpg",
+      "width": 768,
+      "height": 1365
+     }
+    },
+    "channelTitle": "Bugs & Chai",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-20T09:08:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-6-Fh3M203jVxAbOd9pxVLFN3Gk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BYjykjwthso"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T00:17:54Z",
+    "channelId": "UC3zS-Ix9-_g0fFk3VtP69Jg",
+    "title": "Why Is It Called Bluetooth? Your Earbuds Are Named After a Viking King #shorts",
+    "description": "Every time you pair your earbuds, you're calling a Viking king. Over a thousand years ago, King Harald of Denmark had a dead ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BYjykjwthso/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BYjykjwthso/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BYjykjwthso/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/BYjykjwthso/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/BYjykjwthso/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "2ThePoint",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T00:17:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8Acua51wfOih-EPrb0CQbQvn0ew",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wcaWHyWC1ZM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-14T13:53:54Z",
+    "channelId": "UCuaokHyxL7SWHlF3h5fV9XA",
+    "title": "Harald Bluetooth: Your Bluetooth Is Named After a Viking King | Famous Moments #45 #shorts",
+    "description": "Famous Moments #45: the true stories behind famous moments, one short at a time. Harald Bluetooth was a 10th-century king of ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wcaWHyWC1ZM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wcaWHyWC1ZM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wcaWHyWC1ZM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wcaWHyWC1ZM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wcaWHyWC1ZM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Wait, That's True?",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-14T13:53:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "SosI6KB4fMLNZTYrTMRPu-nR4sk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "usikQbBQ7ak"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-10T00:01:52Z",
+    "channelId": "UCSOr7QG70d-gu8I5_kdMsXA",
+    "title": "Bluetooth is named after a VIKING king 👑 #shorts",
+    "description": "Ever wondered why it's called Bluetooth? It's named after Harald \"Bluetooth\", a Viking king who united Denmark and Norway over ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/usikQbBQ7ak/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/usikQbBQ7ak/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/usikQbBQ7ak/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/usikQbBQ7ak/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/usikQbBQ7ak/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/usikQbBQ7ak/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Wait, Really?",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-10T00:01:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IIEw-dcTyUcFiyyF0x7_I9mzwcI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "3mS-mq3IRj8"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-07T12:30:30Z",
+    "channelId": "UCINQ233rMb1SkgKBYgcOMXw",
+    "title": "Where the Bluetooth logo came from¹",
+    "description": "Your headphones are named after a Viking king with a dead tooth. A thousand years ago King Harald \"Bluetooth\" united Denmark ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/3mS-mq3IRj8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/3mS-mq3IRj8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/3mS-mq3IRj8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/3mS-mq3IRj8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/3mS-mq3IRj8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Fun Footnotes",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-07T12:30:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MYHrdmaWrTkmGCl1ibk52rWLoKk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ls7a7fQru1w"
+   },
+   "snippet": {
+    "publishedAt": "2024-09-18T05:41:01Z",
+    "channelId": "UCpbvjihDXUPnw2usxxDYbaA",
+    "title": "How to find Lost Bluetooth | lost Bluetooth ko kaise paaen | #shorts #ytshorts #bluethooth",
+    "description": "How to find Lost Bluetooth | lost Bluetooth ko kaise paaen | #shorts #ytshorts #bluethooth #trending #viralvideo #bluethooth ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ls7a7fQru1w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ls7a7fQru1w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ls7a7fQru1w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ls7a7fQru1w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ls7a7fQru1w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "knowledge world",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-09-18T05:41:01Z"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1139 @@
+{
+ "t": "2026-12-28T16:13:04.830Z",
+ "ask": {
+  "name": "own-in-search",
+  "what": "search",
+  "params": {
+   "part": "snippet",
+   "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+   "type": "video",
+   "order": "date",
+   "maxResults": 50
+  }
+ },
+ "total": 23,
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ycHShhNaYmSnuOFekMy9nfFoNeY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PyHjk0vt1Jo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T13:27:09Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "What If You Woke Up in Ancient Rome? 🏛️ #animation #history",
+    "description": "What if you woke up in ancient Rome, right now? There is fast food on almost every street. But then the sun goes down. Would you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PyHjk0vt1Jo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PyHjk0vt1Jo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PyHjk0vt1Jo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PyHjk0vt1Jo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PyHjk0vt1Jo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/PyHjk0vt1Jo/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T13:27:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CfbNc5tLb5AzrbGScbGBZp8uAaU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5eeXngig5FA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T10:18:09Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Your Bluetooth Is Named After a ROTTEN Tooth 🦷 #animation #history",
+    "description": "Your Bluetooth is named after a Viking king with a rotten tooth. What does he have to do with your headphones? Sources: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/5eeXngig5FA/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T10:18:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rjcYIz5nU8sXQgfQe4AiYcGW3JU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PNX1GUZ4r0Q"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T07:12:18Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "He Took 37 Elephants Over the Alps. Did It Work? 🐘",
+    "description": "In 218 BC Hannibal walked 37 war elephants over the snowy Alps to attack Rome. How do you get an elephant over a mountain?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PNX1GUZ4r0Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PNX1GUZ4r0Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PNX1GUZ4r0Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PNX1GUZ4r0Q/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PNX1GUZ4r0Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/PNX1GUZ4r0Q/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T07:12:18Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aGBsYQcmv-hChEdMx-m1f_CgDN4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bodpVWGolys"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T04:12:16Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Cleopatra Lived Closer to the Moon Landing 🌙 #animation #history",
+    "description": "Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid. The pyramids were already ancient to her, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bodpVWGolys/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bodpVWGolys/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bodpVWGolys/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bodpVWGolys/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bodpVWGolys/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/bodpVWGolys/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T04:12:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yOruA44C8k7st7TRJ9CFhSnOWWY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PTmH9Bn898g"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T03:42:00Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Mongol Riders Delivered Mail 200 km a Day 🐎 #animation #history",
+    "description": "800 years ago, Mongol riders could carry a letter 200 kilometres in a single day. Fresh horses, belts full of bells and a golden pass ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PTmH9Bn898g/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PTmH9Bn898g/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PTmH9Bn898g/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PTmH9Bn898g/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PTmH9Bn898g/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/PTmH9Bn898g/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T03:42:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "32WJbAjudRDDU94wtv4_h1uvohQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "GUFnglsAL8g"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T00:42:35Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "He Gave Away So Much Gold It Lost Its Value 👑 #animation #history",
+    "description": "Mansa Musa gave away so much gold in Cairo that he broke the price of it for years. Reportedly, 60000 people crossed the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/GUFnglsAL8g/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/GUFnglsAL8g/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/GUFnglsAL8g/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/GUFnglsAL8g/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/GUFnglsAL8g/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/GUFnglsAL8g/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T00:42:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "N8WWf7L21ECx4vCeOmPrEcgrNLY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wiopqMUn8rQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T00:12:15Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "115 People Vanished. They Left ONE Word 🌲",
+    "description": "In 1590 a whole English colony was gone: 115 men, women and children, and the first English baby born in America. They left ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wiopqMUn8rQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wiopqMUn8rQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wiopqMUn8rQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wiopqMUn8rQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wiopqMUn8rQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/wiopqMUn8rQ/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T00:12:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "meMEoyDdpev41i9xBenbMhYtvR8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "kKEJCL5tCHM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T23:31:04Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Genghis Khan HIRED the Man Who Shot Him 🏹 #animation #history",
+    "description": "Genghis Khan and Jebe: in 1201 an arrow hit him in the neck. Then he found the man who shot it, and gave him a job. Would you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/kKEJCL5tCHM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/kKEJCL5tCHM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/kKEJCL5tCHM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/kKEJCL5tCHM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/kKEJCL5tCHM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/kKEJCL5tCHM/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T23:31:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Lc8EQlhBCxnA2WL2JmVhYiPsyJQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "95XaJNwdtb0"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T22:58:01Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Nobody Can Find Genghis Khan&#39;s Grave 🔍 #animation #history",
+    "description": "The lost tomb of Genghis Khan: he died in 1227, and nobody has found his grave. Would you leave him in peace? Type your ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/95XaJNwdtb0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/95XaJNwdtb0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/95XaJNwdtb0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/95XaJNwdtb0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/95XaJNwdtb0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/95XaJNwdtb0/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T22:58:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "hJ9iYN79QD75e0ZuebAnuiDFJ4A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Gd2UoLBns9A"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T14:02:39Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Napoleon Was ATTACKED by Rabbits 🐰 #animation #history",
+    "description": "Napoleon vs rabbits: in 1807 he went on a rabbit hunt, and the rabbits won. Did the general who told the story make it up?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Gd2UoLBns9A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Gd2UoLBns9A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Gd2UoLBns9A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Gd2UoLBns9A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Gd2UoLBns9A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T14:02:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "1MxyVi5c9Vrxqyxty-ytxgoOPDY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KgjTk0PkRTg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T13:32:15Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "She Said She Was a DEAD Princess. Was She? 👑",
+    "description": "A woman without a name said that she was Anastasia, the dead daughter of the last Tsar of Russia. Princes believed her. Others ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KgjTk0PkRTg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KgjTk0PkRTg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KgjTk0PkRTg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KgjTk0PkRTg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KgjTk0PkRTg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/KgjTk0PkRTg/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T13:32:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sGUM_r_zbiILP8Cw5Ben-QZuSKw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "DhsR7iOzpUw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T13:02:12Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Napoleon ESCAPED His Island Prison 🏝️ #animation #history",
+    "description": "How Napoleon escaped from Elba: in 1814 he lost his empire and was sent to a tiny island. Less than a year later he was back in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/DhsR7iOzpUw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/DhsR7iOzpUw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/DhsR7iOzpUw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/DhsR7iOzpUw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/DhsR7iOzpUw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/DhsR7iOzpUw/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T13:02:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WP_uKGV483OHe9V_5dfvo712iDc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dMweFH7BfVw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T12:31:57Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Napoleon Was NOT Short! 📏 #animation #history",
+    "description": "Was Napoleon really short? No, he was a normal size for his time. A French ruler, a London cartoonist and some very tall hats ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dMweFH7BfVw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dMweFH7BfVw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dMweFH7BfVw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dMweFH7BfVw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dMweFH7BfVw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/dMweFH7BfVw/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T12:31:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "j6--dFukM_3FASeC3PaOSIhUnLg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "GYCq_tkqR08"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T12:02:14Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Anne Frank Hid for 761 Days #animation #history",
+    "description": "Anne Frank was given a diary on her 13th birthday. 24 days later, her family went into hiding. Today her diary can be read in more ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/GYCq_tkqR08/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T12:02:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-tveUxl9gNTMkD9st278g2619go",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PBGYm9JBeV8"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T11:32:28Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "They Put a DEAD Pope on Trial. Why? 💀",
+    "description": "In 897 a dead pope was dug up, dressed in his robes, put on a throne and screamed at by the next pope. They call it the Cadaver ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PBGYm9JBeV8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PBGYm9JBeV8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PBGYm9JBeV8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PBGYm9JBeV8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PBGYm9JBeV8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/PBGYm9JBeV8/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T11:32:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "M4h_UyvfhOzjp-3w-uRgtV8C4FQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Xo5SkqjStA4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T11:01:50Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "London Was Flooded With BEER 🍺 #animation #history",
+    "description": "The London Beer Flood: in 1814 a wave of beer crashed into the streets of London. The part everybody tells about it was probably ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Xo5SkqjStA4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Xo5SkqjStA4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Xo5SkqjStA4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Xo5SkqjStA4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Xo5SkqjStA4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Xo5SkqjStA4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T11:01:50Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YVA_zGzu0SoKXmx17dPl5_EN0ro",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "O99hmYg9IXs"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T10:32:08Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Apollo 11 Was Saved by a PEN 🌕 #animation #history",
+    "description": "The pen that saved Apollo 11: in 1969 a felt-tip pen pushed in a broken switch on the Moon, so two men could fly home. In July ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/O99hmYg9IXs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/O99hmYg9IXs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/O99hmYg9IXs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/O99hmYg9IXs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/O99hmYg9IXs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/O99hmYg9IXs/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T10:32:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "d9Ir2mBh-tAdS1yb8T1F7v00cpw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4O9gYoe9CIw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T10:01:51Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "He Won a Samurai Duel With a Wooden OAR ⚔️ #animation #history",
+    "description": "Miyamoto Musashi, the most famous samurai in Japan, carved an oar on his way to a duel, arrived hours late, and won. But did his ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4O9gYoe9CIw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4O9gYoe9CIw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4O9gYoe9CIw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4O9gYoe9CIw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4O9gYoe9CIw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/4O9gYoe9CIw/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T10:01:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6w-tk0qlSJfxsdz0xsuicEiJb6E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "POX5R1Bsu0k"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T09:32:21Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "He Sold a Country That Did NOT Exist 🗺️",
+    "description": "Gregor MacGregor sold a country that did not exist: Poyais. He printed its money, wrote a guide book about it and filled two ships ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/POX5R1Bsu0k/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/POX5R1Bsu0k/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/POX5R1Bsu0k/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/POX5R1Bsu0k/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/POX5R1Bsu0k/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/POX5R1Bsu0k/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T09:32:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "KUF5B4kZgaidNEeOeG1jk9qQ0x0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "kIhGrZgqJ3c"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T08:50:33Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Caesar Told Pirates to Charge MORE 🏴‍☠️ #animation #history",
+    "description": "Pirates kidnapped Julius Caesar and asked for 20 talents of silver. He was insulted, and told them to ask for 50. Would you dare to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/kIhGrZgqJ3c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/kIhGrZgqJ3c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/kIhGrZgqJ3c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/kIhGrZgqJ3c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/kIhGrZgqJ3c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/kIhGrZgqJ3c/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T08:50:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pjgk0xkBOMVV21B_Hcis_Evhhj8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uMP6jrZpn64"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T08:17:22Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Australia Went to War With Emus... and LOST 🪶",
+    "description": "The Great Emu War: in 1932 Australia sent soldiers with machine guns to fight emus. The emus won. Whose side are you on?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uMP6jrZpn64/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uMP6jrZpn64/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uMP6jrZpn64/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uMP6jrZpn64/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uMP6jrZpn64/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/uMP6jrZpn64/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T08:17:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "bBsgRjvsfDIn1izqF7yYW-pT8Bc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PfX1NV1DrBQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T07:19:21Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "He Sold the Eiffel Tower TWICE?! 🗼",
+    "description": "The con man who sold the Eiffel Tower: in 1925 Victor Lustig sold it for scrap, and it was not his. Would he have fooled you?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PfX1NV1DrBQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PfX1NV1DrBQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PfX1NV1DrBQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/PfX1NV1DrBQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/PfX1NV1DrBQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/PfX1NV1DrBQ/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T07:19:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cfHhjnaR51cCSVx229tafrKAGP8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-tUF9NJC4Zw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T06:28:25Z",
+    "channelId": "UC57ARvI1a0A7YPIBSKNPRUQ",
+    "title": "Napoleon Crowned Himself... Then Lost EVERYTHING 👑",
+    "description": "The rise and fall of Napoleon Bonaparte, in four minutes: a boy with a strange accent became emperor of France, and lost it all.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-tUF9NJC4Zw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-tUF9NJC4Zw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-tUF9NJC4Zw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-tUF9NJC4Zw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-tUF9NJC4Zw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/-tUF9NJC4Zw/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "My History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T06:28:25Z"
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "t": "2026-12-28T16:15:46.059Z",
+ "ask": {
+  "name": "sister-circuitacademy",
+  "what": "channels",
+  "params": {
+   "part": "snippet,statistics,topicDetails,contentDetails",
+   "forHandle": "@CircuitAcademy"
+  }
+ },
+ "total": 1,
+ "items": [
+  {
+   "kind": "youtube#channel",
+   "etag": "ij-0sqXr1N_M1xNSvaBHgM5urXY",
+   "id": "UCR8W27q8R4utM512FSUHopQ",
+   "snippet": {
+    "title": "Circuit Academy",
+    "description": "",
+    "customUrl": "@circuitacademy",
+    "publishedAt": "2022-12-21T15:40:31.853066Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/oZXzp-id3O_I18WpsnKAgqGtp4pYXpUU1dvmB1tv14xarIhB9-nLZEY05XV6PWUf6PYp_oSdmg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/oZXzp-id3O_I18WpsnKAgqGtp4pYXpUU1dvmB1tv14xarIhB9-nLZEY05XV6PWUf6PYp_oSdmg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/oZXzp-id3O_I18WpsnKAgqGtp4pYXpUU1dvmB1tv14xarIhB9-nLZEY05XV6PWUf6PYp_oSdmg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Circuit Academy",
+     "description": ""
+    }
+   },
+   "contentDetails": {
+    "relatedPlaylists": {
+     "likes": "",
+     "uploads": "UUR8W27q8R4utM512FSUHopQ"
+    }
+   },
+   "statistics": {
+    "viewCount": "0",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "0"
+   }
+  }
+ ]
+}

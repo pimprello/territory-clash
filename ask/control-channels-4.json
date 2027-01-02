@@ -1,0 +1,2465 @@
+{
+ "t": "2026-12-28T16:14:53.999Z",
+ "ask": {
+  "name": "control-channels-4",
+  "what": "channels",
+  "params": {
+   "part": "snippet,statistics,topicDetails",
+   "id": "UClt5H1LdRkLrMe0CJe9x92A,UCltVIDX9c3NuoGdveiveLAQ,UCm1E2ZqkS8BrHKcsi6msh3g,UCm7YYfLbwa9fs5aitIup20Q,UCmfydWXmw83dEEa5pvmBmTQ,UCmlvdku6xrmY678iAPkgcRQ,UCmms8n8I6-wVkikvUTyrvAg,UCmu_ua5UnIATCdAwROCzXKw,UCnI8QgJ1NBUvgcdYr0HSysg,UCnWMSdCm7Wma0C5z8duL9Dw,UCnYViwJaMVqfMzKgDaGjyxw,UCnweQ4EhfgfLpH2lNG8zNpg,UCo6BumfaSfDUMQVrl7oCBww,UCoG05d439NORREpQmEzwQEw,UCp7uio0NaGIY_ENXDTJM4vg,UCpOYuzSwtywRO5RPh8XiTMg,UCpdRRn6yYUr79CHHNB5SYGw,UCpyEGpWsj7I6bGC_9MQFScA,UCq8E9RaEi8zk_PQVT7H76gg,UCqN6uiQFQraUZz7Y_XyztvQ,UCqPMYP3EK7wKYp__bVCxYUQ,UCqX4E_6WEsTOyBMPei5-xVw,UCqkxtI71El1P5F_ZIy_-_eA,UCr34LtyS6qXzk6i7SC9E2Bw,UCr3ubGSRuL13E9rqSBV9L-A,UCr6I58l6irtCjRI4cf5gaDw,UCrAX-X-DTDUd3ui7qiaJd6g,UCrJeh0_7SF7TTJZ0vWG98FA,UCrRBmbFpNCoD4E1sPOjdKag,UCrY8brPjH31GuvfUbgAgL8g,UCrc6UP-083uz4uslVZs8F2Q,UCs1f8eRfefAm-H0QGkfHScg,UCsSo2mtH2jBmAuS3iu0t8CQ,UCsTHR8k7Lp0xjkhDvg7KNuA,UCsfOEsGd2ln1rMSy7wf3YyA,UCsy3xrx5bv6XMYIforzZZvg,UCt5wSt_et_bO1BtqmBJ7fHg,UCtFDRiaZqthYWvGgI1mHxqw,UCtRYyUkUcV45AUtsMXWjneQ,UCte4wCDksn6ALldqaCd63mQ,UCuiR9yLmgW84hVRhrmgZoiA,UCuw-Q-BkScrXh06SgMYQM4Q,UCv4Vwp2p56y0a1N6hT1VnUg,UCv6Rm2uRm9h9XQzDKjvXtdw,UCvOGohfAdFZ00kf_LSj7u5Q,UCvdcHmOPiT9dcFIJ_mVCHxg,UCvusu7H_bDfMkrIvIVYorKA,UCvyygDTso1CaoXlMd5Ps0aQ,UCwDjro_PUTtNeKkefNnNDQw,UCwMWlbRL6JNUjEQDRPdxcRg",
+   "maxResults": 50
+  }
+ },
+ "total": 50,
+ "items": [
+  {
+   "kind": "youtube#channel",
+   "etag": "ZvyiBvHbajaBcAqs02aDYoKdaiU",
+   "id": "UCmfydWXmw83dEEa5pvmBmTQ",
+   "snippet": {
+    "title": "EmaNova",
+    "description": "Ema Nova is a space built for viewers who want complex ideas, everyday questions, and stories from a changing world broken down with clarity and impact. Rather than chasing empty scroll-bait, every upload focuses on practical knowledge, fresh perspectives, and structured visual storytelling you can actually apply to study, work, business, or personal growth. Each video balances research and simplicity so you save time while building real understanding.\nSubscribing to Ema Nova gives you timely access to new episodes and Shorts designed to keep you ahead on smart habits, actionable insights, and meaningful trends. If you value depth without the noise, join the community, stay curious, and move forward a little every day.\nKeywords:\nEma Nova, Ema Nova YouTube channel, educational videos, visual storytelling, knowledge and insights, personal growth, study discipline, career and business tips, smart habits, YouTube Shorts, explainer videos, self improvement\n\n",
+    "customUrl": "@emanova-29",
+    "publishedAt": "2026-12-20T10:25:59.071429Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/YVCcFUNYBkIm4uzaVp9BBhRRltjPAFkEZeZbVyMRPZZrwDWGBu69BlNNWsodsTFY05YOk7XS=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/YVCcFUNYBkIm4uzaVp9BBhRRltjPAFkEZeZbVyMRPZZrwDWGBu69BlNNWsodsTFY05YOk7XS=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/YVCcFUNYBkIm4uzaVp9BBhRRltjPAFkEZeZbVyMRPZZrwDWGBu69BlNNWsodsTFY05YOk7XS=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "EmaNova",
+     "description": "Ema Nova is a space built for viewers who want complex ideas, everyday questions, and stories from a changing world broken down with clarity and impact. Rather than chasing empty scroll-bait, every upload focuses on practical knowledge, fresh perspectives, and structured visual storytelling you can actually apply to study, work, business, or personal growth. Each video balances research and simplicity so you save time while building real understanding.\nSubscribing to Ema Nova gives you timely access to new episodes and Shorts designed to keep you ahead on smart habits, actionable insights, and meaningful trends. If you value depth without the noise, join the community, stay curious, and move forward a little every day.\nKeywords:\nEma Nova, Ema Nova YouTube channel, educational videos, visual storytelling, knowledge and insights, personal growth, study discipline, career and business tips, smart habits, YouTube Shorts, explainer videos, self improvement\n\n"
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "543",
+    "subscriberCount": "56",
+    "hiddenSubscriberCount": false,
+    "videoCount": "7"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/g/120yrv6h",
+     "/m/01k8wb",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Tourism",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Z2_fi4u3OvGh5YN6uAzZAZsS3fo",
+   "id": "UCvusu7H_bDfMkrIvIVYorKA",
+   "snippet": {
+    "title": "Astro Vidya",
+    "description": "",
+    "customUrl": "@astrovidya-tx9tq",
+    "publishedAt": "2024-05-08T10:26:22.253607Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/fhPhrRHvvhvID3deX2UiUG7rkInbrZqdUMaVgsaWVtshEPmEoa74jSidMEkGecZ7MzG73K7_=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/fhPhrRHvvhvID3deX2UiUG7rkInbrZqdUMaVgsaWVtshEPmEoa74jSidMEkGecZ7MzG73K7_=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/fhPhrRHvvhvID3deX2UiUG7rkInbrZqdUMaVgsaWVtshEPmEoa74jSidMEkGecZ7MzG73K7_=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Astro Vidya",
+     "description": ""
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "17776",
+    "subscriberCount": "90",
+    "hiddenSubscriberCount": false,
+    "videoCount": "61"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/098wr",
+     "/m/06bvp",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Society",
+     "https://en.wikipedia.org/wiki/Religion",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "XyirIOSM06sO-a6T5HZflwcKeYE",
+   "id": "UCwDjro_PUTtNeKkefNnNDQw",
+   "snippet": {
+    "title": "Timeline Twists",
+    "description": "Welcome to Timeline Twists — where the strangest moments in human history come to life.\nWe break down weird historical events, forgotten conflicts, bizarre coincidences, and shocking true stories in fast, bite-sized YouTube Shorts. If a tiny spark changed the course of history or a wild twist got left out of the textbooks, you'll find it here.\nWhat to expect:\n• Crazy and weird world history facts\n• Untold war stories and historical blunders\n• Fast-paced, 60-second history Shorts\nHit subscribe so you never miss the next twist in the timeline.\n#history #weirdhistory #historyshorts #worldhistory #timelinetwists",
+    "customUrl": "@timelinetwists-f5y",
+    "publishedAt": "2026-03-30T19:34:08.79156Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/bE5lZMZfgljNUE69K-I2X-MP43_K-BS3SSSez_7j5P2uxRX9RXWXs8cVzQJan0zmR4qFD7qyoQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/bE5lZMZfgljNUE69K-I2X-MP43_K-BS3SSSez_7j5P2uxRX9RXWXs8cVzQJan0zmR4qFD7qyoQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/bE5lZMZfgljNUE69K-I2X-MP43_K-BS3SSSez_7j5P2uxRX9RXWXs8cVzQJan0zmR4qFD7qyoQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Timeline Twists",
+     "description": "Welcome to Timeline Twists — where the strangest moments in human history come to life.\nWe break down weird historical events, forgotten conflicts, bizarre coincidences, and shocking true stories in fast, bite-sized YouTube Shorts. If a tiny spark changed the course of history or a wild twist got left out of the textbooks, you'll find it here.\nWhat to expect:\n• Crazy and weird world history facts\n• Untold war stories and historical blunders\n• Fast-paced, 60-second history Shorts\nHit subscribe so you never miss the next twist in the timeline.\n#history #weirdhistory #historyshorts #worldhistory #timelinetwists"
+    }
+   },
+   "statistics": {
+    "viewCount": "23336",
+    "subscriberCount": "25",
+    "hiddenSubscriberCount": false,
+    "videoCount": "27"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/01k8wb",
+     "/m/01h6rj",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Military",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "8XrjmzTOhivSVgm_sfSaTI-NzSo",
+   "id": "UCnWMSdCm7Wma0C5z8duL9Dw",
+   "snippet": {
+    "title": "HeyJohnny",
+    "description": "True swindles, forgotten tricks and absurd moments from history, told in about 60 seconds.\n\nEvery story is researched from old sources and brought back to life with hand-drawn characters in a fully built 3D world.\n\n📜 Real history nobody told you about\n🎬 New shorts regularly\n😏 Short, funny and (mostly) true\n\nSubscribe if you like your history weird, sneaky and short.\n",
+    "customUrl": "@heyjohnny6000",
+    "publishedAt": "2026-04-12T15:28:38.6127Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/cYlD5hQfeQXgAlNpaYGBqoJorUy2aEM8wGo0xsPABItDHOxJlE53at5YYHlwf9hs4VuN47d6oeI=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/cYlD5hQfeQXgAlNpaYGBqoJorUy2aEM8wGo0xsPABItDHOxJlE53at5YYHlwf9hs4VuN47d6oeI=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/cYlD5hQfeQXgAlNpaYGBqoJorUy2aEM8wGo0xsPABItDHOxJlE53at5YYHlwf9hs4VuN47d6oeI=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "HeyJohnny",
+     "description": "True swindles, forgotten tricks and absurd moments from history, told in about 60 seconds.\n\nEvery story is researched from old sources and brought back to life with hand-drawn characters in a fully built 3D world.\n\n📜 Real history nobody told you about\n🎬 New shorts regularly\n😏 Short, funny and (mostly) true\n\nSubscribe if you like your history weird, sneaky and short.\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "233933",
+    "subscriberCount": "66",
+    "hiddenSubscriberCount": false,
+    "videoCount": "13"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/02jjt",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "dHn5Cma_J77iBraHB_ccE7OTFVU",
+   "id": "UCnI8QgJ1NBUvgcdYr0HSysg",
+   "snippet": {
+    "title": "Tesory",
+    "description": "Weird things real people actually did. In digestable stories.",
+    "customUrl": "@tesoryyy",
+    "publishedAt": "2026-10-02T17:10:48.598788Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/4KL2lvEc2AHOpscvtlvnTNAFgU4ONozgDTirAdoNxcBN1tpW-eBCotBDbGulwO72heXju7-tvw=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/4KL2lvEc2AHOpscvtlvnTNAFgU4ONozgDTirAdoNxcBN1tpW-eBCotBDbGulwO72heXju7-tvw=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/4KL2lvEc2AHOpscvtlvnTNAFgU4ONozgDTirAdoNxcBN1tpW-eBCotBDbGulwO72heXju7-tvw=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Tesory",
+     "description": "Weird things real people actually did. In digestable stories."
+    },
+    "country": "DO"
+   },
+   "statistics": {
+    "viewCount": "16",
+    "subscriberCount": "9",
+    "hiddenSubscriberCount": false,
+    "videoCount": "5"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "4ojJ_LsdftfQXgN5i9mYT4Th8vA",
+   "id": "UCqX4E_6WEsTOyBMPei5-xVw",
+   "snippet": {
+    "title": "MrDailyTales",
+    "description": "Hey! Just a guy with too many tales📖\nNew one everyday.",
+    "customUrl": "@mrdailytales",
+    "publishedAt": "2026-12-21T23:11:23.460103Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/Dei9l7zMRUMqBC1JY65L_fSqb6CseRtyVjvAZD_X0r-JZky0fVUmeKDG3i2bBdX2pcd9xZPI=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/Dei9l7zMRUMqBC1JY65L_fSqb6CseRtyVjvAZD_X0r-JZky0fVUmeKDG3i2bBdX2pcd9xZPI=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/Dei9l7zMRUMqBC1JY65L_fSqb6CseRtyVjvAZD_X0r-JZky0fVUmeKDG3i2bBdX2pcd9xZPI=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "MrDailyTales",
+     "description": "Hey! Just a guy with too many tales📖\nNew one everyday."
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "164220",
+    "subscriberCount": "269",
+    "hiddenSubscriberCount": false,
+    "videoCount": "23"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/02jjt",
+     "/m/0bzvm2",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Video_game_culture",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "n1vOE0oLunITF6FN2miyPsGw_Cs",
+   "id": "UCrRBmbFpNCoD4E1sPOjdKag",
+   "snippet": {
+    "title": "Abdul Raheem",
+    "description": "Welcome to my video editing portfolio!\n\nI'm Abdul Raheem, a freelance video editor with over 7 years of experience creating content for YouTube, social media, and digital advertising.\n\nThis channel showcases my editing work, creative projects, and different video styles, including:\n\n- YouTube Long-Form Videos and Shorts\n- Reels and TikTok Videos\n- Podcast Editing\n- Meta Ads and AI UGC Videos\n- AI-Generated Animated Advertisements\n- Motion Graphics and Explainer Videos\n- Documentaries and Storytelling Videos\n- Promotional and Commercial Videos\n\nI focus on storytelling, engaging hooks, smooth pacing, creative visuals, sound design, and audience retention.\n\nFor collaborations or video editing inquiries, feel free to get in touch.\n\n**Let's bring your ideas to life!**\n",
+    "customUrl": "@abdulraheem-editor",
+    "publishedAt": "2026-11-12T16:33:23.538118Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/dCjbOmbnXwPLOkyaNFJwiNMgWxIDYyCIkTZoez424zXRqC_UMqKQfolnsNK0_aHODtFZVdyzNQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/dCjbOmbnXwPLOkyaNFJwiNMgWxIDYyCIkTZoez424zXRqC_UMqKQfolnsNK0_aHODtFZVdyzNQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/dCjbOmbnXwPLOkyaNFJwiNMgWxIDYyCIkTZoez424zXRqC_UMqKQfolnsNK0_aHODtFZVdyzNQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Abdul Raheem",
+     "description": "Welcome to my video editing portfolio!\n\nI'm Abdul Raheem, a freelance video editor with over 7 years of experience creating content for YouTube, social media, and digital advertising.\n\nThis channel showcases my editing work, creative projects, and different video styles, including:\n\n- YouTube Long-Form Videos and Shorts\n- Reels and TikTok Videos\n- Podcast Editing\n- Meta Ads and AI UGC Videos\n- AI-Generated Animated Advertisements\n- Motion Graphics and Explainer Videos\n- Documentaries and Storytelling Videos\n- Promotional and Commercial Videos\n\nI focus on storytelling, engaging hooks, smooth pacing, creative visuals, sound design, and audience retention.\n\nFor collaborations or video editing inquiries, feel free to get in touch.\n\n**Let's bring your ideas to life!**\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "3327",
+    "subscriberCount": "3",
+    "hiddenSubscriberCount": false,
+    "videoCount": "5"
+   },
+   "topicDetails": {}
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Fk2kavJqHkJae3Cpanz5AocgiTA",
+   "id": "UCvyygDTso1CaoXlMd5Ps0aQ",
+   "snippet": {
+    "title": "Escape Quiz",
+    "description": "🧠 Escape Quiz: guess before it escapes.\n\nOne science quiz every day about YOUR brain, your body and the strangest corners of our world. A ball bounces inside a spinning ring. You get three options. Lock in your answer before the ball breaks out. Then see if you were right.\n\nWhat you'll find here:\n🧠 Your Body & Brain: why you do the weird things you do\n🔢 Insane Numbers: stats that sound fake (they're not)\n🌍 Strange World: things you didn't know existed\n👀 Try This: quick tests you can do right now\n\nA new quiz every day. Tomorrow's question is already waiting. Subscribe so you don't miss it.\n\nEvery video is researched, scripted and animated by us, with sources in the description. For curiosity and fun, not medical or financial advice.",
+    "customUrl": "@escapequiz-xo",
+    "publishedAt": "2026-11-15T00:56:27.57378Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/G9Tym24zcwptdBkCMeqK0KACYoTVjvchJeRtczWFFmVD9kyRfPmBZaE9SC395zv0k0xLcyWJg8g=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/G9Tym24zcwptdBkCMeqK0KACYoTVjvchJeRtczWFFmVD9kyRfPmBZaE9SC395zv0k0xLcyWJg8g=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/G9Tym24zcwptdBkCMeqK0KACYoTVjvchJeRtczWFFmVD9kyRfPmBZaE9SC395zv0k0xLcyWJg8g=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Escape Quiz",
+     "description": "🧠 Escape Quiz: guess before it escapes.\n\nOne science quiz every day about YOUR brain, your body and the strangest corners of our world. A ball bounces inside a spinning ring. You get three options. Lock in your answer before the ball breaks out. Then see if you were right.\n\nWhat you'll find here:\n🧠 Your Body & Brain: why you do the weird things you do\n🔢 Insane Numbers: stats that sound fake (they're not)\n🌍 Strange World: things you didn't know existed\n👀 Try This: quick tests you can do right now\n\nA new quiz every day. Tomorrow's question is already waiting. Subscribe so you don't miss it.\n\nEvery video is researched, scripted and animated by us, with sources in the description. For curiosity and fun, not medical or financial advice."
+    },
+    "country": "NL"
+   },
+   "statistics": {
+    "viewCount": "76004",
+    "subscriberCount": "49",
+    "hiddenSubscriberCount": false,
+    "videoCount": "59"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "xXgRiCuWv-ar1Vz99bH0SQ0DHc0",
+   "id": "UCnYViwJaMVqfMzKgDaGjyxw",
+   "snippet": {
+    "title": "Quiet Antiquity",
+    "description": "Drift peacefully through the forgotten empires, lost cities, and ancient wonders of human history. Quiet Antiquity brings you nightly 90-minute calm ancient history documentaries with dark-screen sleep ambience—and daily bite-sized mysteries from Egypt, Rome, Mesopotamia, Greece, and beyond. Dim the lights, rest your eyes, and fall asleep to the quiet echoes of the ancient world.",
+    "customUrl": "@quietantiquitysleep",
+    "publishedAt": "2026-12-09T19:20:47.695731Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/m282aI3gyuiwaW_jbrhv4WZpkEGC_GuOEAYdyuVuuRiFD48EU0mByxjt7Bmmij9eDFKGXSzYZnA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/m282aI3gyuiwaW_jbrhv4WZpkEGC_GuOEAYdyuVuuRiFD48EU0mByxjt7Bmmij9eDFKGXSzYZnA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/m282aI3gyuiwaW_jbrhv4WZpkEGC_GuOEAYdyuVuuRiFD48EU0mByxjt7Bmmij9eDFKGXSzYZnA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Quiet Antiquity",
+     "description": "Drift peacefully through the forgotten empires, lost cities, and ancient wonders of human history. Quiet Antiquity brings you nightly 90-minute calm ancient history documentaries with dark-screen sleep ambience—and daily bite-sized mysteries from Egypt, Rome, Mesopotamia, Greece, and beyond. Dim the lights, rest your eyes, and fall asleep to the quiet echoes of the ancient world."
+    }
+   },
+   "statistics": {
+    "viewCount": "3275",
+    "subscriberCount": "2",
+    "hiddenSubscriberCount": false,
+    "videoCount": "35"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/01k8wb",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "HPO-_H_SK-1cze-dqq2vqDVzE_s",
+   "id": "UCv4Vwp2p56y0a1N6hT1VnUg",
+   "snippet": {
+    "title": "clipswn",
+    "description": "CRNDLF6B",
+    "customUrl": "@clipswn1",
+    "publishedAt": "2024-05-13T20:09:12.730778Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/vtOu4cOM1hs8yXX7KdQhcuXuxosrtCPZczKUm6mD3Y21YJjPhVuW055OujpmJbVWoVxHqE2Gyw=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/vtOu4cOM1hs8yXX7KdQhcuXuxosrtCPZczKUm6mD3Y21YJjPhVuW055OujpmJbVWoVxHqE2Gyw=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/vtOu4cOM1hs8yXX7KdQhcuXuxosrtCPZczKUm6mD3Y21YJjPhVuW055OujpmJbVWoVxHqE2Gyw=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "clipswn",
+     "description": "CRNDLF6B"
+    },
+    "country": "HR"
+   },
+   "statistics": {
+    "viewCount": "15844",
+    "subscriberCount": "531",
+    "hiddenSubscriberCount": false,
+    "videoCount": "30"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "KiUgO7ijoFd8QzMvQ3KDPW5raNs",
+   "id": "UCq8E9RaEi8zk_PQVT7H76gg",
+   "snippet": {
+    "title": "Past Uncovered",
+    "description": "",
+    "customUrl": "@stories.are.shared",
+    "publishedAt": "2018-08-15T16:19:33Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/jZlLEXJujGGIkB44uyKkTBXb9qzyH2frDGx50FXLgfb1H3PE2LKApCV_fbsH2DhRi9DtJNNksg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/jZlLEXJujGGIkB44uyKkTBXb9qzyH2frDGx50FXLgfb1H3PE2LKApCV_fbsH2DhRi9DtJNNksg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/jZlLEXJujGGIkB44uyKkTBXb9qzyH2frDGx50FXLgfb1H3PE2LKApCV_fbsH2DhRi9DtJNNksg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Past Uncovered",
+     "description": ""
+    },
+    "country": "FI"
+   },
+   "statistics": {
+    "viewCount": "1619",
+    "subscriberCount": "10",
+    "hiddenSubscriberCount": false,
+    "videoCount": "6"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/019_rr",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "jBmuEaLuHkK3CalxfXj0g__kHJo",
+   "id": "UCo6BumfaSfDUMQVrl7oCBww",
+   "snippet": {
+    "title": "History Upstairs",
+    "description": "Everyday things. Ridiculous true stories.\n\nHistory Upstairs is animated history about the ordinary stuff around you: where it came from, who came up with it, and what went wrong along the way.\n\nJoin Pip, Bix, Gus and Mr. Hatcher on the roof. Grab a snack and come upstairs.\n",
+    "customUrl": "@historyupstairs",
+    "publishedAt": "2026-10-28T16:02:03.213486Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/D8VW8mqu-SD7Vz726OV4LrQVBNyPdFewRUZYWI2WZ5xQ20eRWKmJwnNIunIdi658cnj-JL65YQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/D8VW8mqu-SD7Vz726OV4LrQVBNyPdFewRUZYWI2WZ5xQ20eRWKmJwnNIunIdi658cnj-JL65YQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/D8VW8mqu-SD7Vz726OV4LrQVBNyPdFewRUZYWI2WZ5xQ20eRWKmJwnNIunIdi658cnj-JL65YQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "History Upstairs",
+     "description": "Everyday things. Ridiculous true stories.\n\nHistory Upstairs is animated history about the ordinary stuff around you: where it came from, who came up with it, and what went wrong along the way.\n\nJoin Pip, Bix, Gus and Mr. Hatcher on the roof. Grab a snack and come upstairs.\n"
+    },
+    "country": "ID"
+   },
+   "statistics": {
+    "viewCount": "4255",
+    "subscriberCount": "11",
+    "hiddenSubscriberCount": false,
+    "videoCount": "8"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/01k8wb",
+     "/m/02jjt",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "SkXnB-KAgcp1zDXkY4bQ7PsGTLM",
+   "id": "UCm7YYfLbwa9fs5aitIup20Q",
+   "snippet": {
+    "title": "Film TV",
+    "description": "",
+    "customUrl": "@filmtv-p3r",
+    "publishedAt": "2026-12-22T04:21:17.583746Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_laoHJQg-n_An94bJD6j3ILXycSdvBx0YXfxlXWtc1Mr2V3bk0SO228QvSY7VRnLoNjdg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_laoHJQg-n_An94bJD6j3ILXycSdvBx0YXfxlXWtc1Mr2V3bk0SO228QvSY7VRnLoNjdg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_laoHJQg-n_An94bJD6j3ILXycSdvBx0YXfxlXWtc1Mr2V3bk0SO228QvSY7VRnLoNjdg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Film TV",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "6656",
+    "subscriberCount": "5",
+    "hiddenSubscriberCount": false,
+    "videoCount": "3"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/02vxn",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "0yYMvK9qZgg2rVEQVovq_ARnf-0",
+   "id": "UCv6Rm2uRm9h9XQzDKjvXtdw",
+   "snippet": {
+    "title": "Blokkyfacts",
+    "description": "Follow to learn history like never before. \n\n",
+    "customUrl": "@blokkyfacts",
+    "publishedAt": "2026-12-04T20:01:56.249939Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/X1af5p6Vr5_opbcTZTShFFIuyt5_7Tju5J1DlelE3Yfj37UALwa9Xt7HqkfXeHLzakZZjPdzpQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/X1af5p6Vr5_opbcTZTShFFIuyt5_7Tju5J1DlelE3Yfj37UALwa9Xt7HqkfXeHLzakZZjPdzpQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/X1af5p6Vr5_opbcTZTShFFIuyt5_7Tju5J1DlelE3Yfj37UALwa9Xt7HqkfXeHLzakZZjPdzpQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Blokkyfacts",
+     "description": "Follow to learn history like never before. \n\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "20968",
+    "subscriberCount": "10",
+    "hiddenSubscriberCount": false,
+    "videoCount": "22"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/0bzvm2"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Video_game_culture"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "hvv3k42Z9g_R5mLKmWDgmJZRXUU",
+   "id": "UCsSo2mtH2jBmAuS3iu0t8CQ",
+   "snippet": {
+    "title": "TrazoInaudito",
+    "description": "Historias que parecen inventadas, explicadas con animación. \nSuscribete ! 🤓✏️\n\n",
+    "customUrl": "@trazoinaudito",
+    "publishedAt": "2026-12-14T18:38:59.486763Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/80K-Z_69C0A7yDn8RZz0Q1lJzlgfcuuYBOeNyGeCkdgvj7Y5eXI_K-WbFX3KYuC6ZaPiNEsi=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/80K-Z_69C0A7yDn8RZz0Q1lJzlgfcuuYBOeNyGeCkdgvj7Y5eXI_K-WbFX3KYuC6ZaPiNEsi=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/80K-Z_69C0A7yDn8RZz0Q1lJzlgfcuuYBOeNyGeCkdgvj7Y5eXI_K-WbFX3KYuC6ZaPiNEsi=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "TrazoInaudito",
+     "description": "Historias que parecen inventadas, explicadas con animación. \nSuscribete ! 🤓✏️\n\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "23081",
+    "subscriberCount": "29",
+    "hiddenSubscriberCount": false,
+    "videoCount": "15"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/01k8wb",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "2zeQuRgjaD8PG7h4H-Hwn5Ilej4",
+   "id": "UCpOYuzSwtywRO5RPh8XiTMg",
+   "snippet": {
+    "title": "History Uncovered ",
+    "description": "Welcome to HISTORY UNCOVERED! \n\nHistory is full of mysteries, forgotten stories, powerful empires, and secrets waiting to be discovered!\n\nOn this channel, we bring the past to life through fascinating historical storytelling. From ancient civilizations and legendary kings to mysterious events, forgotten kingdoms, and untold stories, every video takes you on a journey through time.\n\n🔍 What you'll discover:\n\n- Ancient civilizations and lost empires\n- Mysterious historical events\n- Powerful kings, queens, and warriors\n- Forgotten stories from world history\n- Historical facts and untold secrets\n- Fascinating stories that changed the world\n\n🎬 Subscribe to HISTORY UNCOVERED and discover the stories that history books never fully told!\n\nThe past is full of secrets. Let's uncover them together!\n\n#HistoryUncovered #WorldHistory #AncientHistory #HistoricalStories #HistoryFacts",
+    "customUrl": "@historyuncovered_234",
+    "publishedAt": "2026-12-16T13:22:48.070439Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/whF5gQDFlCZW_49HkXY1JbWdwYiT9qxjCjZSG7bfxjOXjZfc9DQ9d2QyHrK-HKfCpFcNuCqzN-0=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/whF5gQDFlCZW_49HkXY1JbWdwYiT9qxjCjZSG7bfxjOXjZfc9DQ9d2QyHrK-HKfCpFcNuCqzN-0=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/whF5gQDFlCZW_49HkXY1JbWdwYiT9qxjCjZSG7bfxjOXjZfc9DQ9d2QyHrK-HKfCpFcNuCqzN-0=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "History Uncovered ",
+     "description": "Welcome to HISTORY UNCOVERED! \n\nHistory is full of mysteries, forgotten stories, powerful empires, and secrets waiting to be discovered!\n\nOn this channel, we bring the past to life through fascinating historical storytelling. From ancient civilizations and legendary kings to mysterious events, forgotten kingdoms, and untold stories, every video takes you on a journey through time.\n\n🔍 What you'll discover:\n\n- Ancient civilizations and lost empires\n- Mysterious historical events\n- Powerful kings, queens, and warriors\n- Forgotten stories from world history\n- Historical facts and untold secrets\n- Fascinating stories that changed the world\n\n🎬 Subscribe to HISTORY UNCOVERED and discover the stories that history books never fully told!\n\nThe past is full of secrets. Let's uncover them together!\n\n#HistoryUncovered #WorldHistory #AncientHistory #HistoricalStories #HistoryFacts"
+    }
+   },
+   "statistics": {
+    "viewCount": "1355",
+    "subscriberCount": "8",
+    "hiddenSubscriberCount": false,
+    "videoCount": "14"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/019_rr",
+     "/m/01k8wb",
+     "/g/120yrv6h"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Tourism"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Ck1hr04G5jsRFxdtP5xmH2e4CB8",
+   "id": "UCvdcHmOPiT9dcFIJ_mVCHxg",
+   "snippet": {
+    "title": "Borderballs",
+    "description": "Borderballs makes countryball Shorts about flags, maps and countries — and every number in them is one we measured ourselves.\n\nHow much of Thailand's flag is Russia's? We draw both flags in the same box and count every cell: 67%. Where do you come out if you dig straight through the Earth? We carry your country's real border to the other side. Every film gets its own set, cast, animation and music, made for that video.\n\nOn this channel:\n• Similar Flags — how much of one flag is another, measured cell by cell\n• Everywhere — where a country's people really are, from official numbers\n• Maps — true size, digging through the Earth, borders then and now\n• You asked — films built from your comments\n• Longer train adventures with the same cast\n\nThe balls, the animation and the measurements are ours. The photos, satellite images and 3D models we build on are licensed and credited in each description.\n\nAsk for your country in the comments.\n\nBusiness enquiries: ballborder96@gmail.com",
+    "customUrl": "@borderballs",
+    "publishedAt": "2025-11-13T13:57:36.791524Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/Zfjst4kBBKCy7K8fZut2HeM4-xn1Nv2EH5GI0eOQE2finK52l7IFCCSIvZEF1Qrfpy-W9pq00_k=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/Zfjst4kBBKCy7K8fZut2HeM4-xn1Nv2EH5GI0eOQE2finK52l7IFCCSIvZEF1Qrfpy-W9pq00_k=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/Zfjst4kBBKCy7K8fZut2HeM4-xn1Nv2EH5GI0eOQE2finK52l7IFCCSIvZEF1Qrfpy-W9pq00_k=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Borderballs",
+     "description": "Borderballs makes countryball Shorts about flags, maps and countries — and every number in them is one we measured ourselves.\n\nHow much of Thailand's flag is Russia's? We draw both flags in the same box and count every cell: 67%. Where do you come out if you dig straight through the Earth? We carry your country's real border to the other side. Every film gets its own set, cast, animation and music, made for that video.\n\nOn this channel:\n• Similar Flags — how much of one flag is another, measured cell by cell\n• Everywhere — where a country's people really are, from official numbers\n• Maps — true size, digging through the Earth, borders then and now\n• You asked — films built from your comments\n• Longer train adventures with the same cast\n\nThe balls, the animation and the measurements are ours. The photos, satellite images and 3D models we build on are licensed and credited in each description.\n\nAsk for your country in the comments.\n\nBusiness enquiries: ballborder96@gmail.com"
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "162341119",
+    "subscriberCount": "102000",
+    "hiddenSubscriberCount": false,
+    "videoCount": "305"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/0bzvm2",
+     "/m/01k8wb",
+     "/m/02vxn",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Video_game_culture",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "lr4ZyMeljSyX5X-7QYS0W4MIc_8",
+   "id": "UCr3ubGSRuL13E9rqSBV9L-A",
+   "snippet": {
+    "title": "HAQVERSE  OFFICIAL ",
+    "description": "Welcome to Haqverse Official Where Truth Comes to Life Have you ever wondered about the untold stories of Prophets, the sacrifices of the Sahaba, and the rise and fall of powerful nations?\nAt Haqverse Official, we bring you the most powerful, emotional, and eye-opening Islamic stories that will strengthen your Imaan and transform your perspective on life\nOn this channel, you will discover: • Stories of Prophets that define patience and faith\n• Inspiring lives of Sahaba\n• Shocking realities of past nations\n• Islamic history that holds deep lessons\n• Powerful reminders from the Quran and Hadith\nEvery video is crafted to touch your heart, awaken your soul, and bring you closer to the truth.\nIf you are seeking real knowledge, strong faith, and meaningful content — you are in the right place.\n\n👉 Subscribe to Haqverse Official 🕋\n👍 Like the channel\n🔔 Turn on notifications for Islamic content\n📢 Share the channel with others\n\n#HaqverseOfficial #IslamicStories #ProphetStories  #IslamicHistory",
+    "customUrl": "@haqverseofficial",
+    "publishedAt": "2026-04-22T17:01:50.165004Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/vh0DbXDlOgPMf7Oo5nOytq3pZWsrG-eQUkgimeYfh0oswyq26vV5sMumJJQ9BvMxTKLoSBZ2uQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/vh0DbXDlOgPMf7Oo5nOytq3pZWsrG-eQUkgimeYfh0oswyq26vV5sMumJJQ9BvMxTKLoSBZ2uQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/vh0DbXDlOgPMf7Oo5nOytq3pZWsrG-eQUkgimeYfh0oswyq26vV5sMumJJQ9BvMxTKLoSBZ2uQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "HAQVERSE  OFFICIAL ",
+     "description": "Welcome to Haqverse Official Where Truth Comes to Life Have you ever wondered about the untold stories of Prophets, the sacrifices of the Sahaba, and the rise and fall of powerful nations?\nAt Haqverse Official, we bring you the most powerful, emotional, and eye-opening Islamic stories that will strengthen your Imaan and transform your perspective on life\nOn this channel, you will discover: • Stories of Prophets that define patience and faith\n• Inspiring lives of Sahaba\n• Shocking realities of past nations\n• Islamic history that holds deep lessons\n• Powerful reminders from the Quran and Hadith\nEvery video is crafted to touch your heart, awaken your soul, and bring you closer to the truth.\nIf you are seeking real knowledge, strong faith, and meaningful content — you are in the right place.\n\n👉 Subscribe to Haqverse Official 🕋\n👍 Like the channel\n🔔 Turn on notifications for Islamic content\n📢 Share the channel with others\n\n#HaqverseOfficial #IslamicStories #ProphetStories  #IslamicHistory"
+    },
+    "country": "PK"
+   },
+   "statistics": {
+    "viewCount": "85314",
+    "subscriberCount": "1460",
+    "hiddenSubscriberCount": false,
+    "videoCount": "74"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/06bvp",
+     "/m/098wr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Religion",
+     "https://en.wikipedia.org/wiki/Society"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "cKvH4npaXq4_7QUVhkAeBQBL1Ig",
+   "id": "UCltVIDX9c3NuoGdveiveLAQ",
+   "snippet": {
+    "title": "Rubicon",
+    "description": "History 101",
+    "customUrl": "@rubicon.26",
+    "publishedAt": "2013-06-24T03:13:27Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/-1ofrQwY6Qj1TLDkCeRPgENHJ1eVhh5snfQAsXGPz_4lE9FzHFYfbCyhGkTUfzOqZAxynqwm=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/-1ofrQwY6Qj1TLDkCeRPgENHJ1eVhh5snfQAsXGPz_4lE9FzHFYfbCyhGkTUfzOqZAxynqwm=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/-1ofrQwY6Qj1TLDkCeRPgENHJ1eVhh5snfQAsXGPz_4lE9FzHFYfbCyhGkTUfzOqZAxynqwm=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Rubicon",
+     "description": "History 101"
+    },
+    "country": "BD"
+   },
+   "statistics": {
+    "viewCount": "1677",
+    "subscriberCount": "7",
+    "hiddenSubscriberCount": false,
+    "videoCount": "28"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/0bzvm2",
+     "/m/01h6rj",
+     "/m/098wr",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Video_game_culture",
+     "https://en.wikipedia.org/wiki/Military",
+     "https://en.wikipedia.org/wiki/Society",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "mw99VJqzPF3oocalGJlQzpj-lAI",
+   "id": "UCuiR9yLmgW84hVRhrmgZoiA",
+   "snippet": {
+    "title": "Zor Zor Stories",
+    "description": "Part cartoon, part documentary: animated stories from history, explained.\n\nZor Zor Stories brings history, mystery, science, animals and psychology to life with 3D animation. Every story opens with one strange question and follows it all the way to the answer.\n\nWhat you'll find here:\n• History documentary: kings, wars, old legends and the people behind them\n• Mystery: stories that are hard to believe\n• Animals and science: how the strange things around us work\n• Psychology: mind tricks and why we do what we do\n\nSubscribe and sit down for the next story.",
+    "customUrl": "@zorzorstories",
+    "publishedAt": "2026-07-02T05:10:56.979394Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/VJ9hy9xS_8eOQNLRSo9WqCEELVmeIcc_XSgWxbM1KtWP7JVPn-fEX3gQ_jgmBz4Y2OJ4H-O3XQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/VJ9hy9xS_8eOQNLRSo9WqCEELVmeIcc_XSgWxbM1KtWP7JVPn-fEX3gQ_jgmBz4Y2OJ4H-O3XQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/VJ9hy9xS_8eOQNLRSo9WqCEELVmeIcc_XSgWxbM1KtWP7JVPn-fEX3gQ_jgmBz4Y2OJ4H-O3XQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Zor Zor Stories",
+     "description": "Part cartoon, part documentary: animated stories from history, explained.\n\nZor Zor Stories brings history, mystery, science, animals and psychology to life with 3D animation. Every story opens with one strange question and follows it all the way to the answer.\n\nWhat you'll find here:\n• History documentary: kings, wars, old legends and the people behind them\n• Mystery: stories that are hard to believe\n• Animals and science: how the strange things around us work\n• Psychology: mind tricks and why we do what we do\n\nSubscribe and sit down for the next story."
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "3562",
+    "subscriberCount": "20",
+    "hiddenSubscriberCount": false,
+    "videoCount": "10"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/06j6l",
+     "/m/02jjt",
+     "/m/064t9",
+     "/m/02vxn",
+     "/m/04rlf"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Rhythm_and_blues",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Pop_music",
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Music"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "H_WN3w3dZEec6ryKK4EZNqrlYfA",
+   "id": "UCuw-Q-BkScrXh06SgMYQM4Q",
+   "snippet": {
+    "title": "Wildly True",
+    "description": "",
+    "customUrl": "@wildlytruefilms",
+    "publishedAt": "2017-05-01T06:46:03Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/FzbNeTh-a5RkyENhfhLX5VXQHJkqMBfUoJDN76617Ii_5hssTNW2DX5_VfzqU3tKXMkAXds84A=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/FzbNeTh-a5RkyENhfhLX5VXQHJkqMBfUoJDN76617Ii_5hssTNW2DX5_VfzqU3tKXMkAXds84A=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/FzbNeTh-a5RkyENhfhLX5VXQHJkqMBfUoJDN76617Ii_5hssTNW2DX5_VfzqU3tKXMkAXds84A=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Wildly True",
+     "description": ""
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "26076",
+    "subscriberCount": "411",
+    "hiddenSubscriberCount": false,
+    "videoCount": "19"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/01h6rj",
+     "/m/02jjt",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Military",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Jzu_wp9Qxx3EHGTYqdKESRWYvIk",
+   "id": "UCt5wSt_et_bO1BtqmBJ7fHg",
+   "snippet": {
+    "title": "Daily Fact Drop",
+    "description": "",
+    "customUrl": "@dailyfactdropusph",
+    "publishedAt": "2026-10-16T21:48:36.672633Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/vdsupeWyOH-5Ys_dm_7CU9bNMSm5jH-srTAeQrSEvchDchMN0fjtd2PMLAXhIUNfFc4mjvIr=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/vdsupeWyOH-5Ys_dm_7CU9bNMSm5jH-srTAeQrSEvchDchMN0fjtd2PMLAXhIUNfFc4mjvIr=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/vdsupeWyOH-5Ys_dm_7CU9bNMSm5jH-srTAeQrSEvchDchMN0fjtd2PMLAXhIUNfFc4mjvIr=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Daily Fact Drop",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "50900",
+    "subscriberCount": "42",
+    "hiddenSubscriberCount": false,
+    "videoCount": "209"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/019_rr",
+     "/g/120yrv6h"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Tourism"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "gQGjHv3zHQ6HDdZOnS7W6mTpIB8",
+   "id": "UCpdRRn6yYUr79CHHNB5SYGw",
+   "snippet": {
+    "title": "Weird to be true",
+    "description": "Welcome to Weird to be true! ☁️\n\nHere you'll find strange, shocking and funny stories that actually happened, told as 2D animated Shorts. They sound made up, but they're real, and each one is weirder than the last.\n\n📅 New stories every week\n😳 Funny, creepy and \"wait, what?!\" moments\n💬 Got a weird story of your own? Send it in and it might be featured in a video\n\nSubscribe and turn on the bell so you don't miss the next one. 🔔",
+    "customUrl": "@weird.to.stories",
+    "publishedAt": "2022-06-04T15:36:36.665136Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/2Bw99bmLgbooSlwsNDYj4Ez0S2a_D0BMGfao1K3zMQQM0tzUAhJNSN8DapjB4CTl6fIzx7p90g=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/2Bw99bmLgbooSlwsNDYj4Ez0S2a_D0BMGfao1K3zMQQM0tzUAhJNSN8DapjB4CTl6fIzx7p90g=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/2Bw99bmLgbooSlwsNDYj4Ez0S2a_D0BMGfao1K3zMQQM0tzUAhJNSN8DapjB4CTl6fIzx7p90g=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Weird to be true",
+     "description": "Welcome to Weird to be true! ☁️\n\nHere you'll find strange, shocking and funny stories that actually happened, told as 2D animated Shorts. They sound made up, but they're real, and each one is weirder than the last.\n\n📅 New stories every week\n😳 Funny, creepy and \"wait, what?!\" moments\n💬 Got a weird story of your own? Send it in and it might be featured in a video\n\nSubscribe and turn on the bell so you don't miss the next one. 🔔"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "18113",
+    "subscriberCount": "79",
+    "hiddenSubscriberCount": false,
+    "videoCount": "11"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/02jjt",
+     "/m/0bzvm2"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Video_game_culture"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "-5twr5s9HQDb3qEK4xiMF0uJqmQ",
+   "id": "UCrAX-X-DTDUd3ui7qiaJd6g",
+   "snippet": {
+    "title": "Abu Ali Stories",
+    "description": "THIS IS MY NEW CHANNEL \n\nAssalamu Alaikum wa Rahmatullah!\n\nYe hai Abu Ali stories — jahan aapko milenge sachche waqiat, jazbaati kahaniyan aur roohani sabaq jo dil se nikal kar dil tak pahunchte hain.\n\nHar video ek nayi ibrat, ek nayi roshni aur ek naya paighaam le kar aata hai.\n\nYahan hum un waqiat par baat karte hain jo insaan ko behtar zindagi jeene, imaan mazboot karne aur Allah Ta’ala ke qareeb aane ka raasta dikhate hain.\n\n🔹 Content: Islamic Waqiat, Real Life Incidents, Emotional Stories, Motivational Messages\n🔹 stories: Abu Ali — Dil se nikalti hui awaaz jo rooh tak jaati hai.\n\nSubscribe kijiye aur har roz ek nayi ibrat ka safar shuru kijiye.\n\nAbu Ali stories — Awaaz jo dil ko chu jaaye.\n\nmy email ID 🪪 \nabualinoor955@gmail.com\nmost welcome 🤗",
+    "customUrl": "@abualistories",
+    "publishedAt": "2025-10-28T15:46:27.52861Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/Kw5KOCXGbQzODT6JRIInWk1UeKuZfEhv605jLv1VxXjpUwjS5xXCdP4nykiO--rjzEbBAgpX=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/Kw5KOCXGbQzODT6JRIInWk1UeKuZfEhv605jLv1VxXjpUwjS5xXCdP4nykiO--rjzEbBAgpX=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/Kw5KOCXGbQzODT6JRIInWk1UeKuZfEhv605jLv1VxXjpUwjS5xXCdP4nykiO--rjzEbBAgpX=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Abu Ali Stories",
+     "description": "THIS IS MY NEW CHANNEL \n\nAssalamu Alaikum wa Rahmatullah!\n\nYe hai Abu Ali stories — jahan aapko milenge sachche waqiat, jazbaati kahaniyan aur roohani sabaq jo dil se nikal kar dil tak pahunchte hain.\n\nHar video ek nayi ibrat, ek nayi roshni aur ek naya paighaam le kar aata hai.\n\nYahan hum un waqiat par baat karte hain jo insaan ko behtar zindagi jeene, imaan mazboot karne aur Allah Ta’ala ke qareeb aane ka raasta dikhate hain.\n\n🔹 Content: Islamic Waqiat, Real Life Incidents, Emotional Stories, Motivational Messages\n🔹 stories: Abu Ali — Dil se nikalti hui awaaz jo rooh tak jaati hai.\n\nSubscribe kijiye aur har roz ek nayi ibrat ka safar shuru kijiye.\n\nAbu Ali stories — Awaaz jo dil ko chu jaaye.\n\nmy email ID 🪪 \nabualinoor955@gmail.com\nmost welcome 🤗"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "279709",
+    "subscriberCount": "4190",
+    "hiddenSubscriberCount": false,
+    "videoCount": "443"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/06bvp",
+     "/m/098wr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Religion",
+     "https://en.wikipedia.org/wiki/Society"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Ut7OG25qbsW83JX4aizj8LOP8PY",
+   "id": "UClt5H1LdRkLrMe0CJe9x92A",
+   "snippet": {
+    "title": "crazy kahani",
+    "description": "🎬 Welcome to My Channel!\n\nA world of creativity, stories, entertainment, and inspiration!\n\nHere, you'll find a variety of original videos, including:\n\n🔥 Motivational videos to inspire and push you forward.\n🎭 Interesting animated stories and creative storytelling.\n😂 Funny and entertaining videos.\n🧠 Mind-blowing stories and unexpected twists.\n🌟 Inspirational stories and meaningful life lessons.\n🚀 Creative short videos that entertain, inspire, and make you think.\n\nEvery video brings something different. From powerful motivation to fun and fascinating stories, there's always something new to watch!\n\n❤️ Subscribe and be part of the journey.\n\nWatch. Enjoy. Get Inspired. Repeat!",
+    "customUrl": "@creative_clipszz",
+    "publishedAt": "2020-09-06T10:20:33.446932Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/IX2YMSSb_xToZMYdPAgC_SAITZ2V1WtM_sLlO8SQ0P0jYTdydjw-9zUBw6uNtovniFDXjbiHoQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/IX2YMSSb_xToZMYdPAgC_SAITZ2V1WtM_sLlO8SQ0P0jYTdydjw-9zUBw6uNtovniFDXjbiHoQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/IX2YMSSb_xToZMYdPAgC_SAITZ2V1WtM_sLlO8SQ0P0jYTdydjw-9zUBw6uNtovniFDXjbiHoQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "crazy kahani",
+     "description": "🎬 Welcome to My Channel!\n\nA world of creativity, stories, entertainment, and inspiration!\n\nHere, you'll find a variety of original videos, including:\n\n🔥 Motivational videos to inspire and push you forward.\n🎭 Interesting animated stories and creative storytelling.\n😂 Funny and entertaining videos.\n🧠 Mind-blowing stories and unexpected twists.\n🌟 Inspirational stories and meaningful life lessons.\n🚀 Creative short videos that entertain, inspire, and make you think.\n\nEvery video brings something different. From powerful motivation to fun and fascinating stories, there's always something new to watch!\n\n❤️ Subscribe and be part of the journey.\n\nWatch. Enjoy. Get Inspired. Repeat!"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "13022",
+    "subscriberCount": "13",
+    "hiddenSubscriberCount": false,
+    "videoCount": "14"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/0bzvm2"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Video_game_culture"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "AycJEldiqtSEzBLXE7BjN9hOqA8",
+   "id": "UCp7uio0NaGIY_ENXDTJM4vg",
+   "snippet": {
+    "title": "CURIO-NOVA",
+    "description": "CURIO-NOVA — Discover Beyond the Known.\n\nWelcome to CURIO-NOVA! Explore the mysteries of space, ancient civilizations, forgotten history, science, technology and unexplained phenomena. Through cinematic storytelling and carefully researched documentaries, we uncover fascinating facts and the stories behind the world's greatest questions.\n\nDiscover:\n• Space, astronomy and the universe\n• Ancient civilizations and history\n• Mysteries and unexplained phenomena\n• Science and extraordinary discoveries\n\nNew discoveries. New perspectives. Endless curiosity.\n\nBienvenue sur CURIO-NOVA !\nExplorez les mystères de l'univers, les civilisations anciennes, les secrets de l'histoire, les découvertes scientifiques et les phénomènes inexpliqués. À travers des documentaires captivants, découvrons ensemble les histoires cachées derrière les grandes questions de notre monde.\n\nAbonnez-vous et découvrez au-delà de l'inconnu !\n\n",
+    "customUrl": "@curionovafiles",
+    "publishedAt": "2016-02-28T14:48:06Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/qIgk9pKJ9rP_jHvVgw0TduXRg-y60koQui0zLjXfgV2jvS2J2wNZepQTM0GdY-B0yocb_vqmxco=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/qIgk9pKJ9rP_jHvVgw0TduXRg-y60koQui0zLjXfgV2jvS2J2wNZepQTM0GdY-B0yocb_vqmxco=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/qIgk9pKJ9rP_jHvVgw0TduXRg-y60koQui0zLjXfgV2jvS2J2wNZepQTM0GdY-B0yocb_vqmxco=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "CURIO-NOVA",
+     "description": "CURIO-NOVA — Discover Beyond the Known.\n\nWelcome to CURIO-NOVA! Explore the mysteries of space, ancient civilizations, forgotten history, science, technology and unexplained phenomena. Through cinematic storytelling and carefully researched documentaries, we uncover fascinating facts and the stories behind the world's greatest questions.\n\nDiscover:\n• Space, astronomy and the universe\n• Ancient civilizations and history\n• Mysteries and unexplained phenomena\n• Science and extraordinary discoveries\n\nNew discoveries. New perspectives. Endless curiosity.\n\nBienvenue sur CURIO-NOVA !\nExplorez les mystères de l'univers, les civilisations anciennes, les secrets de l'histoire, les découvertes scientifiques et les phénomènes inexpliqués. À travers des documentaires captivants, découvrons ensemble les histoires cachées derrière les grandes questions de notre monde.\n\nAbonnez-vous et découvrez au-delà de l'inconnu !\n\n"
+    },
+    "country": "TN"
+   },
+   "statistics": {
+    "viewCount": "200",
+    "subscriberCount": "2",
+    "hiddenSubscriberCount": false,
+    "videoCount": "6"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "E3c4MIhkfOpaDVCIMeerNTiFga4",
+   "id": "UCmlvdku6xrmY678iAPkgcRQ",
+   "snippet": {
+    "title": "FactNova_Official_NP",
+    "description": "Welcome to FactNova! 🚀\n\nExplore the world of amazing facts, mysterious discoveries, science, space, history, and unbelievable truths.\n\nOur mission is to make learning entertaining through fascinating stories and interesting facts.\n\nSubscribe to FactNova and discover something new every day!\n\n**Stay Curious. Keep Exploring.** 🌌",
+    "customUrl": "@factnova_official_np",
+    "publishedAt": "2024-07-07T07:09:56.631961Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/2lP1X0qyPQGI4ygb9Zu6Cqm5umXxcsT6EUJ0IvsetNv6V4tr_hDg6EE5g5OLmjwBMH6q68inKyE=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/2lP1X0qyPQGI4ygb9Zu6Cqm5umXxcsT6EUJ0IvsetNv6V4tr_hDg6EE5g5OLmjwBMH6q68inKyE=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/2lP1X0qyPQGI4ygb9Zu6Cqm5umXxcsT6EUJ0IvsetNv6V4tr_hDg6EE5g5OLmjwBMH6q68inKyE=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "FactNova_Official_NP",
+     "description": "Welcome to FactNova! 🚀\n\nExplore the world of amazing facts, mysterious discoveries, science, space, history, and unbelievable truths.\n\nOur mission is to make learning entertaining through fascinating stories and interesting facts.\n\nSubscribe to FactNova and discover something new every day!\n\n**Stay Curious. Keep Exploring.** 🌌"
+    }
+   },
+   "statistics": {
+    "viewCount": "550",
+    "subscriberCount": "8",
+    "hiddenSubscriberCount": false,
+    "videoCount": "1"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "Z1C23Rt38nMCUasjMivAX8a9dfM",
+   "id": "UCrc6UP-083uz4uslVZs8F2Q",
+   "snippet": {
+    "title": "Pickle Explains",
+    "description": "At Pickle Explains, we bring history to life through entertaining storytelling, fascinating facts, mysterious events, legendary figures, ancient inventions, forgotten civilizations, and stories that shaped our world.\nHistory made interesting.\n\nOur mission is simple: Make history interesting, one story at a time.\n\n🔔 Subscribe and join us as we uncover the past, one pickle at a time!\n\n\n\n\n",
+    "customUrl": "@pickleexplains-r5d",
+    "publishedAt": "2026-12-26T17:56:48.530663Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/yOASV5iHqTTbK-8l3Go5b0okKfbZYL5KQF4pUByaOsVsjCwHtb_MHTmvguFVx8j7P8lj2HxPRg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/yOASV5iHqTTbK-8l3Go5b0okKfbZYL5KQF4pUByaOsVsjCwHtb_MHTmvguFVx8j7P8lj2HxPRg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/yOASV5iHqTTbK-8l3Go5b0okKfbZYL5KQF4pUByaOsVsjCwHtb_MHTmvguFVx8j7P8lj2HxPRg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Pickle Explains",
+     "description": "At Pickle Explains, we bring history to life through entertaining storytelling, fascinating facts, mysterious events, legendary figures, ancient inventions, forgotten civilizations, and stories that shaped our world.\nHistory made interesting.\n\nOur mission is simple: Make history interesting, one story at a time.\n\n🔔 Subscribe and join us as we uncover the past, one pickle at a time!\n\n\n\n\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "1491",
+    "subscriberCount": "4",
+    "hiddenSubscriberCount": false,
+    "videoCount": "2"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "llBcr2TYegyaW2BT_2P8u5tfcAA",
+   "id": "UCtRYyUkUcV45AUtsMXWjneQ",
+   "snippet": {
+    "title": "Slehyder English",
+    "description": "The stories behind the things we all have at home but never stopped to ask about.\n\nWhy is there a nutcracker on the shelf every December? Where did Rudolph come from? Short animated stories, told simply and checked against real sources.\n\nRight now: the origins of Christmas traditions. New videos and Shorts every week.\n\nSubscribe and find out the \"why\" behind everyday things.\n\nEn español: @slehyder\n",
+    "customUrl": "@slehyder_en",
+    "publishedAt": "2026-11-19T17:52:15.52268Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/URbIKtkipRbDU-VQx7_3zfYnN7c7poxYmBOhQtJn5nEvJSmXPbubqw7mWyhfVuxcGly-nJ8w740=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/URbIKtkipRbDU-VQx7_3zfYnN7c7poxYmBOhQtJn5nEvJSmXPbubqw7mWyhfVuxcGly-nJ8w740=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/URbIKtkipRbDU-VQx7_3zfYnN7c7poxYmBOhQtJn5nEvJSmXPbubqw7mWyhfVuxcGly-nJ8w740=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Slehyder English",
+     "description": "The stories behind the things we all have at home but never stopped to ask about.\n\nWhy is there a nutcracker on the shelf every December? Where did Rudolph come from? Short animated stories, told simply and checked against real sources.\n\nRight now: the origins of Christmas traditions. New videos and Shorts every week.\n\nSubscribe and find out the \"why\" behind everyday things.\n\nEn español: @slehyder\n"
+    },
+    "country": "CO"
+   },
+   "statistics": {
+    "viewCount": "7701",
+    "subscriberCount": "3",
+    "hiddenSubscriberCount": false,
+    "videoCount": "93"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/01k8wb",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "CQpHCP2GHZJjPpmET5nDv6kB9jE",
+   "id": "UCrY8brPjH31GuvfUbgAgL8g",
+   "snippet": {
+    "title": "FactVortex 3D",
+    "description": "Welcome to FACTVORTEX 3D ⚡\n\nयहाँ आपको मिलेंगे दुनिया के सबसे अजीब, चौंकाने वाले और interesting facts — cinematic 3D visuals के साथ।\n\n🧠 Human Body Facts\n🌍 Science & World Facts\n🐝 Animal Facts\n🚀 Space Facts\n😱 Weird & Unbelievable Facts\n\nहर Short में एक नया FACT, एक नई कहानी और कुछ ऐसा जो शायद आपने पहले कभी नहीं सुना होगा।\n\nSubscribe करो और रोज़ एक नया FACT discover करो! 🚀\n\n#Facts #3DFacts #HindiFacts #Shorts",
+    "customUrl": "@factvortex55",
+    "publishedAt": "2026-07-21T04:09:52.032509Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/CmkyD3kC19Ivcv45vRtCyqwjkJjf1sgoP2LyUZhTr0vqHMtVtrDItekeIQlCAZd02GPXbNpwtw=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/CmkyD3kC19Ivcv45vRtCyqwjkJjf1sgoP2LyUZhTr0vqHMtVtrDItekeIQlCAZd02GPXbNpwtw=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/CmkyD3kC19Ivcv45vRtCyqwjkJjf1sgoP2LyUZhTr0vqHMtVtrDItekeIQlCAZd02GPXbNpwtw=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "FactVortex 3D",
+     "description": "Welcome to FACTVORTEX 3D ⚡\n\nयहाँ आपको मिलेंगे दुनिया के सबसे अजीब, चौंकाने वाले और interesting facts — cinematic 3D visuals के साथ।\n\n🧠 Human Body Facts\n🌍 Science & World Facts\n🐝 Animal Facts\n🚀 Space Facts\n😱 Weird & Unbelievable Facts\n\nहर Short में एक नया FACT, एक नई कहानी और कुछ ऐसा जो शायद आपने पहले कभी नहीं सुना होगा।\n\nSubscribe करो और रोज़ एक नया FACT discover करो! 🚀\n\n#Facts #3DFacts #HindiFacts #Shorts"
+    }
+   },
+   "statistics": {
+    "viewCount": "46587",
+    "subscriberCount": "41",
+    "hiddenSubscriberCount": false,
+    "videoCount": "17"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "2T1B-IGRwN65EO2WU89yU9zb7Fs",
+   "id": "UCm1E2ZqkS8BrHKcsi6msh3g",
+   "snippet": {
+    "title": "The AI Explainer",
+    "description": "Just Living My Life",
+    "customUrl": "@theaiexplainerreal1",
+    "publishedAt": "2020-10-14T16:29:42.019147Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/uidUx2CrEScKz7sBl6tC1LMztd25ckz2HgF8KXUDYOEuLhc5OOAYNV8L1oHgBV5rMpop_g_16g=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/uidUx2CrEScKz7sBl6tC1LMztd25ckz2HgF8KXUDYOEuLhc5OOAYNV8L1oHgBV5rMpop_g_16g=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/uidUx2CrEScKz7sBl6tC1LMztd25ckz2HgF8KXUDYOEuLhc5OOAYNV8L1oHgBV5rMpop_g_16g=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "The AI Explainer",
+     "description": "Just Living My Life"
+    }
+   },
+   "statistics": {
+    "viewCount": "33301",
+    "subscriberCount": "5840",
+    "hiddenSubscriberCount": false,
+    "videoCount": "35"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/0bzvm2",
+     "/m/02jjt"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Video_game_culture",
+     "https://en.wikipedia.org/wiki/Entertainment"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "frofhf-IPb9z9fic4NFgas3B4KE",
+   "id": "UCsy3xrx5bv6XMYIforzZZvg",
+   "snippet": {
+    "title": "HistoryAndBeyond",
+    "description": "History isn't just dates in a textbook—it's the story of how we got here, and a clue to where we’re going next.\n\nWelcome to HistoryAndBeyond, your portal to the forgotten chapters of the ancient world, the pivotal moments that shaped civilization, and the frontiers of space, science, and the future. From the rise and fall of ancient empires to the mysteries of the cosmos, we connect the dots between our past and the possibilities beyond.\n",
+    "customUrl": "@historyandbeyond-t9p",
+    "publishedAt": "2023-06-09T10:10:29.104715Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/lrurCDa_8OWThAivtXyNidLDAygTRnxLOKZ6ImBhbJ6gAzd_-JZNuy9qu0YBBT9B_50ryt2ztg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/lrurCDa_8OWThAivtXyNidLDAygTRnxLOKZ6ImBhbJ6gAzd_-JZNuy9qu0YBBT9B_50ryt2ztg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/lrurCDa_8OWThAivtXyNidLDAygTRnxLOKZ6ImBhbJ6gAzd_-JZNuy9qu0YBBT9B_50ryt2ztg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "HistoryAndBeyond",
+     "description": "History isn't just dates in a textbook—it's the story of how we got here, and a clue to where we’re going next.\n\nWelcome to HistoryAndBeyond, your portal to the forgotten chapters of the ancient world, the pivotal moments that shaped civilization, and the frontiers of space, science, and the future. From the rise and fall of ancient empires to the mysteries of the cosmos, we connect the dots between our past and the possibilities beyond.\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "9574",
+    "subscriberCount": "10",
+    "hiddenSubscriberCount": false,
+    "videoCount": "16"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02vxn",
+     "/m/02jjt",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "5RRjY9lwL-2QLf6UlfAfSDFNMaA",
+   "id": "UCpyEGpWsj7I6bGC_9MQFScA",
+   "snippet": {
+    "title": "Será Possível?",
+    "description": "algumas animações legais 👍🏻😄",
+    "customUrl": "@serapossivelbr",
+    "publishedAt": "2026-12-01T18:11:01.814038Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/dER-V7de6UVAYph5ge2Bf1jBoKiiEO5u0TuvRqPSjXehEtgDThD_rBWJ7HkyJ3maBUeMCde3_w=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/dER-V7de6UVAYph5ge2Bf1jBoKiiEO5u0TuvRqPSjXehEtgDThD_rBWJ7HkyJ3maBUeMCde3_w=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/dER-V7de6UVAYph5ge2Bf1jBoKiiEO5u0TuvRqPSjXehEtgDThD_rBWJ7HkyJ3maBUeMCde3_w=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Será Possível?",
+     "description": "algumas animações legais 👍🏻😄"
+    },
+    "country": "BR"
+   },
+   "statistics": {
+    "viewCount": "1581464",
+    "subscriberCount": "1410",
+    "hiddenSubscriberCount": false,
+    "videoCount": "18"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "oB-w8Xfneu7ZMfwRSnY01MzEh_w",
+   "id": "UCsfOEsGd2ln1rMSy7wf3YyA",
+   "snippet": {
+    "title": "Fervalabs",
+    "description": "Stories that sound fictional, but are 100% real.\n\nFrom unbelievable experiences to untold mysteries, discover the stories that deserve to be heard.",
+    "customUrl": "@fervalabs_26",
+    "publishedAt": "2026-12-25T16:09:21.917124Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/TlzUiZAVnFjJWzz2H4vOv0IMDw75X6B7r9AhEk1nxwULr2Zsdyfdao1GkyfYQWvyr7msANvF=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/TlzUiZAVnFjJWzz2H4vOv0IMDw75X6B7r9AhEk1nxwULr2Zsdyfdao1GkyfYQWvyr7msANvF=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/TlzUiZAVnFjJWzz2H4vOv0IMDw75X6B7r9AhEk1nxwULr2Zsdyfdao1GkyfYQWvyr7msANvF=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Fervalabs",
+     "description": "Stories that sound fictional, but are 100% real.\n\nFrom unbelievable experiences to untold mysteries, discover the stories that deserve to be heard."
+    }
+   },
+   "statistics": {
+    "viewCount": "2187",
+    "subscriberCount": "2",
+    "hiddenSubscriberCount": false,
+    "videoCount": "4"
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "tsfA11jVD718tvchUQNBlpjp0aI",
+   "id": "UCqkxtI71El1P5F_ZIy_-_eA",
+   "snippet": {
+    "title": "Elephant facts",
+    "description": "",
+    "customUrl": "@elephantfacts-n5i",
+    "publishedAt": "2025-11-21T12:14:36.344353Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/tuXcDQoju1N5El7kQ6qiVIbv3tHAweD7lr_bDh0tro4zAGq48o7a4hEv78AiMObAAEcDohIOAFQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/tuXcDQoju1N5El7kQ6qiVIbv3tHAweD7lr_bDh0tro4zAGq48o7a4hEv78AiMObAAEcDohIOAFQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/tuXcDQoju1N5El7kQ6qiVIbv3tHAweD7lr_bDh0tro4zAGq48o7a4hEv78AiMObAAEcDohIOAFQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Elephant facts",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "45393",
+    "subscriberCount": "98",
+    "hiddenSubscriberCount": false,
+    "videoCount": "91"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "LiLcyjr9JR7ZAPzzeQqbGlH3aw0",
+   "id": "UCrJeh0_7SF7TTJZ0vWG98FA",
+   "snippet": {
+    "title": "Altas Unhinged",
+    "description": "The world is stranger than your geography teacher told you.\n\nAtlas unhinged tells the craziest true stories from the map\n\nNew Shorts every day. Every story is real.\n\nFollow for more borders that make no sense.\n",
+    "customUrl": "@altasunhinged",
+    "publishedAt": "2026-11-15T13:34:07.200565Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/31TOGvBxw18yvjyCf02nfyEfwBFo4GfbP9jrslMEhMVN8DhPc-VYYhQIU9EyXh9iMQsopcOKjYE=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/31TOGvBxw18yvjyCf02nfyEfwBFo4GfbP9jrslMEhMVN8DhPc-VYYhQIU9EyXh9iMQsopcOKjYE=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/31TOGvBxw18yvjyCf02nfyEfwBFo4GfbP9jrslMEhMVN8DhPc-VYYhQIU9EyXh9iMQsopcOKjYE=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Altas Unhinged",
+     "description": "The world is stranger than your geography teacher told you.\n\nAtlas unhinged tells the craziest true stories from the map\n\nNew Shorts every day. Every story is real.\n\nFollow for more borders that make no sense.\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "49218",
+    "subscriberCount": "115",
+    "hiddenSubscriberCount": false,
+    "videoCount": "31"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "fGQYghkv6H6lm_7L9MxSyTjlcvs",
+   "id": "UCs1f8eRfefAm-H0QGkfHScg",
+   "snippet": {
+    "title": "EraVerse",
+    "description": "EraVerse — How we lived. How we might live.\n\nEvery era was once somebody’s ordinary day. But what if you were there?\n\nEraVerse takes you on a cinematic journey through history, alternate realities, and possible futures. Experience the world through the eyes of those who lived before us and imagine the lives of those who may come after.\n\nDiscover how ordinary people survived extraordinary times, how civilizations rose and fell, and how a single decision could have changed everything.\n\nFrom the distant past to the far future, from everyday life in forgotten civilizations to humanity’s first steps on other worlds — every episode opens a door to another time.\n\nThrough historical research, cinematic recreations, and immersive storytelling, we bring these worlds to life.\n\nThe past happened. The future is unwritten. What if you were there?\n\nSubscribe and step inside EraVerse.\n",
+    "customUrl": "@insideeraverse",
+    "publishedAt": "2024-02-06T11:44:17.032651Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/H9bsU2IrPQcz_SEk8CL0OoQqcV_yRsNS43A9CNwqRUQFWvEG0bjyxGU_O2h-ZcwkjuG5rKDTvA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/H9bsU2IrPQcz_SEk8CL0OoQqcV_yRsNS43A9CNwqRUQFWvEG0bjyxGU_O2h-ZcwkjuG5rKDTvA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/H9bsU2IrPQcz_SEk8CL0OoQqcV_yRsNS43A9CNwqRUQFWvEG0bjyxGU_O2h-ZcwkjuG5rKDTvA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "EraVerse",
+     "description": "EraVerse — How we lived. How we might live.\n\nEvery era was once somebody’s ordinary day. But what if you were there?\n\nEraVerse takes you on a cinematic journey through history, alternate realities, and possible futures. Experience the world through the eyes of those who lived before us and imagine the lives of those who may come after.\n\nDiscover how ordinary people survived extraordinary times, how civilizations rose and fell, and how a single decision could have changed everything.\n\nFrom the distant past to the far future, from everyday life in forgotten civilizations to humanity’s first steps on other worlds — every episode opens a door to another time.\n\nThrough historical research, cinematic recreations, and immersive storytelling, we bring these worlds to life.\n\nThe past happened. The future is unwritten. What if you were there?\n\nSubscribe and step inside EraVerse.\n"
+    },
+    "country": "GE"
+   },
+   "statistics": {
+    "viewCount": "1215",
+    "subscriberCount": "6",
+    "hiddenSubscriberCount": false,
+    "videoCount": "5"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "01lusxrSb-G4SCq4vqwdc-itc9k",
+   "id": "UCoG05d439NORREpQmEzwQEw",
+   "snippet": {
+    "title": "Rise With Aref",
+    "description": "“Daily motivation and mindset videos.”",
+    "customUrl": "@arefayneteshale",
+    "publishedAt": "2026-04-26T13:04:48.385369Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/pjQWKVTiabjwrzgGHAV1j9YmxYdD-bbEwVdtlQsORLAvimeqUVTqEStVHgv2MmjLhtYNJoc-ug=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/pjQWKVTiabjwrzgGHAV1j9YmxYdD-bbEwVdtlQsORLAvimeqUVTqEStVHgv2MmjLhtYNJoc-ug=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/pjQWKVTiabjwrzgGHAV1j9YmxYdD-bbEwVdtlQsORLAvimeqUVTqEStVHgv2MmjLhtYNJoc-ug=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Rise With Aref",
+     "description": "“Daily motivation and mindset videos.”"
+    },
+    "country": "GB"
+   },
+   "statistics": {
+    "viewCount": "96596",
+    "subscriberCount": "815",
+    "hiddenSubscriberCount": false,
+    "videoCount": "147"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb",
+     "/m/06bvp",
+     "/m/098wr",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Religion",
+     "https://en.wikipedia.org/wiki/Society",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "QjpOezMO_rvCxREXFHh_CHcjkg4",
+   "id": "UCtFDRiaZqthYWvGgI1mHxqw",
+   "snippet": {
+    "title": "LogicLab",
+    "description": "MY CHANNELS, DANCES, EDUCATION, TECHNOLOGIES, VIDEOS, MUSIC, COOKING, RIDDLES, COMEDY VIDEOS, ",
+    "customUrl": "@logiclab9478",
+    "publishedAt": "2021-02-27T14:58:37.836154Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/-uJiEmVmZX9Vkp3waHNdGviFHfkGGYY1tiiRuHivJ5ihlB5FcCRU2EbrYA5LxZNd2gOHu_3-gQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/-uJiEmVmZX9Vkp3waHNdGviFHfkGGYY1tiiRuHivJ5ihlB5FcCRU2EbrYA5LxZNd2gOHu_3-gQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/-uJiEmVmZX9Vkp3waHNdGviFHfkGGYY1tiiRuHivJ5ihlB5FcCRU2EbrYA5LxZNd2gOHu_3-gQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "LogicLab",
+     "description": "MY CHANNELS, DANCES, EDUCATION, TECHNOLOGIES, VIDEOS, MUSIC, COOKING, RIDDLES, COMEDY VIDEOS, "
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "578706",
+    "subscriberCount": "777",
+    "hiddenSubscriberCount": false,
+    "videoCount": "1054"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/05qjc",
+     "/m/028sqc",
+     "/m/019_rr",
+     "/m/04rlf"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Performing_arts",
+     "https://en.wikipedia.org/wiki/Music_of_Asia",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Music"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "tbUfvfpzq5dp3Xj8Bf8q4VMNSEs",
+   "id": "UCnweQ4EhfgfLpH2lNG8zNpg",
+   "snippet": {
+    "title": "DriveIsOn",
+    "description": "India's Smartest Car Channel – No Hype, Just Facts.\n\nFrom hidden automotive secrets and engineering marvels to car psychology, SUV culture, and surprising comparisons — we uncover the stories behind the world's most talked-about cars.\n\nWhether it's Scorpio, Thar, BMW, Ferrari, or everyday hatchbacks, there's always more than what meets the eye.\n\nNew Shorts uploaded regularly. Subscribe and join the ride.",
+    "customUrl": "@driveison",
+    "publishedAt": "2025-06-26T15:09:26.647421Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/ri5XyjKPzSBn0VrLJFoH-ewExEqGzbMWLdqE8Z3bSZkR9xM1m10_RmcQ2rIAroeXqgXtyAtt=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/ri5XyjKPzSBn0VrLJFoH-ewExEqGzbMWLdqE8Z3bSZkR9xM1m10_RmcQ2rIAroeXqgXtyAtt=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/ri5XyjKPzSBn0VrLJFoH-ewExEqGzbMWLdqE8Z3bSZkR9xM1m10_RmcQ2rIAroeXqgXtyAtt=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "DriveIsOn",
+     "description": "India's Smartest Car Channel – No Hype, Just Facts.\n\nFrom hidden automotive secrets and engineering marvels to car psychology, SUV culture, and surprising comparisons — we uncover the stories behind the world's most talked-about cars.\n\nWhether it's Scorpio, Thar, BMW, Ferrari, or everyday hatchbacks, there's always more than what meets the eye.\n\nNew Shorts uploaded regularly. Subscribe and join the ride."
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "995338",
+    "subscriberCount": "845",
+    "hiddenSubscriberCount": false,
+    "videoCount": "299"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/07c1v",
+     "/m/07yv9",
+     "/m/019_rr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Technology",
+     "https://en.wikipedia.org/wiki/Vehicle",
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "6izNP3Jxrwa6i3chE_fLHm4wV8Q",
+   "id": "UCvOGohfAdFZ00kf_LSj7u5Q",
+   "snippet": {
+    "title": "Kalpa",
+    "description": "A Kalpa is one day of Brahma: 4.32 billion years. Every story here has outlived empires.\n\nKALPA brings the great stories of India to the world, told the way the old texts actually tell them. The Ramayana, the Mahabharata, the Puranas and the Bhagavad Gita. Not as you saw them on TV, but as Valmiki, Vyasa and the ancient sages wrote them.\n\nGods who broke their own rules. Demons who were scholars. Warriors who chose duty over life. Every video is one story, beautifully animated, with the real verses, a few surprising Sanskrit words, and a lesson you can carry into your own life.\n\nNew story everyday.\nAncient Stories. Eternal Truths.\n",
+    "customUrl": "@kalpa-explained",
+    "publishedAt": "2026-11-24T11:44:01.852875Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/EqqD6zjC8lNJNkHw8q9GbGu-1-bi86yoXHbwjPM0RbyRsSFlqoS0l1TRydnhlq2sdziSfVk9Zw=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/EqqD6zjC8lNJNkHw8q9GbGu-1-bi86yoXHbwjPM0RbyRsSFlqoS0l1TRydnhlq2sdziSfVk9Zw=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/EqqD6zjC8lNJNkHw8q9GbGu-1-bi86yoXHbwjPM0RbyRsSFlqoS0l1TRydnhlq2sdziSfVk9Zw=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Kalpa",
+     "description": "A Kalpa is one day of Brahma: 4.32 billion years. Every story here has outlived empires.\n\nKALPA brings the great stories of India to the world, told the way the old texts actually tell them. The Ramayana, the Mahabharata, the Puranas and the Bhagavad Gita. Not as you saw them on TV, but as Valmiki, Vyasa and the ancient sages wrote them.\n\nGods who broke their own rules. Demons who were scholars. Warriors who chose duty over life. Every video is one story, beautifully animated, with the real verses, a few surprising Sanskrit words, and a lesson you can carry into your own life.\n\nNew story everyday.\nAncient Stories. Eternal Truths.\n"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "247850",
+    "subscriberCount": "356",
+    "hiddenSubscriberCount": false,
+    "videoCount": "37"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/06bvp",
+     "/m/01k8wb",
+     "/m/098wr"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Religion",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Society"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "tgv5kY5jy7uTlZGsCt7PXR_WdsA",
+   "id": "UCr6I58l6irtCjRI4cf5gaDw",
+   "snippet": {
+    "title": "Secret Everyday Life",
+    "description": "Secret Everyday Life shows the hidden tricks inside ordinary things: how they work, who came up with them, and the clever twist you never noticed. Short animated explainers about the stuff you use every day.",
+    "customUrl": "@secreteverydaylife",
+    "publishedAt": "2026-12-13T17:31:02.148212Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/gXVJp3gieRljuZl4IIwffSVeREThqC0_3s06aey8pNZvYh6wp-CRFCfPdB4Yn02afQEVo9JiuQ=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/gXVJp3gieRljuZl4IIwffSVeREThqC0_3s06aey8pNZvYh6wp-CRFCfPdB4Yn02afQEVo9JiuQ=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/gXVJp3gieRljuZl4IIwffSVeREThqC0_3s06aey8pNZvYh6wp-CRFCfPdB4Yn02afQEVo9JiuQ=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Secret Everyday Life",
+     "description": "Secret Everyday Life shows the hidden tricks inside ordinary things: how they work, who came up with them, and the clever twist you never noticed. Short animated explainers about the stuff you use every day."
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "8039",
+    "subscriberCount": "16",
+    "hiddenSubscriberCount": false,
+    "videoCount": "27"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/019_rr",
+     "/m/02jjt",
+     "/m/07c1v"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Technology"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "ozk6Q62f8kArE1q_KBYLyI5R_As",
+   "id": "UCqPMYP3EK7wKYp__bVCxYUQ",
+   "snippet": {
+    "title": "Viralranx ",
+    "description": "",
+    "customUrl": "@viralranx67",
+    "publishedAt": "2020-10-09T23:03:37.193624Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/3JzC4DdVgVpnByYlQe7Pfs898i3QgVF2cuMzvKpqQdX6JUZOaDmqP1LS49nCo770Zx1SCwc-Ew=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/3JzC4DdVgVpnByYlQe7Pfs898i3QgVF2cuMzvKpqQdX6JUZOaDmqP1LS49nCo770Zx1SCwc-Ew=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/3JzC4DdVgVpnByYlQe7Pfs898i3QgVF2cuMzvKpqQdX6JUZOaDmqP1LS49nCo770Zx1SCwc-Ew=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Viralranx ",
+     "description": ""
+    }
+   },
+   "statistics": {
+    "viewCount": "680213",
+    "subscriberCount": "472",
+    "hiddenSubscriberCount": false,
+    "videoCount": "9"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/0bzvm2"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Video_game_culture"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "ceD4J3B2P0UuPU_imcNtGXVles0",
+   "id": "UCwMWlbRL6JNUjEQDRPdxcRg",
+   "snippet": {
+    "title": "MYSTORIQ FACTS",
+    "description": "Welcome to MYSTORIQ 🔍\n\nExplore the world of dark facts, unsolved mysteries, hidden secrets, creepy stories and shocking truths.\n\nDiscover the unknown. Question everything.\n\n🔔 Subscribe & Explore The Unknown!\n\nMYSTORIQ – Beyond The Mystery.\n",
+    "customUrl": "@mystoriq-facrs",
+    "publishedAt": "2026-12-08T20:14:18.873067Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/ahypt9fM8Xv4UrL5SVamd6LfALtFVj8G7aCh7oNT0hO8MuaxDdYs2O99JVKPFVa_H7juTRgS9NE=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/ahypt9fM8Xv4UrL5SVamd6LfALtFVj8G7aCh7oNT0hO8MuaxDdYs2O99JVKPFVa_H7juTRgS9NE=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/ahypt9fM8Xv4UrL5SVamd6LfALtFVj8G7aCh7oNT0hO8MuaxDdYs2O99JVKPFVa_H7juTRgS9NE=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "MYSTORIQ FACTS",
+     "description": "Welcome to MYSTORIQ 🔍\n\nExplore the world of dark facts, unsolved mysteries, hidden secrets, creepy stories and shocking truths.\n\nDiscover the unknown. Question everything.\n\n🔔 Subscribe & Explore The Unknown!\n\nMYSTORIQ – Beyond The Mystery.\n"
+    },
+    "country": "IN"
+   },
+   "statistics": {
+    "viewCount": "522288",
+    "subscriberCount": "438",
+    "hiddenSubscriberCount": false,
+    "videoCount": "40"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "VbGtGC7GS1WhZT_v3-7a-QxJn7E",
+   "id": "UCsTHR8k7Lp0xjkhDvg7KNuA",
+   "snippet": {
+    "title": "Lives Worth Telling",
+    "description": "True stories of ordinary people. One life, three minutes.\n\nEvery video retells one real story from a documentary film: a repair woman, a park ranger, an explorer, a child who would not give up. No actors, no invented scenes. Just a life worth telling.\n\nNew stories every day.\n\nMỗi video là một chuyện có thật về một con người bình thường, kể lại trong ba phút từ những bộ phim tài liệu.\n",
+    "customUrl": "@livesworthtellingstories",
+    "publishedAt": "2026-10-29T19:48:48.295445Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/_YPLB-TbansrGgSFCwVArzL-Yc9ruqhDYlfHW3rhdqdQA3c5PkLSpe_4P9oOEJ1mUhxufiJi0dE=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/_YPLB-TbansrGgSFCwVArzL-Yc9ruqhDYlfHW3rhdqdQA3c5PkLSpe_4P9oOEJ1mUhxufiJi0dE=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/_YPLB-TbansrGgSFCwVArzL-Yc9ruqhDYlfHW3rhdqdQA3c5PkLSpe_4P9oOEJ1mUhxufiJi0dE=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Lives Worth Telling",
+     "description": "True stories of ordinary people. One life, three minutes.\n\nEvery video retells one real story from a documentary film: a repair woman, a park ranger, an explorer, a child who would not give up. No actors, no invented scenes. Just a life worth telling.\n\nNew stories every day.\n\nMỗi video là một chuyện có thật về một con người bình thường, kể lại trong ba phút từ những bộ phim tài liệu.\n"
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "99578",
+    "subscriberCount": "204",
+    "hiddenSubscriberCount": false,
+    "videoCount": "7"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "a_BiEBOZX0Oi4u-1EWTejDvgwvI",
+   "id": "UCmms8n8I6-wVkikvUTyrvAg",
+   "snippet": {
+    "title": "Lord of War",
+    "description": "Lord of War breaks down the wars, borders, and pivotal decisions that made the world what it is today—all told through original maps and 2D animation.\n\nEvery historical event has more than one side, and the version you know often depends on where you stand. Every episode is researched from established historical records, while leaving room for different perspectives.\n\nSpot a detail you see differently? Share it in the comments—just keep the debate respectful.\n\nAll stories, scripts, and animations are independently created...\n",
+    "customUrl": "@lordofwar___007",
+    "publishedAt": "2013-11-20T04:03:50Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/UXbQRAlr6DBVzSDNbN0lXZyw0v3XX3NtYsI592uiFT08fdeGxQSJb8zJOUAa4rn49AwpxCAY=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/UXbQRAlr6DBVzSDNbN0lXZyw0v3XX3NtYsI592uiFT08fdeGxQSJb8zJOUAa4rn49AwpxCAY=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/UXbQRAlr6DBVzSDNbN0lXZyw0v3XX3NtYsI592uiFT08fdeGxQSJb8zJOUAa4rn49AwpxCAY=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Lord of War",
+     "description": "Lord of War breaks down the wars, borders, and pivotal decisions that made the world what it is today—all told through original maps and 2D animation.\n\nEvery historical event has more than one side, and the version you know often depends on where you stand. Every episode is researched from established historical records, while leaving room for different perspectives.\n\nSpot a detail you see differently? Share it in the comments—just keep the debate respectful.\n\nAll stories, scripts, and animations are independently created...\n"
+    },
+    "country": "HK"
+   },
+   "statistics": {
+    "viewCount": "15810",
+    "subscriberCount": "25",
+    "hiddenSubscriberCount": false,
+    "videoCount": "14"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/01h6rj",
+     "/m/098wr",
+     "/m/01k8wb",
+     "/m/02vxn",
+     "/m/05qt0"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Military",
+     "https://en.wikipedia.org/wiki/Society",
+     "https://en.wikipedia.org/wiki/Knowledge",
+     "https://en.wikipedia.org/wiki/Film",
+     "https://en.wikipedia.org/wiki/Politics"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "5Q4UFF3gxfXsckR7B9L87BLRnvs",
+   "id": "UCte4wCDksn6ALldqaCd63mQ",
+   "snippet": {
+    "title": "Told by Fireflies",
+    "description": "Every story here is real. And every one is told in tiny lights.\n\nTold by Fireflies brings you true stories about space, the ocean, brave people, and animals you won't forget. Some will make you smile. Some might make you cry a little.\n\n✨ New stories every day\n📚 True stories, and if nobody knows for sure, we say so\n💬 Every story ends with a question. We read your answers.\n\nSubscribe, turn off the lights, and listen.\n",
+    "customUrl": "@toldbyfireflies",
+    "publishedAt": "2023-10-25T06:19:41.148425Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/_51Y-wgwookE7c83m_cIaPzx5cAEDQ4_Zj8P2AoqfpTlYoZOCuD3pIJ1K13xl5XtxI7qwhroGg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/_51Y-wgwookE7c83m_cIaPzx5cAEDQ4_Zj8P2AoqfpTlYoZOCuD3pIJ1K13xl5XtxI7qwhroGg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/_51Y-wgwookE7c83m_cIaPzx5cAEDQ4_Zj8P2AoqfpTlYoZOCuD3pIJ1K13xl5XtxI7qwhroGg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "Told by Fireflies",
+     "description": "Every story here is real. And every one is told in tiny lights.\n\nTold by Fireflies brings you true stories about space, the ocean, brave people, and animals you won't forget. Some will make you smile. Some might make you cry a little.\n\n✨ New stories every day\n📚 True stories, and if nobody knows for sure, we say so\n💬 Every story ends with a question. We read your answers.\n\nSubscribe, turn off the lights, and listen.\n"
+    },
+    "country": "US"
+   },
+   "statistics": {
+    "viewCount": "956601",
+    "subscriberCount": "5960",
+    "hiddenSubscriberCount": false,
+    "videoCount": "8"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "IbwfL7U_qzO17uF_JkMFpPtl8DE",
+   "id": "UCr34LtyS6qXzk6i7SC9E2Bw",
+   "snippet": {
+    "title": "ButWhyTales",
+    "description": "Ever wondered why everyday things work the way they do, why AI makes things up, or how weird science actually happens?\n\nWelcome to ButWhyTales — bite-sized animated explainers and deep-dive stories that turn complex tech, psychology, history, and \"wait, what?!\" questions into simple, fast-paced answers. No fluff, no boring lectures—just the real story behind the why.\n\nNew Shorts every day + full compilations! Subscribe so you never miss the next rabbit hole. 🧠✨\n",
+    "customUrl": "@butwhytales",
+    "publishedAt": "2015-02-28T07:39:11Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/ps0-yJRJ8Y44OsFxhxSTfMD_nun_G8VC_39QPQouUWhUzriFDophmRYj-z_AL_ciSDDpZYFoZg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/ps0-yJRJ8Y44OsFxhxSTfMD_nun_G8VC_39QPQouUWhUzriFDophmRYj-z_AL_ciSDDpZYFoZg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/ps0-yJRJ8Y44OsFxhxSTfMD_nun_G8VC_39QPQouUWhUzriFDophmRYj-z_AL_ciSDDpZYFoZg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "ButWhyTales",
+     "description": "Ever wondered why everyday things work the way they do, why AI makes things up, or how weird science actually happens?\n\nWelcome to ButWhyTales — bite-sized animated explainers and deep-dive stories that turn complex tech, psychology, history, and \"wait, what?!\" questions into simple, fast-paced answers. No fluff, no boring lectures—just the real story behind the why.\n\nNew Shorts every day + full compilations! Subscribe so you never miss the next rabbit hole. 🧠✨\n"
+    }
+   },
+   "statistics": {
+    "viewCount": "12733",
+    "subscriberCount": "37",
+    "hiddenSubscriberCount": false,
+    "videoCount": "16"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/019_rr",
+     "/m/02jjt",
+     "/m/01k8wb"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Lifestyle_(sociology)",
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Knowledge"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "cIQvrtoCLNIvJ_IQN4vzEhXjGZI",
+   "id": "UCqN6uiQFQraUZz7Y_XyztvQ",
+   "snippet": {
+    "title": "rüzgar.mapcountries",
+    "description": "Mister bastır beni gör",
+    "customUrl": "@ruzgar.mapcountries",
+    "publishedAt": "2026-11-21T13:29:12.372896Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/oIL3n_f48YQbDJolnAKy7XJwNfmKMipNpsKKghcTm-wdaLuoVYrViAtF4ieXI0dFcrHylKwPDcg=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/oIL3n_f48YQbDJolnAKy7XJwNfmKMipNpsKKghcTm-wdaLuoVYrViAtF4ieXI0dFcrHylKwPDcg=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/oIL3n_f48YQbDJolnAKy7XJwNfmKMipNpsKKghcTm-wdaLuoVYrViAtF4ieXI0dFcrHylKwPDcg=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "rüzgar.mapcountries",
+     "description": "Mister bastır beni gör"
+    }
+   },
+   "statistics": {
+    "viewCount": "18891",
+    "subscriberCount": "23",
+    "hiddenSubscriberCount": false,
+    "videoCount": "10"
+   },
+   "topicDetails": {
+    "topicIds": [
+     "/m/02jjt",
+     "/m/02vxn"
+    ],
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "kind": "youtube#channel",
+   "etag": "8EeV4Hm79ooOFLwDlD3OBQpfxMk",
+   "id": "UCmu_ua5UnIATCdAwROCzXKw",
+   "snippet": {
+    "title": "History Unfolded ",
+    "description": "Welcome to History Unfolded!\n\nDiscover the amazing world of history with us.\n\nExplore ancient civilizations, lost cities, historical mysteries, famous monuments, and fascinating stories from the past.\n\nWe share interesting facts and informative videos to help you learn more about the history of our world.\n\nJoin us on a journey through time.\n\nExplore • Learn • Discover\n\nSubscribe to History Unfolded for more fascinating historical stories!\n\n#HistoryUnfolded #History #AncientHistory #HistoryFacts #HistoryShorts",
+    "customUrl": "@historyunfolded-d8r9n",
+    "publishedAt": "2026-12-26T09:56:18.926758Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/3P9Qb-JlvXL5Wo1J9Jyb9CdnsUmvF50iGJA7bKNbN6N2eEiX29_6mJ9_sUhGGDqWYXQzaFencA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/3P9Qb-JlvXL5Wo1J9Jyb9CdnsUmvF50iGJA7bKNbN6N2eEiX29_6mJ9_sUhGGDqWYXQzaFencA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/3P9Qb-JlvXL5Wo1J9Jyb9CdnsUmvF50iGJA7bKNbN6N2eEiX29_6mJ9_sUhGGDqWYXQzaFencA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "History Unfolded ",
+     "description": "Welcome to History Unfolded!\n\nDiscover the amazing world of history with us.\n\nExplore ancient civilizations, lost cities, historical mysteries, famous monuments, and fascinating stories from the past.\n\nWe share interesting facts and informative videos to help you learn more about the history of our world.\n\nJoin us on a journey through time.\n\nExplore • Learn • Discover\n\nSubscribe to History Unfolded for more fascinating historical stories!\n\n#HistoryUnfolded #History #AncientHistory #HistoryFacts #HistoryShorts"
+    },
+    "country": "PK"
+   },
+   "statistics": {
+    "viewCount": "710",
+    "subscriberCount": "2",
+    "hiddenSubscriberCount": false,
+    "videoCount": "3"
+   }
+  }
+ ]
+}

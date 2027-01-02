@@ -1,0 +1,2058 @@
+{
+ "t": "2026-12-29T16:36:31.323Z",
+ "ask": {
+  "name": "rellz-comments-1",
+  "what": "commentThreads",
+  "params": {
+   "part": "snippet",
+   "videoId": "J7AQB3W_VWY",
+   "order": "relevance",
+   "maxResults": 60,
+   "textFormat": "plainText"
+  }
+ },
+ "total": 60,
+ "items": [
+  {
+   "kind": "youtube#commentThread",
+   "etag": "a1rzvX4FG7LfkbszYVjHZmIDlaA",
+   "id": "Ugx3eOBGDFxGa5z8IER4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "0FMqkCmt5zLwgVBO-vZoU4Jii94",
+     "id": "Ugx3eOBGDFxGa5z8IER4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Alternate ending:\n\nThe sultan: Alright, Guards! Toss him into crocodile Pit",
+      "textOriginal": "Alternate ending:\n\nThe sultan: Alright, Guards! Toss him into crocodile Pit",
+      "authorDisplayName": "@inuwillton3670",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_laQvsvQdFAW5ofrr5nbiveHKMs8XM9lRnJfsbP_tE5KAFJqoycYorzxUiJc8MUBWvDZA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@inuwillton3670",
+      "authorChannelId": {
+       "value": "UC7euZR5U1n21V5zUT4uZiHA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1501,
+      "publishedAt": "2026-11-21T00:46:26Z",
+      "updatedAt": "2026-11-21T00:46:26Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 35,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "3AcJHCaFy_icvuQRuMSe0nu7VWw",
+   "id": "UgwDXvax4fmK4SXJ45p4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "i2T8g8SsirMIFmUVlfruQCcRelY",
+     "id": "UgwDXvax4fmK4SXJ45p4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I hate jealousy and lies.",
+      "textOriginal": "I hate jealousy and lies.",
+      "authorDisplayName": "@Islamfirst11",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k_YYK3DguaTmEf0OS9ni-p8B3OjUgYPwUVGcv44bnzgXOkhkPcnYEaaiqygACONf8Oaw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Islamfirst11",
+      "authorChannelId": {
+       "value": "UCXxH2MK5o4k1xVAIdiRYinw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2352,
+      "publishedAt": "2026-11-20T13:50:40Z",
+      "updatedAt": "2026-11-20T13:50:40Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 65,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "2KaA4y-_QAgzR6VGjRtDc7TNQZI",
+   "id": "UgwoZkxpf23PfBdLAUd4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "_fwHqbCndHdm5wRpdNxJdJiV_yk",
+     "id": "UgwoZkxpf23PfBdLAUd4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "The original version is much more practical. He was given time to write a book compiling all his experiences and knowledge so that the Sultan could benefit from it in the future. When he returned, however, the book was completely blank. He simply told the Sultan to keep turning the pages until the desired qualities revealed themselves. As he turned the pages, he moistened his fingers with his saliva, unknowingly exposing himself to the poison. He eventually succumbed and died.",
+      "textOriginal": "The original version is much more practical. He was given time to write a book compiling all his experiences and knowledge so that the Sultan could benefit from it in the future. When he returned, however, the book was completely blank. He simply told the Sultan to keep turning the pages until the desired qualities revealed themselves. As he turned the pages, he moistened his fingers with his saliva, unknowingly exposing himself to the poison. He eventually succumbed and died.",
+      "authorDisplayName": "@Knowly-w3k",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/7CX4DsHcOr68VZsY4EA_NxYScVSy-wlPjCcVZ6ps1TrAAIvRhwm1DQ6SboV4tyL2QZ7Hx8FyYQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Knowly-w3k",
+      "authorChannelId": {
+       "value": "UCesiQFXBI5sGiEAH6kCdoDw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 308,
+      "publishedAt": "2026-11-25T19:08:25Z",
+      "updatedAt": "2026-11-25T19:08:25Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 2,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "hIgbFbvdT-40a68lFsnIA-s_W8U",
+   "id": "UgzTTCg5oCPhMm-ON4N4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "mlR-eaNhbfhyeWdNfmLqPsq_IT0",
+     "id": "UgzTTCg5oCPhMm-ON4N4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "The actual mistake was in that last line - he lets them all go free 😊",
+      "textOriginal": "The actual mistake was in that last line - he lets them all go free 😊",
+      "authorDisplayName": "@anupambanerjee1",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/HRCcrmnrXXZhd0X5m0uN1wN-MjsTPHFTNOlpgi6i0BCzfF9Cyur4kzTZoP5rlRRtItOnq9_3VF8=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@anupambanerjee1",
+      "authorChannelId": {
+       "value": "UC8HhLVZ2agOdN9K3CFHDWSw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 855,
+      "publishedAt": "2026-11-18T06:48:28Z",
+      "updatedAt": "2026-11-18T06:48:28Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 29,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Vs3fmpAucJfCpU6nU3RmeF9X0OI",
+   "id": "UgxlccztHoVGuj4uhx54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "ihw2gOt4rvQUec2RSsF3J5JMAWM",
+     "id": "UgxlccztHoVGuj4uhx54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Dogs are kept hungry for days before such event",
+      "textOriginal": "Dogs are kept hungry for days before such event",
+      "authorDisplayName": "@pranavjetly7855",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k87HvOF16NdpVSEUT5PqjNMMiC-OeIByWeZHGJqAE=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@pranavjetly7855",
+      "authorChannelId": {
+       "value": "UCBeACkYdFN5Fyi3vST6pH8w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 532,
+      "publishedAt": "2026-11-18T10:55:06Z",
+      "updatedAt": "2026-11-18T10:55:06Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 12,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "-kBmlaKU5fRV_choR5ZhXyJmeGs",
+   "id": "Ugyj4WpXH0e8FG01bvJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "YkmRZnyBZBei8nT1KptQ2CQj6vs",
+     "id": "Ugyj4WpXH0e8FG01bvJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Bro is the definition of aura and honor",
+      "textOriginal": "Bro is the definition of aura and honor",
+      "authorDisplayName": "@viperz546",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lq_96dNROYXPr2UG62c6a_cy1rz9h0xOQRFEOSfdmwyzpsh7P6lqqXG5ywYQgQjMpllg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@viperz546",
+      "authorChannelId": {
+       "value": "UCKrgAiuG7PVJ04nshoKT7pg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 174,
+      "publishedAt": "2026-11-20T18:47:06Z",
+      "updatedAt": "2026-11-20T18:47:06Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ti1vl-apNPK8CrAa7SKACmbf6DY",
+   "id": "UgysDQd4RMNshY-fEYl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Q_awBUl2_wmJt8TFjvbnUZU7xy8",
+     "id": "UgysDQd4RMNshY-fEYl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "And the sultan acknowledges his mistake and throws him to the wolves.",
+      "textOriginal": "And the sultan acknowledges his mistake and throws him to the wolves.",
+      "authorDisplayName": "@techhelper123",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/rZryR9-fhT0rPjEARQgOQpgLzBCsCLQvCvB2-UqQdUON0RJPTLgX4o567_b5nUpCpuc1K9gm=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@techhelper123",
+      "authorChannelId": {
+       "value": "UCbc4CuPUCRoT3JS-XeHA4DQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 41,
+      "publishedAt": "2026-11-21T08:31:38Z",
+      "updatedAt": "2026-11-21T08:31:38Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 5,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "43vOktTRE93ROhIRW5sCRerH4RY",
+   "id": "Ugw3cmGNRqlYWS0sGtt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "wz1ZWr2e8DVi7oBT0HwotZKtnmk",
+     "id": "Ugw3cmGNRqlYWS0sGtt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Damn, the rival advisors are chopped. Holy!",
+      "textOriginal": "Damn, the rival advisors are chopped. Holy!",
+      "authorDisplayName": "@mr.goatgetaofcl",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/3-yJjAyldAmF3jQR5toYhSZgK7sSWipegC5W47Dc5Je2c7ZTbm7ySNN9C8Z2KSBUwwvBh8DGfA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mr.goatgetaofcl",
+      "authorChannelId": {
+       "value": "UCFUauiJZZMnrOukLDrDsOZQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 15,
+      "publishedAt": "2026-11-24T22:59:39Z",
+      "updatedAt": "2026-11-24T22:59:39Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ppnaP4NYcgj_imNAlmQYY2OP1DM",
+   "id": "UgwOcRztw0w5HsHwUjV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "u_qZQ3qjE7vPypkW-9OqccXb83g",
+     "id": "UgwOcRztw0w5HsHwUjV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Loyalty is royalty",
+      "textOriginal": "Loyalty is royalty",
+      "authorDisplayName": "@ChronixVault-c4l",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/szWML48evFVpbrqfObAM2d4lK7oXHTGUYYkAAk30LlsIi2gIBacgwbLdrJkiDC0ZQqMgBboqXQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ChronixVault-c4l",
+      "authorChannelId": {
+       "value": "UCihxYVvvAh8Tx1pBp2Ct-Eg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 37,
+      "publishedAt": "2026-11-18T05:14:49Z",
+      "updatedAt": "2026-11-18T05:14:49Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "To9-DN1-LtXRIlhbESh1x4jyED8",
+   "id": "UgyEjR2l7nwiHxDyg1l4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "sXphqZcN0UOdjTH5U3eYQ7EP-So",
+     "id": "UgyEjR2l7nwiHxDyg1l4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Everywhere I've worked everyone lies but I have never seen loyalty more true than a dogs",
+      "textOriginal": "Everywhere I've worked everyone lies but I have never seen loyalty more true than a dogs",
+      "authorDisplayName": "@foreverprime6255",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/SGy2GIs0kZ4Fn3PO2d89wSc7gIsQwqTnLv6MfD5fqXGPXOHnOldCeE2iIf-UZL0vbATfahd2Ng=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@foreverprime6255",
+      "authorChannelId": {
+       "value": "UCEv4LQ2uRt38lFL02DDwMpg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 58,
+      "publishedAt": "2026-11-21T10:45:00Z",
+      "updatedAt": "2026-11-21T10:45:00Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "xbfUtKxThXRwmTXfjYzu8YD3AtY",
+   "id": "UgyHHdGF7_Pt0tmFm454AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "rXQc5XPvF0yfbyX3u8rdQv5OWAw",
+     "id": "UgyHHdGF7_Pt0tmFm454AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "This was in 48 laws of power.",
+      "textOriginal": "This was in 48 laws of power.",
+      "authorDisplayName": "@the.streetpoet",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/z-GI9kQ0QerNR0ppycPSGFgqgZsfpw625Cuqfun40GoWOB5DoWmIwDORV9TVZ5Nc1fKIVhyJyyU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@the.streetpoet",
+      "authorChannelId": {
+       "value": "UC3jH56I0ghcmVEJvHNqgBxQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-27T20:26:18Z",
+      "updatedAt": "2026-11-27T20:26:18Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "yZ1Gz76qynonnFi_L49mScm3QCA",
+   "id": "Ugze68tfCL9BxxDS0nx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Ap82d6A5AOh6XcDQ8p7Nt-B93Zc",
+     "id": "Ugze68tfCL9BxxDS0nx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I love this animation what's the name",
+      "textOriginal": "I love this animation what's the name",
+      "authorDisplayName": "@storieswitheugene",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Olklm_KsM83b94hN0beIEwTS0BbBRS8HGnucP59DxrNLTerae-kC6rKyYpxsU2Gt3GYRDNyqLQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@storieswitheugene",
+      "authorChannelId": {
+       "value": "UC0PtvmFADnxXktlaNHE772g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 36,
+      "publishedAt": "2026-11-20T11:04:08Z",
+      "updatedAt": "2026-11-20T11:04:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 19,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "1iwfTERpdXiFUmN85O8nyrKdZck",
+   "id": "UgwfiNgJ56bMjZ9AbJF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "gV4fnOn4Ul5IIGGzAPwk-9RE6os",
+     "id": "UgwfiNgJ56bMjZ9AbJF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Isn't this basically Daniel and the den of lions but told as a different version in another place and basically just a remake",
+      "textOriginal": "Isn't this basically Daniel and the den of lions but told as a different version in another place and basically just a remake",
+      "authorDisplayName": "@DavidDorman-q6g",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/3HYQE7AiDT15WjeNCdnIbVlAvlsDm-mJGBXmnJxxJo6I0PGKbqCpN5fFO3Z98GtBzXmYQ09Yp7Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@DavidDorman-q6g",
+      "authorChannelId": {
+       "value": "UCfim67zpHdDAtrpr76GwajQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-12-03T02:52:16Z",
+      "updatedAt": "2026-12-03T02:52:16Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "5Whz8e9m2h3cv7y0KvLwkhoXH9M",
+   "id": "UgzY8BRIzyMgutsNKp94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Ofi_cnQKZpNJU3bkwek1y50Fo48",
+     "id": "UgzY8BRIzyMgutsNKp94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Whoever is your animator is. It intrigued my short attention span, with its captivating style along with the story. Your channel is a gem",
+      "textOriginal": "Whoever is your animator is. It intrigued my short attention span, with its captivating style along with the story. Your channel is a gem",
+      "authorDisplayName": "@tgagaming1354",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m1NTdSi6hWSsuzwPSGEm9fIIy_mJF1mulKyvuSM8a2f57I=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@tgagaming1354",
+      "authorChannelId": {
+       "value": "UCiOxmCn9MGlO7Fd-g1vq75g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 71,
+      "publishedAt": "2026-11-20T01:08:20Z",
+      "updatedAt": "2026-11-20T01:08:20Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 18,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "gHfB2ZI6WYw1fKLXWEY_ez0R1_4",
+   "id": "UgyRYRy9AwFmwssXcat4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "FKa5mXeUe6R3Umryo6WWL8Qo5FU",
+     "id": "UgyRYRy9AwFmwssXcat4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "In reality this is what have happened;\nThe dogs started licking the advisor,\nSo the SULTAN ordered a new fresh batch of hungry wild dogs to be released on the advisor 😂",
+      "textOriginal": "In reality this is what have happened;\nThe dogs started licking the advisor,\nSo the SULTAN ordered a new fresh batch of hungry wild dogs to be released on the advisor 😂",
+      "authorDisplayName": "@abdullah9761",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/aLDcQzW6wik_OYGMTxUKGK8UOfvxeVVOrcUmnlzrQLGguBXnaxBulwgeeGvfQIsXPPCPXVFoFrA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@abdullah9761",
+      "authorChannelId": {
+       "value": "UCgjV1Lu0oWJO_eFxbQhfWEw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 9,
+      "publishedAt": "2026-11-21T06:23:37Z",
+      "updatedAt": "2026-11-21T06:23:55Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "sJAPlxuYYl9_JpPw6CTSoAcZ1N4",
+   "id": "Ugz1qLTxTc23I8xJDsh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "kwfMMdnc6PzRhCbcfinlxR-PiDQ",
+     "id": "Ugz1qLTxTc23I8xJDsh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "The man literally told the Sultan that dogs are better than him 😅",
+      "textOriginal": "The man literally told the Sultan that dogs are better than him 😅",
+      "authorDisplayName": "@googleuser51",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/CM1afU6SP9_4iFX65xIOc9fk86tq43ShlBxSOkFGgn0-hSLvPAyX_5uYOkouQM4sP_uPat_J=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@googleuser51",
+      "authorChannelId": {
+       "value": "UC7lZVZhQGlY7XnvIEiXeGaA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-21T20:06:44Z",
+      "updatedAt": "2026-11-21T20:06:44Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "-8r9Nx2JYWPc-rOeeMuEMdkJSqE",
+   "id": "UgwKca52bJCEhj57Bz54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "YRLhTDf6KN_t9sPpTOrH7Q52KWE",
+     "id": "UgwKca52bJCEhj57Bz54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Prophet Daniel approved.",
+      "textOriginal": "Prophet Daniel approved.",
+      "authorDisplayName": "@KurtMelOtinggey-s8m",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kedlxAby9tBfPJkXZ8EQhn6bmlgHTDhb0RGpWJWrn_Xk7rZowkOmPXdaOCOCTpsF7fXg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@KurtMelOtinggey-s8m",
+      "authorChannelId": {
+       "value": "UCdPJTo9soZkFTRm-MP69gNA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 85,
+      "publishedAt": "2026-11-20T16:21:18Z",
+      "updatedAt": "2026-11-20T16:21:18Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "X1OYBFQGFeLWLgd33vDMmzcONQk",
+   "id": "UgwBK1oemxCXUjQCrDR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "RO-E7ojx12rRrzxYlH33VAEQosI",
+     "id": "UgwBK1oemxCXUjQCrDR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "No matter how hungry or angry a dog is.. if you're part of the pack, you're family to them. My dogs went to chase away a snake.. fight even thought he knew he can't win.. and willing to throw its life away in a fight.. because they love you.",
+      "textOriginal": "No matter how hungry or angry a dog is.. if you're part of the pack, you're family to them. My dogs went to chase away a snake.. fight even thought he knew he can't win.. and willing to throw its life away in a fight.. because they love you.",
+      "authorDisplayName": "@rianadhitana9508",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ljfJ-AmqVhcdsAQH6sYf49raXCpyqeTDhrd_iiz7foSYw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@rianadhitana9508",
+      "authorChannelId": {
+       "value": "UCdUZTWVjdUDgEBmvJpLdfgg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T03:02:19Z",
+      "updatedAt": "2026-11-23T03:02:19Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "BAoRQNwkW9OtrcgvMsr0ypx8F0A",
+   "id": "UgyLJsAK_H2xyZzIx6d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "yHrUwNLraTnyYOTBjjsOXsicYj8",
+     "id": "UgyLJsAK_H2xyZzIx6d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Daniel int THE lions den😅",
+      "textOriginal": "Daniel int THE lions den😅",
+      "authorDisplayName": "@Scriptureforthe_day",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/6EeKJmivt6QZsIthp2pyH9ifASG8WANUyoLlEE_KaNXJ_RnLBT_ZVuuNxnpxs9ETlImXdl9g2A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Scriptureforthe_day",
+      "authorChannelId": {
+       "value": "UCIhNrgoLHEdGGuUayqYqavA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T06:36:36Z",
+      "updatedAt": "2026-11-24T06:36:36Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "gDAeK28nYbutl_-NMrNVtYo6xq0",
+   "id": "UgxsTDcV1UUI9c1WLzt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "rUqAQI5huEKhc9-S5naH0Y4dzwk",
+     "id": "UgxsTDcV1UUI9c1WLzt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Dogs are mans bestfriend and appreciatte everything you do to them",
+      "textOriginal": "Dogs are mans bestfriend and appreciatte everything you do to them",
+      "authorDisplayName": "@neonfluxstudio",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/jOPDOYRnxCLxpCbG6Sqwj44YVcV4q-a2wXg4MEu811w1lktbE4FsmtCxo3UIZvDN0a0CzekH3A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@neonfluxstudio",
+      "authorChannelId": {
+       "value": "UCMHUhBBv9t2qaFz0j8_gy5g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-20T09:42:32Z",
+      "updatedAt": "2026-12-20T09:42:32Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "rF6pW00QcGp7_Q4xtJECEJCwiRU",
+   "id": "Ugy1qpBALdtUiLTElcJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "OrcPN2g-o-rQNQqcnf-AVGoFJWg",
+     "id": "Ugy1qpBALdtUiLTElcJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "The dog keeper knew exactly what was going on.\nThat was not a simple transaction.\nIt was bribery....\nThe dog keeper said \"if you are capable to pull it off, FINE... unless, you are dead. Same same for me.\"",
+      "textOriginal": "The dog keeper knew exactly what was going on.\nThat was not a simple transaction.\nIt was bribery....\nThe dog keeper said \"if you are capable to pull it off, FINE... unless, you are dead. Same same for me.\"",
+      "authorDisplayName": "@tobasco4843",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/BOJgH7ukf04mwSmlynofbt91NRUc_ot-IUwtj8sdDDmn7vPVsvk7dayvoo5G27GoUCrvZup_8w=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@tobasco4843",
+      "authorChannelId": {
+       "value": "UCwTlIRzaR-guH6HvISPy0xQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-21T16:14:21Z",
+      "updatedAt": "2026-11-25T10:29:10Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZHRq1-TEwPDgrdkNVYMEG0RLpXE",
+   "id": "UgybOCl09obs5PKBS6J4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "wLFlLKxyN6WTvAS3LzhNmbAd7hg",
+     "id": "UgybOCl09obs5PKBS6J4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Fantastic animation",
+      "textOriginal": "Fantastic animation",
+      "authorDisplayName": "@SignoreMargin",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/jTMdz3KIhCwtY74ZAqi4sB59zMD6eA51-chFu-a-47-NfM88SF5hBT0Kdi1_XygKp74l1MaCJIU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@SignoreMargin",
+      "authorChannelId": {
+       "value": "UCcKZdbJ6qwn4L2Crq_l63-w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-23T08:41:31Z",
+      "updatedAt": "2026-11-23T08:41:31Z",
+      "imageUrl": "https://i.ytimg.com/c_exp/UgybOCl09obs5PKBS6J4AaABAg/IMRjTNsc6KcOY_webp_animated_original_aspect_ratio.webp?sqp=CLHwztkGGOCoAQ==&rs=AOn4CLAgvLbxpyYv2iLEDUhYaWqHnUWwCg"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "6DspbVM3yX80gFbkWjmviA3TA8o",
+   "id": "UgxjostkTHtqFFSgvoV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "OaX8d_yyCywfsiSTU0GEdqz849M",
+     "id": "UgxjostkTHtqFFSgvoV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "if thinking outside the box was a person",
+      "textOriginal": "if thinking outside the box was a person",
+      "authorDisplayName": "@Zee3xten7ed",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/39bONf15DRlPm8NgEsXzxr6fFFdq1ul-Mb6jA2sSy-vfR-x3HT0uAnMiQD406uhok48mQapJwA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Zee3xten7ed",
+      "authorChannelId": {
+       "value": "UCJ0-Or028qb_rtXNanM1wOg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-25T13:04:59Z",
+      "updatedAt": "2026-11-25T13:04:59Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "1c0WZh00uIKSsNlxOfaoAIN7JpM",
+   "id": "UgxqEafO4M0pUq-LYOV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "KbNyFCkuzqyOHC8RX1M8XgE8T24",
+     "id": "UgxqEafO4M0pUq-LYOV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Moral of the story: It's hard to build trust with man because power and influence is a toxic game, but loyalty with man's best friend is stronger with the right approach.",
+      "textOriginal": "Moral of the story: It's hard to build trust with man because power and influence is a toxic game, but loyalty with man's best friend is stronger with the right approach.",
+      "authorDisplayName": "@afrikasmith1049",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nrcExwE5LeEMXifMgXv8TqSUMVxX2tUiXkJqZ5xdU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@afrikasmith1049",
+      "authorChannelId": {
+       "value": "UCgtf3SprQzx-G8aXo7y8wjw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-24T10:57:33Z",
+      "updatedAt": "2026-11-24T10:57:33Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "jSObFA438bx1wZtDa2lRCs1T_LQ",
+   "id": "UgxLsOQzK4lZ9Wb1w6V4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "XKn5BM2mOVIxmbzm_QLWjXh276k",
+     "id": "UgxLsOQzK4lZ9Wb1w6V4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "❤ This based on True story \nIt was not Saltan, it was an Arab king who was apointed by Persion King",
+      "textOriginal": "❤ This based on True story \nIt was not Saltan, it was an Arab king who was apointed by Persion King",
+      "authorDisplayName": "@alqadiri92",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Nv1tB4lMV8eSvqsZNxB1noBYQc7BwIAg2A7_6gCgy0y2vlnPQ7rJHaMBEtru2iLV4Rrtx8U2jA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@alqadiri92",
+      "authorChannelId": {
+       "value": "UCMhohs4RXIcKZGGLbKukR7g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 109,
+      "publishedAt": "2026-11-19T03:01:51Z",
+      "updatedAt": "2026-11-19T03:01:51Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 7,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "WokXBx9mq1ZccYSDshoVOJNHmp8",
+   "id": "UgwLsadlbfWKeP1b7zV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "R6pq-sKi2UuIc12he2Z3fhKU6rM",
+     "id": "UgwLsadlbfWKeP1b7zV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Dogs are so kind creatures.",
+      "textOriginal": "Dogs are so kind creatures.",
+      "authorDisplayName": "@timewalkgriot",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/vasf0L5MyVT0OzdsrS8jZsJwUMws0ASTvTnPX8x-GIjrT-8VP1M2m-1vS6KHFHVbLf_XMqsl=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@timewalkgriot",
+      "authorChannelId": {
+       "value": "UCeKxubt28BmFYeHSNaKgbQQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-22T19:13:36Z",
+      "updatedAt": "2026-11-22T19:13:36Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "AMtcIjauz5TlRIGMY6Fp0QZSNpM",
+   "id": "Ugxt1foVfvvugF2c-jx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "xVldYHNGphtMcVaQSmAdw7R4I2s",
+     "id": "Ugxt1foVfvvugF2c-jx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Nice Story",
+      "textOriginal": "Nice Story",
+      "authorDisplayName": "@Talesvisiontv",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/6A9LU-lOuPQjJh99UQeQbJJB7a_nWKX9Ctz48GX6X2k2OHFfYGvS3KQigW3_gY3-N6xFfIGxJT8=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Talesvisiontv",
+      "authorChannelId": {
+       "value": "UCC1soOnjnu3hhjwEPCIb7Jg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-23T16:26:57Z",
+      "updatedAt": "2026-12-23T16:26:57Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "cUnjs83Z3uVZ-CVqQ-QBd3sfjsM",
+   "id": "UgzgEjomU8CudALZRUJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "pF7i_JRrkgXQYLuH6FL1oVFHLfk",
+     "id": "UgzgEjomU8CudALZRUJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Another version is of Daniel being thrown to the lion pit. He fed and took care of the lions for a period of time, knowing a day will come and he will find himself in that pit",
+      "textOriginal": "Another version is of Daniel being thrown to the lion pit. He fed and took care of the lions for a period of time, knowing a day will come and he will find himself in that pit",
+      "authorDisplayName": "@AnnaInWonderTube",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kCm943HRhUwZEBWQwOoSHrH-zeeSHOJyNkh7Y2XAQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@AnnaInWonderTube",
+      "authorChannelId": {
+       "value": "UCyCvRJNKmNE3eiLjG-vdKug"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T04:50:57Z",
+      "updatedAt": "2026-11-24T04:50:57Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "eJGZC5M8TJRL-u9J3NZkV6cFNlI",
+   "id": "UgycKh6pa_FIJrYp-tF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "SH3QKb-ihgTQcJSk55avOv7nbAg",
+     "id": "UgycKh6pa_FIJrYp-tF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I can at least respect that the sultan had the humility to correct his actions in that moment.",
+      "textOriginal": "I can at least respect that the sultan had the humility to correct his actions in that moment.",
+      "authorDisplayName": "@TJ-jv6ew",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/EbVo9AVbgaCrl_LGmut12o17uEX5gniDkgDDfEPwMtRM2eisUeOX4RaDspQUJOcP91_O20F5rfY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TJ-jv6ew",
+      "authorChannelId": {
+       "value": "UCGrZcERQLpQvYQsm1JsKi8g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-25T02:54:16Z",
+      "updatedAt": "2026-11-25T02:54:16Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "yCKd6qSk-pj2BoqDt8FBzDCSq5Y",
+   "id": "UgxA1fv77AfRtX2rw7F4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "zbvDPkcWB8Siq9AXebtVnNFCuTs",
+     "id": "UgxA1fv77AfRtX2rw7F4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I've heard a version that was common in my country, wich the sultan changed it with crocodiles",
+      "textOriginal": "I've heard a version that was common in my country, wich the sultan changed it with crocodiles",
+      "authorDisplayName": "@iloveleaves16",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/nKLjeh_Oiufj6GMDNilmu8FXSCkIuI1Atj8Ly3br99JGRKri0-k2_EBcAksMaMIRZCASobfo=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@iloveleaves16",
+      "authorChannelId": {
+       "value": "UCEKHNh2vpp6n_dcmnoTix4A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 8,
+      "publishedAt": "2026-11-20T21:57:10Z",
+      "updatedAt": "2026-11-20T21:57:10Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "2lz8mMgSPAo7ZUpyu2M7mMi1J1Y",
+   "id": "UgxYba_jF8ai8TT_q_d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "h97wCJUnpSoqkmx_hbb2gtl5jIE",
+     "id": "UgxYba_jF8ai8TT_q_d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "happens in the workplace more often than you think just without the happy ending.😅",
+      "textOriginal": "happens in the workplace more often than you think just without the happy ending.😅",
+      "authorDisplayName": "@dillian6986",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mO-FmweL8y1uNqqNcUDZ4M2Un4LX2rU-rFLpju9-lPnEwniZbZVQiSSLxwVY_IJGv2Ww=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@dillian6986",
+      "authorChannelId": {
+       "value": "UCjOuzcZWkPLK-JeBK6WG3VA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T18:20:42Z",
+      "updatedAt": "2026-11-23T18:20:42Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "koLz38VsdQrUbdEtiLkz5GS8Ryg",
+   "id": "UgyuqioHEI6ojnUt06l4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "OUvqUSQQVKNEvM9TBobAaOYzjqM",
+     "id": "UgyuqioHEI6ojnUt06l4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Pretty sure those guys gonna cause bigger problems later",
+      "textOriginal": "Pretty sure those guys gonna cause bigger problems later",
+      "authorDisplayName": "@steveeesfan865",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/TGWzzVBJTM9fVh18qVYhErlFTw_oWbna91plql94VdeXcBVAOR7hPpSe0iNdV9QFQK6Cums10g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@steveeesfan865",
+      "authorChannelId": {
+       "value": "UCmdclIRBImB3HxK47vD4O4A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-21T17:21:55Z",
+      "updatedAt": "2026-11-21T17:22:17Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "jASJeXxBB0ZTwHLaesvT0Ed1tiM",
+   "id": "UgxCEmRn6vWxmCENZvp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "1cGhhrQA3IunbTOE6SB52yofPwQ",
+     "id": "UgxCEmRn6vWxmCENZvp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "The twist with the dogs recognizing him after ten years is what makes this one stick — loyalty outlasting a whole decade of betrayal.",
+      "textOriginal": "The twist with the dogs recognizing him after ten years is what makes this one stick — loyalty outlasting a whole decade of betrayal.",
+      "authorDisplayName": "@StickMind-s6b-h9v",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/IzWBSjRnIU_wcVYDcuH5ZWXnCFS3HH6_gUWrowhn2tlrY-6pSvpNiUKEoUTpUO9Kddmr1PCtQA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@StickMind-s6b-h9v",
+      "authorChannelId": {
+       "value": "UCTvAIT5l3LOP-ApkCTFbyEA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-30T00:21:47Z",
+      "updatedAt": "2026-11-30T00:21:47Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Z2QQ2itfY65T5BdK8dVj1V8RDyo",
+   "id": "UgzTPFWfqzLuAMh1s1p4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "emLe9TG8EGJRgZEtD8zGEOl6hDs",
+     "id": "UgzTPFWfqzLuAMh1s1p4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "This is like a modified version of the story of Daniel",
+      "textOriginal": "This is like a modified version of the story of Daniel",
+      "authorDisplayName": "@RandomCommenter002",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/EkhUhxM2FUwoLSezoWUlH-iOenC_p_vebq4bwR3LI9QLCjtVgdrJYdVw9HF_gGU39kUlxVmvSw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@RandomCommenter002",
+      "authorChannelId": {
+       "value": "UCHBRmxv75_ftsnBwH-ePokg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 26,
+      "publishedAt": "2026-11-21T17:04:03Z",
+      "updatedAt": "2026-11-21T17:04:03Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 5,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "LTleQUsb_dsptmqyC9nyixLE4w8",
+   "id": "Ugy0IX1mxsS0b8j3G6d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "k6CvtLjYmmnIQdNQkc_cQ7lu1s0",
+     "id": "Ugy0IX1mxsS0b8j3G6d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Absolutely stunning!!!\nWhich style of animation is this?",
+      "textOriginal": "Absolutely stunning!!!\nWhich style of animation is this?",
+      "authorDisplayName": "@PuzzlePackMania",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/r0Y83F_a46qE3ntVFMTrbiJ1XN47F3BxcPbhnQV_70bdjwHtpsqNvt53kb5xu1KjTYVQwMDY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@PuzzlePackMania",
+      "authorChannelId": {
+       "value": "UC_VQ0pN8U0pwiACpluo9EsQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-21T04:39:39Z",
+      "updatedAt": "2026-11-21T04:39:39Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 3,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "p9wOg32Zym2NJLMBC6M52HETBvA",
+   "id": "Ugz3Py7DJ607FMhFMmh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "eovDeyV4pIVE_zMu43mUQnrvweY",
+     "id": "Ugz3Py7DJ607FMhFMmh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Beautiful, kindness beats hate again",
+      "textOriginal": "Beautiful, kindness beats hate again",
+      "authorDisplayName": "@infj-tguy6275",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/-pO8upLy2QYLlNC5_qKInHYjYkllZGBBQaWR0S3j_OKmEWBeAYwovPWuml8tdZoGo1RuiZ_s=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@infj-tguy6275",
+      "authorChannelId": {
+       "value": "UCmIYv6IzMN7lZ2gmwC05QlA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-22T22:40:38Z",
+      "updatedAt": "2026-11-22T22:40:38Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "1q9aS1J7_Esyf2ihL5i3m2LOwuo",
+   "id": "UgweoUbnf0iUl_63UDl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "TVbsjbb3vc5R8zW6_ZpHBFEzjU8",
+     "id": "UgweoUbnf0iUl_63UDl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Clearly AI looks at the dogs teleporting about",
+      "textOriginal": "Clearly AI looks at the dogs teleporting about",
+      "authorDisplayName": "@UlyssesDriver",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n34GrfFkuFACEU6VWOMbLBMJR5hIlCOkjUpcPV8pQ5PAOle_a0Yy_vN99Mpa8RnSjhag=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@UlyssesDriver",
+      "authorChannelId": {
+       "value": "UCFFPI4CnDKdVaBZmtX2w2LQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-21T18:54:58Z",
+      "updatedAt": "2026-11-21T18:54:58Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "pMqna8xmLwxgPerWGggeHDMlgvg",
+   "id": "Ugz6rMlxj7HJJsCw2D54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "q0aRu3E8NkFCpzvgrKkHZqw37eo",
+     "id": "Ugz6rMlxj7HJJsCw2D54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "The dogs remembering his kindness was the best part — loyalty really does outlast betrayal.",
+      "textOriginal": "The dogs remembering his kindness was the best part — loyalty really does outlast betrayal.",
+      "authorDisplayName": "@fearstickman",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/_pgECojM1x27HuzcK9GfliHufR7mRoo-QZoH_p6yc9NQctz_MwmZk2883Od-MDUasnv5_Vq7IQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@fearstickman",
+      "authorChannelId": {
+       "value": "UCbnWTK9Kc5Fq67Cdl9xM4HA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-12-06T06:10:55Z",
+      "updatedAt": "2026-12-06T06:10:55Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9bqztRqKlTInr3jqcLwMq8TDKGM",
+   "id": "Ugw6_CPDTnaMozYknJl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "xfeAokVP1r5XZtWHXt0p1rDOMs4",
+     "id": "Ugw6_CPDTnaMozYknJl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I love the art style",
+      "textOriginal": "I love the art style",
+      "authorDisplayName": "@Zaidh-l4k",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mGEkptEyNGg4_ZrWSYe62mQxhelDOeybFF--XgZQ7k4bG11w1xFLc7u6OmUgjFO4i1vQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Zaidh-l4k",
+      "authorChannelId": {
+       "value": "UCJlzcM_mflsjFfTJGDDzC9A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-25T14:21:37Z",
+      "updatedAt": "2026-11-25T14:21:37Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 4,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "mJV1hddmgSCg8tstRVeYyndZP0E",
+   "id": "Ugy4YHfscyotYD_RUxN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "RXdx4H5umG18Q52vDHb1GxUsi4s",
+     "id": "Ugy4YHfscyotYD_RUxN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Iff you forgive someone and keep distance they will always be scared to fail ..",
+      "textOriginal": "Iff you forgive someone and keep distance they will always be scared to fail ..",
+      "authorDisplayName": "@aliekiz6727",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lGQOmazu3WPjOXXhhMwm9PbNudfFmI-anlwMSDV4o=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@aliekiz6727",
+      "authorChannelId": {
+       "value": "UC_8gPHt5Es9V1B8ACS-eH1w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-21T20:48:55Z",
+      "updatedAt": "2026-11-21T20:48:55Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "C1z0zk_rgibKMWMtflrBdcgkAuQ",
+   "id": "UgwsBeDl3Vk8AW_u7Yt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "GPCwyr51GOQ_J1hPmloVDl32FM0",
+     "id": "UgwsBeDl3Vk8AW_u7Yt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Just like my mom, but except the murder part",
+      "textOriginal": "Just like my mom, but except the murder part",
+      "authorDisplayName": "@dUcKy-c3g",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/msvnxfohPdzTW3eDFwqiCuEcy3R4a7lAxcj4xrZumtBCpPtpEGFRnkaEChT8_gRf-T1NbGrz=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@dUcKy-c3g",
+      "authorChannelId": {
+       "value": "UCthTyaPDjA8X1RQSysocOGg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-22T23:33:57Z",
+      "updatedAt": "2026-11-22T23:33:57Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "UuDudtnCLek4X385u_Nn3ldAQy0",
+   "id": "UgzQc8405uOl-t-pTKp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "7v-_IzIozyL43h5ddJ9ZJeHe4r4",
+     "id": "UgzQc8405uOl-t-pTKp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Idk why but this sounds like Prophet Daniel's \"story\" too",
+      "textOriginal": "Idk why but this sounds like Prophet Daniel's \"story\" too",
+      "authorDisplayName": "@AestheticLisa12",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/8sxOLXqmzHxK6-G_HrqZjoWT0KdKx9JVTwX5gYO20vIff8BlgtPir1-OPiV1uRstJbdsQ-0H7Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@AestheticLisa12",
+      "authorChannelId": {
+       "value": "UCk5AMOZ25kW9g5f_Mqm4xkQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-27T06:59:02Z",
+      "updatedAt": "2026-11-27T06:59:02Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "N1qafZoCm9UTh47OO6kLqq1rZWw",
+   "id": "UgzUjI2ayFDXTgybe1h4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "QcFZxrSBRQsXssSk9H7ChA8ZYEs",
+     "id": "UgzUjI2ayFDXTgybe1h4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Moral of the story - accumulate wealth",
+      "textOriginal": "Moral of the story - accumulate wealth",
+      "authorDisplayName": "@biswajitdeka8259",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ZpctdXSQKL5hcwnuqWnUCrGoYmcvUlfj_AOX6YLpugYHDYx_o625b8ftT5O1dI2HCzWvijAfpA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@biswajitdeka8259",
+      "authorChannelId": {
+       "value": "UCfC3Eal7pTClxET01r4F0hA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-21T04:24:34Z",
+      "updatedAt": "2026-11-21T04:24:34Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "hjOAJEtle5jxtOvP0uqXd-GJmA0",
+   "id": "UgyNz6h1svWKfJuDOdt4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "GjWNfb6HnaD2XDm-hMZbjCTeUmU",
+     "id": "UgyNz6h1svWKfJuDOdt4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Such a moral story",
+      "textOriginal": "Such a moral story",
+      "authorDisplayName": "@TheMindUnsaid",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/xK5diF1kIvTUmZ0XwyHNKCy4CRaCkjm82rQy_YxoeWl6czv-D8jo0Z8gU6ISX9IGkSkIWEOQTg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TheMindUnsaid",
+      "authorChannelId": {
+       "value": "UCuK1pVawb7x-slfHh0rB6Tg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T16:16:24Z",
+      "updatedAt": "2026-11-24T16:16:24Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "IJ7i5NPsrUIblNQRc0poZz8rGZs",
+   "id": "UgxCCyi1nS7QUPHT0914AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "oS9oAWoYNVSGedMuDtcozooqDII",
+     "id": "UgxCCyi1nS7QUPHT0914AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "He let them free so the dog can hunt",
+      "textOriginal": "He let them free so the dog can hunt",
+      "authorDisplayName": "@andikaichsan",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/L4DGKCEuJRJYAcD_gV6s5ZlPO4AUW4-EP6FgLnWev9JfSIhOqxBOZYWxr7OHJwP0O6Eub9jBvA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@andikaichsan",
+      "authorChannelId": {
+       "value": "UCbgFxjMFCyKpHi3RY-Gns_w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T04:36:56Z",
+      "updatedAt": "2026-11-23T04:36:56Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "fMcY_dpc9BVvimT_D2f2mKCIqik",
+   "id": "UgycbVbPXGNtxivihUh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "6brodBRpmoOIPO_QuaJa8E-91_g",
+     "id": "UgycbVbPXGNtxivihUh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "thats the type of shit u hear as a kid in a turkish household while your almost a teenager, to lecture you about backbitting or that money could solve anything lol",
+      "textOriginal": "thats the type of shit u hear as a kid in a turkish household while your almost a teenager, to lecture you about backbitting or that money could solve anything lol",
+      "authorDisplayName": "@aidezenovc6190",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lgRcMP48AKpJ1x8xzRnJiBW7R6wJTj5pu8esiqinU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@aidezenovc6190",
+      "authorChannelId": {
+       "value": "UC-gvzVTzgkSbxtvQQlfffug"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-24T13:24:48Z",
+      "updatedAt": "2026-11-24T13:24:48Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "S2x2gxBEJYHLTKB9nQi934TT__A",
+   "id": "UgxQeNLIyR1XBs43kZh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "GJsHlryXG9oSbe5Ob5PBNSa0GQ0",
+     "id": "UgxQeNLIyR1XBs43kZh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Sparing the wicked is to injure the good",
+      "textOriginal": "Sparing the wicked is to injure the good",
+      "authorDisplayName": "@retrowave.mp3",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ir_NZyjRaQu5eHA7riY8mBZib1Dz-g17ivNK7czUURGQP5k6_DuFheXYoksqVYlXQR3h07BB=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@retrowave.mp3",
+      "authorChannelId": {
+       "value": "UC2bpdO87lRbv57V2chv990Q"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 6,
+      "publishedAt": "2026-11-21T03:43:08Z",
+      "updatedAt": "2026-11-21T03:43:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "1tHM1qxFy-7dhpoFC3MamXPTGlc",
+   "id": "Ugw_gX9tgp6wCRDcZb94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "-xFhDMLhbKoOGiINTXlRR123Jxo",
+     "id": "Ugw_gX9tgp6wCRDcZb94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "One of the sweetest and most entertaining stories, full of lies and bizarre wonders.",
+      "textOriginal": "One of the sweetest and most entertaining stories, full of lies and bizarre wonders.",
+      "authorDisplayName": "@metebalmeteb50",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nZa2L5tvX7AvSd4Ge5CNES4grhI0iSwAR0FOEKVgy-ONyNf84-qq6U12ADeVbgPcot_Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@metebalmeteb50",
+      "authorChannelId": {
+       "value": "UCdpSJ-wcYY2mcJ6NzIn8sCg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-28T11:16:00Z",
+      "updatedAt": "2026-11-28T11:16:00Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "A95m5bJ9mXYWnK66wtgGbAWMhuc",
+   "id": "Ugx9zjCkO5Mba6zxgwF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "nUelbTtraq2JD-Dcz355lRlbkUg",
+     "id": "Ugx9zjCkO5Mba6zxgwF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "If you notice it's always the advisors and the most trusted ones closest to the king that are the worst ones",
+      "textOriginal": "If you notice it's always the advisors and the most trusted ones closest to the king that are the worst ones",
+      "authorDisplayName": "@africacarey",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n65rJM1TB_ae4mnfyyPdtG7F-oT7LA-SEccGoIg09oAg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@africacarey",
+      "authorChannelId": {
+       "value": "UCBP3285UNTD_tYAN_pEujGw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 4,
+      "publishedAt": "2026-11-21T18:21:20Z",
+      "updatedAt": "2026-11-21T18:21:20Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "vWpAfeDjDDq8pe49mNPSO-4opVc",
+   "id": "UgwwLgOvJq8Q2HCNg794AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "DU4UEVjX_baa0F3PO7gkaRqZAQE",
+     "id": "UgwwLgOvJq8Q2HCNg794AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Jokes on him. The Sultan had a rope and noose prepared just incase😂",
+      "textOriginal": "Jokes on him. The Sultan had a rope and noose prepared just incase😂",
+      "authorDisplayName": "@ShahAbdullah-h6e9e",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m8XKHqSWkWTWqWfEqmk_VKzILNNjD_Lzb82OiQOJGQrEQgbhrNF_TgQFrd7LuMlqJAqQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ShahAbdullah-h6e9e",
+      "authorChannelId": {
+       "value": "UCCQqWVyyWiov_YniM6O3sgQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-22T02:42:58Z",
+      "updatedAt": "2026-11-22T02:42:58Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZhNDQh-iN3GtsjCOstNt5_tIWvo",
+   "id": "UgzKhzAW50IcB7VkTst4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "6GIrLdPojwOx7TMljSug8StcsWQ",
+     "id": "UgzKhzAW50IcB7VkTst4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Amazing Story",
+      "textOriginal": "Amazing Story",
+      "authorDisplayName": "@mr.evolution123",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/hHUtv7Ow4XFJ5bBb6HiBOO0Jx4h6PRiGpMugZUXSpMlWIgGlewMzSSgyAaw09uA5kyOpQPkP=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mr.evolution123",
+      "authorChannelId": {
+       "value": "UCieLhSyWrs77kfi3AIt28hQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T09:19:17Z",
+      "updatedAt": "2026-11-24T09:19:17Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "VG2YXe05E3a25hq3yMoz6j43xqc",
+   "id": "UgwgBK44zVDpgVHkNSJ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "5GiNJtfPftooS1njbAQCq165_PI",
+     "id": "UgwgBK44zVDpgVHkNSJ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I bet the rivals came back and slimed him put 😂✌️",
+      "textOriginal": "I bet the rivals came back and slimed him put 😂✌️",
+      "authorDisplayName": "@zazafarm",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/steuZJ4GO8f3zS3w2ZTLGIKEhRfbbHyrcjM6zSyIi3Zt9MNj2gjN1s4tmfs6FnT9aUVaaYUqRw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@zazafarm",
+      "authorChannelId": {
+       "value": "UCcQgqu6tV-5zpQgdyqt1eSw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-29T23:08:13Z",
+      "updatedAt": "2026-11-29T23:08:13Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "rI5y6jOuUs0bjGyvs4EbV-FEdWA",
+   "id": "UgzTKFPkzWg4BG5rf5d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "cmdyq5YBXGOMXi0ZZiO-fn29m7c",
+     "id": "UgzTKFPkzWg4BG5rf5d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Those jealous rivals whispering in the Sultan's ears have a certain distinguished look still prominent among certain specific people still known today, who, interestingly, also still carry out the same conniving tricks and strategies.",
+      "textOriginal": "Those jealous rivals whispering in the Sultan's ears have a certain distinguished look still prominent among certain specific people still known today, who, interestingly, also still carry out the same conniving tricks and strategies.",
+      "authorDisplayName": "@EricNico-t2w6y",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mlEnA_CYn0rV_-6H-O6JC0kGdGAGuGYECltlo0LZHcLZnMN_xr6jbqVUURpcF0dDIR5g=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@EricNico-t2w6y",
+      "authorChannelId": {
+       "value": "UCXDG4UkNkP_wH6jZBGabMeA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-22T14:21:46Z",
+      "updatedAt": "2026-11-22T14:21:46Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "a8aC-zhkHmh0iwzDO4OeI2rQhDk",
+   "id": "Ugw_qDN-cZq-7uWH5Oh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "hdnB_Kec5SLPksTqGAQJtNuDiGw",
+     "id": "Ugw_qDN-cZq-7uWH5Oh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Daniel was like I can create lol",
+      "textOriginal": "Daniel was like I can create lol",
+      "authorDisplayName": "@cephas5053",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/LDGH10HbsBTNJtFQffWaNLSphmWprKs_Vi4uLJBqng6yi8AwdIlmGbUUnDzQuBtxyYlSFspvYQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@cephas5053",
+      "authorChannelId": {
+       "value": "UCsCcIUEEfsBdhpcPBgaJ1jg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-27T21:42:08Z",
+      "updatedAt": "2026-11-27T21:42:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "NmzuKhMlnTajddJiTwpB9C3ph1Y",
+   "id": "UgyInC4sWsKpnw21vGh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "I_PI929WvPZC3jxckRCK5uWwaDY",
+     "id": "UgyInC4sWsKpnw21vGh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "İ CANT even distinguish if its ai or not what the fuck.",
+      "textOriginal": "İ CANT even distinguish if its ai or not what the fuck.",
+      "authorDisplayName": "@DemirDoygun",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nfSppLCD_p_SuXDmSdAE7-9-LGLur8qLGgVYoVEvclLtz-hcyf1aFDVF51ZCP_GaEGag=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@DemirDoygun",
+      "authorChannelId": {
+       "value": "UCMZM_elqlq4fva6M4XgzkMQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-27T13:30:08Z",
+      "updatedAt": "2026-11-27T13:30:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "gs2EpKY7QDkcU1m-lIqJuRk3A_Y",
+   "id": "UgzDAoLZYwW-Ge7L0Il4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "CJf-ZUlNW5m3yuwE-aqDWo5VXDI",
+     "id": "UgzDAoLZYwW-Ge7L0Il4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Es exactamente lo que pasó con Daniel en el pozo de los leones. La diferencia es que al final el león no se comerien a Daniel por intervención divina y los que lo dejaron mal fueron comida para los leones.",
+      "textOriginal": "Es exactamente lo que pasó con Daniel en el pozo de los leones. La diferencia es que al final el león no se comerien a Daniel por intervención divina y los que lo dejaron mal fueron comida para los leones.",
+      "authorDisplayName": "@lissetheleivaalarcon1517",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mYIYBVt0k0VsbaLggYtzwGXG9lgulJPfh3YlsW-h-vUWxS=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@lissetheleivaalarcon1517",
+      "authorChannelId": {
+       "value": "UCq2AuAy8Kh5FEn98hQaBdmg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-24T21:54:03Z",
+      "updatedAt": "2026-11-24T21:54:03Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "R1Qz6vbMOwieAi5B1rhX5_HoPvI",
+   "id": "UgynxcnXoOssn2Eeu4x4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "wG9sprlPHod-slrD4XDmj8bXAgg",
+     "id": "UgynxcnXoOssn2Eeu4x4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Man this is the best video short I've watched till now.",
+      "textOriginal": "Man this is the best video short I've watched till now.",
+      "authorDisplayName": "@Saxenachessacademy",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/RmHLjRHNhWv3bhCEUSHHyaWB8ujPR4k1uLJP9SyHu-x8cccapY2H9HzXi6Bu-VOuSXMP01yT3Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Saxenachessacademy",
+      "authorChannelId": {
+       "value": "UCde85xTn1S4_mqE8B16r51g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T01:29:10Z",
+      "updatedAt": "2026-11-24T01:29:10Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "RPPeAKKfFKxCi6lazZHHFfeUEww",
+   "id": "UgxMfP3IDkI7z5Yn2YR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "fMx005uQsWSf2cR5QO5FOg_aLUY",
+     "id": "UgxMfP3IDkI7z5Yn2YR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "❤❤❤ great lesson❤",
+      "textOriginal": "❤❤❤ great lesson❤",
+      "authorDisplayName": "@NexToonReal",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/U0BWHPVgzPVFCQ9Af2ifAIl1fnEdIg22ufP--e2OUuOMrhpn3HZeB1iq0MfQDLSoj-QeMHC7=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@NexToonReal",
+      "authorChannelId": {
+       "value": "UCmiKvnGt97za_v29n8SFx9w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-22T13:27:25Z",
+      "updatedAt": "2026-11-22T13:27:25Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "8t4JrQ7oqXYItH3wjrhEAtI1xhw",
+   "id": "UgxbFFydrxhV8PHn4ll4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "3QkkraLKfaCkxmUUiyZrMI5Wsuk",
+     "id": "UgxbFFydrxhV8PHn4ll4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "I really liked the storytelling and the animation style. Congratulations. I don't even know how many of your videos I've watched :)",
+      "textOriginal": "I really liked the storytelling and the animation style. Congratulations. I don't even know how many of your videos I've watched :)",
+      "authorDisplayName": "@memoratkorku",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/h0uPbs4JXgyPJY4goXQFEZNaoySy63PHJI04vMF1jItf32KNN1slaTESG2rGWa_Kljz6U4o1_w=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@memoratkorku",
+      "authorChannelId": {
+       "value": "UCS0WEg4z_IddWsANClftqJA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T14:06:13Z",
+      "updatedAt": "2026-11-26T14:06:13Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "zEWNVB2jWxvgcG0Rv1QJjhV4es0",
+   "id": "Ugzt6SD3q1gtCtbDzBd4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "J7AQB3W_VWY",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9nE6uZ4MYZ2SxBTSvXih238EEWY",
+     "id": "Ugzt6SD3q1gtCtbDzBd4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "J7AQB3W_VWY",
+      "textDisplay": "Being envious is crazy",
+      "textOriginal": "Being envious is crazy",
+      "authorDisplayName": "@InkUnsolved-20",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/gn74vRyhYcJvPUxqsMnViH8trZ1uEg1SrjYyGVHoPfuMTe_zc69oTw7kqj86YBFIiwhTTpAHSg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@InkUnsolved-20",
+      "authorChannelId": {
+       "value": "UCLjqbT-QeL4N9Rn6lqrQcmg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-05T09:20:10Z",
+      "updatedAt": "2026-12-05T09:20:10Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  }
+ ]
+}

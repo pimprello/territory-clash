@@ -1,0 +1,1717 @@
+{
+ "t": "2026-12-29T16:44:30.631Z",
+ "ask": {
+  "name": "zc-5",
+  "what": "commentThreads",
+  "params": {
+   "part": "snippet",
+   "videoId": "4pz5ogZprEo",
+   "order": "relevance",
+   "maxResults": 50,
+   "textFormat": "plainText"
+  }
+ },
+ "total": 50,
+ "items": [
+  {
+   "kind": "youtube#commentThread",
+   "etag": "lqpmfsFC2vhCU17zRccKgirlnrg",
+   "id": "Ugyrp3RSyfxUjnq6szF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "dtyCHaH_9VUS0jlMRD7x7MyMYjo",
+     "id": "Ugyrp3RSyfxUjnq6szF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Animation makes it sweet but imagine the Cruelty they face😢😭",
+      "textOriginal": "Animation makes it sweet but imagine the Cruelty they face😢😭",
+      "authorDisplayName": "@jayibonejaeehja",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/AbcxQ2lu0mT6F4cLrzoLXqg5cqm4maZAvDlJ1_Dv19C4elGW7bTRLdrQ3PUlNNDYF3W-UYtgkQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@jayibonejaeehja",
+      "authorChannelId": {
+       "value": "UC5csHk8dc0-N9mY3m8fD03g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3141,
+      "publishedAt": "2026-11-22T18:41:48Z",
+      "updatedAt": "2026-11-22T18:41:48Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 37,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "w4ytrE5GxsyHEbh1_wEfM8YAbN4",
+   "id": "UgycNkbn8pQCdt7JoOp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "dmwADkFO9J6qvV13Irvri3XY_I0",
+     "id": "UgycNkbn8pQCdt7JoOp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "They used orphans because they couldn’t say no",
+      "textOriginal": "They used orphans because they couldn’t say no",
+      "authorDisplayName": "@Mariyaslava",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/0CvkeFamOKR_K0mSQnGuJ2idgAgWA2EUV51F8PL10YqEdexR7_aK79BpiT17_tDhFDdFp0yU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Mariyaslava",
+      "authorChannelId": {
+       "value": "UC4uqt76ERcS94cO_MRqA6NA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2078,
+      "publishedAt": "2026-11-23T01:27:54Z",
+      "updatedAt": "2026-11-23T01:27:54Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 26,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "1Lgi-TfKwmPi5wVQeCUiEQfayTU",
+   "id": "UgwqWmtDhpfRra6Ztk54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "TwP7JaMxKyciWDZ01Qp3eE53BmQ",
+     "id": "UgwqWmtDhpfRra6Ztk54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "The world needs to hear these stories... Not stories of conquering like about romans, alexander, Genghis khan etc",
+      "textOriginal": "The world needs to hear these stories... Not stories of conquering like about romans, alexander, Genghis khan etc",
+      "authorDisplayName": "@thatiakhil4827",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ndxXCvOfpkgCsfbN7pohTlnkLe81_fzKZWqkNUCXs=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@thatiakhil4827",
+      "authorChannelId": {
+       "value": "UCGPJSRDc7zgpK3wpgFgZI6g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3629,
+      "publishedAt": "2026-11-22T02:35:56Z",
+      "updatedAt": "2026-11-22T02:35:56Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 81,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ss6XsjbYXalIbFMqbNXVI39kVH0",
+   "id": "Ugx_MarBjRZM3zt37EF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "SC1kV6Jae4kq_d9Y1I7a5iJ8D_Y",
+     "id": "Ugx_MarBjRZM3zt37EF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "after the job was done the orphans were left and never returned back to spain and they did not got the promise of being taken cared of",
+      "textOriginal": "after the job was done the orphans were left and never returned back to spain and they did not got the promise of being taken cared of",
+      "authorDisplayName": "@ExploitsTuber",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/EVXlJifEtegPoEmTKCxjQvK6ft8Itln6SV2hVllPdWPwuICdCvlxY5lCBpkqwNMUYNa_xztd2w=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ExploitsTuber",
+      "authorChannelId": {
+       "value": "UCkd0jMuy8x6CBKnK5cdcNWA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 837,
+      "publishedAt": "2026-11-23T15:25:35Z",
+      "updatedAt": "2026-11-23T15:25:35Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 23,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "SC1SkAJ0_fo0JJgVPm9GahAi7SM",
+   "id": "UgwQtDiUiu5vLGZFXtx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "e0_jnp9s8pgFpBT7M0xIsmX1-Fc",
+     "id": "UgwQtDiUiu5vLGZFXtx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Poor boys.\nAnd these boys were not \"brave\" to do this, but pressured into this role.",
+      "textOriginal": "Poor boys.\nAnd these boys were not \"brave\" to do this, but pressured into this role.",
+      "authorDisplayName": "@zion367",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/GaTopRG4_dG0n18hRm97wIkSxLHMLBu35M1GLuC6290u0yU4V0XhM86lx0CrQ4ntn5Bs8PMi9A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@zion367",
+      "authorChannelId": {
+       "value": "UCR8ihHEiXToZrXMpuXtjCIg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 408,
+      "publishedAt": "2026-11-22T18:09:28Z",
+      "updatedAt": "2026-11-22T18:09:28Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 18,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ck2GEW9No_9zol-Fc_5Don8ub9I",
+   "id": "UgygOtDUWIJk7lGsybh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "zyu99iKpocWV3StQKADPi24qeg0",
+     "id": "UgygOtDUWIJk7lGsybh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "In reality they must have tortured those poor children",
+      "textOriginal": "In reality they must have tortured those poor children",
+      "authorDisplayName": "@sumitchowdhury8589",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/dO8UyPyFtz4TfReN3Zw_QslboWt9aKPhtHa8v65fBi0owouzUFF0ZdbsZ24UTMTq1G2bEfOli6Y=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@sumitchowdhury8589",
+      "authorChannelId": {
+       "value": "UCmG_-ss4prKBpiTkARKdrOg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 681,
+      "publishedAt": "2026-11-22T09:15:08Z",
+      "updatedAt": "2026-11-22T09:15:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 56,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "_FUh5bSXp_buxlT1qoQEal8QcG0",
+   "id": "UgzDaInLYOvvOyliYEV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "yllWVkalnZRogqByTxFo5lZFxF0",
+     "id": "UgzDaInLYOvvOyliYEV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "It wasn’t a cure.  it was a primitive form of vaccination using live infection.\n\n Smallpox is deadly, cowpox isn't.  If you caught cowpox, and later caught smallpox, the cowpox antibodies would actually stop the smallpox from killing you.  he needed a way to bring the VIRUS ITSELF to the country.  so he infected a child, and once the infection reached the stage where it blistered (which is when it would then burst so it could spread, and would die off inside the host)  he popped it, took the infected liquid, and infected the next boy.  this kept the ACTIVE virus alive for the time it took to get it across the ocean.",
+      "textOriginal": "It wasn’t a cure.  it was a primitive form of vaccination using live infection.\n\n Smallpox is deadly, cowpox isn't.  If you caught cowpox, and later caught smallpox, the cowpox antibodies would actually stop the smallpox from killing you.  he needed a way to bring the VIRUS ITSELF to the country.  so he infected a child, and once the infection reached the stage where it blistered (which is when it would then burst so it could spread, and would die off inside the host)  he popped it, took the infected liquid, and infected the next boy.  this kept the ACTIVE virus alive for the time it took to get it across the ocean.",
+      "authorDisplayName": "@Ova-bv4os",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k_qg5tt57LMG_lRho1Cyhlh_9tBYD-rgPVM3QWO1E=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Ova-bv4os",
+      "authorChannelId": {
+       "value": "UCu4tbZlj77aPKZsBxLexZwA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 58,
+      "publishedAt": "2026-11-25T11:54:22Z",
+      "updatedAt": "2026-11-25T11:54:22Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "rL31C1JXhyaBCRUi-ij5HI7f6ZU",
+   "id": "UgwbH6KCZwY9cE-x-ZZ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "nrCe8yTFBfvEzd8o5ZprCduZugw",
+     "id": "UgwbH6KCZwY9cE-x-ZZ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Brings (A) tear to my (I) 😢",
+      "textOriginal": "Brings (A) tear to my (I) 😢",
+      "authorDisplayName": "@fugoventro9403",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/t_MVcBqEIFePIHW4kjJSfBFugZhddm8qTvAVECH7w7_Tw2FVbAO0oQps_dAGhro9psJZ6cfJMVQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@fugoventro9403",
+      "authorChannelId": {
+       "value": "UCM7u4MXCmAT_XJSc-ZwX8zw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 104,
+      "publishedAt": "2026-11-23T07:40:02Z",
+      "updatedAt": "2026-11-23T07:40:02Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 8,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Cstkl6MgVjVOgDnuj60PJYomMPY",
+   "id": "Ugx3tZqAxOcrNs-O_ut4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "_Z25wBo_boVUyj3mJOpt7ISq_uk",
+     "id": "Ugx3tZqAxOcrNs-O_ut4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Imagine the cruelty these boys faced, the abuse, the neglect. The forced cutting and forced contamination with that shit. You know it wasn’t hygienic in itself..",
+      "textOriginal": "Imagine the cruelty these boys faced, the abuse, the neglect. The forced cutting and forced contamination with that shit. You know it wasn’t hygienic in itself..",
+      "authorDisplayName": "@BrieMarie774",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/UjyXAAfWd6lauFG4cv7sBHc-pH__iw2oREn2tku1mcZ43-02QWOeYuO_fkXp2hXoNy-hE4qBHDY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@BrieMarie774",
+      "authorChannelId": {
+       "value": "UChCx1_jetCF_9hVt-deibhg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 16,
+      "publishedAt": "2026-11-26T03:26:53Z",
+      "updatedAt": "2026-11-26T03:26:53Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "4K5lUVhqvZzyuYbYinuNIE65vFI",
+   "id": "UgyRGjgc05FcbekHv2V4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "W4-UDuz7nglrSKZxvRWO1DrO9RQ",
+     "id": "UgyRGjgc05FcbekHv2V4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "The cure was called cow pox. Back then they were wounded to get cow pox which is less harmfull than the death they got by small pox . Those boys were the people who carried cow pox and helped other nations by saving everyones lifes",
+      "textOriginal": "The cure was called cow pox. Back then they were wounded to get cow pox which is less harmfull than the death they got by small pox . Those boys were the people who carried cow pox and helped other nations by saving everyones lifes",
+      "authorDisplayName": "@RohitPyreddi",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/KFf3KOBAJTLzo3dsFuMxdzy1Gu03B03HHfFfkTTzixSlSXOusxTlEc6lMlJarlyraDUGViK_Tw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@RohitPyreddi",
+      "authorChannelId": {
+       "value": "UCJzxGEaPkgPTGWzuMsj5Zrg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 58,
+      "publishedAt": "2026-11-23T04:42:25Z",
+      "updatedAt": "2026-11-23T04:42:25Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Bzgnr275oDBN-Qfy8uVsgoy9Jdo",
+   "id": "Ugz7SHqMHINg1y82GYp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "U6LM5JUHpM6I_S3JqSnvFVF7IGY",
+     "id": "Ugz7SHqMHINg1y82GYp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "How do you animate your video they look stunning!! Please tell how you animate such videos",
+      "textOriginal": "How do you animate your video they look stunning!! Please tell how you animate such videos",
+      "authorDisplayName": "@Harsh_123-v6z",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/cjx0NzCSIUiXLl8hCxhaNWmvePRoyIvUD46RUv5p9HuHRTRrBJ3AOLXmExGDtOz5bu2D-E2ol5M=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Harsh_123-v6z",
+      "authorChannelId": {
+       "value": "UCCGY1Pvd_nOyByTUvpKmqKQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 108,
+      "publishedAt": "2026-11-21T16:03:37Z",
+      "updatedAt": "2026-11-21T16:03:37Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 17,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "C5wA2shEc2gFo2iPwou6zcGoEe8",
+   "id": "UgwmVjqaZA5dbt4qcaN4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "wlsGRNQH463jZ5xCGsYp5-1aBG8",
+     "id": "UgwmVjqaZA5dbt4qcaN4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "They used them because no one cares about them. They were openly used and discarded!",
+      "textOriginal": "They used them because no one cares about them. They were openly used and discarded!",
+      "authorDisplayName": "@tyler9043",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kZuilMfxj5PImZM1A3I8BnU3xb8QbnaemgnBUQDMYq2DP9oL_IKvimuDh7U2oAw-yNMA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@tyler9043",
+      "authorChannelId": {
+       "value": "UCw1w_lb9J1OsIubjTiwgjMA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 16,
+      "publishedAt": "2026-11-23T14:42:22Z",
+      "updatedAt": "2026-11-23T14:42:22Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "RqbED75Zt8n_kCuzYC4UVQlnuHU",
+   "id": "Ugwy3rhXP9lHjnvOAdx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Vj4cPP4WM-r1ntJB6czFGGHa6pQ",
+     "id": "Ugwy3rhXP9lHjnvOAdx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "What happend to the previous kids? They just left the boat after their job was done, or were they dropped off on the island before the trip ended?",
+      "textOriginal": "What happend to the previous kids? They just left the boat after their job was done, or were they dropped off on the island before the trip ended?",
+      "authorDisplayName": "@BAGINAZARD",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/rWZNQSnFXB0jLPWSVB089tL_9at_D313Yq7y4KEzn0F7iY2yZ9BmWunjE7n41i37JakwPtT5=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@BAGINAZARD",
+      "authorChannelId": {
+       "value": "UCTQMfF5AtG6bMzBWnfUzXkQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-22T17:17:05Z",
+      "updatedAt": "2026-12-22T17:17:05Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "6sLEymRdwLGsmQF2wfPq3mVki74",
+   "id": "UgxIA0EGV35WhPa9BiR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9OImJnvOXeo563BsE5gxn1ZKUvY",
+     "id": "UgxIA0EGV35WhPa9BiR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "How brave can those orphans be, they are heroes without capes",
+      "textOriginal": "How brave can those orphans be, they are heroes without capes",
+      "authorDisplayName": "@InkUnsolved-20",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/gn74vRyhYcJvPUxqsMnViH8trZ1uEg1SrjYyGVHoPfuMTe_zc69oTw7kqj86YBFIiwhTTpAHSg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@InkUnsolved-20",
+      "authorChannelId": {
+       "value": "UCLjqbT-QeL4N9Rn6lqrQcmg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-05T09:32:12Z",
+      "updatedAt": "2026-12-05T09:32:12Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "noYwyoPZv7XzoPgJnXb8AdQWeNQ",
+   "id": "UgxpGSodCHEyNiTa_cp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "OPkSRwt6zEH_MJkhyQ1r_955ay4",
+     "id": "UgxpGSodCHEyNiTa_cp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Someone should make a movie out of this ❤",
+      "textOriginal": "Someone should make a movie out of this ❤",
+      "authorDisplayName": "@1bakteriesnuben",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m7n6wAbbZWh6ChFk4cnM6HehcXtXSuC14ZOMSLIcM=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@1bakteriesnuben",
+      "authorChannelId": {
+       "value": "UCCuiGHhSq248PCr95icxPHg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 8,
+      "publishedAt": "2026-11-22T11:18:56Z",
+      "updatedAt": "2026-11-22T11:18:56Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZrAmT79idLmZZEgb_IkD6rGLTFs",
+   "id": "Ugx1_56L4CUZfZRLsap4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Qux58rUhxewCpspI8N3fZjHSa3Q",
+     "id": "Ugx1_56L4CUZfZRLsap4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "22 Orphans….. sounds like a band name.",
+      "textOriginal": "22 Orphans….. sounds like a band name.",
+      "authorDisplayName": "@mattwobensmith2344",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m-wvAwKyNneCMdoErnw329VPrjfATdBmyawkiFTmB0Tmcb0mbPWFH98RzurWL1m0u29A=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@mattwobensmith2344",
+      "authorChannelId": {
+       "value": "UCWA3YFKuFMuBrt82_N3twOw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-25T01:38:57Z",
+      "updatedAt": "2026-11-25T01:38:57Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "thVYdykIVREqltoqjwGtyNNR8_w",
+   "id": "UgxS9w4nwnGbraXUZ7B4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "MjYg5wR8CVsqsFz9dG9ox3gU_ys",
+     "id": "UgxS9w4nwnGbraXUZ7B4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "After knowing the true story behind *Thanksgiving* I'm not convinced these kids lived as *\"heroes\".*",
+      "textOriginal": "After knowing the true story behind *Thanksgiving* I'm not convinced these kids lived as *\"heroes\".*",
+      "authorDisplayName": "@pauljoseph3081",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mJ1M0OQVxc6JdFWeWbSzml6KUdJXlrMr3aGFqtEJyclvY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@pauljoseph3081",
+      "authorChannelId": {
+       "value": "UCTy93ZhdXCo7zK4xrsMyE2A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T18:46:41Z",
+      "updatedAt": "2026-11-26T18:46:41Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "w0JnLDxWiRjqcblISTo74qVmw7s",
+   "id": "UgzT4iC8rIZulz5Q_Pd4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "xpoopi0xaHfwiBnIfjSE1sjN9QI",
+     "id": "UgzT4iC8rIZulz5Q_Pd4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "The world needs more of these stories  if these people",
+      "textOriginal": "The world needs more of these stories  if these people",
+      "authorDisplayName": "@SandilyaGudipudi",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kN0vHjIDhTA7B0t2l-8jw4du0Fp3Q4NWDxREtZ0wG6prM4O5dykKEJAxt14lhBl9HMMQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@SandilyaGudipudi",
+      "authorChannelId": {
+       "value": "UCi4Si8eFBWo9kFj3vYcEoLA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-22T15:08:50Z",
+      "updatedAt": "2026-11-22T15:08:50Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Ck66_vJw_gT_EjsC-JSbR2Xfa0U",
+   "id": "Ugy1Q6epHJFyEGVEd1t4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "amubd8OAfQnIW8K8nqH1yo5O6m0",
+     "id": "Ugy1Q6epHJFyEGVEd1t4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "This is the best story i have heard about humanity in forever! This is amazing!",
+      "textOriginal": "This is the best story i have heard about humanity in forever! This is amazing!",
+      "authorDisplayName": "@DhruvParmar12",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kA3yPobpQiC3PtTSV910GmCanPy0ygMsWt1J7x-yRp9Pc=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@DhruvParmar12",
+      "authorChannelId": {
+       "value": "UCEBc3Np-dbx-0mtaR9ZOTIQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T10:11:58Z",
+      "updatedAt": "2026-11-26T10:11:58Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "4-Ct7KIcZYc6qbqrRWmEhAPL9mQ",
+   "id": "UgxtJ65LyDey0l0KFaV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "un1pynFhGGP-Vo7vHzHd2t3d4LA",
+     "id": "UgxtJ65LyDey0l0KFaV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Is this true?",
+      "textOriginal": "Is this true?",
+      "authorDisplayName": "@justabby4528",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/T0jB0UPJA_5x4DJ0afi-JtKHfQyUVGQYcw-tvFCxAzxpXma_8qPC1DYXsWS_rYOv5SBAEkpY9Tg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@justabby4528",
+      "authorChannelId": {
+       "value": "UCUztbhSJ-IY5hKn7XFBVtqQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 14,
+      "publishedAt": "2026-11-21T17:06:48Z",
+      "updatedAt": "2026-11-21T17:06:48Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "kFV1u_1R6z-ObNJhhIQvefTLSY8",
+   "id": "UgwwILKWpKR1hEdw2m94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "NmwtBh84rpQOGXYlUJjij8d9iQc",
+     "id": "UgwwILKWpKR1hEdw2m94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Telling a bunch of itching kids with fresh blisters not to scratch for 70 days is the real medical miracle here.",
+      "textOriginal": "Telling a bunch of itching kids with fresh blisters not to scratch for 70 days is the real medical miracle here.",
+      "authorDisplayName": "@Ghost3DStories",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/MYYtIVYrN1GvPLsR2MX8W_PW_lSTy_IdRDKHE9b4giCJItPl8Z0veRHitXvSRRAfAx8vzM4WkQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Ghost3DStories",
+      "authorChannelId": {
+       "value": "UCDaRvwGkAyER1FaEHH0KNDQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-30T06:49:48Z",
+      "updatedAt": "2026-11-30T06:49:48Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "oZT2po_CKtcqDRgBvjzdau_l12w",
+   "id": "Ugw1mtvlVzGDa5JoqNl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "IHhBXsI0EdETKWuEpSdo4L9EpY0",
+     "id": "Ugw1mtvlVzGDa5JoqNl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "\"Her own son is in\" hits hard",
+      "textOriginal": "\"Her own son is in\" hits hard",
+      "authorDisplayName": "@Social_ka_Science",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ETe2ITxKQMGthMa5hzqYUwCdhTkdEHbTiyy0f-FzQxU4miaGGQp3_vgigC2k2AlIbiwTOZxq=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Social_ka_Science",
+      "authorChannelId": {
+       "value": "UC8rWy71lWx7it9tbFr8dauw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-27T11:07:27Z",
+      "updatedAt": "2026-11-27T11:07:27Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "NN35tR5M5-RxHDMZlux8ntrl1hA",
+   "id": "Ugzm7RJvIJk0vH7_GeF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "H2dOEDqH9d0AmNGJ_Ddlhw2_m4E",
+     "id": "Ugzm7RJvIJk0vH7_GeF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Salute to the young boys and their persistence that aided the entire humankind🙌",
+      "textOriginal": "Salute to the young boys and their persistence that aided the entire humankind🙌",
+      "authorDisplayName": "@Pdawg-c8z",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/EX5M5KHJ5ZbWp7xvg1_YPFry83-qEZHIQNSEl_pYjZaMZ1SNGmUcaz3Fq66tbGzo2FH_MGNnLA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Pdawg-c8z",
+      "authorChannelId": {
+       "value": "UCBf57ycgqcwOMxxbhf5UUJw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-25T16:17:25Z",
+      "updatedAt": "2026-11-25T16:17:25Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "J6qNd5IeVE-qgZl6L3XMFjD_6Dk",
+   "id": "Ugw2gB3zAp4h5ZpP6UF4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Xeq43WmxtEYAI0uvs7JzKAn6PdU",
+     "id": "Ugw2gB3zAp4h5ZpP6UF4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Medical science is the most imperative field of science regardless of anyone's opinion because you know what it does? It saves lives which is more precious than any metal or non metal found in the chemistry.",
+      "textOriginal": "Medical science is the most imperative field of science regardless of anyone's opinion because you know what it does? It saves lives which is more precious than any metal or non metal found in the chemistry.",
+      "authorDisplayName": "@TrustedAdult-l5i",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/Rh8kBw-plYHIAauoPr84xOkh8vAEhyqIrsjA0aWZeojaLY750ThPY9kD8t3w18MSDyMeRiRV=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TrustedAdult-l5i",
+      "authorChannelId": {
+       "value": "UCK5m2RDts4iqfu7Cn4pB2Yg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-27T06:59:46Z",
+      "updatedAt": "2026-11-27T06:59:46Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "0664yUsm6quwEknZhG-_tdokzC8",
+   "id": "UgyIDv6fm8uAcQLj6-p4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9kQluEi0cdP1shpQkxwSkFBOMfw",
+     "id": "UgyIDv6fm8uAcQLj6-p4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Last little kid, looks like he’s from 80s CITIES OF GOLD cartoon 😂😂😂",
+      "textOriginal": "Last little kid, looks like he’s from 80s CITIES OF GOLD cartoon 😂😂😂",
+      "authorDisplayName": "@sajid1979",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/xB9jLsVXgY-Sb2QxWF0m7DkPNRfFyQKAHrREcGy-6ujh2G9R7uhImFq7D_v2IiFyAw68HXEJ6E8=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@sajid1979",
+      "authorChannelId": {
+       "value": "UCsHPo9ABPzjPrrev8aE3F1A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-22T23:07:57Z",
+      "updatedAt": "2026-11-22T23:09:32Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "uHtd1u4SU3BON1GBUw8Zsi79aXQ",
+   "id": "UgzpGXqO1DCmEO0Hdz14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "l1vZCE6WQlhiu7jCwRmpoKmFcFg",
+     "id": "UgzpGXqO1DCmEO0Hdz14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Lots of comments about abuse here: they were given a vaccine that was already being used widely in Europe, milder cox pox to stop deadly smallpox. Also they were looked after once they were in the world, better than they would have been in Spain. So actually a positive thing for them. Good that lots of people are upset about abuse though, hope for the children of today xxx",
+      "textOriginal": "Lots of comments about abuse here: they were given a vaccine that was already being used widely in Europe, milder cox pox to stop deadly smallpox. Also they were looked after once they were in the world, better than they would have been in Spain. So actually a positive thing for them. Good that lots of people are upset about abuse though, hope for the children of today xxx",
+      "authorDisplayName": "@biochemly",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/v4y68jK6uLU16G4X4mN6-_oXRjA8TxOAJxV17Z6wLjv3Wc14Gewh-WxYgWMg8iQ0KoyxBG0sgXA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@biochemly",
+      "authorChannelId": {
+       "value": "UC6FH6rCItpOdLiROMZM63GQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 2,
+      "publishedAt": "2026-11-23T09:22:53Z",
+      "updatedAt": "2026-11-23T09:22:53Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9VY2VS_QiwpgizJr91JGRaQiNTU",
+   "id": "Ugz0_Gr7tAt721UqTkh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9_fHF8_AvTljZo0SlbWoceOkuag",
+     "id": "Ugz0_Gr7tAt721UqTkh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Wow! The challenges and horrors humanity has faced to survive another generation",
+      "textOriginal": "Wow! The challenges and horrors humanity has faced to survive another generation",
+      "authorDisplayName": "@JahariKing",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/7dddVP6xhReklWt2xQhGDItmf8113-Ejp9gyPkc75cjWhZZZRuWPOvmj_Iv04ps8frgpXf_v=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@JahariKing",
+      "authorChannelId": {
+       "value": "UCDZl2_auu8XhXLsQ_SL76kA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T19:05:33Z",
+      "updatedAt": "2026-11-26T19:05:33Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ghkK5SPyTt6by4AfSmW8gy7BxfA",
+   "id": "Ugwjs82s5NqRvW2RN1d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "KzNtobUde5JDeuMM7BlOaDnEUX4",
+     "id": "Ugwjs82s5NqRvW2RN1d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "It's so sad that their mom and dad's left them and they're not taking care of their responsibility they had nothing to do with it",
+      "textOriginal": "It's so sad that their mom and dad's left them and they're not taking care of their responsibility they had nothing to do with it",
+      "authorDisplayName": "@newsomsr2000",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kOyMaEtId6durCFUeW93N63vpFdVOiKf5N-nOl3uquBew=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@newsomsr2000",
+      "authorChannelId": {
+       "value": "UCuXxFPunJtb62FeCgRXZmIg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 14,
+      "publishedAt": "2026-11-21T20:20:26Z",
+      "updatedAt": "2026-11-21T20:20:26Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 3,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "E0gW1Gt7ZPUwPYKgriwvP4oevFw",
+   "id": "Ugw2CcJQByrt6twa00h4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "DEkZi9XyVSFSyuMq1rMinSA2Qe4",
+     "id": "Ugw2CcJQByrt6twa00h4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "We don’t have enough orphans going around to do this sort of thing nowadays",
+      "textOriginal": "We don’t have enough orphans going around to do this sort of thing nowadays",
+      "authorDisplayName": "@epb45",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/xNK3pPio57uouisHyQEHnzfKdk3e-_i0uECB6JYwDhcSyhJOHzTUHW1wZiZyYryCPLp_I6sHvQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@epb45",
+      "authorChannelId": {
+       "value": "UCLSyafiqIra-fNimHJWOhFw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-28T23:38:54Z",
+      "updatedAt": "2026-11-28T23:38:54Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "9AD4EWPrZZFw3Qz2hUoX3B3nxOE",
+   "id": "Ugw6uZ3MmL_PzQ037aZ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "3C22qdzBv_3UbGG-Cx6hFxCJC0Q",
+     "id": "Ugw6uZ3MmL_PzQ037aZ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Crazy that they used orphaned children",
+      "textOriginal": "Crazy that they used orphaned children",
+      "authorDisplayName": "@gmonay2k",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kvK1jYiVRf-vIETO_npSms89_y2mT-OE2s7yHv1iY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@gmonay2k",
+      "authorChannelId": {
+       "value": "UC8Uwsuk8vDbFh-vu02AJljA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2026-11-22T18:42:51Z",
+      "updatedAt": "2026-11-22T18:42:51Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "eZ035G7YdzOKIB0TEpuxG035suo",
+   "id": "UgzVyWSngZLklHlNRb54AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "fxbPptxB4i7vQcWBo00XpAJsJKA",
+     "id": "UgzVyWSngZLklHlNRb54AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Videos so good you deserve million subs!",
+      "textOriginal": "Videos so good you deserve million subs!",
+      "authorDisplayName": "@jumpjumpjKK",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/zlPQRYzCAoLk1LXujfqIQPdc3vfBQ5tNrhTBtc40fVjIuQdpvl2RMx1KnkbRJ_Qu30ME-SWo=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@jumpjumpjKK",
+      "authorChannelId": {
+       "value": "UC4_zfjlLV8ET0ASRMa5VeXg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T03:55:50Z",
+      "updatedAt": "2026-11-24T03:55:50Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "MUwKAYxmgq7UNWk4jgeueso9EXg",
+   "id": "UgwJW0kg4i2YshrJLV14AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "9q2RUpe12kpIvIHeqXfUfUmhGaQ",
+     "id": "UgwJW0kg4i2YshrJLV14AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "The Balmis Expedition (officially the Royal Philanthropic Vaccine Expedition) was a pioneering Spanish public health mission from 1803 to 1806—with sub-expeditions lasting into the 1810s—that carried Edward Jenner's smallpox vaccine across the Atlantic and Pacific to the Americas and Asia. Led by physician Dr. Francisco Javier de Balmis and sponsored by King Charles IV, it is widely recognized as one of the first large-scale international vaccination campaigns.",
+      "textOriginal": "The Balmis Expedition (officially the Royal Philanthropic Vaccine Expedition) was a pioneering Spanish public health mission from 1803 to 1806—with sub-expeditions lasting into the 1810s—that carried Edward Jenner's smallpox vaccine across the Atlantic and Pacific to the Americas and Asia. Led by physician Dr. Francisco Javier de Balmis and sponsored by King Charles IV, it is widely recognized as one of the first large-scale international vaccination campaigns.",
+      "authorDisplayName": "@Indusxstan",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n4B-MaV7FdfUpH_MRyhyZOn9zIeWTD6ReAl4Dc77KJkw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Indusxstan",
+      "authorChannelId": {
+       "value": "UCBPjWKn62QZpjxaBJUNlJKw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-12-18T20:27:21Z",
+      "updatedAt": "2026-12-18T20:27:21Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Twfev_MwWTcH1UnaXOg55Q2Xlig",
+   "id": "Ugwblj39ArSwNadma154AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "vP_0ODwDt5xOLxgoNwBK93P1kDM",
+     "id": "Ugwblj39ArSwNadma154AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "I don’t know why but I fell thankful to those kids and I wish that there soule live in peace ❤❤",
+      "textOriginal": "I don’t know why but I fell thankful to those kids and I wish that there soule live in peace ❤❤",
+      "authorDisplayName": "@062ainli",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/qKHa4butjwjKHqHK8rQJrd5HwYZclgXPCroYauvLZDgq-C67VshBfZ731gZHV2WXKXmSt9Je4w=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@062ainli",
+      "authorChannelId": {
+       "value": "UC7pGOXjE5oN2oasugfRFr1A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-26T00:24:51Z",
+      "updatedAt": "2026-11-26T00:24:51Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZUndM0WTerJ22SBrKN7TTjAZ8wA",
+   "id": "UgyslGGtZ7u3l_tK-yV4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "ZmMHSNiRcbqLtTfFun9i2gv3JOA",
+     "id": "UgyslGGtZ7u3l_tK-yV4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Justice for the orphan boys for what their moms did to them.",
+      "textOriginal": "Justice for the orphan boys for what their moms did to them.",
+      "authorDisplayName": "@valorwarrior7628",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mNBHjJKkrTHjcXV-UMZr3smRcjgTR4bl4dFIsw2HpP2Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@valorwarrior7628",
+      "authorChannelId": {
+       "value": "UCzKEx_BHyb_sQmgkQWn-jEg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 168,
+      "publishedAt": "2026-11-22T00:48:29Z",
+      "updatedAt": "2026-11-22T00:48:29Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 23,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ZsvD3jboPPpiFlLxSlXddhI6WpI",
+   "id": "UgzqwM7UOF6xqLkzUSp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "IKpmdk09RIkSfgIV18iwlCpNaeQ",
+     "id": "UgzqwM7UOF6xqLkzUSp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "I think world really needs informed consent form",
+      "textOriginal": "I think world really needs informed consent form",
+      "authorDisplayName": "@thandrapatisiva7433",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mNuo1FBnJI6a0C1d-QvMUUlbTHPrjcNdNTnkd2s6o=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@thandrapatisiva7433",
+      "authorChannelId": {
+       "value": "UCAmkCkoRKshLddnZrnc3uWw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-27T11:53:24Z",
+      "updatedAt": "2026-11-27T11:53:24Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "bnIDMFznJ3DawAqx_yfKWDdsYVk",
+   "id": "Ugyn_uLISu5OS56lYMx4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "C-I3mw630gaZyRE7QNjxC2PKwvg",
+     "id": "Ugyn_uLISu5OS56lYMx4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Fun fact I still have that mark on my arm till date",
+      "textOriginal": "Fun fact I still have that mark on my arm till date",
+      "authorDisplayName": "@ShawnFFO",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kTTLSGqHUlM5Mb3O7t7-BLLv5S5svNVvFl7ubyCZ1FTw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@ShawnFFO",
+      "authorChannelId": {
+       "value": "UC5IH8HJuio2S2gB5W06rUFg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-27T08:20:08Z",
+      "updatedAt": "2026-11-27T08:20:08Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "YOwcKBqwByUHP9DCclyibBYOgzw",
+   "id": "UgzmtoKlPi6qOULKmVp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "-le8DyuuMppTKSmmLXJ_ST9gL-8",
+     "id": "UgzmtoKlPi6qOULKmVp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Welp it’s 7 am and now I’m depressed again.",
+      "textOriginal": "Welp it’s 7 am and now I’m depressed again.",
+      "authorDisplayName": "@Plantzsappee",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/p4Lar2YzGPP9l7wGOeX3IzoY0mk57LTfmjwr5WpYS1H_iAS3hIa7ZwhA7i4LTZbnMVGLUsLpnQ=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Plantzsappee",
+      "authorChannelId": {
+       "value": "UCpkALuwUa2HCdSPHSZ7SG2w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-12-02T11:46:40Z",
+      "updatedAt": "2026-12-02T11:46:40Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "KqMyUNorP96ROF6ds9thd5Qf02c",
+   "id": "UgxosTJycilvMz7orkl4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Wb-hW2IebLx1MuN59suB_MHa25I",
+     "id": "UgxosTJycilvMz7orkl4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "But the one boy wasn't an orphan since his mother was the one taking care of the children on board....",
+      "textOriginal": "But the one boy wasn't an orphan since his mother was the one taking care of the children on board....",
+      "authorDisplayName": "@YarpYarpy",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/_PYcUzqfkAUEKqJMS_YMVeTblCn5oUKGVbVF3ODXqP-EpLCR1JEwWMM3MYvQLhxLwAQNBf3G=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@YarpYarpy",
+      "authorChannelId": {
+       "value": "UCiv5XtKLr_7ugzfAeoJ17ug"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-25T17:41:07Z",
+      "updatedAt": "2026-11-25T17:41:07Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "uWnFTVDxen22JgcaJLY6BUxc6Ko",
+   "id": "UgyW32w7dixILRIUTTd4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "yNt_OMxASQzvr1pqt00QWY09eZ8",
+     "id": "UgyW32w7dixILRIUTTd4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Respect for that woman",
+      "textOriginal": "Respect for that woman",
+      "authorDisplayName": "@Zeck-n6p",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m7s2_vr9a-URZ8SU5IImXm-Mf0-NqqRhWQpDEgf9vCn-B03oaMDnxNs4fPH8K8N5WflA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Zeck-n6p",
+      "authorChannelId": {
+       "value": "UCxP9H_o4xUNWMjBefqDYX8A"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T03:34:17Z",
+      "updatedAt": "2026-11-24T03:34:17Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "K5wX8wU3ntPDpQ5mbaShRPPFby0",
+   "id": "UgzOWUJVf8beyWXm4sR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "yeroR4g_KD892AosKaGXWzcTp1Q",
+     "id": "UgzOWUJVf8beyWXm4sR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "These kids were  probably told they were going to Disney world.",
+      "textOriginal": "These kids were  probably told they were going to Disney world.",
+      "authorDisplayName": "@christianpadin567",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mrXX1wnLyQ8-XAXBXPAmnmH6GEPh5SVCspS6bc2-NJSg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@christianpadin567",
+      "authorChannelId": {
+       "value": "UCAhuuJ3wTuX6g9HV1CNsm-w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-23T22:46:53Z",
+      "updatedAt": "2026-11-23T22:46:53Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "CLt9sK0STv50Ok8z283s74evuto",
+   "id": "UgzhKZ0W3LiYwAv3Ezh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "lwEK93h5aqqbEG9sz8Q4awYe5vQ",
+     "id": "UgzhKZ0W3LiYwAv3Ezh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "How 22 orphans were used as a medical expirament against their will.",
+      "textOriginal": "How 22 orphans were used as a medical expirament against their will.",
+      "authorDisplayName": "@kristingallo2158",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/avhb8s1nHjbRLHrpb9uCu06tDuJZM7l2F1D3Y-bwB5GTRHPHipGPxN_Aj5UGAWgeCu6V0naB=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@kristingallo2158",
+      "authorChannelId": {
+       "value": "UC7iFygyNB_W9aM5Cu5SIErA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-28T22:30:37Z",
+      "updatedAt": "2026-11-28T22:30:37Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "n_VOWmsXwlO8v6Zw0QOMAIZ5suo",
+   "id": "Ugwca7KRGNxXUfJRpiB4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "MnqQa0ZlQyZYtjO08pBJCI_pdHo",
+     "id": "Ugwca7KRGNxXUfJRpiB4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Poor children couldn't even protect themselves out there. Were they even taken care of after that horrible ordeal???",
+      "textOriginal": "Poor children couldn't even protect themselves out there. Were they even taken care of after that horrible ordeal???",
+      "authorDisplayName": "@relm.5934",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mQhHIZ4VRfeVlsWtLliC0Se7AaLJK4A-wTfVFr1GB4kcY=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@relm.5934",
+      "authorChannelId": {
+       "value": "UC6sGs1wfv9AldzOuqBlXcIA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-27T09:16:58Z",
+      "updatedAt": "2026-11-27T09:16:58Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "eGDHhxxpOkRCZimGaqVMTOqQeW4",
+   "id": "UgwOXUG5Onk2ydQy_-d4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "ed00NUUNY1s_ARmFT71XmcqVkGY",
+     "id": "UgwOXUG5Onk2ydQy_-d4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "And how many orphans dies for this?",
+      "textOriginal": "And how many orphans dies for this?",
+      "authorDisplayName": "@kathaghosh5269",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kuwZNDdHJ6JPtwjRu_BcVUCUlQbY0PWj7E6EU74GM=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@kathaghosh5269",
+      "authorChannelId": {
+       "value": "UCG00kb4ZUP2hqQK756gI9Cw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-25T06:23:24Z",
+      "updatedAt": "2026-11-25T06:23:24Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "PlxVko9ILRye7zlrlYtwAwphWIU",
+   "id": "Ugygl-ejXmn7yKd0c1V4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "WT9FogfWX5tZoA4L4UExk2xNqK8",
+     "id": "Ugygl-ejXmn7yKd0c1V4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "they gotta make a movie about this",
+      "textOriginal": "they gotta make a movie about this",
+      "authorDisplayName": "@joe_mama9842",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/zOlTpVa4ICiz1xzmL1OhYw_Q6JCTbc36oLujE6Uhs583MxXbRufmmNo-6090a_fkw1l2YKKL=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@joe_mama9842",
+      "authorChannelId": {
+       "value": "UCzHcjXOr7PDWdctt3ZZzZvg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T14:38:01Z",
+      "updatedAt": "2026-11-23T14:38:01Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "skkVBUdbRiUZGeTzFCmLjEiDWMY",
+   "id": "UgxfDVJo6aDreXWNSiR4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "jojWgV08n62Mwd-uGRj2JOgdh60",
+     "id": "UgxfDVJo6aDreXWNSiR4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "Replace the boys with cattle, that was also how they got fresh meat for months in the Victoria ship's trip to Melbourne",
+      "textOriginal": "Replace the boys with cattle, that was also how they got fresh meat for months in the Victoria ship's trip to Melbourne",
+      "authorDisplayName": "@HaruNg3729",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/kq8lgBsBLz3ahc-sdwQlFp_ynvCO9vjEfkI21o0SH-JieCWxCQ_Wz0HXrh4jCS-A9WUo-21Npw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@HaruNg3729",
+      "authorChannelId": {
+       "value": "UCZBT-PblOfCfV_uCe2FaxSQ"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-25T14:00:41Z",
+      "updatedAt": "2026-11-25T14:00:41Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "ydPstUGCDSQxCpSpCdfkb9WuNmM",
+   "id": "Ugy47W6TrUeZuJfbfNB4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "tPd6yyd0B1RJdetTvd8jo9Supzw",
+     "id": "Ugy47W6TrUeZuJfbfNB4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "They were left to be nothing.. But ended up saving millions if people",
+      "textOriginal": "They were left to be nothing.. But ended up saving millions if people",
+      "authorDisplayName": "@liammiller5232",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k8ESVdf6NlPN3qMWA2LHVsNdqMveFPkaB78SqJvfU=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@liammiller5232",
+      "authorChannelId": {
+       "value": "UChDhdsGhHu0ixUqKG11hBJA"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-22T20:31:29Z",
+      "updatedAt": "2026-11-22T20:31:29Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "lkV4zb9t4vzAb8Di6H906wrFD9Y",
+   "id": "Ugz0JyJh6zTcDh0VUCp4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "tvu3tRDk7Vv7v5Yn2uQi0dI45FA",
+     "id": "Ugz0JyJh6zTcDh0VUCp4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "BRAVE?!!! THEY WERE FORCED!",
+      "textOriginal": "BRAVE?!!! THEY WERE FORCED!",
+      "authorDisplayName": "@Itsdefinitelynottherese",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/l67S1tssQGRYolXmMvhhiMNfMq4UvKNuUamHj1xUaLs929Qs42KI1bACkuSJNixZXAvO0Ar0Fw=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@Itsdefinitelynottherese",
+      "authorChannelId": {
+       "value": "UCSVptEPRWCTG57UYWXnOkIg"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-23T14:45:18Z",
+      "updatedAt": "2026-11-23T14:45:18Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "NRHGIhc2mrxhse2aCfyMy7vHQzg",
+   "id": "UgyRi7rz7b1LSauHag94AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "Ujo-xJseLNz0g71O46_FnxPqAuA",
+     "id": "UgyRi7rz7b1LSauHag94AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "As if any of the orphans had a choice",
+      "textOriginal": "As if any of the orphans had a choice",
+      "authorDisplayName": "@TeWhero",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lImWjpMrIvdRovD-M6t404B4iy4JtBgKSvugbuhj_RH1T6wD48Xs1RhVDJF9ywMr1Udg=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@TeWhero",
+      "authorChannelId": {
+       "value": "UCBMT1vMWjz8qvAXiAHReQUw"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-24T13:27:07Z",
+      "updatedAt": "2026-11-24T13:27:07Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "Sc6YEqu6asAQnw3EkFW15g1mdKA",
+   "id": "UgwdYAYN7je6quzx1Sh4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "FSZm7ur3Pf7fJKsflXkH5KyBv3I",
+     "id": "UgwdYAYN7je6quzx1Sh4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "They set off from my city's habour (La Coruña Spain) there's still a monument in their honor",
+      "textOriginal": "They set off from my city's habour (La Coruña Spain) there's still a monument in their honor",
+      "authorDisplayName": "@manuelmoran9554",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k9DRgCWfeyBAejFfJobNCo2jRfn6oD5AGl4F-jGSdDfA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@manuelmoran9554",
+      "authorChannelId": {
+       "value": "UCN9mTH8Wf0cr_kAELj6yX5w"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2026-11-25T14:27:47Z",
+      "updatedAt": "2026-11-25T14:27:47Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "dWxvLuvlXCimQiNMlCOpkcK-T-I",
+   "id": "Ugwlox8KDPwEWOIqsxZ4AaABAg",
+   "snippet": {
+    "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+    "videoId": "4pz5ogZprEo",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "QErGHNKzkuUO7eHO4EvyUf5tVyg",
+     "id": "Ugwlox8KDPwEWOIqsxZ4AaABAg",
+     "snippet": {
+      "channelId": "UC7_wyKQW0LyoJKWlbdDTL-g",
+      "videoId": "4pz5ogZprEo",
+      "textDisplay": "The sacrifices that have been made in to advance science.",
+      "textOriginal": "The sacrifices that have been made in to advance science.",
+      "authorDisplayName": "@fernandomurillo96",
+      "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kDJPdFZtzWMGhDsMIaJ-DKorxjMOeBLTkUCa3xYB-SOHA=s48-c-k-c0x00ffffff-no-rj",
+      "authorChannelUrl": "http://www.youtube.com/@fernandomurillo96",
+      "authorChannelId": {
+       "value": "UCLZIWTP0CFb4fBAyXspoM7g"
+      },
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 0,
+      "publishedAt": "2026-11-24T05:03:39Z",
+      "updatedAt": "2026-11-24T05:03:39Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  }
+ ]
+}

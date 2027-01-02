@@ -1,0 +1,2316 @@
+{
+ "t": "2026-12-28T16:13:05.190Z",
+ "ask": {
+  "name": "find-eiffel",
+  "what": "search",
+  "params": {
+   "part": "snippet",
+   "q": "He Sold the Eiffel Tower TWICE?!",
+   "type": "video",
+   "maxResults": 50
+  }
+ },
+ "total": 971433,
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Arsa-WIJuGymbRm59I4hP7xiU-s",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Fe2iQ1f-IYE"
+   },
+   "snippet": {
+    "publishedAt": "2022-12-31T11:37:08Z",
+    "channelId": "UCE4Gn00XZbpWvGUfIslT-tA",
+    "title": "The Scammer Who Sold The Eiffel Tower (Twice)",
+    "description": "Make money creating videos about whatever you're interested in: https://magnates.media/youtube (My full system for YouTube, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Fe2iQ1f-IYE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Fe2iQ1f-IYE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Fe2iQ1f-IYE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Fe2iQ1f-IYE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Fe2iQ1f-IYE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "MagnatesMedia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-12-31T11:37:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "mWarU2Znv5p9bv_wXdlE6vTu1lk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "pwjyH3Qi-KI"
+   },
+   "snippet": {
+    "publishedAt": "2026-02-20T15:01:34Z",
+    "channelId": "UCJqZXjdkolPUgVcf6WBm8VA",
+    "title": "The Man Who Sold The Eiffel Tower (Twice)",
+    "description": "In this history documentary, we dive into the incredible true crime story of Victor Lustig, a master con artist who pulled off one of the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pwjyH3Qi-KI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pwjyH3Qi-KI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pwjyH3Qi-KI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/pwjyH3Qi-KI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/pwjyH3Qi-KI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/pwjyH3Qi-KI/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "ago.",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-02-20T15:01:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cfDLwlx4l0uJTwjKtTcs8ytno0c",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1wJdk7eoR54"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T11:49:25Z",
+    "channelId": "UCoXDHPzxGTNYYJwElvHCaSQ",
+    "title": "He SOLD the Eiffel Tower... TWICE?! 🗼😱 #shorts #truestory #history",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1wJdk7eoR54/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1wJdk7eoR54/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1wJdk7eoR54/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1wJdk7eoR54/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1wJdk7eoR54/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Oopstory clips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T11:49:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kWYtQDUWwTz6ca-UGORWw-9Gf3E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "if3qBKSdPwo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-05T22:05:36Z",
+    "channelId": "UCz15BRxZmc0H08TdN4NmMvA",
+    "title": "He Sold The EIFFEL TOWER Twice 😨🗼",
+    "description": "Original 3D animation made in Blender for Chris Story. Based on a true story.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/if3qBKSdPwo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/if3qBKSdPwo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/if3qBKSdPwo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/if3qBKSdPwo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/if3qBKSdPwo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Chris Story",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-05T22:05:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "eCkHgSpifXsEWJGIaNU5j0hE9gs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "EZyM3unbDLY"
+   },
+   "snippet": {
+    "publishedAt": "2025-03-26T23:05:41Z",
+    "channelId": "UCq7-Jdgw4NxokAuKjfoGdPg",
+    "title": "The man that SOLD the Eiffel Tower…TWICE! 🗼#story #history #victorlustig #paris #eiffeltower",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EZyM3unbDLY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EZyM3unbDLY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EZyM3unbDLY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/EZyM3unbDLY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/EZyM3unbDLY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "TheDanocracy",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-03-26T23:05:41Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wbWTs-7DwWcm2FoCIEj5MyAeBPA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1TPR2j73flk"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T06:32:19Z",
+    "channelId": "UCEGfREf03llg8EraE5Q7Ybg",
+    "title": "He Sold the Eiffel Tower. Twice. #stickman #savestickman #history #animation#shorts",
+    "description": "In 1925, Victor Lustig \"sold\" the Eiffel Tower for scrap. Then he went after Al Capone. Based on accounts from Smithsonian ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1TPR2j73flk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1TPR2j73flk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1TPR2j73flk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1TPR2j73flk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1TPR2j73flk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "TwistLogic",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T06:32:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nPZDNAMpE6fj6ywJfh74NLqsfHI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vPLwPs5AFFA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T07:54:42Z",
+    "channelId": "UCS30FWN-ac-wbd4Gtq8ksUg",
+    "title": "He Sold the Eiffel Tower… TWICE 🗼#shorts",
+    "description": "n 1925, con man Victor Lustig read that the Eiffel Tower was too expensive to repair. So he sold it to a scrap-metal dealer.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vPLwPs5AFFA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vPLwPs5AFFA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vPLwPs5AFFA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vPLwPs5AFFA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vPLwPs5AFFA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ProClips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T07:54:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8A31ySv-wVZlYsOdPu6niOsrvLo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "TSsD5pOyuJ4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-06T18:06:43Z",
+    "channelId": "UC4faaOl7Xf9pqiEtuXHAWLA",
+    "title": "He Sold the Eiffel Tower… TWICE?! 🗼💰",
+    "description": "In 1925, con man Victor Lustig read that the Eiffel Tower was rusting and costing Paris a fortune. So he posed as a top ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TSsD5pOyuJ4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TSsD5pOyuJ4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TSsD5pOyuJ4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/TSsD5pOyuJ4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/TSsD5pOyuJ4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/TSsD5pOyuJ4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "One Minute Odd History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-06T18:06:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PwDc7TmPFxosMeXvyzhjMXcvajI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7c6cuM0h_tM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-08T21:02:32Z",
+    "channelId": "UCCiuYnZzAi-8Z7SwHEFF1ng",
+    "title": "He Sold the Eiffel Tower. Twice. 😱🇫🇷",
+    "description": "In 1925, con man Victor Lustig posed as a French government official and sold the Eiffel Tower for scrap — then came back and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7c6cuM0h_tM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7c6cuM0h_tM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7c6cuM0h_tM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7c6cuM0h_tM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7c6cuM0h_tM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Unraveled",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-08T21:02:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "0Yv8fK2Qu-PG5ONIGnksjgDeCfA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "GNAKlEbD9to"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-26T16:00:42Z",
+    "channelId": "UCeCclG84ehc3hqg7fpERnpA",
+    "title": "he sold the EIFFEL TOWER twice !",
+    "description": "He didn't own the Eiffel Tower. He sold it anyway. Then he came back and did it again. Would you have fallen for it? Based on the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/GNAKlEbD9to/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/GNAKlEbD9to/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/GNAKlEbD9to/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/GNAKlEbD9to/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/GNAKlEbD9to/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Mooky",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-26T16:00:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "qVcmTHVLqiVyqW6OmXGI7FGsJ-U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "676WLAjKQPc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T18:05:51Z",
+    "channelId": "UCxbrduggvpg2r2IefEqWPSQ",
+    "title": "He Sold the Eiffel Tower… TWICE?! 🗼😳 #Shorts",
+    "description": "In 1925, con artist Victor Lustig posed as a French government official and \"sold\" the Eiffel Tower for scrap metal. His victim was ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/676WLAjKQPc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/676WLAjKQPc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/676WLAjKQPc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/676WLAjKQPc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/676WLAjKQPc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PeterChronicles",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T18:05:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BF5FJfNFQ0h6cZ4NinjLhgqL9DU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "TZBDLuNRN_w"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T01:00:08Z",
+    "channelId": "UCuflEFEJwrotRgCKZyOuy_g",
+    "title": "He Sold the Eiffel Tower. Twice.",
+    "description": "Paris, 1925. The papers say the Eiffel Tower costs too much to repair, and Victor Lustig gets an idea. He prints fake government ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TZBDLuNRN_w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TZBDLuNRN_w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TZBDLuNRN_w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/TZBDLuNRN_w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/TZBDLuNRN_w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Epicly True",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T01:00:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HtO9-CxCNpmPw6bs1yInQ5p4YSk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "u-pQmccE0-I"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T12:32:16Z",
+    "channelId": "UCaX0KVwMuYv6m_XUj_VvgPw",
+    "title": "The Man Who Sold the Eiffel Tower…TWICE",
+    "description": "Imagine convincing someone to BUY the Eiffel Tower… from you! In 1925, Victor Lustig pulled off one of history's most audacious ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/u-pQmccE0-I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/u-pQmccE0-I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/u-pQmccE0-I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/u-pQmccE0-I/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/u-pQmccE0-I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "History, Mystery, and Horror",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T12:32:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "u6yX_Y5SRr_yghdZ6nDk6ylwaGE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "XG6PpxxjO1Y"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-16T16:59:56Z",
+    "channelId": "UCslNEvgi-WHALiazs2WCqMg",
+    "title": "He Sold the Eiffel Tower… TWICE 🗼💸",
+    "description": "He Sold the Eiffel Tower… TWICE Description: In 1925, con man Victor Lustig convinced Paris scrap dealers that the Eiffel ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XG6PpxxjO1Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XG6PpxxjO1Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XG6PpxxjO1Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XG6PpxxjO1Y/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XG6PpxxjO1Y/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/XG6PpxxjO1Y/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Bonkstory",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-16T16:59:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-Qr2jSAmKQ5fiW99bvCutFt1CZc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "k6Kq2w7WG7w"
+   },
+   "snippet": {
+    "publishedAt": "2026-07-21T20:39:52Z",
+    "channelId": "UCie_YAaJVBSsaAonB5JVojQ",
+    "title": "He Sold the Eiffel Tower Twice — And Never Owned It",
+    "description": "In 1925, six of Paris's top scrap dealers received a secret invitation: the Eiffel Tower was falling apart, and the government was ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/k6Kq2w7WG7w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/k6Kq2w7WG7w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/k6Kq2w7WG7w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/k6Kq2w7WG7w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/k6Kq2w7WG7w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "WONDRIUM",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-07-21T20:39:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IyBRQB1lJs0gP_yQtF9Ai5JTS6A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dCN5aLw46lo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T20:09:01Z",
+    "channelId": "UChNkrP3B5dA0TCU_QkNAiHQ",
+    "title": "He Sold the Eiffel Tower. Twice. #shorts",
+    "description": "In 1925, Victor Lustig read that the Eiffel Tower was too expensive to repair. So he forged government papers and sold it for scrap.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dCN5aLw46lo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dCN5aLw46lo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dCN5aLw46lo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dCN5aLw46lo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dCN5aLw46lo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/dCN5aLw46lo/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Finance in Minutes",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T20:09:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "39Wc2v_wO84sxo7GYFcI841boeU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5PIrKOzz1Cw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T09:31:48Z",
+    "channelId": "UCDszdlDBC9Iz81_r3BwbL8g",
+    "title": "He Sold the Eiffel Tower… TWICE!😱😱 #shorts#shortsfeed",
+    "description": "He Sold the Eiffel Tower… TWICE!     #shorts#shortsfeed In May 1925, con artist Victor Lustig read a Paris newspaper ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5PIrKOzz1Cw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5PIrKOzz1Cw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5PIrKOzz1Cw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5PIrKOzz1Cw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5PIrKOzz1Cw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/5PIrKOzz1Cw/sardefault.jpg",
+      "width": 1512,
+      "height": 2688
+     }
+    },
+    "channelTitle": "Twistonic",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T09:31:48Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZT_9as4ux4Z_kWjmUH_ZiTSyu4E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "hRZnhXyx_x4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T20:15:27Z",
+    "channelId": "UCwz86cFXwpKqHUxb3thMAdQ",
+    "title": "Why He Sold the Eiffel Tower Twice",
+    "description": "In 1925, con artist Victor Lustig read that the Eiffel Tower was rusting and too expensive to maintain—so he forged French ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/hRZnhXyx_x4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/hRZnhXyx_x4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/hRZnhXyx_x4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/hRZnhXyx_x4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/hRZnhXyx_x4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Mr Creation Films",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T20:15:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "qadhzz76e24wskyVsss5j-cIuVs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "21G2_eb9jRI"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T21:18:43Z",
+    "channelId": "UCHPsFhhCF1Dy7kv6MIfoWgw",
+    "title": "He Sold the Eiffel Tower. Twice #shorts",
+    "description": "In 1925, a smooth-talking con artist named Victor Lustig convinced scrap metal dealers in Paris that the French government was ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/21G2_eb9jRI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/21G2_eb9jRI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/21G2_eb9jRI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/21G2_eb9jRI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/21G2_eb9jRI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/21G2_eb9jRI/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Cloaked Tales HQ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T21:18:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CaXmDHjlJXiK2laMwx65gxqxDYI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "skhRQMJRXW4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-09T18:00:34Z",
+    "channelId": "UCALeqfN53-P7qZZOGDoYn7A",
+    "title": "He Sold The Eiffel Tower... TWICE!",
+    "description": "viral #shorts #eiffeltower #history #scam.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/skhRQMJRXW4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/skhRQMJRXW4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/skhRQMJRXW4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/skhRQMJRXW4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/skhRQMJRXW4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/skhRQMJRXW4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Historic Cuts",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-09T18:00:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zdNnH-8Cd90OraUHv34M6qpsJA8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QVHhYUWtNPE"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T19:49:23Z",
+    "channelId": "UCrzjJAXX9tXixqPNjff1Q8Q",
+    "title": "He Sold the Eiffel Tower… TWICE?! 😱 | True Story",
+    "description": "Imagine buying the Eiffel Tower… only to discover that the seller didn't even own it! In 1925, a clever con artist named Victor ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QVHhYUWtNPE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QVHhYUWtNPE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QVHhYUWtNPE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QVHhYUWtNPE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QVHhYUWtNPE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/QVHhYUWtNPE/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Kuriox_",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T19:49:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Jk5X0oKgtZTB3ulUAX5LnCyXTGg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5_PzuJPaxQc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-28T15:32:19Z",
+    "channelId": "UCmkBUiv5SJoF3WzrpWINRBw",
+    "title": "The Man Who Sold the Eiffel Tower TWICE! 😱",
+    "description": "Imagine selling one of the world's most famous landmarks… TWICE! Meet Victor Lustig, the legendary con artist who convinced ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5_PzuJPaxQc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5_PzuJPaxQc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5_PzuJPaxQc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5_PzuJPaxQc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5_PzuJPaxQc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/5_PzuJPaxQc/sardefault.jpg",
+      "width": 940,
+      "height": 1671
+     }
+    },
+    "channelTitle": "Behind The Bucks",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-28T15:32:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-P6DV0sj_xG-jyVxHp0Is-dXCIE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "XLU87JgBOgc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T13:26:52Z",
+    "channelId": "UC5LdFEf3mw2Ywjw8MwNHYqw",
+    "title": "He Sold The Eiffel Tower... TWICE 🗼💰",
+    "description": "In 1925, Victor Lustig sold the Eiffel Tower. Then he went back and sold it again. As the story goes, the first buyer was too ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XLU87JgBOgc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XLU87JgBOgc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XLU87JgBOgc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XLU87JgBOgc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XLU87JgBOgc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Stories with Unc",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T13:26:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Rn-1O4t_pi5U_ryL8lzKfTVqhjg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "8ekl_LXxwJA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T05:00:39Z",
+    "channelId": "UCj9X5c6Hqa2xKuOfX2CoTPA",
+    "title": "He Sold the Eiffel Tower TWICE?!",
+    "description": "In 1925, con artist Victor Lustig forged government letters and sold the Eiffel Tower for scrap metal — then came back and tried it ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/8ekl_LXxwJA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/8ekl_LXxwJA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/8ekl_LXxwJA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/8ekl_LXxwJA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/8ekl_LXxwJA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/8ekl_LXxwJA/sardefault.jpg",
+      "width": 1512,
+      "height": 2688
+     }
+    },
+    "channelTitle": "Brookstories",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T05:00:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yVSLO60FnfRQdJBNALW33PbQwgo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "X3NBT9WhrWg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-20T15:19:47Z",
+    "channelId": "UCEj9SusojC8PcxD8rTm8CsA",
+    "title": "Victor Lustig: He Sold the Eiffel Tower Twice in 1925",
+    "description": "How did Victor Lustig sell the Eiffel Tower twice in 1925 — and why did the first victim stay silent? In 1925, an elegant stranger ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/X3NBT9WhrWg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/X3NBT9WhrWg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/X3NBT9WhrWg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/X3NBT9WhrWg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/X3NBT9WhrWg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/X3NBT9WhrWg/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Criminal Psychology",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-20T15:19:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "1oYLz3AUWeaZ0r8Yt0u1Ob_iz1U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fWcuMp34MJg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-13T16:01:31Z",
+    "channelId": "UCpzdIqowm9QudXy9AzW8Tog",
+    "title": "The Man Who Sold the Eiffel Tower. Twice. (Or Did He?)",
+    "description": "In 1925, the story goes, a con man calling himself \"the Count\" sold the Eiffel Tower to a Paris scrap-metal dealer. Then he came ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fWcuMp34MJg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fWcuMp34MJg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fWcuMp34MJg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fWcuMp34MJg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fWcuMp34MJg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Drawn To Crime",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-13T16:01:31Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HpCslRdRGVq-wq_dmFlx6gYtXUY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "6ZWMDiX9ODM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T06:49:23Z",
+    "channelId": "UCNCxCoGIpD-sqBNfXLY9FZw",
+    "title": "He Sold the Eiffel Tower... TWICE 😱 | The Greatest Con in History",
+    "description": "He sold the Eiffel Tower TWICE — this animated history story is the greatest con in history. In 1925, con artist Victor Lustig sold the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/6ZWMDiX9ODM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/6ZWMDiX9ODM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/6ZWMDiX9ODM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/6ZWMDiX9ODM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/6ZWMDiX9ODM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Cartoon Fortunes",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T06:49:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kKeSFpe-xx_3DtoKQDnLw4TgK6Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QZ_70lyTpMM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T02:37:56Z",
+    "channelId": "UCC4drSwnFym1fv6v3TsHkAA",
+    "title": "He Sold The Eiffel Tower. Twice.",
+    "description": "In 1925 a con man named Victor Lustig told Paris scrap dealers that the Eiffel Tower was being torn down, and sold it to the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QZ_70lyTpMM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QZ_70lyTpMM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QZ_70lyTpMM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QZ_70lyTpMM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QZ_70lyTpMM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "worldmechanica007",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T02:37:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "eUaPiCWDbh6Zpved0xa6dwZZCcc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "npdIAZ2PPjA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T07:03:51Z",
+    "channelId": "UCJn-Y-NuYdn88cdrd9LUx2w",
+    "title": "He Sold the Eiffel Tower. Twice.",
+    "description": "In 1925, con man Victor Lustig convinced a scrap dealer that the Eiffel Tower was being sold for scrap, and took his money.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/npdIAZ2PPjA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/npdIAZ2PPjA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/npdIAZ2PPjA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/npdIAZ2PPjA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/npdIAZ2PPjA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SAITØ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T07:03:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "orWNueIpnKdoBbKu5Vs270izeDc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "AFfUGTz-W1E"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-07T19:00:19Z",
+    "channelId": "UCyB_Qf-pyeQfCgaaTrlgREQ",
+    "title": "He Sold the Eiffel Tower, Twice. 😳",
+    "description": "In 1925, a con man walked into a Paris hotel and sold the Eiffel Tower for scrap. Then he did it AGAIN. This is the true story of ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/AFfUGTz-W1E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/AFfUGTz-W1E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/AFfUGTz-W1E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/AFfUGTz-W1E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/AFfUGTz-W1E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "MilosClips360",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-07T19:00:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "AubiQSkA198qby3eRoy0F5g82_Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "cwTCa5mmH40"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-08T16:05:31Z",
+    "channelId": "UCSVxF4pjQd_5ERhSeDpDcvg",
+    "title": "The Con Man Who Sold the Eiffel Tower — Twice",
+    "description": "In 1925, a con man named Victor Lustig sold the Eiffel Tower for scrap metal — and then he sold it again. He never owned it.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cwTCa5mmH40/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cwTCa5mmH40/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cwTCa5mmH40/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cwTCa5mmH40/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cwTCa5mmH40/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "History in Sticks",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-08T16:05:31Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ar4Sznyt6vs6U17QrfbmhGd_xmM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "e9qR394tW7k"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T18:56:31Z",
+    "channelId": "UCndbbmk82jGs5Ng4OVv6gIQ",
+    "title": "He Sold the Eiffel Tower… Twice 🗼 The Biggest Scams in History",
+    "description": "In 1925 a con man sold the Eiffel Tower, then came back and sold it again. From Victor Lustig to Charles Ponzi, the fake country of ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/e9qR394tW7k/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/e9qR394tW7k/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/e9qR394tW7k/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/e9qR394tW7k/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/e9qR394tW7k/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Timeless Tales History Animated",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T18:56:31Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PPLRfxojhecloIydcJ-Lb-RMs5A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "w2gE94QLpj8"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-19T16:00:38Z",
+    "channelId": "UC9wYl6hImMp2K9kpNq5urlg",
+    "title": "He Sold the Eiffel Tower… Twice",
+    "description": "In 1925, Victor Lustig sold the Eiffel Tower to a scrap dealer. Then he tried to sell it again, and later conned Al Capone. Which ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/w2gE94QLpj8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/w2gE94QLpj8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/w2gE94QLpj8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/w2gE94QLpj8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/w2gE94QLpj8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/w2gE94QLpj8/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Too Wild To Be True",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-19T16:00:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "470orXQGuQ5P-BpV82AhR9DCqHg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "EEdbSuaHyP0"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-22T12:14:48Z",
+    "channelId": "UCBAM1qxum45qRPPPpOcLgEA",
+    "title": "He sold the Eiffel tower twice!? (True story)",
+    "description": "In 1925, smooth-talking con artist Victor Lustig convinced Parisian scrap dealers that the city couldn't afford to maintain the Eiffel ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EEdbSuaHyP0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EEdbSuaHyP0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EEdbSuaHyP0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/EEdbSuaHyP0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/EEdbSuaHyP0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "WhatIfTheory",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-22T12:14:48Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ezM6eJVatEwNNh_95hwk6y41dLk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lautYwfOebk"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T20:00:39Z",
+    "channelId": "UCUWCz8BSUr-1gxohMZr4J_g",
+    "title": "He Sold the Eiffel Tower. Twice.",
+    "description": "Con man Victor Lustig's most famous scam, Paris, 1925. Accounts differ on how far the second sale got. Original cartoon with AI ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lautYwfOebk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lautYwfOebk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lautYwfOebk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lautYwfOebk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lautYwfOebk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "OddsOfZero",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T20:00:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CXedEPQct_SN7tayg2Cofm0ukjc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "AcQfKpFiPA8"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T06:06:21Z",
+    "channelId": "UC-It36XCaYsLfrpQksYIL9A",
+    "title": "He SOLD the Eiffel Tower… TWICE 🗼 #animation",
+    "description": "In 1925, con man Victor Lustig read that the Eiffel Tower was rusting and would cost a fortune to fix. So he had an idea… sell it!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/AcQfKpFiPA8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/AcQfKpFiPA8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/AcQfKpFiPA8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/AcQfKpFiPA8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/AcQfKpFiPA8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Boonclips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T06:06:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GUYmTvbqMUngQBCmcllz69F7Hh0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "GNiB2J6_Wh4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T13:29:36Z",
+    "channelId": "UCWydZpcFc_tptjm_oI0YNTA",
+    "title": "He Sold the Eiffel Tower… Twice 🗼 #shorts #viralshorts #viralanimation #eiffeltower #truestory",
+    "description": "He didn't own it. He sold it anyway. Then he came back and did it again. Paris, 1925: the tower was rusting and costly to fix.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/GNiB2J6_Wh4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/GNiB2J6_Wh4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/GNiB2J6_Wh4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/GNiB2J6_Wh4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/GNiB2J6_Wh4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/GNiB2J6_Wh4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Witty Twist",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T13:29:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tuTQpnjHAHn5LM10DpGRWek0LVU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "nQuNMODx354"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T10:56:14Z",
+    "channelId": "UCgHe1WBgUlNuyBDhQK5J1Jg",
+    "title": "He Sold the Eiffel Tower. Twice. #Shorts",
+    "description": "In 1925, con artist Victor Lustig convinced Paris scrap dealers the government was secretly demolishing the Eiffel Tower — and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nQuNMODx354/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nQuNMODx354/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nQuNMODx354/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/nQuNMODx354/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/nQuNMODx354/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ToonTold",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T10:56:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cKmmQnrOKcYZ-wcFItGzk8AKxEM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "b2szhgenxrw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T18:00:39Z",
+    "channelId": "UCc3TyrxLMnv94SmfNTVbsSg",
+    "title": "He Sold the Eiffel Tower. Twice. 🗼 #history #conman #shorts",
+    "description": "In 1925, con man Victor Lustig \"sold\" the Eiffel Tower for scrap, then came back to try it again. Accounts differ on whether the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/b2szhgenxrw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/b2szhgenxrw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/b2szhgenxrw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/b2szhgenxrw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/b2szhgenxrw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Weird Archive",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T18:00:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "RYrJeyHaHgojQbuRaePHb0yy0-A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-PEouIz4FHU"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T23:08:31Z",
+    "channelId": "UCg1hA0iPHvW71ujWy0ewVxQ",
+    "title": "He Sold the Eiffel Tower… TWICE 🗼 #shorts",
+    "description": "Paris, 1925. The Eiffel Tower is rusting, and the city complains it costs a fortune to keep. Con man Victor Lustig reads this and gets ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-PEouIz4FHU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-PEouIz4FHU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-PEouIz4FHU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-PEouIz4FHU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-PEouIz4FHU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/-PEouIz4FHU/sardefault.jpg",
+      "width": 1290,
+      "height": 2293
+     }
+    },
+    "channelTitle": "Stick To History",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T23:08:31Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6EzXuQft5hYlREw1Ro0gGSTFRl4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "A6cMYWJWqeg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-24T02:00:14Z",
+    "channelId": "UCH-oyJr2csFwP9sqt1yqbWQ",
+    "title": "He Sold the Eiffel Tower. Twice. 🗼",
+    "description": "In 1925 Victor Lustig read that the Eiffel Tower was rusting and costly to repair. He forged government papers, invited six scrap ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/A6cMYWJWqeg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/A6cMYWJWqeg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/A6cMYWJWqeg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/A6cMYWJWqeg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/A6cMYWJWqeg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/A6cMYWJWqeg/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Ash Explains Everything",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-24T02:00:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sWy1gvERbRJzZWM0Q_gNMFr-mTI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RZNDYcXqWrE"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T14:00:22Z",
+    "channelId": "UCYapjOvH6Mo5KjON211G-dw",
+    "title": "He Sold the Eiffel Tower… Twice?! 🗼 #shorts #history #eiffeltower",
+    "description": "In 1925, con man Victor Lustig posed as a French government official and told scrap metal dealers the Eiffel Tower was going to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RZNDYcXqWrE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RZNDYcXqWrE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RZNDYcXqWrE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RZNDYcXqWrE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RZNDYcXqWrE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/RZNDYcXqWrE/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Sticktorian",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T14:00:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4nGH7jMJx6oMZFbc4xj2X2srY2U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uo5d7Eg2r20"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T21:48:49Z",
+    "channelId": "UC9p92U3B3_sZv9nJo4xgYQQ",
+    "title": "He Sold the Eiffel Tower… TWICE",
+    "description": "In 1925, con man Victor Lustig posed as a government official, told six scrap dealers the Eiffel Tower was being sold for scrap, and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uo5d7Eg2r20/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uo5d7Eg2r20/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uo5d7Eg2r20/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uo5d7Eg2r20/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uo5d7Eg2r20/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ayan Clips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T21:48:49Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Yrl4-pO9vNb3G9vSO-Oh-EC16lE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Rqs5X9SA5Z4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-27T00:34:21Z",
+    "channelId": "UC4asXPibM4NQw62nlXf9_aQ",
+    "title": "He Sold the Eiffel Tower. Twice. And Got Away With It 🗼",
+    "description": "In 1925, con man Victor Lustig sold the Eiffel Tower to a scrap dealer, then came back and tried it again. This is his true story.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Rqs5X9SA5Z4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Rqs5X9SA5Z4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Rqs5X9SA5Z4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Rqs5X9SA5Z4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Rqs5X9SA5Z4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "JustJackStories",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-27T00:34:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Ku-gEkn5ZW9r2y0ovUg9RM5OvPY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "m7yMnUAAsV8"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-20T16:00:06Z",
+    "channelId": "UCg50Mj9dMWFaDv0fn4ymgtg",
+    "title": "He Sold the EIFFEL  Tower TWICE... Even Not Owned",
+    "description": "Victor Lustig famously pulled off the Eiffel Tower scam by convincing scrap dealers that the landmark was being dismantled.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/m7yMnUAAsV8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/m7yMnUAAsV8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/m7yMnUAAsV8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/m7yMnUAAsV8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/m7yMnUAAsV8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/m7yMnUAAsV8/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "TwistClips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-20T16:00:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "74IFLdb1H62AxTNruz-YKxW-qlI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "nB7djMsHfWM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-22T13:00:20Z",
+    "channelId": "UCmCagx6KecpQYHddmH3Wh0Q",
+    "title": "He Sold the Eiffel Tower… Twice 🗼 #shorts",
+    "description": "In 1925, con man Victor Lustig posed as a government official and \"sold\" the Eiffel Tower for scrap to a dealer who was too ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nB7djMsHfWM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nB7djMsHfWM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nB7djMsHfWM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/nB7djMsHfWM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/nB7djMsHfWM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "HisToons",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-22T13:00:20Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "UBkLVcrk2iTX_jmBZ5yzS3c-4HM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "f2MD4L2jzDk"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T12:30:00Z",
+    "channelId": "UCEmT_9-NC5U-lv4sLu0xrfw",
+    "title": "He Sold the Eiffel Tower… Twice?! 🤯 #shorts #facts #bruh",
+    "description": "In 1925, con man Victor Lustig pulled off one of the boldest scams in history—he sold the entire Eiffel Tower to a scrap metal ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/f2MD4L2jzDk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/f2MD4L2jzDk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/f2MD4L2jzDk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/f2MD4L2jzDk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/f2MD4L2jzDk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "voxelbruh",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T12:30:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-qE4FRuLsDRrYTWvQlFhwLhPdf8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "yD56NCDoZaQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-11T21:00:25Z",
+    "channelId": "UCgjDJmpMRX3EpxbV01FxnCg",
+    "title": "He Sold the Eiffel Tower… Twice",
+    "description": "A man sold the Eiffel Tower. Twice. And the second time is why he got caught. In 1925, con man Victor Lustig posed as a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yD56NCDoZaQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yD56NCDoZaQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yD56NCDoZaQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yD56NCDoZaQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yD56NCDoZaQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/yD56NCDoZaQ/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "@StickAndLore",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-11T21:00:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "7u6kf6ELhz33P1x-nNiwqex6e0U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0itZEtFKTT4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-25T03:00:24Z",
+    "channelId": "UCRcz3TUZzUnLjX4krN4Pbwg",
+    "title": "He Sold the Eiffel Tower… TWICE! 🗼💰#shorts",
+    "description": "shorts #history #eiffeltower #victorlustig #truestory.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0itZEtFKTT4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0itZEtFKTT4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0itZEtFKTT4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0itZEtFKTT4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0itZEtFKTT4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/0itZEtFKTT4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Quirk orchard",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-25T03:00:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "QNgsUJ7Z80tkQQMD3UH8N4mNrlI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "gfYMQtV-9oo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-23T16:00:00Z",
+    "channelId": "UClUzMLLf0rZ1D0Sk-UCGhog",
+    "title": "He Sold the Eiffel Tower. Twice.",
+    "description": "In 1925 con man Victor Lustig posed as a French government official and 'sold' the Eiffel Tower for scrap to a dealer, who was too ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gfYMQtV-9oo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gfYMQtV-9oo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gfYMQtV-9oo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/gfYMQtV-9oo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/gfYMQtV-9oo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/gfYMQtV-9oo/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Dark Archive",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-23T16:00:00Z"
+   }
+  }
+ ]
+}
