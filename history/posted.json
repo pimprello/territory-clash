@@ -254,5 +254,11 @@
   "id": "gvXxrkvO7_E",
   "thumb": "ok",
   "public": "2027-01-01T17:27:00.000Z"
+ },
+ "chicago-lifted-a-hotel": {
+  "kind": "short",
+  "day": "2027-01-02",
+  "at": "2027-01-02T17:01:16.325Z",
+  "status": "posting"
  }
 }
